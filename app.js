@@ -3,7 +3,7 @@
   "use strict";
   var S = (typeof module !== "undefined" && module.exports) ? require("./search.js") : root.XSearch;
   var P = (typeof module !== "undefined" && module.exports) ? require("./parent.js") : root.XParent;
-  var state = { config: { saved_searches: [] }, following: [], posts: [], saved: {}, updated: null, limit: 50, byId: {},
+  var state = { config: { saved_searches: [] }, following: [], posts: [], saved: {}, updated: null, limit: 50, start: 0, byId: {},
     parents: { posts: [], missing: [] }, shown: {}, loading: {}, notes: {}, index: null, loadedShards: {},
     thread: {}, threadLoading: {}, threadNotes: {},
     archiveComplete: true, postCount: 0, parentScan: {}, feedView: "all" };
@@ -539,6 +539,35 @@
     return '<div class="parent-slot">' + showParentButton(p.id, t.id, false) + "</div>";
   }
 
+  // ------------------------------------------------------------------ jump to a post in its timeline
+  // A card shown anywhere except its own account's timeline links to #/u/<handle>?at=<id>.
+  // The timeline then opens around that post (see jumpWindow) and scrolls to it.
+  var ID_RE = /^[0-9]{1,25}$/;
+  var jumpCtx = { on: false, user: "" };  // set by render() for the route being drawn
+  function idAttr(p) { return ID_RE.test(String(p.id)) ? ' data-id="' + String(p.id) + '"' : ""; }
+  function jumpHash(username, id) {
+    if (!HANDLE.test(String(username || "")) || !ID_RE.test(String(id || ""))) return "";
+    return "#/u/" + encodeURIComponent(username) + "?at=" + id;
+  }
+  function jumpLink(p) {
+    if (!jumpCtx.on) return "";
+    if (String(p.username || "").toLowerCase() === jumpCtx.user) return "";
+    var h = jumpHash(p.username, p.id);
+    return h ? '<a class="jump" href="' + esc(h) + '">Show in @' + esc(p.username) + "\u2019s timeline</a>" : "";
+  }
+  // Which slice of a newest-first list to draw so post `id` sits in the middle: about `page` rows above
+  // and `page` below. Returns { index, start, limit } for slice(start, limit), or null if the post is absent.
+  function jumpWindow(list, id, page) {
+    id = String(id);
+    for (var i = 0; i < (list || []).length; i++) {
+      if (list[i] && String(list[i].id) === id) {
+        var half = Math.max(1, Math.floor((page || PAGE) / 2));
+        return { index: i, start: Math.max(0, i - half), limit: Math.min(list.length, i + half + 1) };
+      }
+    }
+    return null;
+  }
+
   function renderPost(p) {
     if (!p || typeof p !== "object") return "";
     var marker = "", m = p.metrics || {};
@@ -549,9 +578,9 @@
     var openThread = !!(state.thread && state.thread[String(p.id)] && context);
     // An open thread is oldest-first. The leaf's "Replying to" stays with the leaf, under that thread.
     var top = openThread ? context + marker : marker + context;
-    return '<li class="post">' + top + head + postContent(p) +
+    return '<li class="post"' + idAttr(p) + ">" + top + head + postContent(p) +
       '<div class="foot"><span>' + num(m.replies) + " replies</span><span>" + num(m.reposts) + " reposts</span><span>" +
-      num(m.likes) + " likes</span></div></li>";
+      num(m.likes) + " likes</span>" + jumpLink(p) + "</div></li>";
   }
 
   function allPosts() { return combinedArchive(state.posts, state.saved); }
@@ -719,11 +748,14 @@
     syncViewControl();
   }
 
-  function parseHash() {
-    var h = location.hash.replace(/^#\/?/, ""), qi = h.indexOf("?"), params = {};
+  function parseHash() { return parseRoute(location.hash); }
+  function parseRoute(hash) {
+    var h = String(hash || "").replace(/^#\/?/, ""), qi = h.indexOf("?"), params = {};
     if (qi >= 0) { new URLSearchParams(h.slice(qi + 1)).forEach(function (v, k) { params[k] = v; }); h = h.slice(0, qi); }
     var parts = h.split("/").filter(Boolean).map(decodeURIComponent);
-    return { view: parts[0] || "home", arg: parts[1] || "", q: params.q || "" };  // other params (e.g. old sort=top) ignored
+    // at=<post id> only means something on an account timeline. Other params (e.g. old sort=top) are ignored.
+    var at = parts[0] === "u" && ID_RE.test(params.at || "") ? params.at : "";
+    return { view: parts[0] || "home", arg: parts[1] || "", q: params.q || "", at: at };
   }
   function go(view, arg, q) {
     var h = "#/" + (view === "home" ? "" : view + (arg ? "/" + encodeURIComponent(arg) : ""));
@@ -731,6 +763,144 @@
     if (q) sp.set("q", q);
     var s = sp.toString();
     location.hash = h + (s ? "?" + s : "");
+  }
+
+
+  // ------------------------------------------------------------------ keeping your place
+  // The feed is rebuilt whenever data arrives (older shards, parents, a refresh). Without care the page
+  // jumps. Before a rebuild we note the first post under the sticky header and how far below it sits, then
+  // put that same post back at the same spot. Posts carry data-id for this.
+  function headerH() {
+    var t = document.querySelector && document.querySelector(".top");
+    return t ? t.getBoundingClientRect().height : 0;
+  }
+  function pageY() { return window.pageYOffset || (document.documentElement && document.documentElement.scrollTop) || 0; }
+  function topAnchor() {
+    var feed = $("feed"), kids = feed && feed.children, h = headerH(), i;
+    if (!kids) return null;
+    for (i = 0; i < kids.length; i++) {
+      var r = kids[i].getBoundingClientRect();
+      if (r.bottom > h + 48) {  // skip a post with only a sliver showing under the header
+        var id = kids[i].getAttribute("data-id");
+        return id ? { id: id, off: r.top - h } : null;
+      }
+    }
+    return null;
+  }
+  function postEl(id) {
+    var kids = $("feed").children, i;
+    for (i = 0; i < kids.length; i++) if (kids[i].getAttribute("data-id") === String(id)) return kids[i];
+    return null;
+  }
+  function restoreAnchor(a) {
+    var el = a && postEl(a.id);
+    if (!el) return false;
+    var d = el.getBoundingClientRect().top - headerH() - a.off;
+    if (Math.abs(d) > 1) window.scrollBy(0, d);
+    return true;
+  }
+  var holdPlace = false;  // keep the reader's place even at the very top (Show newer posts)
+  var flashTimer = null;
+  function showPost(id, flash) {
+    var el = postEl(id);
+    if (!el) return false;
+    var y = el.getBoundingClientRect().top + pageY() - headerH() - 8;
+    window.scrollTo(0, Math.max(0, y));
+    if (flash) {
+      el.classList.add("flash");
+      if (flashTimer) clearTimeout(flashTimer);
+      flashTimer = setTimeout(function () { el.classList.remove("flash"); }, 2600);
+    }
+    return true;
+  }
+
+  // Last-read place per account timeline, in localStorage, so a reload (iOS drops background tabs) or a
+  // stray jump to the top can be undone from the "Back to where you were" button. The place is only
+  // saved when scrolled down; sitting at the top never overwrites it. Within STALE_MS the deeper
+  // (older) place wins, so reading from the top after a jump does not erase it. Past that, the newest wins.
+  var POS_KEY = "xtext.pos", NAV_KEY = "xtext.nav", SAVE_MIN_Y = 400, STALE_MS = 2 * 3600 * 1000, POS_MAX = 24;
+  function idOlder(a, b) {  // true when snowflake id a is older (smaller) than b
+    a = String(a); b = String(b);
+    return a.length !== b.length ? a.length < b.length : a < b;
+  }
+  function posKey(r) { return r && r.view === "u" && HANDLE.test(r.arg || "") ? "u/" + r.arg.toLowerCase() : ""; }
+  function readJSON(storage, key) {
+    try {
+      var v = JSON.parse(storage.getItem(key) || "{}");
+      return v && typeof v === "object" && !Array.isArray(v) ? v : {};
+    } catch (e) { return {}; }
+  }
+  function writeJSON(storage, key, obj) {
+    var keys = Object.keys(obj);
+    if (keys.length > POS_MAX) {
+      keys.sort(function (a, b) { return ((obj[a] && obj[a].t) || 0) - ((obj[b] && obj[b].t) || 0); });
+      keys.slice(0, keys.length - POS_MAX).forEach(function (k) { delete obj[k]; });
+    }
+    try { storage.setItem(key, JSON.stringify(obj)); return true; } catch (e) { return false; }
+  }
+  function goodPos(p) { return !!p && typeof p === "object" && ID_RE.test(String(p.id || "")) && typeof p.t === "number"; }
+  // The record to store, or null to keep what is there.
+  function nextPos(old, cur, now) {
+    if (!goodPos(cur)) return null;
+    if (!goodPos(old) || now - old.t > STALE_MS) return cur;
+    return idOlder(cur.id, old.id) || String(cur.id) === String(old.id) ? cur : null;
+  }
+  function savePos(storage, key, anchor, now) {
+    if (!storage || !key || !anchor) return false;
+    var all = readJSON(storage, POS_KEY);
+    var next = nextPos(all[key], { id: String(anchor.id), t: now }, now);
+    if (!next) return false;
+    all[key] = next;
+    return writeJSON(storage, POS_KEY, all);
+  }
+  function loadPos(storage, key) {
+    if (!storage || !key) return null;
+    var p = readJSON(storage, POS_KEY)[key];
+    return goodPos(p) ? p : null;
+  }
+  function clearPos(storage, key) {
+    if (!storage || !key) return;
+    var all = readJSON(storage, POS_KEY);
+    delete all[key];
+    writeJSON(storage, POS_KEY, all);
+  }
+  // The button shows on an account timeline, near the top, when a saved place exists and is not on screen.
+  function resumeVisible(r, y, pos) {
+    return !!posKey(r) && !r.at && y < SAVE_MIN_Y && goodPos(pos);
+  }
+  function sessionStore() {
+    try { return typeof sessionStorage === "undefined" ? null : sessionStorage; } catch (e) { return null; }
+  }
+  // Where each page was scrolled to, for the Back button (sessionStorage; survives a dropped tab).
+  function rememberNav(hash, anchor) {
+    var ss = sessionStore();
+    if (!ss || !anchor) return;
+    var all = readJSON(ss, NAV_KEY);
+    all[hash] = { id: anchor.id, off: anchor.off, start: state.start, limit: state.limit, t: Date.now() };
+    writeJSON(ss, NAV_KEY, all);
+  }
+  function recallNav(hash) {
+    var ss = sessionStore();
+    var p = ss ? readJSON(ss, NAV_KEY)[hash] : null;
+    return p && ID_RE.test(String(p.id || "")) && typeof p.off === "number" ? p : null;
+  }
+  var lastScrollSave = 0;
+  function saveReadingPlace() {
+    var r = parseHash(), key = posKey(r);
+    if (!key || r.at && state.jumpKey !== r.arg.toLowerCase() + "|" + r.at) return;
+    if (pageY() < SAVE_MIN_Y) return;
+    savePos(safeStorage(), key, topAnchor(), Date.now());
+  }
+  function syncResume() {
+    var box = $("resume");
+    if (!box) return;
+    var r = parseHash(), key = posKey(r), pos = loadPos(safeStorage(), key);
+    var show = resumeVisible(r, pageY(), pos);
+    box.hidden = !show;
+    if (show) {
+      var p = (state.byId || {})[pos.id];
+      $("resumeGo").textContent = "\u21A7 Back to where you were" + (p && p.created_at ? " \u00B7 " + when(p.created_at) : "");
+    }
   }
 
   function renderNav(r) {
@@ -751,7 +921,17 @@
     var r = parseHash(), raw = [], label = "";
     var mode = currentView();
     var u = null, sv = null, cfg = null;
-    if (resetLimit) state.limit = PAGE;
+    // Keep the reader's place when the feed is rebuilt for new data (not for a new page).
+    var keep = !resetLimit && (pageY() > 0 || holdPlace) && $("feed").children.length ? topAnchor() : null;
+    holdPlace = false;
+    var restore = null;
+    if (resetLimit) {
+      state.limit = PAGE; state.start = 0; state.jumpKey = "";
+      restore = state.restore || null; state.restore = null;
+      if (restore && !r.at) { state.start = restore.start || 0; state.limit = Math.max(PAGE, restore.limit || PAGE); }
+    }
+    jumpCtx.on = true;
+    jumpCtx.user = r.view === "u" ? r.arg.toLowerCase() : "";
     renderNav(r);
     syncViewControl();
     if (document.activeElement !== $("q")) $("q").value = r.view === "search" ? r.q : "";
@@ -769,6 +949,36 @@
     }
     // Filter before the count and the page, so Show more never lands on a hole of hidden replies or reposts.
     var list = applyView(raw, mode);
+    var note = "";
+    var jkey = r.at ? r.arg.toLowerCase() + "|" + r.at : "";
+    if (jkey && state.jumpKey !== jkey) {
+      // Jump to one post: every shard must be loaded first so the posts around it are all there.
+      if (!state.archiveComplete && state.jumpFailed !== jkey) {
+        $("status").textContent = "Finding that post\u2026";
+        $("feed").innerHTML = "";
+        $("more").hidden = true; $("newer").hidden = true;
+        if (!state.jumpLoading) {
+          state.jumpLoading = true;
+          var done = function () {
+            state.jumpLoading = false;
+            if (!state.archiveComplete) state.jumpFailed = jkey;
+            render(false);
+          };
+          // All at once: the reader is waiting on this one.
+          Promise.all(pendingShards().map(function (e) { return loadOneShard(e).then(null, function () {}); })).then(done);
+        }
+        syncResume();
+        return;
+      }
+      var w = jumpWindow(list, r.at, PAGE);
+      if (!w && mode === "posts") {
+        var wAll = jumpWindow(raw, r.at, PAGE);
+        if (wAll) { state.feedView = mode = "all"; list = raw; syncViewControl(); w = wAll; }  // shown as All for this visit; the saved choice is untouched
+      }
+      state.jumpKey = jkey;
+      if (w) { state.start = w.start; state.limit = w.limit; state.scrollTo = r.at; }
+      else note = "That post isn't in the saved posts. ";
+    }
     if (r.view === "u") label = userHeader(u, r.arg, list.length);
     else if (r.view === "search") label = list.length + " result" + (list.length === 1 ? "" : "s") + " in " + allPosts().length + " saved posts";
     else if (r.view === "saved") label = "Saved search: <code>" + esc(cfg.query || (sv && sv.query) || r.arg) + "</code> · " + list.length + " posts" +
@@ -779,16 +989,28 @@
     mid = 0; tid = 0;
     if ((r.view === "search" || r.view === "u") && pendingShards().length) ensureShards();
     if ((r.view === "search" || r.view === "u") && !state.archiveComplete) label += " · loading older posts";
+    label = note + label;
     var showEmpty = postsViewEmpty(mode, raw.length, list.length);
     var empty = $("empty");
     if (empty) empty.hidden = !showEmpty;
     $("status").innerHTML = label || (list.length || showEmpty ? "" : "No posts.");
-    $("feed").innerHTML = list.slice(0, state.limit).map(renderPost).join("");
+    if (state.start >= list.length) state.start = 0;
+    $("feed").innerHTML = list.slice(state.start, state.limit).map(renderPost).join("");
     var older = r.view === "home" ? pendingShards() : [];
     var paging = list.length > state.limit;
     $("more").hidden = !paging && !older.length;
     $("more").dataset.shard = !paging && older.length ? older[0].id : "";
     $("more").textContent = paging ? "Show more (" + (list.length - state.limit) + ")" : "Show older posts";
+    $("newer").hidden = !state.start;
+    $("newer").textContent = "Show newer posts (" + state.start + ")";
+    if (state.scrollTo) {
+      var target = state.scrollTo;
+      state.scrollTo = "";
+      if (!showPost(target, true)) window.scrollTo(0, 0);
+    } else if (restore && !r.at) {
+      if (!restoreAnchor(restore)) window.scrollTo(0, 0);
+    } else if (keep) restoreAnchor(keep);
+    syncResume();
   }
 
   function bind() {
@@ -828,8 +1050,50 @@
       if (b.classList.contains("show-parent")) { onShowParent(b); return; }
       if (b.classList.contains("expand")) (b.classList.contains("media-btn") ? toggleMedia : toggleText)(b);
     });
-    window.addEventListener("hashchange", function () { closeViewMenu(false); render(true); window.scrollTo(0, 0); });
+    $("newer").addEventListener("click", function () {
+      state.start = Math.max(0, state.start - PAGE); holdPlace = true; render(false);  // the post under the header stays put
+    });
+    // A link, tab or search is "fresh" and opens at the top. Back and Forward are not: they return to
+    // where that page was left.
+    var fresh = 0;
+    document.addEventListener("click", function (e) {
+      var a = e.target && e.target.closest && e.target.closest("a[href]");
+      if (a && /^#/.test(a.getAttribute("href") || "")) fresh = Date.now();
+    }, true);
+    markFresh = function () { fresh = Date.now(); };
+    window.addEventListener("hashchange", function (e) {
+      var from = "";
+      try { from = e.oldURL ? new URL(e.oldURL).hash : ""; } catch (err) { from = ""; }
+      if (from) rememberNav(from, topAnchor());
+      var isFresh = Date.now() - fresh < 2000;
+      fresh = 0;
+      closeViewMenu(false);
+      var to = location.hash, rr = parseHash();
+      var back = !isFresh && !rr.at ? recallNav(to) : null;
+      state.restore = back;
+      render(true);
+      if (!back && !rr.at && !state.scrollTo) window.scrollTo(0, 0);
+    });
+    $("resumeGo").addEventListener("click", function () {
+      var r = parseHash(), pos = loadPos(safeStorage(), posKey(r));
+      if (!pos) { syncResume(); return; }
+      markFresh();
+      location.hash = jumpHash(r.arg, pos.id) || location.hash;
+    });
+    $("resumeX").addEventListener("click", function () {
+      clearPos(safeStorage(), posKey(parseHash()));
+      syncResume();
+    });
+    var scrollTimer = null;
+    window.addEventListener("scroll", function () {
+      if (scrollTimer) return;
+      scrollTimer = setTimeout(function () { scrollTimer = null; saveReadingPlace(); syncResume(); }, 300);
+    }, { passive: true });
+    // iOS can drop a background tab at any time, so save the place the moment the page is hidden.
+    document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") saveReadingPlace(); });
+    window.addEventListener("pagehide", saveReadingPlace);
   }
+  var markFresh = function () {};
 
   var fmtFull = new Intl.DateTimeFormat(undefined, { year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
   function plural(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
@@ -1039,7 +1303,17 @@
   function applyData(site, following, posts, saved, parents, index) {
     state.config = { site_title: site.site_title, saved_searches: site.saved_searches || [], refresh_url: site.refresh_url || "" };
     state.following = (following.users || []).slice().sort(function (a, c) { return (c.followers || 0) - (a.followers || 0); });
+    var again = sess.loaded, before = state.posts;
     state.posts = posts.posts || [];
+    if (again) {
+      // A refresh reloads the newest shard only. Keep the older posts already on the page so the list does
+      // not shrink under the reader; the other shards load again behind it.
+      var have = {};
+      state.posts.forEach(function (p) { if (p && p.id) have[p.id] = 1; });
+      before.forEach(function (p) { if (p && p.id && !have[p.id]) state.posts.push(p); });
+      state.posts.sort(S.idCmp);
+    }
+    sess.loaded = true;
     state.saved = saved;
     state.parents = P.doc(parents); // context cache only; never merged into the feed or following list
     state.index = index || null;
@@ -1051,7 +1325,7 @@
     state.meta = { updated_at: posts.updated_at || null, accounts: posts.accounts, last_run: posts.last_run || null };
     document.title = $("title").textContent = state.config.site_title || "X Text";
     if (!sess.bound) { bind(); sess.bound = true; setInterval(showUpdated, 60000); }
-    showUpdated(); render(true);
+    showUpdated(); render(!again);
   }
 
   // ------------------------------------------------------------------ refresh (via the relay)
@@ -1445,6 +1719,7 @@
     if (start !== location.hash && start !== "") {
       try { history.replaceState(null, "", location.pathname + location.search + start); } catch (e) { location.hash = start; }
     }
+    try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (e) {}  // the page restores its own place
     state.feedView = readView(safeStorage());
     bindView();
     $("refreshBtn").addEventListener("click", sendRefresh);
@@ -1459,7 +1734,8 @@
     opts = opts || {};
     var saved = { following: state.following, byId: state.byId, archive: state.archive, parents: state.parents,
       shown: state.shown, loading: state.loading, notes: state.notes, mediaStore: mediaStore, mid: mid, tid: tid,
-      thread: state.thread, threadLoading: state.threadLoading, threadNotes: state.threadNotes };
+      thread: state.thread, threadLoading: state.threadLoading, threadNotes: state.threadNotes, jump: jumpCtx };
+    jumpCtx = opts.jump ? { on: true, user: String(opts.jump === true ? "" : opts.jump).toLowerCase() } : { on: false, user: "" };
     state.following = following || [];
     state.archive = archive || [];
     state.byId = indexPosts(state.archive);
@@ -1489,6 +1765,7 @@
       state.thread = saved.thread;
       state.threadLoading = saved.threadLoading;
       state.threadNotes = saved.threadNotes;
+      jumpCtx = saved.jump;
       mediaStore = saved.mediaStore;
       mid = saved.mid;
       tid = saved.tid;
@@ -1503,6 +1780,8 @@
       threadTimeoutNote: threadTimeoutNote, threadClick: P.threadClick, isView: isView,
       refreshBody: refreshBody, pollStep: pollStep, defaultHash: defaultHash, DEFAULT_PAGE: DEFAULT_PAGE, runMessage: runMessage,
       pickVideoURL: pickVideoURL, mediaEl: mediaEl, applyView: applyView, readView: readView, writeView: writeView,
-      postsViewEmpty: postsViewEmpty, VIEW_KEY: VIEW_KEY, POSTS_EMPTY: POSTS_EMPTY };
+      postsViewEmpty: postsViewEmpty, parseRoute: parseRoute, jumpHash: jumpHash, jumpWindow: jumpWindow, nextPos: nextPos,
+      savePos: savePos, loadPos: loadPos, clearPos: clearPos, posKey: posKey, resumeVisible: resumeVisible, idOlder: idOlder,
+      POS_KEY: POS_KEY, SAVE_MIN_Y: SAVE_MIN_Y, STALE_MS: STALE_MS, VIEW_KEY: VIEW_KEY, POSTS_EMPTY: POSTS_EMPTY };
   } else boot();
 })(typeof window !== "undefined" ? window : this);

@@ -128,4 +128,21 @@ eq(R.runMessage(early, 0), "2 new posts from @elonmusk · still checking the oth
 eq(R.runMessage({ status: "running", new_posts: 1, handle: "<b>" }, 0), "1 new post · still checking the other accounts…", "bad handle not shown");
 ok(appSrc.includes("body: refreshBody(location.hash)"), "Refresh sends refreshBody");
 
+// Every saved post can be jumped to from its own account timeline link, and the window finds it.
+{
+  const S = require("../search.js");
+  const all = [];
+  for (const shard of shards) all.push(...JSON.parse(fs.readFileSync(path.join(root, shard.file), "utf8")).posts);
+  all.sort(S.idCmp);
+  let bad = 0, miss = 0;
+  for (const p of all) {
+    const h = R.jumpHash(p.username, p.id);
+    const r = R.parseRoute(h);
+    if (!h || r.at !== String(p.id) || r.arg !== p.username) bad++;
+    if (!R.jumpWindow(S.search(all, "from:" + p.username), p.id, 50)) miss++;
+  }
+  eq(bad, 0, "every saved post has a valid jump link");
+  eq(miss, 0, "every saved post is inside its own account timeline");
+}
+
 console.log("load tests passed: " + n);

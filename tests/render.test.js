@@ -1020,4 +1020,89 @@ assertPreview(open([reply], [reply, parent, quotedArchiveCopy]), "filtered");
   assertNoX(nst, "unavailable nested quote");
 }
 
+// ---- jump to a post in its timeline, and the saved reading place
+{
+  const a = R.parseRoute("#/u/elonmusk?at=2126485536177045967");
+  eq(a.view + "|" + a.arg + "|" + a.at, "u|elonmusk|2126485536177045967", "an account route carries the post to jump to");
+  eq(R.parseRoute("#/u/elonmusk").at, "", "no at, no jump");
+  eq(R.parseRoute("#/u/elonmusk?at=abc").at, "", "a non-numeric at is dropped");
+  eq(R.parseRoute("#/u/elonmusk?at=1%3Cscript%3E").at, "", "an at with markup is dropped");
+  eq(R.parseRoute("#/search?q=Homer&at=123").at, "", "at only counts on an account timeline");
+  eq(R.parseRoute("#/u/elonmusk?q=mars&at=55").q, "mars", "q and at can be used together");
+  eq(R.jumpHash("elonmusk", "2126485536177045967"), "#/u/elonmusk?at=2126485536177045967", "jump link form");
+  eq(R.jumpHash("bad name", "1"), "", "a bad handle gets no link");
+  eq(R.jumpHash("a", "12x"), "", "a bad id gets no link");
+  const rt = R.parseRoute(R.jumpHash("elonmusk", "99"));
+  eq(rt.arg + rt.at, "elonmusk99", "a jump link parses back to the same handle and id");
+
+  const rows = []; for (let i = 0; i < 200; i++) rows.push(P({ id: String(1000 - i), username: "elonmusk" }));
+  const w = R.jumpWindow(rows, "900", 50);
+  eq(w.index, 100, "window finds the post");
+  eq(w.start, 75, "25 posts above");
+  eq(w.limit, 126, "25 posts below, and the post itself");
+  const w0 = R.jumpWindow(rows, "1000", 50);
+  eq(w0.start + "," + w0.limit, "0,26", "near the top the window starts at the top");
+  const wz = R.jumpWindow(rows, "801", 50);
+  eq(wz.limit, 200, "near the bottom the window ends at the last post");
+  eq(R.jumpWindow(rows, "5", 50), null, "a post that is not saved gives no window");
+  eq(R.jumpWindow([], "5", 50), null, "an empty list gives no window");
+
+  const elon = P({ id: "2126485536177045967", username: "elonmusk", name: "Elon Musk", text: "Birth rate", url: "https://x.com/elonmusk/status/2126485536177045967" });
+  const other = P({ id: "77", username: "SpaceX", name: "SpaceX", text: "Launch" });
+  const plain = R.renderList([elon, other], [elon, other], following, {});
+  ok(plain.includes('data-id="2126485536177045967"') && plain.includes('data-id="77"'), "every card carries its post id");
+  ok(!plain.includes('class="jump"'), "no jump link unless asked for");
+  const home = R.renderList([elon, other], [elon, other], following, { jump: true });
+  ok(home.includes('<a class="jump" href="#/u/elonmusk?at=2126485536177045967">Show in @elonmusk\u2019s timeline</a>'), "search and Following cards link into the timeline");
+  ok(home.includes('href="#/u/SpaceX?at=77"'), "the link uses the card's own handle");
+  eq(count(home, 'class="jump"'), 2, "one link per card");
+  const own = R.renderList([elon, other], [elon, other], following, { jump: "ElonMusk" });
+  ok(!own.includes('at=2126485536177045967'), "no link on a card that is already in its own timeline");
+  ok(own.includes('href="#/u/SpaceX?at=77"'), "other accounts' cards still link");
+  const evil = R.renderList([P({ id: "9", username: "x<b>" })], [], [], { jump: true });
+  ok(!evil.includes("<b>") && !evil.includes('class="jump"'), "a handle with markup gets no link");
+  assertNoX(home, "cards with a jump link");
+  assertNoX(own, "cards in their own timeline");
+
+  // saved place
+  const store = () => { const m = {}; return { m, getItem: (k) => (k in m ? m[k] : null), setItem: (k, v) => { m[k] = String(v); } }; };
+  const H = 3600 * 1000, T = 1e12;
+  eq(R.posKey(R.parseRoute("#/u/ElonMusk")), "u/elonmusk", "place is kept per account, lowercase");
+  eq(R.posKey(R.parseRoute("#/search?q=x")), "", "searches keep no place");
+  eq(R.posKey(R.parseRoute("#/")), "", "Following keeps no place");
+  ok(R.idOlder("99", "100") && !R.idOlder("100", "99") && !R.idOlder("5", "5"), "ids compare as numbers, not text");
+  const s = store();
+  ok(R.savePos(s, "u/elonmusk", { id: "500" }, T), "first place is saved");
+  eq(R.loadPos(s, "u/elonmusk").id, "500", "and read back");
+  ok(!R.savePos(s, "u/elonmusk", { id: "900" }, T + 60000), "a newer post soon after does not replace a deeper place");
+  eq(R.loadPos(s, "u/elonmusk").id, "500", "the deeper place stays");
+  ok(R.savePos(s, "u/elonmusk", { id: "300" }, T + 120000), "reading further down moves the place");
+  eq(R.loadPos(s, "u/elonmusk").id, "300", "deeper place saved");
+  ok(R.savePos(s, "u/elonmusk", { id: "900" }, T + 120000 + R.STALE_MS + 1), "after a long gap the newest place wins");
+  eq(R.loadPos(s, "u/elonmusk").id, "900", "stale place replaced");
+  ok(!R.savePos(s, "", { id: "1" }, T) && !R.savePos(s, "u/a", null, T) && !R.savePos(null, "u/a", { id: "1" }, T), "nothing saved without a key, anchor or storage");
+  ok(!R.savePos(s, "u/a", { id: "x1" }, T), "a bad id is not saved");
+  R.savePos(s, "u/other", { id: "5" }, T);
+  R.clearPos(s, "u/elonmusk");
+  eq(R.loadPos(s, "u/elonmusk"), null, "dismiss clears one account");
+  eq(R.loadPos(s, "u/other").id, "5", "and leaves the others");
+  s.m[R.POS_KEY] = "not json";
+  eq(R.loadPos(s, "u/other"), null, "garbage in storage reads as no place");
+  ok(R.savePos(s, "u/other", { id: "6" }, T), "and is overwritten cleanly");
+  const bad = { getItem() { throw new Error("denied"); }, setItem() { throw new Error("denied"); } };
+  eq(R.loadPos(bad, "u/a"), null, "blocked storage does not throw on read");
+  ok(!R.savePos(bad, "u/a", { id: "1" }, T), "blocked storage does not throw on save");
+  const big = store();
+  for (let i = 0; i < 40; i++) R.savePos(big, "u/h" + i, { id: String(i + 1) }, T + i);
+  ok(Object.keys(JSON.parse(big.m[R.POS_KEY])).length <= 24, "saved places stay bounded");
+
+  const place = { id: "300", t: T };
+  const acct = R.parseRoute("#/u/elonmusk");
+  ok(R.resumeVisible(acct, 0, place), "button shows at the top of a timeline with a saved place");
+  ok(!R.resumeVisible(acct, R.SAVE_MIN_Y + 1, place), "and hides once you scroll down");
+  ok(!R.resumeVisible(acct, 0, null), "nothing saved, no button");
+  ok(!R.resumeVisible(R.parseRoute("#/u/elonmusk?at=300"), 0, place), "no button on a jumped-to timeline");
+  ok(!R.resumeVisible(R.parseRoute("#/search?q=a"), 0, place), "no button on search");
+}
+
 console.log("render tests passed: " + n);

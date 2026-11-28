@@ -39,6 +39,7 @@
 <main>
   <div id="status" class="status" aria-live="polite"></div>
   <p id="empty" class="empty" hidden>No posts here. Switch to All to see replies and reposts.</p>
+  <button id="newer" class="more" hidden>Show newer posts</button>
   <ol id="feed" class="feed"></ol>
   <button id="more" class="more" hidden>Show more</button>
   <details class="help">
@@ -48,6 +49,10 @@
     <code>has:links</code> · <code>has:media</code> / <code>has:images</code> / <code>has:videos</code> · <code>since:2026-10-01</code> · <code>until:2026-11-01</code> (UTC dates, until is exclusive) · <code>( … )</code> grouping.</p>
   </details>
 </main>
+<div id="resume" class="resume" hidden>
+  <button type="button" id="resumeGo" class="resumego">Back to where you were</button>
+  <button type="button" id="resumeX" class="resumex" aria-label="Dismiss">&times;</button>
+</div>
 </div>
 
 <script src="search.js"></script>

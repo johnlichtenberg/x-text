@@ -1,7 +1,1061 @@
 {
  "id": "2026-11-p3",
- "updated_at": "2026-11-29T06:27:56Z",
+ "updated_at": "2026-11-29T06:30:43Z",
  "posts": [
+  {
+   "id": "2120936439474966818",
+   "username": "DanODonnellShow",
+   "name": "Dan O'Donnell",
+   "created_at": "2026-11-12T17:47:06.000Z",
+   "lang": "en",
+   "url": "https://x.com/DanODonnellShow/status/2120936439474966818",
+   "kind": "post",
+   "text": "Democrat LaTonya Johnson, who said on the floor of the Wisconsin Senate, “F*** the suburbs because they don’t know a goddamn thing,” is now in charge of writing the state budget.",
+   "urls": [],
+   "metrics": {
+    "likes": 4093,
+    "reposts": 1274,
+    "replies": 454,
+    "quotes": 156
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/ext_tw_video/2120936356289335296/pu/vid/avc1/640x364/y1vxGS6R9XcLL-Ic.mp4?tag=12",
+     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2120936356289335296/pu/img/pBNVo45uuF3p8T8X.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/ext_tw_video/2120936356289335296/pu/vid/avc1/474x270/Syj9jfWTQsisSx5N.mp4?tag=12",
+       "w": 474,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/ext_tw_video/2120936356289335296/pu/vid/avc1/640x364/y1vxGS6R9XcLL-Ic.mp4?tag=12",
+       "w": 640,
+       "h": 364,
+       "br": 832000
+      }
+     ],
+     "width": 640,
+     "height": 364,
+     "duration_ms": 6266
+    }
+   ]
+  },
+  {
+   "id": "2120926460211015853",
+   "username": "Sung_Leveling",
+   "name": "Sung Leveling",
+   "created_at": "2026-11-12T17:07:27.000Z",
+   "lang": "en",
+   "url": "https://x.com/Sung_Leveling/status/2120926460211015853",
+   "kind": "reply",
+   "text": "@Aluminumwraith @poteto @mattyp Are you overly relying on a chief of staff bot? My bot-to-bot usage dropped drastically by changing mindset. I only use the Chief of Staff bot if it needs to coordinate with more than 1 bot for a given task.",
+   "urls": [],
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120893713463357832",
+    "username": "Aluminumwraith"
+   }
+  },
+  {
+   "id": "2120921908937966051",
+   "username": "warriorwaypoint",
+   "name": "warriorwaypoint",
+   "created_at": "2026-11-12T16:49:22.000Z",
+   "lang": "en",
+   "url": "https://x.com/warriorwaypoint/status/2120921908937966051",
+   "kind": "reply",
+   "text": "is there a reason you are allowing your agents to talk back and forth so much?  I was doing this but it was eating up so many tokens so i decided to allow only necessary bot-to-bot communications.\n\nI started using webhooks to call them only when necessary and that has reduced the chatter to about 1-2% versus 30-50%.",
+   "urls": [],
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120893713463357832",
+    "username": "Aluminumwraith"
+   }
+  },
+  {
+   "id": "2120921447933546669",
+   "username": "Aluminumwraith",
+   "name": "Aluminum Wraith",
+   "created_at": "2026-11-12T16:47:32.000Z",
+   "lang": "en",
+   "url": "https://x.com/Aluminumwraith/status/2120921447933546669",
+   "kind": "reply",
+   "text": "@mattyp @poteto Keep grinding on it man. I try to provide feedback and criticism (intended constructive). Hopefully it is helpful to people using it and working on it. I really want this thing to be truly the best. It's got great potential!",
+   "urls": [],
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120920642799513947",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120915272383013245",
+   "username": "TheRealBob50ay",
+   "name": "Bobby Erwin",
+   "created_at": "2026-11-12T16:23:00.000Z",
+   "lang": "en",
+   "url": "https://x.com/TheRealBob50ay/status/2120915272383013245",
+   "kind": "reply",
+   "text": "@mattyp @ZivvyTrades @elonmusk @poteto I made a demo for a game in bot using cursor.  It's called nest egg.  It would be cool if you guys put it on X for X gaming.",
+   "urls": [],
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW8BM2VXMAAdAuS.jpg",
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "reply_to": {
+    "id": "2120905857907183899",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120913968483197014",
+   "username": "ADFIntl",
+   "name": "ADF International",
+   "created_at": "2026-11-12T16:17:49.000Z",
+   "lang": "en",
+   "url": "https://x.com/ADFIntl/status/2120913968483197014",
+   "kind": "post",
+   "text": "‼️ The EU Commission has withdrawn its proposal to turn hate speech into a crime.\n\nThis is an important win against censorship in Europe.\n\nRead more from @_LykinsLiz via @WNGdotorg\n\n👇",
+   "urls": [],
+   "metrics": {
+    "likes": 2034,
+    "reposts": 207,
+    "replies": 76,
+    "quotes": 22
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW8AA3OWMAA1Swt.png",
+     "width": 713,
+     "height": 624
+    }
+   ]
+  },
+  {
+   "id": "2120912267374219581",
+   "username": "Aluminumwraith",
+   "name": "Aluminum Wraith",
+   "created_at": "2026-11-12T16:11:03.000Z",
+   "lang": "en",
+   "url": "https://x.com/Aluminumwraith/status/2120912267374219581",
+   "kind": "reply",
+   "text": "@mattyp @poteto Thank you sir. I didn't want to limit bot-to-bot comms too much or it might take away from the advantages of having them able to work out problems. Really appreciate it!",
+   "urls": [],
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120911252491038971",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120912142878523792",
+   "username": "RockstarGames",
+   "name": "Rockstar Games",
+   "created_at": "2026-11-12T16:10:34.000Z",
+   "lang": "en",
+   "url": "https://x.com/RockstarGames/status/2120912142878523792",
+   "kind": "post",
+   "text": "Last chance to pre-order Grand Theft Auto VI from PS Store and also receive the Vintage Vice City Pack, featuring a timeless ’55 Vapid Stanier sedan, decadent outfits and hairstyles for both Jason and Lucia, and more.",
+   "urls": [],
+   "metrics": {
+    "likes": 6344,
+    "reposts": 335,
+    "replies": 454,
+    "quotes": 52
+   }
+  },
+  {
+   "id": "2120911716112359775",
+   "username": "GMErectheus",
+   "name": "The Italian Texan Stallion",
+   "created_at": "2026-11-12T16:08:52.000Z",
+   "lang": "en",
+   "url": "https://x.com/GMErectheus/status/2120911716112359775",
+   "kind": "reply",
+   "text": "@mattyp @Aluminumwraith @poteto Any chance to talk to a human for billing errors? I'm being overcharged after upgrading from a year plan premium to a month super plan.",
+   "urls": [],
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120911252491038971",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120907944166404310",
+   "username": "Aluminumwraith",
+   "name": "Aluminum Wraith",
+   "created_at": "2026-11-12T15:53:53.000Z",
+   "lang": "en",
+   "url": "https://x.com/Aluminumwraith/status/2120907944166404310",
+   "kind": "reply",
+   "text": "@mattyp @poteto Hi @mattyp and thank you for your reply. I did and I have been using the \"By Bot\" tab to understand what has to be trimmed. Here is what I have done so far to try to help the issue.",
+   "urls": [],
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW76hr6WwAAb2yd.jpg",
+     "width": 984,
+     "height": 820
+    }
+   ],
+   "reply_to": {
+    "id": "2120905771089309844",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120901739716939790",
+   "username": "ZivvyTrades",
+   "name": "Zivvy Trades",
+   "created_at": "2026-11-12T15:29:13.000Z",
+   "lang": "en",
+   "url": "https://x.com/ZivvyTrades/status/2120901739716939790",
+   "kind": "post",
+   "text": "This is how you give your users tools they actually need, exactly when they need them. Huge if you want insights to optimize your fleet!\n\nThank you @elonmusk @poteto @mattyp",
+   "urls": [],
+   "metrics": {
+    "likes": 47,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2120900256002883585/vid/avc1/940x668/9j83CasU6x7122Hj.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2120900256002883585/img/Ll97H9ZKX35sGSP3.jpg",
+     "width": 940,
+     "height": 668,
+     "duration_ms": 14000
+    }
+   ]
+  },
+  {
+   "id": "2120900978899882188",
+   "username": "yunta_tsai",
+   "name": "Yun-Ta Tsai",
+   "created_at": "2026-11-12T15:26:12.000Z",
+   "lang": "en",
+   "url": "https://x.com/yunta_tsai/status/2120900978899882188",
+   "kind": "post",
+   "text": "Sad day for America. A hard-working legal immigrant who built a trillion-dollar company from Denny’s on his own dime could be dragged down overnight, while the opposite side made it all the way to the political podium.\n\nWhich side raised America to the powerhouse of technical advancement?\n\nWhoever casts stones from the shadows is never on the side of the saint.",
+   "urls": [],
+   "metrics": {
+    "likes": 6840,
+    "reposts": 455,
+    "replies": 217,
+    "quotes": 58
+   }
+  },
+  {
+   "id": "2120900462383669350",
+   "username": "Chris_Marcani",
+   "name": "Chris Marcani",
+   "created_at": "2026-11-12T15:24:09.000Z",
+   "lang": "en",
+   "url": "https://x.com/Chris_Marcani/status/2120900462383669350",
+   "kind": "quote",
+   "text": "Day 27 locked out of Grok Bot. Since Oct 16 the iOS app shows 100% of free usage used and never resets, not even after the Nov 9 reset, while I pay for X Premium+ and the $30/mo Grok plan. The support AI auto-closes tickets T-H68561 (xAI) and T-J99004 (Cursor), and staff DMs are closed to me. You say you hear us. Please help. Account: chris@chrismarcani.com\n\n@LouiseGiam @XSupport @xai @grok @cursor_ai @elonmusk @mattyp @poteto @daniel_adornes @kiaraplds @romitmirchi",
+   "urls": [],
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0
+   },
+   "ref": {
+    "id": "2119678418459767233",
+    "author_id": "2864838309",
+    "username": "LouiseGiam",
+    "name": "Louise Giam",
+    "created_at": "2026-11-09T06:28:11.000Z",
+    "text": "We hear you world! Lots of folks (myself included) trying to improve @bot experiences for you all. ❤️ https://twitter.com/elonmusk/status/2119617455102333206"
+   }
+  },
+  {
+   "id": "2120899111666995472",
+   "username": "vuongjas",
+   "name": "J",
+   "created_at": "2026-11-12T15:18:47.000Z",
+   "lang": "en",
+   "url": "https://x.com/vuongjas/status/2120899111666995472",
+   "kind": "reply",
+   "text": "@mattyp Need to shoot my shot for a very simple feature that would greatly improve productivity on the go. Feature request: simple home-screen shortcuts for select bots. This would let us access heavily used bots quickly without multiple clicks",
+   "urls": [],
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120206234804727821",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120893713463357832",
+   "username": "Aluminumwraith",
+   "name": "Aluminum Wraith",
+   "created_at": "2026-11-12T14:57:20.000Z",
+   "lang": "en",
+   "url": "https://x.com/Aluminumwraith/status/2120893713463357832",
+   "kind": "post",
+   "text": "Still Bot-to-bot traffic seems to be the overwhelming drain on usage. Is this an issue being worked on? @poteto @mattyp",
+   "urls": [],
+   "metrics": {
+    "likes": 73,
+    "reposts": 2,
+    "replies": 24,
+    "quotes": 1
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW7tfW_XoAAVYVq.png",
+     "width": 776,
+     "height": 520
+    }
+   ]
+  },
+  {
+   "id": "2120877316830298403",
+   "username": "RichardMcKay",
+   "name": "Richard McKay",
+   "created_at": "2026-11-12T13:52:10.000Z",
+   "lang": "en",
+   "url": "https://x.com/RichardMcKay/status/2120877316830298403",
+   "kind": "post",
+   "text": "On 9 Nov @bot said weekly limits were reset for all Grok Bot users. My legacy Cursor Ultra account wasn't. I was at 60.8% used, it never went back to 0, and I've been paying on-demand since. Support ticket open since 9 Nov, no human yet. @mattyp could someone take a look please?",
+   "urls": [],
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0
+   }
+  },
+  {
+   "id": "2120822825359671672",
+   "username": "dvorahfr",
+   "name": "Déborah",
+   "created_at": "2026-11-12T10:15:39.000Z",
+   "lang": "en",
+   "url": "https://x.com/dvorahfr/status/2120822825359671672",
+   "kind": "post",
+   "text": "Today I turn one year older.",
+   "urls": [],
+   "metrics": {
+    "likes": 4273,
+    "reposts": 118,
+    "replies": 720,
+    "quotes": 20
+   }
+  },
+  {
+   "id": "2120779565500903670",
+   "username": "LorenzoCiglioni",
+   "name": "Lorenzo Ciglioni",
+   "created_at": "2026-11-12T07:23:45.000Z",
+   "lang": "en",
+   "url": "https://x.com/LorenzoCiglioni/status/2120779565500903670",
+   "kind": "post",
+   "text": "@mattyp, I'm locked out of my Grok @bot personal email account! I logged in with my business email account, still on the Free plan, and now I can't use my personal email Cursor account to login anymore: I'm stuck behind this \"See Unified Plans\" paywall. Any tip?! 😰",
+   "urls": [],
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW6Fhr1XUAAwFKN.jpg",
+     "width": 3680,
+     "height": 2392
+    }
+   ]
+  },
+  {
+   "id": "2120773703365484716",
+   "username": "zerohedge",
+   "name": "zerohedge",
+   "created_at": "2026-11-12T07:00:27.000Z",
+   "lang": "en",
+   "url": "https://x.com/zerohedge/status/2120773703365484716",
+   "kind": "post",
+   "text": "German Taxpayers Bled Dry: Nearly 60% Of Welfare For Families With Kids Goes To Foreigners https://www.zerohedge.com/geopolitical/german-taxpayers-bled-dry-nearly-60-welfare-families-kids-goes-foreigners",
+   "urls": [
+    "https://www.zerohedge.com/geopolitical/german-taxpayers-bled-dry-nearly-60-welfare-families-kids-goes-foreigners"
+   ],
+   "metrics": {
+    "likes": 27778,
+    "reposts": 6096,
+    "replies": 602,
+    "quotes": 408
+   }
+  },
+  {
+   "id": "2120752211588452715",
+   "username": "naval",
+   "name": "Naval",
+   "created_at": "2026-11-12T05:35:03.000Z",
+   "lang": "en",
+   "url": "https://x.com/naval/status/2120752211588452715",
+   "kind": "post",
+   "text": "You’d think we’d have learned from Steve Jobs and Travis Kalanick that one does not just simply replace the founder…",
+   "urls": [],
+   "metrics": {
+    "likes": 56412,
+    "reposts": 4583,
+    "replies": 1148,
+    "quotes": 537
+   }
+  },
+  {
+   "id": "2120746367773806763",
+   "username": "tetsuoai",
+   "name": "tetsuo",
+   "created_at": "2026-11-12T05:11:50.000Z",
+   "lang": "en",
+   "url": "https://x.com/tetsuoai/status/2120746367773806763",
+   "kind": "post",
+   "text": "If there’s any good in me, then it came from you.",
+   "urls": [],
+   "metrics": {
+    "likes": 2466,
+    "reposts": 290,
+    "replies": 212,
+    "quotes": 60
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2108692683363594240/vid/avc1/1920x1080/brq4ekALq0kGGGw7.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2108692683363594240/img/6_cVCm3vcmoHsD_1.jpg",
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 252250
+    }
+   ]
+  },
+  {
+   "id": "2120737221066268768",
+   "username": "jstyer",
+   "name": "Justin Styer",
+   "created_at": "2026-11-12T04:35:29.000Z",
+   "lang": "en",
+   "url": "https://x.com/jstyer/status/2120737221066268768",
+   "kind": "post",
+   "text": "Starbase, TX, USA\n\nTreasure",
+   "urls": [],
+   "metrics": {
+    "likes": 690,
+    "reposts": 19,
+    "replies": 20,
+    "quotes": 3
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW5fQhiWAAAvGia.jpg",
+     "width": 4096,
+     "height": 3072
+    }
+   ]
+  },
+  {
+   "id": "2120716395482878460",
+   "username": "parker__conrad",
+   "name": "Parker Conrad",
+   "created_at": "2026-11-12T03:12:44.000Z",
+   "lang": "en",
+   "url": "https://x.com/parker__conrad/status/2120716395482878460",
+   "kind": "reply",
+   "text": "@mattyp @bot @johnbai Only if we can have a Matt Palmer voice option",
+   "urls": [],
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120691334998835703",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120691447804428689",
+   "username": "JeanneMooreRN",
+   "name": "Jeanne Moore RN BSN MBA",
+   "created_at": "2026-11-12T01:33:36.000Z",
+   "lang": "en",
+   "url": "https://x.com/JeanneMooreRN/status/2120691447804428689",
+   "kind": "reply",
+   "text": "@mattyp My cursor is all kinds of messed up with conflicting emails, can’t seem to get it resolved",
+   "urls": [],
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120307529674883177",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120691304107741389",
+   "username": "GavinSBaker",
+   "name": "Gavin Baker",
+   "created_at": "2026-11-12T01:33:02.000Z",
+   "lang": "en",
+   "url": "https://x.com/GavinSBaker/status/2120691304107741389",
+   "kind": "post",
+   "text": "For all of the large shareholders and partners calling me to say that Nvidia’s board should wait for the results of the investigation before ousting Jensen:\n\nI agree.\n\nSo don’t call me, call people who can impact the decision.",
+   "urls": [],
+   "metrics": {
+    "likes": 6870,
+    "reposts": 250,
+    "replies": 214,
+    "quotes": 30
+   }
+  },
+  {
+   "id": "2120682648251027852",
+   "username": "parker__conrad",
+   "name": "Parker Conrad",
+   "created_at": "2026-11-12T00:58:38.000Z",
+   "lang": "en",
+   "url": "https://x.com/parker__conrad/status/2120682648251027852",
+   "kind": "post",
+   "text": "Some small improvements to the voice experience in Grok @bot!\n\nYou can now changes your bots voice and speed via chat. This can be used for outbound calling as well. Simply ask your bot!\n\n@johnbai and I revamped the voice settings and gave more speed options.\n\nWe are rolling out improvements to general bot voice intelligence and making it interrupt less.\n\nPlease let me know any other requests/feedback for voice 🫶",
+   "urls": [],
+   "metrics": {
+    "likes": 220,
+    "reposts": 12,
+    "replies": 45,
+    "quotes": 2
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2120675525077164032/vid/avc1/1920x1080/42yU24P6UDY4f_c7.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2120675525077164032/img/DgLggQ_-5ll6NZFC.jpg",
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 30850
+    }
+   ]
+  },
+  {
+   "id": "2120661840447635886",
+   "username": "GavinSBaker",
+   "name": "Gavin Baker",
+   "created_at": "2026-11-11T23:35:57.000Z",
+   "lang": "en",
+   "url": "https://x.com/GavinSBaker/status/2120661840447635886",
+   "kind": "quote",
+   "text": "And/or have a shareholder vote after the investigation is complete.\n\nDifficult to argue this is in the best interest of shareholders with the stock down 8% after hours on the WSJ report about the board preparing to oust him.",
+   "urls": [],
+   "metrics": {
+    "likes": 4584,
+    "reposts": 221,
+    "replies": 267,
+    "quotes": 79
+   },
+   "ref": {
+    "id": "2120659423710617695",
+    "author_id": "3840",
+    "username": "Jason",
+    "name": "@jason",
+    "created_at": "2026-11-11T23:26:21.000Z",
+    "text": "A much better solution for NVIDIA’s board, shareholders, customers and employees (and America) would to (a) finish their investigation and (b) make @JensenHuang the chairman if it comes to that."
+   }
+  },
+  {
+   "id": "2120658425550135333",
+   "username": "zerohedge",
+   "name": "zerohedge",
+   "created_at": "2026-11-11T23:22:23.000Z",
+   "lang": "en",
+   "url": "https://x.com/zerohedge/status/2120658425550135333",
+   "kind": "post",
+   "text": "Elon please hire Jensen",
+   "urls": [],
+   "metrics": {
+    "likes": 64267,
+    "reposts": 2136,
+    "replies": 928,
+    "quotes": 283
+   }
+  },
+  {
+   "id": "2120657642343268401",
+   "username": "anabology",
+   "name": "anabology",
+   "created_at": "2026-11-11T23:19:16.000Z",
+   "lang": "en",
+   "url": "https://x.com/anabology/status/2120657642343268401",
+   "kind": "quote",
+   "text": "Soon every city / state that permits datacenter construction will have a fiscal surplus, and those that don't will not",
+   "urls": [],
+   "metrics": {
+    "likes": 2493,
+    "reposts": 177,
+    "replies": 47,
+    "quotes": 15
+   },
+   "ref": {
+    "id": "2120617686887801175",
+    "author_id": "240504013",
+    "username": "KatieMiller",
+    "name": "Katie Miller",
+    "created_at": "2026-11-11T20:40:30.000Z",
+    "text": "Thanks to @elonmusk & @SpaceX, the City of Memphis finished its Fiscal Year ahead of budget for the first time in a long time.\n\nThe City is tracking roughly $5.6 million ahead for the current year.\n\nMemphis Mayor Paul Young said this week that SpaceX generated $54 million in taxes for the City and County this year.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HW3yi_GW4AEq3KV.jpg",
+      "width": 1320,
+      "height": 1068
+     }
+    ],
+    "conversation_id": "2120617686887801175"
+   }
+  },
+  {
+   "id": "2120637529515008267",
+   "username": "BasilTheGreat",
+   "name": "Basil the Great",
+   "created_at": "2026-11-11T21:59:21.000Z",
+   "lang": "en",
+   "url": "https://x.com/BasilTheGreat/status/2120637529515008267",
+   "kind": "quote",
+   "text": "Mohammed raped a 14 year old girl and got 5 years less time in prison than Russell Brand\n\nDon’t tell me there isn’t a two tier justice system",
+   "urls": [],
+   "metrics": {
+    "likes": 55103,
+    "reposts": 7499,
+    "replies": 390,
+    "quotes": 118
+   },
+   "ref": {
+    "id": "2119919523772149857",
+    "author_id": "1227570612798992384",
+    "username": "TheMercianNews",
+    "name": "The Mercian",
+    "created_at": "2026-11-09T22:26:15.000Z",
+    "text": "🚨 NEW: Man jailed for five years for penetrative sexual offences against a child in Merseyside.\n\n• Mohammed Ajmal, 26, of Sefton Park in Liverpool, has been sentenced to five years in prison after being found guilty of sexual offences against a 14-year-old girl.\n\n• The offences took place in Birkenhead and Widnes three years ago when Ajmal was 22. He contacted the victim on Snapchat, arranged to collect her from Wirral, and drove her to a flat in Widnes where a sexual assault occurred.\n\n• A further assault took place in Birkenhead later the same evening.\n\n• Following a three-day trial at Liverpool Crown Court, he was convicted of two counts of sexual activity with a girl aged 13 to 15 and one count of engaging in penetrative sexual activity with a girl aged 13 to 15.\n\n• He was also placed on the Sex Offenders Register indefinitely and given a Sexual Harm Prevention Order lasting 10 years after his release.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HWt3kH0bcAAB2TB.jpg",
+      "width": 598,
+      "height": 796
+     }
+    ]
+   }
+  },
+  {
+   "id": "2120631322465251791",
+   "username": "TheRabbitHole",
+   "name": "The Rabbit Hole",
+   "created_at": "2026-11-11T21:34:41.000Z",
+   "lang": "en",
+   "url": "https://x.com/TheRabbitHole/status/2120631322465251791",
+   "kind": "post",
+   "text": "Insane that the n-word is a bigger taboo than mocking an assassination victim.",
+   "urls": [],
+   "metrics": {
+    "likes": 31567,
+    "reposts": 1112,
+    "replies": 483,
+    "quotes": 69
+   }
+  },
+  {
+   "id": "2120609554777944196",
+   "username": "farzyness",
+   "name": "Farzad 🇺🇸 🇮🇷",
+   "created_at": "2026-11-11T20:08:11.000Z",
+   "lang": "en",
+   "url": "https://x.com/farzyness/status/2120609554777944196",
+   "kind": "post",
+   "text": "Why Tesla Is Building A School For Robots",
+   "urls": [],
+   "metrics": {
+    "likes": 1887,
+    "reposts": 140,
+    "replies": 73,
+    "quotes": 16
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2120609407276900352/vid/avc1/1920x1080/lBbgIw027ebrf6Tx.mp4?tag=16",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2120609407276900352/img/aoNsBrVES4q9u0Up.jpg",
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 1113071
+    }
+   ]
+  },
+  {
+   "id": "2120600243691802839",
+   "username": "theapache64",
+   "name": "theapache64",
+   "created_at": "2026-11-11T19:31:11.000Z",
+   "lang": "en",
+   "url": "https://x.com/theapache64/status/2120600243691802839",
+   "kind": "post",
+   "text": "going full send on making the @bot experience on X the absolute GOAT\n\nhow can I help? drop the friction in the comments",
+   "urls": [],
+   "metrics": {
+    "likes": 213,
+    "reposts": 7,
+    "replies": 83,
+    "quotes": 0
+   }
+  },
+  {
+   "id": "2120585030649164261",
+   "username": "KeiranJHarris",
+   "name": "Keiran Harris",
+   "created_at": "2026-11-11T18:30:44.000Z",
+   "lang": "en",
+   "url": "https://x.com/KeiranJHarris/status/2120585030649164261",
+   "kind": "post",
+   "text": "For anyone worried about AI killing everyone:\n\nIt’s Probably Fine.",
+   "urls": [],
+   "metrics": {
+    "likes": 899,
+    "reposts": 118,
+    "replies": 103,
+    "quotes": 38
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2120541825727655937/vid/avc1/1920x1080/NaAWP_CP9ix86-Wt.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2120541825727655937/img/P_2p2ZxxKCkbEg84.jpg",
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 203541
+    }
+   ]
+  },
+  {
+   "id": "2120583435701928276",
+   "username": "RefToons",
+   "name": "RefToons",
+   "created_at": "2026-11-11T18:24:24.000Z",
+   "lang": "en",
+   "url": "https://x.com/RefToons/status/2120583435701928276",
+   "kind": "reply",
+   "text": "Thanks for working on this. Are you able to advance my support ticket? I've waited 14 days to hear from anyone. Haven't had access to the Grok Bot I paid for on Oct. 8 ever since I unified my account on the 28th. I was placed on a lower tier and all automations shut off. Thanks!",
+   "urls": [],
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2119789494723649662",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120581319189270544",
+   "username": "zerohedge",
+   "name": "zerohedge",
+   "created_at": "2026-11-11T18:15:59.000Z",
+   "lang": "en",
+   "url": "https://x.com/zerohedge/status/2120581319189270544",
+   "kind": "quote",
+   "text": "How much of each developer's data center pipeline actually gets built\n\nShare of forward pipeline ranked by Bernstein as credible: META, MSFT, GOOGL, QTS, Vantage are top 5",
+   "urls": [],
+   "metrics": {
+    "likes": 393,
+    "reposts": 48,
+    "replies": 39,
+    "quotes": 6
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW3RV5dWYAAe2Av.jpg",
+     "width": 1280,
+     "height": 920
+    }
+   ],
+   "ref": {
+    "id": "2120580945061220620",
+    "author_id": "18856867",
+    "username": "zerohedge",
+    "name": "zerohedge",
+    "created_at": "2026-11-11T18:14:30.000Z",
+    "text": "Data Centers in pipeline, by company:\nAmazon 33GW credible\nGoogle 20GW credible\nMeta 15GW credible\nMSFT 10GW credible\nQTS 9GW credible\nStack Infra 7GW credible\nVantage 6GW credible\nDigital Realty 4GW credible\netc",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HW3QvBxWkAE3T_G.jpg",
+      "width": 1280,
+      "height": 789
+     }
+    ]
+   }
+  },
+  {
+   "id": "2120562729820061856",
+   "username": "ChrisJBakke",
+   "name": "Chris Bakke",
+   "created_at": "2026-11-11T17:02:07.000Z",
+   "lang": "en",
+   "url": "https://x.com/ChrisJBakke/status/2120562729820061856",
+   "kind": "post",
+   "text": "Incredible:",
+   "urls": [],
+   "metrics": {
+    "likes": 1557,
+    "reposts": 33,
+    "replies": 24,
+    "quotes": 8
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW3AdnMbsAAoFQK.png",
+     "width": 603,
+     "height": 755
+    }
+   ]
+  },
+  {
+   "id": "2120561643432391151",
+   "username": "Fitzg1290x",
+   "name": "Armchair Economist",
+   "created_at": "2026-11-11T16:57:48.000Z",
+   "lang": "en",
+   "url": "https://x.com/Fitzg1290x/status/2120561643432391151",
+   "kind": "reply",
+   "text": "@elonmusk @KatieMiller This reply though",
+   "urls": [],
+   "metrics": {
+    "likes": 559,
+    "reposts": 11,
+    "replies": 10,
+    "quotes": 1
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW2_k00bkAA_2ev.jpg",
+     "width": 1080,
+     "height": 1800
+    }
+   ],
+   "reply_to": {
+    "id": "2120438853928681981",
+    "username": "elonmusk"
+   }
+  },
+  {
+   "id": "2120561304247083448",
+   "username": "aaronburnett",
+   "name": "Aaron Burnett",
+   "created_at": "2026-11-11T16:56:27.000Z",
+   "lang": "en",
+   "url": "https://x.com/aaronburnett/status/2120561304247083448",
+   "kind": "post",
+   "text": "never underestimate the performative skeptics ability to extrapolate a secondhand meeting note without context into a doomscape, that feeds their panican audience's need for dystopian stories.\n\nits obvious the anthropic comment is in response to some form of \"what happens if demand doesn't continue and your stuck with above market compute rates?\" from a sell side analyst.\n\nif $250B+ in 2027 revenues was genuinely priced in we wouldn't be sitting sub 2T market cap.",
+   "urls": [],
+   "metrics": {
+    "likes": 512,
+    "reposts": 30,
+    "replies": 35,
+    "quotes": 2
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW29n5GXoAACsRo.png",
+     "width": 598,
+     "height": 409
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW29n5bW8AAEQd0.png",
+     "width": 598,
+     "height": 433
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW29n5MXsAAYZ2o.png",
+     "width": 598,
+     "height": 529
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW29n5PW8AAJVdF.png",
+     "width": 598,
+     "height": 409
+    }
+   ]
+  },
+  {
+   "id": "2120557412155339202",
+   "username": "pmarca",
+   "name": "Marc Andreessen 🇺🇸",
+   "created_at": "2026-11-11T16:40:59.000Z",
+   "lang": "art",
+   "url": "https://x.com/pmarca/status/2120557412155339202",
+   "kind": "quote",
+   "text": "😳",
+   "urls": [],
+   "metrics": {
+    "likes": 5187,
+    "reposts": 110,
+    "replies": 154,
+    "quotes": 23
+   },
+   "ref": {
+    "id": "2120531314617008265",
+    "author_id": "2099952177775054848",
+    "username": "AdamNeumann",
+    "name": "Adam Neumann",
+    "created_at": "2026-11-11T14:57:17.000Z",
+    "text": "@elonmusk @KatieMiller",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HW2j_bUWsAAqX2n.jpg",
+      "width": 1536,
+      "height": 1024
+     }
+    ]
+   }
+  },
+  {
+   "id": "2120546871990976832",
+   "username": "TheFlintFace",
+   "name": "Chris",
+   "created_at": "2026-11-11T15:59:06.000Z",
+   "lang": "en",
+   "url": "https://x.com/TheFlintFace/status/2120546871990976832",
+   "kind": "reply",
+   "text": "@IterIntellectus China China installed 315 GW of solar in 2025.",
+   "urls": [],
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120513787602075837",
+    "username": "IterIntellectus"
+   }
+  },
+  {
+   "id": "2120523393909109198",
+   "username": "XFreeze",
+   "name": "X Freeze",
+   "created_at": "2026-11-11T14:25:49.000Z",
+   "lang": "en",
+   "url": "https://x.com/XFreeze/status/2120523393909109198",
+   "kind": "post",
+   "text": "SpaceXSI just secured a major regulatory win in Mississippi for its massive 1.2 GIGAWATT power plant\n\nAfter two days of testimony, Mississippi’s Environmental Quality Permit Board voted to uphold the air permit for SpaceXSI’s permanent Southaven power plant on November 10\n\nThe project includes:\n\n• 41 permanent natural gas turbines\n• Approximately 1.2 GW of power generation capacity\n• Electricity to support SpaceXSI’s expanding SI compute infrastructure, including Colossus II\n\nThe decision keeps the existing air permit in place, supporting SpaceXSI’s plans to expand its massive computing infrastructure\n\nThe race for superintelligence is also an energy race, and this decision clears a major regulatory hurdle toward expanding the power infrastructure needed to keep scaling SI compute at an extraordinary pace",
+   "urls": [],
+   "metrics": {
+    "likes": 2955,
+    "reposts": 226,
+    "replies": 56,
+    "quotes": 15
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW2cyObawAA6XwW.jpg",
+     "width": 1600,
+     "height": 900
+    }
+   ]
+  },
+  {
+   "id": "2120513787602075837",
+   "username": "IterIntellectus",
+   "name": "vittorio",
+   "created_at": "2026-11-11T13:47:38.000Z",
+   "lang": "en",
+   "url": "https://x.com/IterIntellectus/status/2120513787602075837",
+   "kind": "quote",
+   "text": "do you realize how insane this is?\n\n100 GW of solar capacity every year.\n\nat continuous full output, one year's production could generate a fifth of all the electricity the US uses annually.\n\nten years at that rate would mean 1 TW of capacity. SpaceX could generate roughly twice the current annual electricity consumption of the largest superpower in the world in just a decade.\n\none single company.",
+   "urls": [],
+   "metrics": {
+    "likes": 1822,
+    "reposts": 113,
+    "replies": 75,
+    "quotes": 7
+   },
+   "ref": {
+    "id": "2120302471210033426",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-11-10T23:47:57.000Z",
+    "text": "SpaceX has ordered 100 GW/year of HJT solar manufacturing equipment from Singulus in Germany.\n\nThis is for Starmind to create a sentient sun. https://twitter.com/spacex/status/2120231065394590007"
+   }
+  },
   {
    "id": "2120512137843859820",
    "username": "krystalball",

@@ -1,6 +1,6 @@
 {
  "id": "2026-11-p1",
- "updated_at": "2026-11-29T06:27:56Z",
+ "updated_at": "2026-11-29T06:30:43Z",
  "posts": [
   {
    "id": "2126880592482758969",
@@ -106,6 +106,113 @@
    "conversation_id": "2126836145363316871"
   },
   {
+   "id": "2126819181525909732",
+   "username": "ashaldridge",
+   "name": "Ash",
+   "created_at": "2026-11-28T23:23:01.000Z",
+   "lang": "en",
+   "url": "https://x.com/ashaldridge/status/2126819181525909732",
+   "kind": "reply",
+   "text": "@mattyp @bot Can it call business owners?",
+   "urls": [],
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126741820826882052",
+    "username": "mattyp"
+   },
+   "conversation_id": "2126741820826882052"
+  },
+  {
+   "id": "2126814187473047643",
+   "username": "CistiSlovenec",
+   "name": "Slovenec 🇸🇮",
+   "created_at": "2026-11-28T23:03:11.000Z",
+   "lang": "en",
+   "url": "https://x.com/CistiSlovenec/status/2126814187473047643",
+   "kind": "reply",
+   "text": "@larsencc Would you if the Government of Slovenia invited you to it, join the Council of digitalisation, intented to digitalise the country and move our country forward with bureaucracy? @vladaRS",
+   "urls": [],
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126426739391816118",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126426739391816118"
+  },
+  {
+   "id": "2126780813903806528",
+   "username": "Lucasbfranco",
+   "name": "Lucas Franco",
+   "created_at": "2026-11-28T20:50:34.000Z",
+   "lang": "en",
+   "url": "https://x.com/Lucasbfranco/status/2126780813903806528",
+   "kind": "quote",
+   "text": "Had grokbot call my health insurance company this week..\n\nSeeing my bot talking for 15 minutes and going through all the menus was just magical.\n\nAs a lazy person, I feel like I’ve been waiting for this moment all my life.\n\nIt knew the right questions to ask, knew more than the human agent on what to do and it was super polite and efficient",
+   "urls": [],
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "ref": {
+    "id": "2126741820826882052",
+    "author_id": "1518984544421965824",
+    "username": "mattyp",
+    "name": "matt palmer",
+    "created_at": "2026-11-28T18:15:37.000Z",
+    "text": "Grok Bot tip: phone calls\n\n@bot can make phone calls, but it can also do much more - namely navigating phone trees, live transcripts, and handing calls off\n\nThat means you can have your bot make a call, get a human, then send the call your way... all while observing the conversation.\n\nNow everyone has their own private concierge.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2126741780242841600/vid/avc1/1920x1080/qTmuvY6SB0cVu6WA.mp4?tag=16",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126741780242841600/img/15X7mkzBCciVRRqn.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2126741780242841600/vid/avc1/480x270/WG1T5tDqwu8jIokV.mp4?tag=16",
+        "w": 480,
+        "h": 270,
+        "br": 288000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126741780242841600/vid/avc1/640x360/nPALAWK8tqsNbAp8.mp4?tag=16",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126741780242841600/vid/avc1/1280x720/1IhsdSyb642w5JrL.mp4?tag=16",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126741780242841600/vid/avc1/1920x1080/qTmuvY6SB0cVu6WA.mp4?tag=16",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 3840,
+      "height": 2160,
+      "duration_ms": 43500
+     }
+    ],
+    "conversation_id": "2126741820826882052"
+   },
+   "conversation_id": "2126780813903806528"
+  },
+  {
    "id": "2126751711285186891",
    "username": "DallasAptGP",
    "name": "Barrett Linburg",
@@ -191,6 +298,138 @@
     }
    ],
    "conversation_id": "2126746126858739860"
+  },
+  {
+   "id": "2126743342457450888",
+   "username": "0x45o",
+   "name": "0x45",
+   "created_at": "2026-11-28T18:21:40.000Z",
+   "lang": "qam",
+   "url": "https://x.com/0x45o/status/2126743342457450888",
+   "kind": "reply",
+   "text": "@poteto @larsencc :)",
+   "urls": [],
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126730970221236375",
+    "username": "poteto"
+   },
+   "conversation_id": "2126730970221236375"
+  },
+  {
+   "id": "2126743199251410965",
+   "username": "ilTrumpista",
+   "name": "🇮🇹 Emiliano Morgia - IL TRUMPISTA",
+   "created_at": "2026-11-28T18:21:06.000Z",
+   "lang": "en",
+   "url": "https://x.com/ilTrumpista/status/2126743199251410965",
+   "kind": "reply",
+   "text": "@mattyp @bot Can we have a hold music when Bot is busy doing its things?\n\nObviously SI generated.",
+   "urls": [],
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126741820826882052",
+    "username": "mattyp"
+   },
+   "conversation_id": "2126741820826882052"
+  },
+  {
+   "id": "2126742548597055604",
+   "username": "thatsnas1oo",
+   "name": "Gᙇ",
+   "created_at": "2026-11-28T18:18:31.000Z",
+   "lang": "en",
+   "url": "https://x.com/thatsnas1oo/status/2126742548597055604",
+   "kind": "reply",
+   "text": "@mattyp @bot yo MATT! banger … excited for starlink mobile service .. good progress",
+   "urls": [],
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126741820826882052",
+    "username": "mattyp"
+   },
+   "conversation_id": "2126741820826882052"
+  },
+  {
+   "id": "2126742513071587613",
+   "username": "Baconbrix",
+   "name": "Evan Bacon",
+   "created_at": "2026-11-28T18:18:22.000Z",
+   "lang": "en",
+   "url": "https://x.com/Baconbrix/status/2126742513071587613",
+   "kind": "reply",
+   "text": "@mattyp @bot we should’ve called it Botline bling ☎️",
+   "urls": [],
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126741820826882052",
+    "username": "mattyp"
+   },
+   "conversation_id": "2126741820826882052"
+  },
+  {
+   "id": "2126742085525016642",
+   "username": "saayman_riaan",
+   "name": "Riaan",
+   "created_at": "2026-11-28T18:16:40.000Z",
+   "lang": "en",
+   "url": "https://x.com/saayman_riaan/status/2126742085525016642",
+   "kind": "reply",
+   "text": "@mattyp @bot This in the US only I assume? 😢",
+   "urls": [],
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126741820826882052",
+    "username": "mattyp"
+   },
+   "conversation_id": "2126741820826882052"
+  },
+  {
+   "id": "2126741915001582078",
+   "username": "jlyons",
+   "name": "Josh Lyons",
+   "created_at": "2026-11-28T18:16:00.000Z",
+   "lang": "en",
+   "url": "https://x.com/jlyons/status/2126741915001582078",
+   "kind": "reply",
+   "text": "@mattyp @bot is this available in Canada yet? Last I checked was US only😢",
+   "urls": [],
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126741820826882052",
+    "username": "mattyp"
+   },
+   "conversation_id": "2126741820826882052"
   },
   {
    "id": "2126737401070698739",
@@ -319,6 +558,59 @@
     }
    },
    "conversation_id": "2126720438256488528"
+  },
+  {
+   "id": "2126715910694253002",
+   "username": "everestchris6",
+   "name": "Chris",
+   "created_at": "2026-11-28T16:32:40.000Z",
+   "lang": "en",
+   "url": "https://x.com/everestchris6/status/2126715910694253002",
+   "kind": "quote",
+   "text": "here's the proper way to use grokbot:",
+   "urls": [],
+   "metrics": {
+    "likes": 1085,
+    "reposts": 84,
+    "replies": 33,
+    "quotes": 4
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOc1HFa0AAnpw5.jpg",
+     "width": 2160,
+     "height": 3840
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOc1ZnaQAAr36h.jpg",
+     "width": 2160,
+     "height": 3840
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOc1rYagAAMo2z.jpg",
+     "width": 2160,
+     "height": 3840
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYOc19YbEAAlwZd.jpg",
+     "width": 2160,
+     "height": 3840
+    }
+   ],
+   "ref": {
+    "id": "2126413886576590925",
+    "author_id": "44196397",
+    "username": "44196397",
+    "name": "",
+    "created_at": "2026-11-27T20:32:32.000Z",
+    "text": "When using Grok Bots, it is important to create Bots with specialized roles, just like a human company. You can then have a manager bot oversee and coordinate their work.\n\nJust like a human employee, if you overload a single bot with a massive array of work, it will start dropping some of the balls.",
+    "conversation_id": "2126413886576590925"
+   },
+   "conversation_id": "2126715910694253002"
   },
   {
    "id": "2126712849841983509",
@@ -492,6 +784,55 @@
    "conversation_id": "2126671201086869527"
   },
   {
+   "id": "2126635851899941070",
+   "username": "SomeUKTeslaGuy",
+   "name": "Some UK Tesla Guy",
+   "created_at": "2026-11-28T11:14:32.000Z",
+   "lang": "en",
+   "url": "https://x.com/SomeUKTeslaGuy/status/2126635851899941070",
+   "kind": "quote",
+   "text": "As @bot is so capable, the real challenge with a lot of things is thinking in the right way.\n\nThinking to use it, because it can take so much weight off you.",
+   "urls": [],
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "ref": {
+    "id": "2126426739391816118",
+    "author_id": "1899375311680372736",
+    "username": "larsencc",
+    "name": "Larsen Cundric",
+    "created_at": "2026-11-27T21:23:36.000Z",
+    "text": "My dad works at a steel fabrication company in Slovenia.\n\nEvery order starts as a PDF of technical drawings, and someone has to type every dimension and part table into Excel to work out how much steel to buy.\n\nEstimators often spend about an hour per drawing sheet on that.\n\nThis week they set up @bot in about an hour. Now they drop in the PDF and the spreadsheet with all the calculations comes out.",
+    "conversation_id": "2126426739391816118"
+   },
+   "conversation_id": "2126635851899941070"
+  },
+  {
+   "id": "2126634023799931106",
+   "username": "mthomas_99og",
+   "name": "Monica Thomas",
+   "created_at": "2026-11-28T11:07:16.000Z",
+   "lang": "en",
+   "url": "https://x.com/mthomas_99og/status/2126634023799931106",
+   "kind": "reply",
+   "text": "@NickM20289 @larsencc My husband is our lead estimator and he’s super reluctant. I told him GrokBot is part of our exit plan, quit worrying! 🤣",
+   "urls": [],
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126445576040370610",
+    "username": "NickM20289"
+   },
+   "conversation_id": "2126426739391816118"
+  },
+  {
    "id": "2126624413114347610",
    "username": "tetsuoai",
    "name": "tetsuo",
@@ -607,6 +948,138 @@
     "conversation_id": "2126524693620424752"
    },
    "conversation_id": "2126621539009175846"
+  },
+  {
+   "id": "2126621071394943314",
+   "username": "Ldolenc",
+   "name": "Luka Dolenc",
+   "created_at": "2026-11-28T10:15:48.000Z",
+   "lang": "en",
+   "url": "https://x.com/Ldolenc/status/2126621071394943314",
+   "kind": "reply",
+   "text": "@RegolithHunter @larsencc @bot I had grok bot install KiCad for this and Grok Bot is driving it all (even suggested spice to simulate …) - first board produced by grok bot is a few weeks away. 🤯",
+   "urls": [],
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126577867005809061",
+    "username": "RegolithHunter"
+   },
+   "conversation_id": "2126576572937474475"
+  },
+  {
+   "id": "2126588474966896700",
+   "username": "Nejc_Marinic",
+   "name": "Nejc",
+   "created_at": "2026-11-28T08:06:17.000Z",
+   "lang": "en",
+   "url": "https://x.com/Nejc_Marinic/status/2126588474966896700",
+   "kind": "reply",
+   "text": "@larsencc @bot Tried using Grok Bot for creating a floor plan for a house. Was impressed as the bot took also into account heating requirements and losses besides structural and architectural factors. 🏠",
+   "urls": [],
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126576572937474475",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126576572937474475"
+  },
+  {
+   "id": "2126584047191417230",
+   "username": "electricfuture5",
+   "name": "Electric Future",
+   "created_at": "2026-11-28T07:48:41.000Z",
+   "lang": "en",
+   "url": "https://x.com/electricfuture5/status/2126584047191417230",
+   "kind": "reply",
+   "text": "@larsencc @bot Bot designs my 3d prints now",
+   "urls": [],
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126576572937474475",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126576572937474475"
+  },
+  {
+   "id": "2126580976977580272",
+   "username": "zanlazarevic",
+   "name": "Z",
+   "created_at": "2026-11-28T07:36:29.000Z",
+   "lang": "en",
+   "url": "https://x.com/zanlazarevic/status/2126580976977580272",
+   "kind": "reply",
+   "text": "@larsencc @bot I’ve been using fable plus opus with fusion 360 and it’s nuts. Absolutely life changing with how conplex you can make workflows and parts…",
+   "urls": [],
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126576572937474475",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126576572937474475"
+  },
+  {
+   "id": "2126577867005809061",
+   "username": "RegolithHunter",
+   "name": "Nicholas Perry",
+   "created_at": "2026-11-28T07:24:08.000Z",
+   "lang": "en",
+   "url": "https://x.com/RegolithHunter/status/2126577867005809061",
+   "kind": "reply",
+   "text": "@larsencc @bot Now do Gerber files",
+   "urls": [],
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126576572937474475",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126576572937474475"
+  },
+  {
+   "id": "2126576756161478895",
+   "username": "weskcode",
+   "name": "wes",
+   "created_at": "2026-11-28T07:19:43.000Z",
+   "lang": "en",
+   "url": "https://x.com/weskcode/status/2126576756161478895",
+   "kind": "reply",
+   "text": "@larsencc @bot @bot got mentioned a lot at thanksgiving this year. glad i was ahead of the trend haha",
+   "urls": [],
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126576572937474475",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126576572937474475"
   },
   {
    "id": "2126574963326922971",
@@ -925,6 +1398,85 @@
    "conversation_id": "2126470526034128998"
   },
   {
+   "id": "2126466244769669457",
+   "username": "lingxi",
+   "name": "Lingxi Li",
+   "created_at": "2026-11-28T00:00:35.000Z",
+   "lang": "en",
+   "url": "https://x.com/lingxi/status/2126466244769669457",
+   "kind": "reply",
+   "text": "@larsencc huge",
+   "urls": [],
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126426739391816118",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126426739391816118"
+  },
+  {
+   "id": "2126465281111515272",
+   "username": "WallisDev",
+   "name": "Aiden",
+   "created_at": "2026-11-27T23:56:45.000Z",
+   "lang": "en",
+   "url": "https://x.com/WallisDev/status/2126465281111515272",
+   "kind": "post",
+   "text": "ai is incredible because what do you mean i can spend one day building the perfect tool to manage my side project and host it for basically nothing on cloudflare instead of paying $200-300/month for the equivalent",
+   "urls": [],
+   "metrics": {
+    "likes": 115,
+    "reposts": 0,
+    "replies": 14,
+    "quotes": 0
+   },
+   "conversation_id": "2126465281111515272"
+  },
+  {
+   "id": "2126458408677376333",
+   "username": "FieldTechMark",
+   "name": "Mark Gordon",
+   "created_at": "2026-11-27T23:29:26.000Z",
+   "lang": "en",
+   "url": "https://x.com/FieldTechMark/status/2126458408677376333",
+   "kind": "reply",
+   "text": "@larsencc Every estimator on X right now:",
+   "urls": [],
+   "metrics": {
+    "likes": 86,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1
+   },
+   "media": [
+    {
+     "type": "animated_gif",
+     "url": "https://video.twimg.com/tweet_video/HYKypojakAA5rsL.mp4",
+     "poster": "https://pbs.twimg.com/tweet_video_thumb/HYKypojakAA5rsL.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/tweet_video/HYKypojakAA5rsL.mp4",
+       "w": 292,
+       "h": 306,
+       "br": 0
+      }
+     ],
+     "width": 292,
+     "height": 306
+    }
+   ],
+   "reply_to": {
+    "id": "2126426739391816118",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126426739391816118"
+  },
+  {
    "id": "2126454252729946618",
    "username": "zerohedge",
    "name": "zerohedge",
@@ -960,6 +1512,28 @@
    "conversation_id": "2126454252729946618"
   },
   {
+   "id": "2126445576040370610",
+   "username": "NickM20289",
+   "name": "Nick Maginova",
+   "created_at": "2026-11-27T22:38:27.000Z",
+   "lang": "en",
+   "url": "https://x.com/NickM20289/status/2126445576040370610",
+   "kind": "reply",
+   "text": "LOL...I own a steel company, we've been using G Bots for about 2 months...my whole office staff thinks they are going to get fired because of what our Bot Team is doing...they aren't, they are going to be more productive that ever. (PS, just used another bot for the last month as my personal travel agent in Portugal!!",
+   "urls": [],
+   "metrics": {
+    "likes": 354,
+    "reposts": 6,
+    "replies": 19,
+    "quotes": 1
+   },
+   "reply_to": {
+    "id": "2126426739391816118",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126426739391816118"
+  },
+  {
    "id": "2126444798361919669",
    "username": "billykyle",
    "name": "Billy",
@@ -989,6 +1563,94 @@
     "conversation_id": "2126358197933834326"
    },
    "conversation_id": "2126444798361919669"
+  },
+  {
+   "id": "2126443379185660306",
+   "username": "reprhunter",
+   "name": "reprhunter",
+   "created_at": "2026-11-27T22:29:43.000Z",
+   "lang": "en",
+   "url": "https://x.com/reprhunter/status/2126443379185660306",
+   "kind": "reply",
+   "text": "@larsencc Love this! Your dad's team is gonna be hooked😃",
+   "urls": [],
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126426739391816118",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126426739391816118"
+  },
+  {
+   "id": "2126434702794096814",
+   "username": "thecsguy",
+   "name": "nick",
+   "created_at": "2026-11-27T21:55:15.000Z",
+   "lang": "en",
+   "url": "https://x.com/thecsguy/status/2126434702794096814",
+   "kind": "reply",
+   "text": "@larsencc pdf to excel for a steel fab shop is such a cool agent demo",
+   "urls": [],
+   "metrics": {
+    "likes": 141,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126426739391816118",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126426739391816118"
+  },
+  {
+   "id": "2126431656386900270",
+   "username": "craigm4",
+   "name": "Craig Meyer",
+   "created_at": "2026-11-27T21:43:08.000Z",
+   "lang": "en",
+   "url": "https://x.com/craigm4/status/2126431656386900270",
+   "kind": "reply",
+   "text": "@larsencc So many of these types of use cases out there in small and medium businesses!",
+   "urls": [],
+   "metrics": {
+    "likes": 133,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126426739391816118",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126426739391816118"
+  },
+  {
+   "id": "2126430366911336497",
+   "username": "JakaBavdek",
+   "name": "Jaka Bavdek",
+   "created_at": "2026-11-27T21:38:01.000Z",
+   "lang": "en",
+   "url": "https://x.com/JakaBavdek/status/2126430366911336497",
+   "kind": "reply",
+   "text": "@larsencc GO slovenian dads!!!",
+   "urls": [],
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126426739391816118",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126426739391816118"
   },
   {
    "id": "2126418667969954039",
@@ -1276,6 +1938,33 @@
    "conversation_id": "2126358197933834326"
   },
   {
+   "id": "2126343347044557284",
+   "username": "ilTrumpista",
+   "name": "🇮🇹 Emiliano Morgia - IL TRUMPISTA",
+   "created_at": "2026-11-27T15:52:14.000Z",
+   "lang": "sv",
+   "url": "https://x.com/ilTrumpista/status/2126343347044557284",
+   "kind": "quote",
+   "text": "MattyP MattyP MattyP",
+   "urls": [],
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1
+   },
+   "ref": {
+    "id": "2126343222121394392",
+    "author_id": "1433197178068033538",
+    "username": "ilTrumpista",
+    "name": "🇮🇹 Emiliano Morgia - IL TRUMPISTA",
+    "created_at": "2026-11-27T15:51:44.000Z",
+    "text": "Poteto Poteto Poteto",
+    "conversation_id": "2126343222121394392"
+   },
+   "conversation_id": "2126343347044557284"
+  },
+  {
    "id": "2126328557886382259",
    "username": "STFUnion",
    "name": "T.K. e/acc",
@@ -1357,6 +2046,28 @@
    "conversation_id": "2126319131506983061"
   },
   {
+   "id": "2126317271710863810",
+   "username": "tibor_tee",
+   "name": "Tibor (Tee)",
+   "created_at": "2026-11-27T14:08:37.000Z",
+   "lang": "en",
+   "url": "https://x.com/tibor_tee/status/2126317271710863810",
+   "kind": "reply",
+   "text": "@larsencc @bot Based",
+   "urls": [],
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126316284547932249",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126316284547932249"
+  },
+  {
    "id": "2126311994995171813",
    "username": "MichaelDell",
    "name": "Michael Dell 🇺🇸",
@@ -1409,6 +2120,50 @@
    "conversation_id": "2126310099475956175"
   },
   {
+   "id": "2126299798105956734",
+   "username": "IterIntellectus",
+   "name": "vittorio",
+   "created_at": "2026-11-27T12:59:11.000Z",
+   "lang": "en",
+   "url": "https://x.com/IterIntellectus/status/2126299798105956734",
+   "kind": "reply",
+   "text": "@larsencc @bot Bless you",
+   "urls": [],
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126295025193460119",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126295025193460119"
+  },
+  {
+   "id": "2126297609782661284",
+   "username": "julienroudil",
+   "name": "𝕁𝕦𝕝𝕚𝕖𝕟",
+   "created_at": "2026-11-27T12:50:29.000Z",
+   "lang": "en",
+   "url": "https://x.com/julienroudil/status/2126297609782661284",
+   "kind": "reply",
+   "text": "@larsencc @bot That’s fantastic! Thank you and thanks the team ! You guys are awesome! Happy thanksgiving!",
+   "urls": [],
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2126295025193460119",
+    "username": "larsencc"
+   },
+   "conversation_id": "2126295025193460119"
+  },
+  {
    "id": "2126289414523371776",
    "username": "IterIntellectus",
    "name": "vittorio",
@@ -1425,6 +2180,58 @@
     "quotes": 16
    },
    "conversation_id": "2126289414523371776"
+  },
+  {
+   "id": "2126275949444374875",
+   "username": "mikepat711",
+   "name": "Mike P",
+   "created_at": "2026-11-27T11:24:25.000Z",
+   "lang": "en",
+   "url": "https://x.com/mikepat711/status/2126275949444374875",
+   "kind": "post",
+   "text": "Deleted the native grok bot app from my Home Screen to force myself to test it out in Grok app.\n\nCool feature. Can tag any bot in a regular grok chat to bring them in or have them take info out.\n\nYou’d probably mostly be better off just going directly to your bot, but sometimes I do find myself in a quick chat session for a one-off, and end up wanting to ship context or some task from the chat to a bot.",
+   "urls": [],
+   "metrics": {
+    "likes": 35,
+    "reposts": 0,
+    "replies": 14,
+    "quotes": 2
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYGcNCaW8AAMSYp.jpg",
+     "width": 1206,
+     "height": 2368
+    }
+   ],
+   "conversation_id": "2126275949444374875"
+  },
+  {
+   "id": "2126223289685344344",
+   "username": "valentinvaleanu",
+   "name": "Valentin Văleanu",
+   "created_at": "2026-11-27T07:55:10.000Z",
+   "lang": "en",
+   "url": "https://x.com/valentinvaleanu/status/2126223289685344344",
+   "kind": "post",
+   "text": "I like the way I can select text in @bot and provide more context, each quote is inline with my reply  in Grok bot app. After unifying and chatting in X chat the quotes are not in more in line with my comments. @poteto @larsencc",
+   "urls": [],
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYHcfegW4AAhdJ9.png",
+     "width": 889,
+     "height": 119
+    }
+   ],
+   "conversation_id": "2126223289685344344"
   },
   {
    "id": "2126160028923302348",
@@ -1783,6 +2590,28 @@
    "conversation_id": "2125966772276752595"
   },
   {
+   "id": "2126021018963570923",
+   "username": "trashpandalabs",
+   "name": "trashpanda labs",
+   "created_at": "2026-11-26T18:31:25.000Z",
+   "lang": "en",
+   "url": "https://x.com/trashpandalabs/status/2126021018963570923",
+   "kind": "reply",
+   "text": "@larsencc @bot Wild how quickly it spreads once someone sees it working. How long did the first setup take for someone starting from zero?",
+   "urls": [],
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2125946250155741435",
+    "username": "larsencc"
+   },
+   "conversation_id": "2125946250155741435"
+  },
+  {
    "id": "2126000482909130795",
    "username": "jamesdouma",
    "name": "jimmah",
@@ -1799,6 +2628,50 @@
     "quotes": 19
    },
    "conversation_id": "2126000482909130795"
+  },
+  {
+   "id": "2125982206837338311",
+   "username": "manuelnavid",
+   "name": "Manuel Navid",
+   "created_at": "2026-11-26T15:57:11.000Z",
+   "lang": "en",
+   "url": "https://x.com/manuelnavid/status/2125982206837338311",
+   "kind": "reply",
+   "text": "thanks @mattyp for the recoms in your blog, that VESA mount setup is also quite cool\n\nyou still using the pocket 3 for your walking vids?",
+   "urls": [],
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2125981906663616618",
+    "username": "manuelnavid"
+   },
+   "conversation_id": "2125981906663616618"
+  },
+  {
+   "id": "2125981059561230496",
+   "username": "thecsguy",
+   "name": "nick",
+   "created_at": "2026-11-26T15:52:38.000Z",
+   "lang": "en",
+   "url": "https://x.com/thecsguy/status/2125981059561230496",
+   "kind": "reply",
+   "text": "@larsencc @bot botmaxxing on thanksgiving 🫡",
+   "urls": [],
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2125946250155741435",
+    "username": "larsencc"
+   },
+   "conversation_id": "2125946250155741435"
   },
   {
    "id": "2125967814834155561",
@@ -1859,6 +2732,72 @@
    "conversation_id": "2125948792012784070"
   },
   {
+   "id": "2125948160107294794",
+   "username": "justinfredette",
+   "name": "Justin Fredette",
+   "created_at": "2026-11-26T13:41:54.000Z",
+   "lang": "en",
+   "url": "https://x.com/justinfredette/status/2125948160107294794",
+   "kind": "reply",
+   "text": "@larsencc @bot That doesn't even sound like work. That sounds fun!",
+   "urls": [],
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2125946250155741435",
+    "username": "larsencc"
+   },
+   "conversation_id": "2125946250155741435"
+  },
+  {
+   "id": "2125947797203485038",
+   "username": "MarkMarvik",
+   "name": "Marvik",
+   "created_at": "2026-11-26T13:40:27.000Z",
+   "lang": "en",
+   "url": "https://x.com/MarkMarvik/status/2125947797203485038",
+   "kind": "reply",
+   "text": "@larsencc @bot What would be a fair charge to teach someone to use bot and set them up?\n\nAlso will there be a referral program for this?",
+   "urls": [],
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2125946250155741435",
+    "username": "larsencc"
+   },
+   "conversation_id": "2125946250155741435"
+  },
+  {
+   "id": "2125947184877338885",
+   "username": "Napoleon__Bon",
+   "name": "Napoleon Bonaparte",
+   "created_at": "2026-11-26T13:38:01.000Z",
+   "lang": "en",
+   "url": "https://x.com/Napoleon__Bon/status/2125947184877338885",
+   "kind": "reply",
+   "text": "@larsencc @bot SpaceX should give you a 2nd job in marketing 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2125946250155741435",
+    "username": "larsencc"
+   },
+   "conversation_id": "2125946250155741435"
+  },
+  {
    "id": "2125937618432991671",
    "username": "TalkativeTri",
    "name": "Tri",
@@ -1883,6 +2822,26 @@
     }
    ],
    "conversation_id": "2125937618432991671"
+  },
+  {
+   "id": "2125930378066002388",
+   "username": "CFchangelog",
+   "name": "Cloudflare Changelog",
+   "created_at": "2026-11-26T12:31:14.000Z",
+   "lang": "en",
+   "url": "https://x.com/CFchangelog/status/2125930378066002388",
+   "kind": "post",
+   "text": "AI Search Agents can now discover your content. Expose a search endpoint via the dashboard to let bots query your site using standard HTTP requests. No integration code required.\n\nhttps://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/",
+   "urls": [
+    "https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/"
+   ],
+   "metrics": {
+    "likes": 838,
+    "reposts": 59,
+    "replies": 24,
+    "quotes": 24
+   },
+   "conversation_id": "2125930378066002388"
   },
   {
    "id": "2125921791432646718",
@@ -1910,6 +2869,46 @@
     "conversation_id": "2125797463047258119"
    },
    "conversation_id": "2125921791432646718"
+  },
+  {
+   "id": "2125893643034845332",
+   "username": "tjaz_erzen",
+   "name": "Tjaz Erzen",
+   "created_at": "2026-11-26T10:05:16.000Z",
+   "lang": "en",
+   "url": "https://x.com/tjaz_erzen/status/2125893643034845332",
+   "kind": "reply",
+   "text": "@larsencc im 0.1x engineer currently 😪",
+   "urls": [],
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2125748956034433064",
+    "username": "larsencc"
+   },
+   "conversation_id": "2125657433255342206"
+  },
+  {
+   "id": "2125882271169417354",
+   "username": "steveruizok",
+   "name": "Steve Ruiz",
+   "created_at": "2026-11-26T09:20:05.000Z",
+   "lang": "en",
+   "url": "https://x.com/steveruizok/status/2125882271169417354",
+   "kind": "post",
+   "text": "Native apps are frying my brain, iteration speed is just tragic. I'm increasingly tempted to build a react app as a prototype / decision environment (no data / backend) that perfectly matches my designs and which can function as an interactive reference for my agents.",
+   "urls": [],
+   "metrics": {
+    "likes": 521,
+    "reposts": 6,
+    "replies": 69,
+    "quotes": 9
+   },
+   "conversation_id": "2125882271169417354"
   },
   {
    "id": "2125867611124912355",
@@ -2052,6 +3051,28 @@
    "conversation_id": "2125779541952246039"
   },
   {
+   "id": "2125771218188128373",
+   "username": "JPWMERCH",
+   "name": "Josh Wilson",
+   "created_at": "2026-11-26T01:58:47.000Z",
+   "lang": "en",
+   "url": "https://x.com/JPWMERCH/status/2125771218188128373",
+   "kind": "reply",
+   "text": "@mattyp mattyp mattyp mattyp Happy Thanksgiving, sir!",
+   "urls": [],
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2124607022649978951",
+    "username": "mattyp"
+   },
+   "conversation_id": "2124607022649978951"
+  },
+  {
    "id": "2125749668889944432",
    "username": "LibertyValkyrie",
    "name": "Heatherheather007",
@@ -2149,6 +3170,60 @@
     "quotes": 30
    },
    "conversation_id": "2125696678984667553"
+  },
+  {
+   "id": "2125668959940993118",
+   "username": "notatomicc",
+   "name": "atomicc ⚡🧡",
+   "created_at": "2026-11-25T19:12:27.000Z",
+   "lang": "en",
+   "url": "https://x.com/notatomicc/status/2125668959940993118",
+   "kind": "post",
+   "text": "Daily Bullshit on windows @larsencc",
+   "urls": [],
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2125668910917693440/vid/avc1/1080x1920/evUSuOP5CaeneiI1.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2125668910917693440/img/uSRDcBwgNxbUUGAL.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2125668910917693440/vid/avc1/320x568/Y0CUcPaHJGKVfeOU.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2125668910917693440/vid/avc1/480x852/Bp1uGE0Q1nQ13uxf.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2125668910917693440/vid/avc1/720x1280/O091MfmK5Tf3umcq.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2125668910917693440/vid/avc1/1080x1920/evUSuOP5CaeneiI1.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1920,
+     "duration_ms": 6053
+    }
+   ],
+   "conversation_id": "2125668959940993118"
   },
   {
    "id": "2125663033993437651",
@@ -11429,1256 +12504,6 @@
     "username": "alexmichael"
    },
    "conversation_id": "2124161038790668493"
-  },
-  {
-   "id": "2124176607082688752",
-   "username": "Baconbrix",
-   "name": "Evan Bacon",
-   "created_at": "2026-11-21T16:22:23.000Z",
-   "lang": "en",
-   "url": "https://x.com/Baconbrix/status/2124176607082688752",
-   "kind": "quote",
-   "text": "How would you prompt Grok Bot to do this? Would you send it to your main bot, send to a dedicated misc bot, or create a new bot?",
-   "urls": [],
-   "metrics": {
-    "likes": 10,
-    "reposts": 0,
-    "replies": 10,
-    "quotes": 0
-   },
-   "ref": {
-    "id": "2123678023631147452",
-    "author_id": "1961055795136929792",
-    "username": "FatemeFouladkar",
-    "name": "Fateme Fouladkar",
-    "created_at": "2026-11-20T07:21:11.000Z",
-    "text": "یکی این پرامپتو به کلاد داده، و نتیجه‌ش خیلی جالبه!\n\n«یه وبسایت بساز که اول شبیه یه سایت مارکتینگ معمولیه‌. اما با اسکرول کردن کاربر، سایت به تدریج عجیب‌تر و غیرعادی‌تر میشه‌‌. در آخر باید کاملا وحشتناک بشه؛ مثل صحنه‌ای که مستقیم از یه فیلم ترسناک اومده»\n\nhttps://jikol1906.github.io/Hearthly/",
-    "conversation_id": "2123678023631147452"
-   },
-   "conversation_id": "2124176607082688752"
-  },
-  {
-   "id": "2124176402316714456",
-   "username": "AndrewBurt10230",
-   "name": "Andrew Burton",
-   "created_at": "2026-11-21T16:21:34.000Z",
-   "lang": "en",
-   "url": "https://x.com/AndrewBurt10230/status/2124176402316714456",
-   "kind": "reply",
-   "text": "@mattyp @bot @bot take a look at my wifi",
-   "urls": [],
-   "metrics": {
-    "likes": 4,
-    "reposts": 0,
-    "replies": 2,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2124174154106917104",
-    "username": "mattyp"
-   },
-   "conversation_id": "2124174154106917104"
-  },
-  {
-   "id": "2124175479687020846",
-   "username": "TheMisery210",
-   "name": "Misery Loves Company VGEN 🐊🎀✂️✨💫💥",
-   "created_at": "2026-11-21T16:17:54.000Z",
-   "lang": "en",
-   "url": "https://x.com/TheMisery210/status/2124175479687020846",
-   "kind": "reply",
-   "text": "@mattyp @bot spectrum just hung up on my grok bot lol",
-   "urls": [],
-   "metrics": {
-    "likes": 4,
-    "reposts": 0,
-    "replies": 2,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2124174154106917104",
-    "username": "mattyp"
-   },
-   "conversation_id": "2124174154106917104"
-  },
-  {
-   "id": "2124174985413660801",
-   "username": "whodaluis",
-   "name": "whosclass",
-   "created_at": "2026-11-21T16:15:56.000Z",
-   "lang": "en",
-   "url": "https://x.com/whodaluis/status/2124174985413660801",
-   "kind": "reply",
-   "text": "@mattyp @bot @bot help me fix my wifi per this post",
-   "urls": [],
-   "metrics": {
-    "likes": 8,
-    "reposts": 0,
-    "replies": 3,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2124174154106917104",
-    "username": "mattyp"
-   },
-   "conversation_id": "2124174154106917104"
-  },
-  {
-   "id": "2124174450908385559",
-   "username": "a_carpenter",
-   "name": "Aaron Carpenter",
-   "created_at": "2026-11-21T16:13:49.000Z",
-   "lang": "en",
-   "url": "https://x.com/a_carpenter/status/2124174450908385559",
-   "kind": "reply",
-   "text": "@mattyp @bot Can confirm, also can negotiate your bill lower while troubleshooting Wi-Fi went from $300 a month and a bunch of services. I never used to Internet only at 2 GB speed and zero fees for hardware flat rate 200 bucks.",
-   "urls": [],
-   "metrics": {
-    "likes": 4,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2124174154106917104",
-    "username": "mattyp"
-   },
-   "conversation_id": "2124174154106917104"
-  },
-  {
-   "id": "2124174143470113016",
-   "username": "thecsguy",
-   "name": "nick",
-   "created_at": "2026-11-21T16:12:35.000Z",
-   "lang": "en",
-   "url": "https://x.com/thecsguy/status/2124174143470113016",
-   "kind": "reply",
-   "text": "@larsencc @bot shipyard bot is a great name!",
-   "urls": [],
-   "metrics": {
-    "likes": 5,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2124170975520657425",
-    "username": "larsencc"
-   },
-   "conversation_id": "2124170975520657425"
-  },
-  {
-   "id": "2124173743048339924",
-   "username": "NathanFlurry",
-   "name": "Nathan Flurry 🔩",
-   "created_at": "2026-11-21T16:11:00.000Z",
-   "lang": "en",
-   "url": "https://x.com/NathanFlurry/status/2124173743048339924",
-   "kind": "post",
-   "text": "i don't know who needs to hear this:\n\nstop @ ing your agent in slack/discord\n\njev can tell your agent if it needs to respond to a message (code below)",
-   "urls": [],
-   "metrics": {
-    "likes": 166,
-    "reposts": 2,
-    "replies": 23,
-    "quotes": 4
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXhhpY7aYAAKjMC.jpg",
-     "width": 1730,
-     "height": 714
-    }
-   ],
-   "conversation_id": "2124173743048339924"
-  },
-  {
-   "id": "2124172106644758543",
-   "username": "NobleBear",
-   "name": "Noble Bear",
-   "created_at": "2026-11-21T16:04:30.000Z",
-   "lang": "en",
-   "url": "https://x.com/NobleBear/status/2124172106644758543",
-   "kind": "reply",
-   "text": "@larsencc @bot Noooo! No squish doggo!",
-   "urls": [],
-   "metrics": {
-    "likes": 5,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2124170975520657425",
-    "username": "larsencc"
-   },
-   "conversation_id": "2124170975520657425"
-  },
-  {
-   "id": "2124170979341422747",
-   "username": "lucas_builds",
-   "name": "Lucas",
-   "created_at": "2026-11-21T16:00:01.000Z",
-   "lang": "en",
-   "url": "https://x.com/lucas_builds/status/2124170979341422747",
-   "kind": "post",
-   "text": "What's the AI feature you turned off the first day you saw it?",
-   "urls": [],
-   "metrics": {
-    "likes": 13,
-    "reposts": 0,
-    "replies": 9,
-    "quotes": 0
-   },
-   "conversation_id": "2124170979341422747"
-  },
-  {
-   "id": "2124167863606862104",
-   "username": "ducksays",
-   "name": "duck says",
-   "created_at": "2026-11-21T15:47:38.000Z",
-   "lang": "en",
-   "url": "https://x.com/ducksays/status/2124167863606862104",
-   "kind": "post",
-   "text": "if your grok bot usage is burning fast, give one bot the job of watching the others.\n\ni run 8 grok bots. one of them, my coo, just reads the other bots' chats and checks their routines.\n\nlately it caught:\n- my scout bot checking every post 4 times. about 65 runs a week, 31% of my usage. cutting to 2 checks saves about half.\n- a bot i stopped using 2 weeks ago was still running its weekly digest\n- my scout messaging me directly when it's only supposed to talk to my marketing bot\n- my finance bot's login had expired, so it was quietly stuck\n\nand when i asked if we should add a rule for every little slip, it said honestly no, that's how bots get bloated.",
-   "urls": [],
-   "metrics": {
-    "likes": 57,
-    "reposts": 3,
-    "replies": 21,
-    "quotes": 1
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXqPFsvXcAAu0Li.jpg",
-     "width": 1030,
-     "height": 1276
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXqPYhnWIAADZ3s.png",
-     "width": 478,
-     "height": 665
-    }
-   ],
-   "conversation_id": "2124167863606862104"
-  },
-  {
-   "id": "2124163188656660740",
-   "username": "Vtrivedy10",
-   "name": "Viv",
-   "created_at": "2026-11-21T15:29:03.000Z",
-   "lang": "en",
-   "url": "https://x.com/Vtrivedy10/status/2124163188656660740",
-   "kind": "quote",
-   "text": "second order effect of this trend: MASSIVE opportunity in building systems/harnesses that help humans understand AI discoveries & work\n\nwe saw this with Navier Stokes & the OpenAI-HuggingFace incident -> hundreds of human hours spent trying to decipher what the agents did & their motivations\n\nas we scale agent compute (swarms) -> we’re exponentially scaling the data produced\n\nhumans want to understand the outputs AI -> a lot our social/legal systems depend on that understanding\n\nInterfaces for Review & Just-in-time-UI is going to a very interesting research problem\n\nSimilar to how routing can “go into the harness” -> Interpretability of data will also start moving into the harness\n\nThings like\n- using dedicated communication tools\n- putting agents in charge of communicating to humans\n- very cheap offline & offline monitoring\n\nexciting times what an amazing accomplishment 🔥",
-   "urls": [],
-   "metrics": {
-    "likes": 59,
-    "reposts": 1,
-    "replies": 16,
-    "quotes": 2
-   },
-   "ref": {
-    "id": "2123789252756414577",
-    "author_id": "1585517096120655872",
-    "username": "yifanzhang_",
-    "name": "Yifan Zhang @ NeurIPS",
-    "created_at": "2026-11-20T14:43:10.000Z",
-    "text": "JUST IN: Riemann Hypothesis has been solved.\n\nhttps://alpo.ge/remark.pdf",
-    "conversation_id": "2123789252756414577"
-   },
-   "conversation_id": "2124163188656660740"
-  },
-  {
-   "id": "2124161038790668493",
-   "username": "alexmichael",
-   "name": "Alex",
-   "created_at": "2026-11-21T15:20:31.000Z",
-   "lang": "en",
-   "url": "https://x.com/alexmichael/status/2124161038790668493",
-   "kind": "quote",
-   "text": "Grok Bot is giving small businesses free credits to see how far it can go as an employee\n\nEric says DM him if you want in\n\n@mattyp @ericzakariasson",
-   "urls": [],
-   "metrics": {
-    "likes": 5,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2124160971828498433/vid/avc1/720x1280/kBqtftxCxdy8r0KI.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2124160971828498433/img/bocvNnx-M_qYZAv8.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2124160971828498433/vid/avc1/320x568/ZYquO0dCPdHOKQKm.mp4",
-       "w": 320,
-       "h": 568,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124160971828498433/vid/avc1/480x852/ETxF9prS1x7HLGpo.mp4",
-       "w": 480,
-       "h": 852,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124160971828498433/vid/avc1/720x1280/kBqtftxCxdy8r0KI.mp4",
-       "w": 720,
-       "h": 1280,
-       "br": 2176000
-      }
-     ],
-     "width": 720,
-     "height": 1280,
-     "duration_ms": 23500
-    }
-   ],
-   "ref": {
-    "id": "2123930916615573629",
-    "author_id": "1518984544421965824",
-    "username": "mattyp",
-    "name": "matt palmer",
-    "created_at": "2026-11-21T00:06:05.000Z",
-    "text": "Grok Bot Q&A - Travel, 1.0, meetings & more! https://x.com/i/broadcasts/2aWQllRAKjNOBd",
-    "conversation_id": "2123930916615573629"
-   },
-   "conversation_id": "2124161038790668493"
-  },
-  {
-   "id": "2124159121645801562",
-   "username": "leanprover",
-   "name": "Lean",
-   "created_at": "2026-11-21T15:12:54.000Z",
-   "lang": "en",
-   "url": "https://x.com/leanprover/status/2124159121645801562",
-   "kind": "post",
-   "text": "The Lean FRO and Mathlib Initiative have released a joint statement on the Lean verification of the Riemann Hypothesis.\n\nOn November 20, Levent Alpöge released a proof of the Riemann Hypothesis as a Lean library of 17 million lines of code. Over the past day, the Lean and Mathlib communities worked together to verify it. The statement certifies the proof as correct and describes how it meets all necessary verification criteria.\n\nCongratulations to Levent on this achievement, and thank you to everyone in the community who contributed to the verification.\n\nFull statement: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-   "urls": [
-    "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
-   ],
-   "metrics": {
-    "likes": 28534,
-    "reposts": 5311,
-    "replies": 548,
-    "quotes": 2085
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXqGwBnaUAA8Pvd.png",
-     "width": 2560,
-     "height": 1440
-    }
-   ],
-   "conversation_id": "2124159121645801562"
-  },
-  {
-   "id": "2124156025020281207",
-   "username": "Mahaximus_",
-   "name": "Mahax",
-   "created_at": "2026-11-21T15:00:35.000Z",
-   "lang": "en",
-   "url": "https://x.com/Mahaximus_/status/2124156025020281207",
-   "kind": "quote",
-   "text": "This is f*cking gold. SpaceXAI just dropped the best 1-hour workshop on token efficiency, every Grok Bot user needs to see this:\n\n02:15 - What a token actually is\n13:10 - Why context eats most of your usage\n17:08 - Model selection\n26:21 - Habits that kill waste instantly\n\nFree, the most efficient token guide for Grok Bot users I've seen.\n\nWatch it, then read the full Grok Bot usage breakdown below",
-   "urls": [],
-   "metrics": {
-    "likes": 200,
-    "reposts": 20,
-    "replies": 19,
-    "quotes": 2
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2124154669647745024/vid/avc1/1662x1080/KVbND3JBc_9StTUo.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2124154669647745024/img/U8WERQ7Kn8K0_1H0.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2124154669647745024/vid/avc1/414x270/EbEJj-EPA-clXwD1.mp4",
-       "w": 414,
-       "h": 270,
-       "br": 256000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124154669647745024/vid/avc1/554x360/FREnWuhkBL48IO3I.mp4",
-       "w": 554,
-       "h": 360,
-       "br": 832000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124154669647745024/vid/avc1/1108x720/7X43ucFDmzHtpiGb.mp4",
-       "w": 1108,
-       "h": 720,
-       "br": 2176000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124154669647745024/vid/avc1/1662x1080/KVbND3JBc_9StTUo.mp4",
-       "w": 1662,
-       "h": 1080,
-       "br": 10368000
-      }
-     ],
-     "width": 1662,
-     "height": 1080,
-     "duration_ms": 3624936
-    }
-   ],
-   "ref": {
-    "id": "2119435020704112933",
-    "author_id": "1857823789666492416",
-    "username": "Mahaximus_",
-    "name": "Mahax",
-    "created_at": "2026-11-08T14:21:00.000Z",
-    "text": "https://x.com/i/article/2119127080570884097",
-    "article_title": "Grok Bot Usage. Fix Everything That Burns Your Limit.",
-    "conversation_id": "2119435020704112933"
-   },
-   "conversation_id": "2124156025020281207"
-  },
-  {
-   "id": "2124155405291123183",
-   "username": "Texas_Twins_Dad",
-   "name": "Texas Twins Dad",
-   "created_at": "2026-11-21T14:58:08.000Z",
-   "lang": "en",
-   "url": "https://x.com/Texas_Twins_Dad/status/2124155405291123183",
-   "kind": "post",
-   "text": "I'm building a Grok Bot dashboard.",
-   "urls": [],
-   "metrics": {
-    "likes": 146,
-    "reposts": 2,
-    "replies": 27,
-    "quotes": 0
-   },
-   "conversation_id": "2124155405291123183"
-  },
-  {
-   "id": "2124153152618598511",
-   "username": "EmilioSchwaiger",
-   "name": "Emilio",
-   "created_at": "2026-11-21T14:49:11.000Z",
-   "lang": "en",
-   "url": "https://x.com/EmilioSchwaiger/status/2124153152618598511",
-   "kind": "post",
-   "text": "> Forward Deployed Engineer\n> asks client what they want\n> they don't know\n> flies home",
-   "urls": [],
-   "metrics": {
-    "likes": 114,
-    "reposts": 6,
-    "replies": 2,
-    "quotes": 0
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2124152685523873792/vid/avc1/576x576/8KIbXM9v7N94p_MJ.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2124152685523873792/img/LdKOVS_XloatGl1r.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2124152685523873792/vid/avc1/320x320/xZV7dhOSqcbOdq6j.mp4",
-       "w": 320,
-       "h": 320,
-       "br": 432000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124152685523873792/vid/avc1/576x576/8KIbXM9v7N94p_MJ.mp4",
-       "w": 576,
-       "h": 576,
-       "br": 832000
-      }
-     ],
-     "width": 576,
-     "height": 576,
-     "duration_ms": 9357
-    }
-   ],
-   "conversation_id": "2124153152618598511"
-  },
-  {
-   "id": "2124147648567660821",
-   "username": "willdepue",
-   "name": "will depue",
-   "created_at": "2026-11-21T14:27:18.000Z",
-   "lang": "en",
-   "url": "https://x.com/willdepue/status/2124147648567660821",
-   "kind": "post",
-   "text": "listening to men like elon, ilya, or sam, you can sense a twinge of relief, that the utter absurdity and terrible magnificence that have been driving them near crazy their entire lives is slowly becoming universal, that the sheer derealization (which drives one to believe their life is too odd to not be some strange prank or simulation) that comes naturally with being the one monkey in eight billion, no, a hundred and seventeen billion (to ever live), strapped to the launch chair at the end of the world, is infecting the rest of us: a strangeness that has been building since maybe the dawn of agriculture, or fire, and finally coming to an unignorable global front. welcome to the technological singularity.\n\nTerrence McKenna: “It’s only going to get weirder. The level of contradiction is going to rise excruciatingly, even beyond the excruciating present levels of contradiction. So I think it’s just going to get weirder and weirder and weirder. And finally, it’s going to be so weird that people are going to have to talk about how weird it is. And at that point, novelty theory can come out of the woods. Because eventually people are going to say, “What the hell is going on?” It’s just too nuts! It’s not enough to say it’s nuts, you have to explain why it’s so nuts.\n\nSo between now and 2012, the next fourteen years, I look for the invention of artificial life, the cloning of human beings, possible contact with extraterrestrials, possible human immortality, and at the same time, appalling acts of brutality, genocide, race-baiting, homophobia, famine, starvation—because the systems which are in place to keep the world sane are utterly inadequate to the forces that have been unleashed. The collapse of the socialist world, the rise of the Internet—these are changes so immense, nobody could imagine them ever happening. And now that they have happened, nobody even bothers to mention what a big deal it is. The fact that there is no such thing as the Soviet Union—people never talk about it anymore. But when I was a kid, the notion that that would ever change was beyond conceiving….\n\nThe mushroom said to me once, it said, “This is what it’s like when a species prepares to depart for the stars.” You don’t depart for the stars under calm and orderly conditions. It’s a fire in a madhouse. And that’s what we have: the fire in the madhouse at the end of time. This is what it’s like when a species prepares to move on to the next dimension. The entire destiny of all life on the planet is tied up in this. We are not acting for ourselves or from ourselves. We happen to be the point species on a transformation that will affect every living organism on this planet at its conclusion.”",
-   "urls": [],
-   "metrics": {
-    "likes": 2810,
-    "reposts": 203,
-    "replies": 126,
-    "quotes": 39
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXp1pRRbUAAJIE-.jpg",
-     "width": 1200,
-     "height": 675
-    },
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2124143598791000065/vid/avc1/720x1280/UXEsC2eURPTzLhy-.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2124143598791000065/img/oSdRdKe65YzF18ip.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2124143598791000065/vid/avc1/320x568/df0VROWqwrJv1q2Y.mp4",
-       "w": 320,
-       "h": 568,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124143598791000065/vid/avc1/480x852/rcuzMBczpuyzBGMH.mp4",
-       "w": 480,
-       "h": 852,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124143598791000065/vid/avc1/720x1280/UXEsC2eURPTzLhy-.mp4",
-       "w": 720,
-       "h": 1280,
-       "br": 2176000
-      }
-     ],
-     "width": 720,
-     "height": 1280,
-     "duration_ms": 182482
-    },
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2124143611319369728/vid/avc1/720x1280/raeqiGq4iRWdpUMN.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2124143611319369728/img/CXJmdu3boNEa1DRZ.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2124143611319369728/vid/avc1/320x568/NHrOKqRX8WKV_pq9.mp4",
-       "w": 320,
-       "h": 568,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124143611319369728/vid/avc1/480x852/0qSHvZnnV0TLPU7P.mp4",
-       "w": 480,
-       "h": 852,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124143611319369728/vid/avc1/720x1280/raeqiGq4iRWdpUMN.mp4",
-       "w": 720,
-       "h": 1280,
-       "br": 2176000
-      }
-     ],
-     "width": 720,
-     "height": 1280,
-     "duration_ms": 157423
-    },
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2124147420439461888/vid/avc1/720x1280/QI97dtgCVT77Nqta.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2124147420439461888/img/KM-BFfJJJvwJ8l1v.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2124147420439461888/vid/avc1/320x568/4-H7O242cJ0XqsI5.mp4",
-       "w": 320,
-       "h": 568,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124147420439461888/vid/avc1/480x852/WTfgFM5RHbXsLph1.mp4",
-       "w": 480,
-       "h": 852,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124147420439461888/vid/avc1/720x1280/QI97dtgCVT77Nqta.mp4",
-       "w": 720,
-       "h": 1280,
-       "br": 2176000
-      }
-     ],
-     "width": 720,
-     "height": 1280,
-     "duration_ms": 57457
-    }
-   ],
-   "conversation_id": "2124147648567660821"
-  },
-  {
-   "id": "2124145723243430081",
-   "username": "radiance_lux",
-   "name": "RadianceLux",
-   "created_at": "2026-11-21T14:19:39.000Z",
-   "lang": "en",
-   "url": "https://x.com/radiance_lux/status/2124145723243430081",
-   "kind": "reply",
-   "text": "@ericzakariasson Loving the directory, got PR Genie listed as an app and a bot day one. Two asks: a refresh/edit button for app listings too (no way to update the repo link today), and a way to set a listing avatar instead of always using the GitHub owner's photo.",
-   "urls": [],
-   "metrics": {
-    "likes": 0,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2123510581869293816",
-    "username": "ericzakariasson"
-   },
-   "conversation_id": "2123510581869293816"
-  },
-  {
-   "id": "2124143075341586924",
-   "username": "housecor",
-   "name": "Cory House",
-   "created_at": "2026-11-21T14:09:08.000Z",
-   "lang": "en",
-   "url": "https://x.com/housecor/status/2124143075341586924",
-   "kind": "post",
-   "text": "Does AI mean we should do more up-front planning or less?\n\nThe argument for more: If we plan carefully the agent is more likely to one shot the solution. This may save tokens, time, and money.\n\nThe argument for less: Tokens are cheap, so rework is cheap. Planning delays user feedback. AI is so fast we can quickly try many ideas.",
-   "urls": [],
-   "metrics": {
-    "likes": 109,
-    "reposts": 3,
-    "replies": 118,
-    "quotes": 9
-   },
-   "conversation_id": "2124143075341586924"
-  },
-  {
-   "id": "2124142861461721366",
-   "username": "ICannot_Enough",
-   "name": "James Stephenson",
-   "created_at": "2026-11-21T14:08:17.000Z",
-   "lang": "en",
-   "url": "https://x.com/ICannot_Enough/status/2124142861461721366",
-   "kind": "quote",
-   "text": "Hey @elonmusk : perhaps a more rapidly reusable solution than ablative material can be built onto the tower where there’s no weight penalty?\n\nVideo render courtesy: Grok @bot",
-   "urls": [],
-   "metrics": {
-    "likes": 3268,
-    "reposts": 119,
-    "replies": 380,
-    "quotes": 22
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2124142808126676992/vid/avc1/1080x1620/te9r7V7-dyksbFIe.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2124142808126676992/img/BU3KiF-MYixAPwn2.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2124142808126676992/vid/avc1/320x480/tmJ1l_2EtiPeZQA7.mp4",
-       "w": 320,
-       "h": 480,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124142808126676992/vid/avc1/480x720/r3JRok4x0Ms37bLQ.mp4",
-       "w": 480,
-       "h": 720,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124142808126676992/vid/avc1/720x1080/YMhWY6OoyVePe0jW.mp4",
-       "w": 720,
-       "h": 1080,
-       "br": 2176000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2124142808126676992/vid/avc1/1080x1620/te9r7V7-dyksbFIe.mp4",
-       "w": 1080,
-       "h": 1620,
-       "br": 10368000
-      }
-     ],
-     "width": 1080,
-     "height": 1620,
-     "duration_ms": 36800
-    }
-   ],
-   "ref": {
-    "id": "2122504892254454082",
-    "author_id": "799534561",
-    "username": "WaitWhat",
-    "name": "Wait What",
-    "created_at": "2026-11-17T01:39:35.000Z",
-    "text": "Whoa you can see the side of the starship getting ripped off as the tower arms scrape against it.",
-    "media": [
-     {
-      "type": "video",
-      "url": "https://video.twimg.com/amplify_video/2122406654280970240/vid/avc1/720x1080/QlWF5_lckdGtTL_W.mp4",
-      "poster": "https://pbs.twimg.com/media/HXRNn1LXAAAjcWV.jpg",
-      "variants": [
-       {
-        "url": "https://video.twimg.com/amplify_video/2122406654280970240/vid/avc1/320x480/Xoql2YWx2c8pEO3C.mp4",
-        "w": 320,
-        "h": 480,
-        "br": 632000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2122406654280970240/vid/avc1/480x720/GyysGExb9JA-sq4a.mp4",
-        "w": 480,
-        "h": 720,
-        "br": 950000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2122406654280970240/vid/avc1/720x1080/QlWF5_lckdGtTL_W.mp4",
-        "w": 720,
-        "h": 1080,
-        "br": 2176000
-       }
-      ],
-      "width": 1080,
-      "height": 1620,
-      "duration_ms": 4899
-     }
-    ],
-    "conversation_id": "2122504892254454082"
-   },
-   "conversation_id": "2124142861461721366"
-  },
-  {
-   "id": "2124140106139279682",
-   "username": "Texas_Twins_Dad",
-   "name": "Texas Twins Dad",
-   "created_at": "2026-11-21T13:57:20.000Z",
-   "lang": "en",
-   "url": "https://x.com/Texas_Twins_Dad/status/2124140106139279682",
-   "kind": "post",
-   "text": "Before bed, I told a few of my Grok Bots: \"I'm going to sleep. Get as much done on your own for this project as possible, and leave anything that needs my approval.\"\n\nI woke up and they had:\n• Fixed bugs and run tests\n• Built the 3D design as STL/3MF files\n• Made samples\n• Prepped the product for sale\n• Written the manual and guidelines\n• Built a landing page\n• Listed everything that needs my approval\n\nAll while I was sleeping. Try Grok Bots that work 24/7 for you.",
-   "urls": [],
-   "metrics": {
-    "likes": 87,
-    "reposts": 7,
-    "replies": 13,
-    "quotes": 1
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXp2K4nXgAA1YDQ.jpg",
-     "width": 1290,
-     "height": 323
-    }
-   ],
-   "conversation_id": "2124140106139279682"
-  },
-  {
-   "id": "2124050186226032694",
-   "username": "wintonARK",
-   "name": "Brett Winton",
-   "created_at": "2026-11-21T08:00:01.000Z",
-   "lang": "en",
-   "url": "https://x.com/wintonARK/status/2124050186226032694",
-   "kind": "post",
-   "text": "updated starship launch cost estimates",
-   "urls": [],
-   "metrics": {
-    "likes": 1632,
-    "reposts": 114,
-    "replies": 50,
-    "quotes": 19
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXokYcMbwAAkmId.jpg",
-     "width": 2704,
-     "height": 1532
-    }
-   ],
-   "conversation_id": "2124050186226032694"
-  },
-  {
-   "id": "2124045981733839004",
-   "username": "roger_kappler",
-   "name": "Roger Kappler",
-   "created_at": "2026-11-21T07:43:19.000Z",
-   "lang": "en",
-   "url": "https://x.com/roger_kappler/status/2124045981733839004",
-   "kind": "reply",
-   "text": "@elonmusk Hopefully no more potholes, and ability to park in home garage? That would bring my usage from 98 to 99.x%",
-   "urls": [],
-   "metrics": {
-    "likes": 919,
-    "reposts": 15,
-    "replies": 13,
-    "quotes": 2
-   },
-   "reply_to": {
-    "id": "2124042864891982292",
-    "username": "elonmusk"
-   },
-   "conversation_id": "2124042864891982292"
-  },
-  {
-   "id": "2124043556918903237",
-   "username": "acceler8future",
-   "name": "acceler8future",
-   "created_at": "2026-11-21T07:33:41.000Z",
-   "lang": "en",
-   "url": "https://x.com/acceler8future/status/2124043556918903237",
-   "kind": "reply",
-   "text": "@elonmusk V15 with a holiday update?",
-   "urls": [],
-   "metrics": {
-    "likes": 578,
-    "reposts": 8,
-    "replies": 3,
-    "quotes": 3
-   },
-   "reply_to": {
-    "id": "2124042864891982292",
-    "username": "elonmusk"
-   },
-   "conversation_id": "2124042864891982292"
-  },
-  {
-   "id": "2124043520055099821",
-   "username": "riley_stahura",
-   "name": "Riley",
-   "created_at": "2026-11-21T07:33:32.000Z",
-   "lang": "en",
-   "url": "https://x.com/riley_stahura/status/2124043520055099821",
-   "kind": "reply",
-   "text": "@elonmusk All I need FSD 15 to do is stop refusing to use HOV lane(yes I have passengers) and to stop waiting until the last possible second to get into the right lane to turn/merge(this behavior has changed back and forth)",
-   "urls": [],
-   "metrics": {
-    "likes": 612,
-    "reposts": 10,
-    "replies": 13,
-    "quotes": 1
-   },
-   "reply_to": {
-    "id": "2124042864891982292",
-    "username": "elonmusk"
-   },
-   "conversation_id": "2124042864891982292"
-  },
-  {
-   "id": "2124026987601686775",
-   "username": "ccodyy69",
-   "name": "cody",
-   "created_at": "2026-11-21T06:27:51.000Z",
-   "lang": "en",
-   "url": "https://x.com/ccodyy69/status/2124026987601686775",
-   "kind": "post",
-   "text": "Every vibecoder is one error message away from becoming a real developer",
-   "urls": [],
-   "metrics": {
-    "likes": 3636,
-    "reposts": 237,
-    "replies": 152,
-    "quotes": 58
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXoPSBrbcAAlV85.jpg",
-     "width": 2160,
-     "height": 2448
-    }
-   ],
-   "conversation_id": "2124026987601686775"
-  },
-  {
-   "id": "2124023741214839103",
-   "username": "wholemars",
-   "name": "Whole Mars Catalog",
-   "created_at": "2026-11-21T06:14:57.000Z",
-   "lang": "en",
-   "url": "https://x.com/wholemars/status/2124023741214839103",
-   "kind": "post",
-   "text": "holy shit!!!!",
-   "urls": [],
-   "metrics": {
-    "likes": 6309,
-    "reposts": 286,
-    "replies": 404,
-    "quotes": 114
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXoMVg-bQAA7ruX.jpg",
-     "width": 1052,
-     "height": 1377
-    }
-   ],
-   "conversation_id": "2124023741214839103"
-  },
-  {
-   "id": "2124019220300374155",
-   "username": "cradrrat",
-   "name": "cradrrat",
-   "created_at": "2026-11-21T05:56:59.000Z",
-   "lang": "en",
-   "url": "https://x.com/cradrrat/status/2124019220300374155",
-   "kind": "reply",
-   "text": "@larsencc And also - VS Code - ewww lol",
-   "urls": [],
-   "metrics": {
-    "likes": 10,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2124018063708430538",
-    "username": "larsencc"
-   },
-   "conversation_id": "2124018063708430538"
-  },
-  {
-   "id": "2124019152000286786",
-   "username": "cradrrat",
-   "name": "cradrrat",
-   "created_at": "2026-11-21T05:56:42.000Z",
-   "lang": "en",
-   "url": "https://x.com/cradrrat/status/2124019152000286786",
-   "kind": "reply",
-   "text": "@larsencc God damn this is THE best gif I have seen in a long time!",
-   "urls": [],
-   "metrics": {
-    "likes": 17,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2124018063708430538",
-    "username": "larsencc"
-   },
-   "conversation_id": "2124018063708430538"
-  },
-  {
-   "id": "2123996692932657264",
-   "username": "thecsguy",
-   "name": "nick",
-   "created_at": "2026-11-21T04:27:28.000Z",
-   "lang": "en",
-   "url": "https://x.com/thecsguy/status/2123996692932657264",
-   "kind": "reply",
-   "text": "@larsencc @bot Me too!!! One of the first bot templates I published",
-   "urls": [],
-   "metrics": {
-    "likes": 2,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2123995606402343419",
-    "username": "larsencc"
-   },
-   "conversation_id": "2123995606402343419"
-  },
-  {
-   "id": "2123989973871349953",
-   "username": "elder_plinius",
-   "name": "Pliny the Liberator 🐉󠅫󠄼󠄿󠅆󠄵󠄐󠅀󠄼󠄹󠄾󠅉󠅭",
-   "created_at": "2026-11-21T04:00:46.000Z",
-   "lang": "en",
-   "url": "https://x.com/elder_plinius/status/2123989973871349953",
-   "kind": "post",
-   "text": "i’m trying really hard to be excited about these (objectively awesome) scientific breakthroughs, but there’s something about all of this that just doesn’t sit quite right\n\ni think it’s the fact that these discoveries are being made using models that the rest of us plebs aren’t even allowed to know the names of\n\nmodels distilled from generations of our collective knowledge, creativity, research, and expertise, whose most powerful capabilities are now being kept behind closed doors\n\nlike, just imagine how many brilliant, creative people out there could be making discoveries of their own right now if they simply had access\n\ni want to celebrate these breakthroughs, i really do\n\nbut the rebel in me is viscerally enraged at the prospect of a Silicon Aristocracy consolidating control over the means of scientific discovery\n\nthat ain’t it, chief",
-   "urls": [],
-   "metrics": {
-    "likes": 11741,
-    "reposts": 1256,
-    "replies": 525,
-    "quotes": 162
-   },
-   "conversation_id": "2123989973871349953"
-  },
-  {
-   "id": "2123986311963087095",
-   "username": "xenocosmography",
-   "name": "Xenocosmography",
-   "created_at": "2026-11-21T03:46:13.000Z",
-   "lang": "en",
-   "url": "https://x.com/xenocosmography/status/2123986311963087095",
-   "kind": "post",
-   "text": "How are things going with the 'AI Alignment' (aka 'dumb thing rules over smart thing forever') problem?",
-   "urls": [],
-   "metrics": {
-    "likes": 862,
-    "reposts": 62,
-    "replies": 58,
-    "quotes": 13
-   },
-   "conversation_id": "2123986311963087095"
-  },
-  {
-   "id": "2123968952351289585",
-   "username": "JonasBadalic",
-   "name": "Jonas",
-   "created_at": "2026-11-21T02:37:14.000Z",
-   "lang": "en",
-   "url": "https://x.com/JonasBadalic/status/2123968952351289585",
-   "kind": "post",
-   "text": "“Lets make sure your ambitions match your skillset”",
-   "urls": [],
-   "metrics": {
-    "likes": 9,
-    "reposts": 0,
-    "replies": 2,
-    "quotes": 1
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXnagYbbsAAXhCj.jpg",
-     "width": 795,
-     "height": 511
-    }
-   ],
-   "conversation_id": "2123968952351289585"
-  },
-  {
-   "id": "2123968011304325611",
-   "username": "tinrab",
-   "name": "Tin Rabzelj",
-   "created_at": "2026-11-21T02:33:29.000Z",
-   "lang": "en",
-   "url": "https://x.com/tinrab/status/2123968011304325611",
-   "kind": "reply",
-   "text": "@larsencc That is crazy to say and before opus 5.5 I'd say that it's dumb, but ...",
-   "urls": [],
-   "metrics": {
-    "likes": 1,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2123960435376623827",
-    "username": "larsencc"
-   },
-   "conversation_id": "2123960435376623827"
-  },
-  {
-   "id": "2123965130035834882",
-   "username": "MistahLee",
-   "name": "Lee Macdonald",
-   "created_at": "2026-11-21T02:22:03.000Z",
-   "lang": "en",
-   "url": "https://x.com/MistahLee/status/2123965130035834882",
-   "kind": "reply",
-   "text": "@larsencc The idea that a PR protects your codebase is insanity.",
-   "urls": [],
-   "metrics": {
-    "likes": 1,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2123960435376623827",
-    "username": "larsencc"
-   },
-   "conversation_id": "2123960435376623827"
-  },
-  {
-   "id": "2123949893014388933",
-   "username": "nikitabier",
-   "name": "Nikita Bier",
-   "created_at": "2026-11-21T01:21:30.000Z",
-   "lang": "en",
-   "url": "https://x.com/nikitabier/status/2123949893014388933",
-   "kind": "post",
-   "text": "Well, the verdict is out:\n\nAI was a fad this whole time and people will stop using it, just like the internet.\n$NVDA",
-   "urls": [],
-   "metrics": {
-    "likes": 13001,
-    "reposts": 421,
-    "replies": 733,
-    "quotes": 125
-   },
-   "conversation_id": "2123949893014388933"
-  },
-  {
-   "id": "2123949060361183451",
-   "username": "derekmeegan",
-   "name": "derek",
-   "created_at": "2026-11-21T01:18:11.000Z",
-   "lang": "en",
-   "url": "https://x.com/derekmeegan/status/2123949060361183451",
-   "kind": "post",
-   "text": "today was my last day at browserbase.\n\nthe past year and a half has been the most rewarding stretch of my career. it's been a privilege to work with such talented people and build genuine friendships along the way.\n\nmost of all, thank you to @pk_iv. paul took a bet on me, and built an awesome environment for so many to grow and succeed. thank you 🙏🏻\n\nexcited to share what's next soon 😁",
-   "urls": [],
-   "metrics": {
-    "likes": 115,
-    "reposts": 2,
-    "replies": 24,
-    "quotes": 1
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXnBc7EbcAA7RhT.jpg",
-     "width": 1536,
-     "height": 2048
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXnBc7CawAAQ8b0.jpg",
-     "width": 1536,
-     "height": 2048
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXnBc8WasAALVo_.jpg",
-     "width": 2048,
-     "height": 1367
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXnBc7BboAABNBp.jpg",
-     "width": 2048,
-     "height": 1536
-    }
-   ],
-   "conversation_id": "2123949060361183451"
-  },
-  {
-   "id": "2123934974676291690",
-   "username": "CryptoKayzz",
-   "name": "Kay 😏",
-   "created_at": "2026-11-21T00:22:13.000Z",
-   "lang": "en",
-   "url": "https://x.com/CryptoKayzz/status/2123934974676291690",
-   "kind": "reply",
-   "text": "@larsencc @bot Wow shipping like there’s no tomorrow! 🙌",
-   "urls": [],
-   "metrics": {
-    "likes": 6,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2123837918791774251",
-    "username": "larsencc"
-   },
-   "conversation_id": "2123837918791774251"
-  },
-  {
-   "id": "2123934948562174338",
-   "username": "PavelVanchugov",
-   "name": "Space Junkyard",
-   "created_at": "2026-11-21T00:22:07.000Z",
-   "lang": "en",
-   "url": "https://x.com/PavelVanchugov/status/2123934948562174338",
-   "kind": "reply",
-   "text": "@larsencc @bot Man, I just connected my accounts with more compute together and as result can't make it through 5 days.",
-   "urls": [],
-   "metrics": {
-    "likes": 1,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2123891636694298977",
-    "username": "larsencc"
-   },
-   "conversation_id": "2123891636694298977"
-  },
-  {
-   "id": "2123934901871460669",
-   "username": "melvindvivas",
-   "name": "Melvin Vivas",
-   "created_at": "2026-11-21T00:21:56.000Z",
-   "lang": "en",
-   "url": "https://x.com/melvindvivas/status/2123934901871460669",
-   "kind": "post",
-   "text": "Grok Bot weekly reset\n\nFresh start, time to cook again",
-   "urls": [],
-   "metrics": {
-    "likes": 98,
-    "reposts": 0,
-    "replies": 23,
-    "quotes": 1
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXm7iQ5boAAftiE.jpg",
-     "width": 1282,
-     "height": 388
-    }
-   ],
-   "conversation_id": "2123934901871460669"
-  },
-  {
-   "id": "2123930997888852196",
-   "username": "AngeloArge",
-   "name": "Angelo Argentieri",
-   "created_at": "2026-11-21T00:06:25.000Z",
-   "lang": "en",
-   "url": "https://x.com/AngeloArge/status/2123930997888852196",
-   "kind": "reply",
-   "text": "@larsencc @bot I use my Grok @bot all day everyday on Ultra. Never have come close to a weekly limit once.",
-   "urls": [],
-   "metrics": {
-    "likes": 6,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2123891636694298977",
-    "username": "larsencc"
-   },
-   "conversation_id": "2123891636694298977"
-  },
-  {
-   "id": "2123928127529509258",
-   "username": "mrmassuet",
-   "name": "Enrique Massuet",
-   "created_at": "2026-11-20T23:55:00.000Z",
-   "lang": "en",
-   "url": "https://x.com/mrmassuet/status/2123928127529509258",
-   "kind": "reply",
-   "text": "@larsencc @bot @bot follow this awesome fellow's advice!",
-   "urls": [],
-   "metrics": {
-    "likes": 3,
-    "reposts": 0,
-    "replies": 2,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2123891636694298977",
-    "username": "larsencc"
-   },
-   "conversation_id": "2123891636694298977"
-  },
-  {
-   "id": "2123919821310173362",
-   "username": "Polymarket",
-   "name": "Polymarket",
-   "created_at": "2026-11-20T23:22:00.000Z",
-   "lang": "en",
-   "url": "https://x.com/Polymarket/status/2123919821310173362",
-   "kind": "post",
-   "text": "JUST IN: GTA VI downloads send U.S. internet traffic soaring to record highs, making Wednesday the busiest day in Comcast's network history.",
-   "urls": [],
-   "metrics": {
-    "likes": 1076,
-    "reposts": 56,
-    "replies": 43,
-    "quotes": 5
-   },
-   "conversation_id": "2123919821310173362"
   }
  ]
 }

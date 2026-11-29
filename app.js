@@ -814,16 +814,14 @@
     return true;
   }
 
-  // Last-read place per account timeline, in localStorage, so a reload (iOS drops background tabs) or a
-  // stray jump to the top can be undone from the "Back to where you were" button. The place is only
-  // saved when scrolled down; sitting at the top never overwrites it. Within STALE_MS the deeper
-  // (older) place wins, so reading from the top after a jump does not erase it. Past that, the newest wins.
-  var POS_KEY = "xtext.pos", NAV_KEY = "xtext.nav", SAVE_MIN_Y = 400, STALE_MS = 2 * 3600 * 1000, POS_MAX = 24;
-  function idOlder(a, b) {  // true when snowflake id a is older (smaller) than b
-    a = String(a); b = String(b);
-    return a.length !== b.length ? a.length < b.length : a < b;
+  // Where each page was scrolled to, for the Back button, is kept in sessionStorage (NAV_KEY).
+  var NAV_KEY = "xtext.nav", NAV_MAX = 24;
+  // An earlier version kept a last-read place in localStorage under this key. Nothing reads it now; it is removed on load.
+  var OLD_POS_KEY = "xtext.pos";
+  function dropOldPlaces(storage) {
+    try { if (storage && typeof storage.removeItem === "function") storage.removeItem(OLD_POS_KEY); return true; }
+    catch (e) { return false; }
   }
-  function posKey(r) { return r && r.view === "u" && HANDLE.test(r.arg || "") ? "u/" + r.arg.toLowerCase() : ""; }
   function readJSON(storage, key) {
     try {
       var v = JSON.parse(storage.getItem(key) || "{}");
@@ -832,46 +830,15 @@
   }
   function writeJSON(storage, key, obj) {
     var keys = Object.keys(obj);
-    if (keys.length > POS_MAX) {
+    if (keys.length > NAV_MAX) {
       keys.sort(function (a, b) { return ((obj[a] && obj[a].t) || 0) - ((obj[b] && obj[b].t) || 0); });
-      keys.slice(0, keys.length - POS_MAX).forEach(function (k) { delete obj[k]; });
+      keys.slice(0, keys.length - NAV_MAX).forEach(function (k) { delete obj[k]; });
     }
     try { storage.setItem(key, JSON.stringify(obj)); return true; } catch (e) { return false; }
-  }
-  function goodPos(p) { return !!p && typeof p === "object" && ID_RE.test(String(p.id || "")) && typeof p.t === "number"; }
-  // The record to store, or null to keep what is there.
-  function nextPos(old, cur, now) {
-    if (!goodPos(cur)) return null;
-    if (!goodPos(old) || now - old.t > STALE_MS) return cur;
-    return idOlder(cur.id, old.id) || String(cur.id) === String(old.id) ? cur : null;
-  }
-  function savePos(storage, key, anchor, now) {
-    if (!storage || !key || !anchor) return false;
-    var all = readJSON(storage, POS_KEY);
-    var next = nextPos(all[key], { id: String(anchor.id), t: now }, now);
-    if (!next) return false;
-    all[key] = next;
-    return writeJSON(storage, POS_KEY, all);
-  }
-  function loadPos(storage, key) {
-    if (!storage || !key) return null;
-    var p = readJSON(storage, POS_KEY)[key];
-    return goodPos(p) ? p : null;
-  }
-  function clearPos(storage, key) {
-    if (!storage || !key) return;
-    var all = readJSON(storage, POS_KEY);
-    delete all[key];
-    writeJSON(storage, POS_KEY, all);
-  }
-  // The button shows on an account timeline, near the top, when a saved place exists and is not on screen.
-  function resumeVisible(r, y, pos) {
-    return !!posKey(r) && !r.at && y < SAVE_MIN_Y && goodPos(pos);
   }
   function sessionStore() {
     try { return typeof sessionStorage === "undefined" ? null : sessionStorage; } catch (e) { return null; }
   }
-  // Where each page was scrolled to, for the Back button (sessionStorage; survives a dropped tab).
   function rememberNav(hash, anchor) {
     var ss = sessionStore();
     if (!ss || !anchor) return;
@@ -884,25 +851,6 @@
     var p = ss ? readJSON(ss, NAV_KEY)[hash] : null;
     return p && ID_RE.test(String(p.id || "")) && typeof p.off === "number" ? p : null;
   }
-  var lastScrollSave = 0;
-  function saveReadingPlace() {
-    var r = parseHash(), key = posKey(r);
-    if (!key || r.at && state.jumpKey !== r.arg.toLowerCase() + "|" + r.at) return;
-    if (pageY() < SAVE_MIN_Y) return;
-    savePos(safeStorage(), key, topAnchor(), Date.now());
-  }
-  function syncResume() {
-    var box = $("resume");
-    if (!box) return;
-    var r = parseHash(), key = posKey(r), pos = loadPos(safeStorage(), key);
-    var show = resumeVisible(r, pageY(), pos);
-    box.hidden = !show;
-    if (show) {
-      var p = (state.byId || {})[pos.id];
-      $("resumeGo").textContent = "\u21A7 Back to where you were" + (p && p.created_at ? " \u00B7 " + when(p.created_at) : "");
-    }
-  }
-
   function renderNav(r) {
     var tabs = '<a href="#/" class="' + (r.view === "home" ? "on" : "") + '">Following</a>';
     (state.config.saved_searches || []).forEach(function (s) {
@@ -967,7 +915,6 @@
           // All at once: the reader is waiting on this one.
           Promise.all(pendingShards().map(function (e) { return loadOneShard(e).then(null, function () {}); })).then(done);
         }
-        syncResume();
         return;
       }
       var w = jumpWindow(list, r.at, PAGE);
@@ -1010,7 +957,6 @@
     } else if (restore && !r.at) {
       if (!restoreAnchor(restore)) window.scrollTo(0, 0);
     } else if (keep) restoreAnchor(keep);
-    syncResume();
   }
 
   function bind() {
@@ -1060,7 +1006,6 @@
       var a = e.target && e.target.closest && e.target.closest("a[href]");
       if (a && /^#/.test(a.getAttribute("href") || "")) fresh = Date.now();
     }, true);
-    markFresh = function () { fresh = Date.now(); };
     window.addEventListener("hashchange", function (e) {
       var from = "";
       try { from = e.oldURL ? new URL(e.oldURL).hash : ""; } catch (err) { from = ""; }
@@ -1074,26 +1019,7 @@
       render(true);
       if (!back && !rr.at && !state.scrollTo) window.scrollTo(0, 0);
     });
-    $("resumeGo").addEventListener("click", function () {
-      var r = parseHash(), pos = loadPos(safeStorage(), posKey(r));
-      if (!pos) { syncResume(); return; }
-      markFresh();
-      location.hash = jumpHash(r.arg, pos.id) || location.hash;
-    });
-    $("resumeX").addEventListener("click", function () {
-      clearPos(safeStorage(), posKey(parseHash()));
-      syncResume();
-    });
-    var scrollTimer = null;
-    window.addEventListener("scroll", function () {
-      if (scrollTimer) return;
-      scrollTimer = setTimeout(function () { scrollTimer = null; saveReadingPlace(); syncResume(); }, 300);
-    }, { passive: true });
-    // iOS can drop a background tab at any time, so save the place the moment the page is hidden.
-    document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") saveReadingPlace(); });
-    window.addEventListener("pagehide", saveReadingPlace);
   }
-  var markFresh = function () {};
 
   var fmtFull = new Intl.DateTimeFormat(undefined, { year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
   function plural(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
@@ -1721,6 +1647,7 @@
     }
     try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (e) {}  // the page restores its own place
     state.feedView = readView(safeStorage());
+    dropOldPlaces(safeStorage());
     bindView();
     $("refreshBtn").addEventListener("click", sendRefresh);
     loadAll().catch(function (e) {
@@ -1780,8 +1707,7 @@
       threadTimeoutNote: threadTimeoutNote, threadClick: P.threadClick, isView: isView,
       refreshBody: refreshBody, pollStep: pollStep, defaultHash: defaultHash, DEFAULT_PAGE: DEFAULT_PAGE, runMessage: runMessage,
       pickVideoURL: pickVideoURL, mediaEl: mediaEl, applyView: applyView, readView: readView, writeView: writeView,
-      postsViewEmpty: postsViewEmpty, parseRoute: parseRoute, jumpHash: jumpHash, jumpWindow: jumpWindow, nextPos: nextPos,
-      savePos: savePos, loadPos: loadPos, clearPos: clearPos, posKey: posKey, resumeVisible: resumeVisible, idOlder: idOlder,
-      POS_KEY: POS_KEY, SAVE_MIN_Y: SAVE_MIN_Y, STALE_MS: STALE_MS, VIEW_KEY: VIEW_KEY, POSTS_EMPTY: POSTS_EMPTY };
+      postsViewEmpty: postsViewEmpty, parseRoute: parseRoute, jumpHash: jumpHash, jumpWindow: jumpWindow,
+      dropOldPlaces: dropOldPlaces, OLD_POS_KEY: OLD_POS_KEY, VIEW_KEY: VIEW_KEY, POSTS_EMPTY: POSTS_EMPTY };
   } else boot();
 })(typeof window !== "undefined" ? window : this);

@@ -131,11 +131,7 @@ protection and Firefox Focus can show them. The content security policy allows i
   Back returns to the search at the scroll position it was left at.
 - **Scroll position.** The feed is rebuilt when data arrives (older shards, parents, a refresh). The post under the header
   is put back at the same spot each time, and a refresh no longer shrinks the list or resets it to the first 50.
-- **Back to where you were.** While you read an account's timeline the page saves the post under the header
-  (`localStorage` key `xtext.pos`, one per account, at most 24) when scrolled down, and when the page is hidden. If the page
-  reloads or lands at the top, a small button near the bottom offers to go back to that post; × forgets it. Within two hours the
-  deeper (older) place is kept, so reading from the top after a jump does not erase it. Nothing jumps by itself.
-- Back/Forward scroll positions are kept in `sessionStorage` (`xtext.nav`).
+- Back/Forward scroll positions are kept in `sessionStorage` (`xtext.nav`). There is no pop-up or button about a saved place; an older version stored one in `localStorage` (`xtext.pos`) and the page deletes it on load.
 
 ## Publishing safety
 `.gitignore` is an whitelist (everything ignored except the public files below), and the publish step

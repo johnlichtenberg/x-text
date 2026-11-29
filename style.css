@@ -112,9 +112,3 @@ dialog::backdrop { background: #0006; }
 @keyframes flash { from { background: rgba(29, 114, 194, .28); } to { background: transparent; } }
 @media (prefers-color-scheme: dark) { @keyframes flash { from { background: rgba(108, 182, 255, .28); } to { background: transparent; } } }
 .post.flash { animation: flash 2.4s ease-out 1; }
-.resume { position: fixed; z-index: 3; left: 50%; transform: translateX(-50%); bottom: calc(14px + env(safe-area-inset-bottom)); display: flex; align-items: stretch;
-  max-width: calc(100vw - 24px); background: var(--chip-on); color: var(--chip-on-fg); border-radius: 999px; box-shadow: 0 4px 16px rgba(0,0,0,.3); overflow: hidden; }
-.resume[hidden] { display: none; }
-.resume button { font: inherit; font-size: 14px; color: inherit; background: transparent; border: 0; min-height: 44px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
-.resumego { padding: 0 8px 0 16px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.resumex { padding: 0 14px 0 8px; font-size: 20px; }

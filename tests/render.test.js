@@ -1064,45 +1064,22 @@ assertPreview(open([reply], [reply, parent, quotedArchiveCopy]), "filtered");
   assertNoX(home, "cards with a jump link");
   assertNoX(own, "cards in their own timeline");
 
-  // saved place
-  const store = () => { const m = {}; return { m, getItem: (k) => (k in m ? m[k] : null), setItem: (k, v) => { m[k] = String(v); } }; };
-  const H = 3600 * 1000, T = 1e12;
-  eq(R.posKey(R.parseRoute("#/u/ElonMusk")), "u/elonmusk", "place is kept per account, lowercase");
-  eq(R.posKey(R.parseRoute("#/search?q=x")), "", "searches keep no place");
-  eq(R.posKey(R.parseRoute("#/")), "", "Following keeps no place");
-  ok(R.idOlder("99", "100") && !R.idOlder("100", "99") && !R.idOlder("5", "5"), "ids compare as numbers, not text");
-  const s = store();
-  ok(R.savePos(s, "u/elonmusk", { id: "500" }, T), "first place is saved");
-  eq(R.loadPos(s, "u/elonmusk").id, "500", "and read back");
-  ok(!R.savePos(s, "u/elonmusk", { id: "900" }, T + 60000), "a newer post soon after does not replace a deeper place");
-  eq(R.loadPos(s, "u/elonmusk").id, "500", "the deeper place stays");
-  ok(R.savePos(s, "u/elonmusk", { id: "300" }, T + 120000), "reading further down moves the place");
-  eq(R.loadPos(s, "u/elonmusk").id, "300", "deeper place saved");
-  ok(R.savePos(s, "u/elonmusk", { id: "900" }, T + 120000 + R.STALE_MS + 1), "after a long gap the newest place wins");
-  eq(R.loadPos(s, "u/elonmusk").id, "900", "stale place replaced");
-  ok(!R.savePos(s, "", { id: "1" }, T) && !R.savePos(s, "u/a", null, T) && !R.savePos(null, "u/a", { id: "1" }, T), "nothing saved without a key, anchor or storage");
-  ok(!R.savePos(s, "u/a", { id: "x1" }, T), "a bad id is not saved");
-  R.savePos(s, "u/other", { id: "5" }, T);
-  R.clearPos(s, "u/elonmusk");
-  eq(R.loadPos(s, "u/elonmusk"), null, "dismiss clears one account");
-  eq(R.loadPos(s, "u/other").id, "5", "and leaves the others");
-  s.m[R.POS_KEY] = "not json";
-  eq(R.loadPos(s, "u/other"), null, "garbage in storage reads as no place");
-  ok(R.savePos(s, "u/other", { id: "6" }, T), "and is overwritten cleanly");
-  const bad = { getItem() { throw new Error("denied"); }, setItem() { throw new Error("denied"); } };
-  eq(R.loadPos(bad, "u/a"), null, "blocked storage does not throw on read");
-  ok(!R.savePos(bad, "u/a", { id: "1" }, T), "blocked storage does not throw on save");
-  const big = store();
-  for (let i = 0; i < 40; i++) R.savePos(big, "u/h" + i, { id: String(i + 1) }, T + i);
-  ok(Object.keys(JSON.parse(big.m[R.POS_KEY])).length <= 24, "saved places stay bounded");
-
-  const place = { id: "300", t: T };
-  const acct = R.parseRoute("#/u/elonmusk");
-  ok(R.resumeVisible(acct, 0, place), "button shows at the top of a timeline with a saved place");
-  ok(!R.resumeVisible(acct, R.SAVE_MIN_Y + 1, place), "and hides once you scroll down");
-  ok(!R.resumeVisible(acct, 0, null), "nothing saved, no button");
-  ok(!R.resumeVisible(R.parseRoute("#/u/elonmusk?at=300"), 0, place), "no button on a jumped-to timeline");
-  ok(!R.resumeVisible(R.parseRoute("#/search?q=a"), 0, place), "no button on search");
+  // the old "Back to where you were" place is gone, and any stored copy is removed on load
+  const kv = { xtext_pos_removed: 0, items: { "xtext.pos": '{"u/elonmusk":{"id":"5","t":1}}', "xtext.view": "posts" },
+    removeItem(k) { delete this.items[k]; }, getItem(k) { return k in this.items ? this.items[k] : null; } };
+  eq(R.OLD_POS_KEY, "xtext.pos", "the stale key is the one the old version wrote");
+  ok(R.dropOldPlaces(kv), "cleanup runs");
+  eq(kv.getItem("xtext.pos"), null, "the stored place is removed");
+  eq(kv.getItem("xtext.view"), "posts", "other saved settings are untouched");
+  ok(R.dropOldPlaces(kv), "cleanup is harmless when nothing is stored");
+  ok(!R.dropOldPlaces({ removeItem() { throw new Error("denied"); } }), "blocked storage does not throw");
+  ok(R.dropOldPlaces(null), "no storage does not throw");
+  for (const gone of ["savePos", "loadPos", "clearPos", "nextPos", "resumeVisible", "posKey"]) eq(typeof R[gone], "undefined", gone + " is removed");
+  const html = fs.readFileSync(path.join(__dirname, "..", "index.html"), "utf8");
+  const css = fs.readFileSync(path.join(__dirname, "..", "style.css"), "utf8");
+  const js = fs.readFileSync(path.join(__dirname, "..", "app.js"), "utf8");
+  ok(!/resume|Back to where you were/i.test(html + css), "no pill in the page or styles");
+  ok(!/\$\("resume|syncResume|Back to where you were/.test(js), "no pill code in app.js");
 }
 
 console.log("render tests passed: " + n);

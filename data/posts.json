@@ -1,8 +1,3102 @@
 {
- "updated_at": "2026-11-29T06:30:26Z",
- "count": 2838,
+ "updated_at": "2026-11-30T01:56:30Z",
+ "count": 2937,
  "accounts": 14,
  "posts": [
+  {
+   "id": "2127200943133606113",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-30T00:40:00.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127200943133606113",
+   "kind": "repost",
+   "text": "Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station https://t.co/1J7TzdbzRi",
+   "urls": [],
+   "metrics": {
+    "likes": 4666,
+    "reposts": 525,
+    "replies": 245,
+    "quotes": 42
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYT9X5dX0AA2dxA.jpg",
+     "width": 3000,
+     "height": 2000
+    }
+   ],
+   "ref": {
+    "id": "2127103736019566868",
+    "author_id": "34743251",
+    "username": "SpaceX",
+    "name": "SpaceX",
+    "created_at": "2026-11-29T18:13:45.000Z"
+   }
+  },
+  {
+   "id": "2127200563053912548",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-30T00:38:30.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127200563053912548",
+   "kind": "repost",
+   "text": "🚨 ROUTINE GREATNESS\n\nA Falcon 9 just sent 11,000 pounds of cargo to the International Space Station. Then it flew itself back and landed upright in Florida, seven and a half minutes after liftoff.\n\nThis booster has now flown NINE times.\n\nRemember when the experts said reusable https://t.co/qYYpsjkLLm",
+   "urls": [],
+   "metrics": {
+    "likes": 2057,
+    "reposts": 296,
+    "replies": 103,
+    "quotes": 23
+   },
+   "partial": true,
+   "ref": {
+    "id": "2127192031801799112",
+    "author_id": "1355721251180961792",
+    "username": "GuntherEagleman",
+    "name": "Gunther Eagleman™",
+    "created_at": "2026-11-30T00:04:36.000Z",
+    "quote": {
+     "id": "2127069024223703375",
+     "author_id": "34743251",
+     "username": "SpaceX",
+     "name": "SpaceX",
+     "created_at": "2026-11-29T15:55:49.000Z",
+     "text": "Falcon 9’s first stage lands at LZ-40 https://t.co/3q0D9uzGs2",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2127068940090175488/vid/avc1/3840x2160/SdXqHHW2JZlRtZck.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2127068940090175488/img/IK5lKwQ_j4a6ua_4.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2127068940090175488/vid/avc1/480x270/6zjYjTQhgk8Ivsj5.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127068940090175488/vid/avc1/640x360/gyw-Fom_9TvewQJO.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127068940090175488/vid/avc1/1280x720/aKfiw0U1YrhVhh-_.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127068940090175488/vid/avc1/1920x1080/gpDoFayzRyW10nzJ.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127068940090175488/vid/avc1/3840x2160/SdXqHHW2JZlRtZck.mp4",
+         "w": 3840,
+         "h": 2160,
+         "br": 25128000
+        }
+       ],
+       "width": 3840,
+       "height": 2160,
+       "duration_ms": 28910
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "2127191436953284846",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-30T00:02:14.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127191436953284846",
+   "kind": "repost",
+   "text": "Falcon 9’s first stage lands at LZ-40 https://t.co/3q0D9uzGs2",
+   "urls": [],
+   "metrics": {
+    "likes": 7015,
+    "reposts": 698,
+    "replies": 297,
+    "quotes": 90
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127068940090175488/vid/avc1/3840x2160/SdXqHHW2JZlRtZck.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127068940090175488/img/IK5lKwQ_j4a6ua_4.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127068940090175488/vid/avc1/480x270/6zjYjTQhgk8Ivsj5.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127068940090175488/vid/avc1/640x360/gyw-Fom_9TvewQJO.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127068940090175488/vid/avc1/1280x720/aKfiw0U1YrhVhh-_.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127068940090175488/vid/avc1/1920x1080/gpDoFayzRyW10nzJ.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127068940090175488/vid/avc1/3840x2160/SdXqHHW2JZlRtZck.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 28910
+    }
+   ],
+   "ref": {
+    "id": "2127069024223703375",
+    "author_id": "34743251",
+    "username": "SpaceX",
+    "name": "SpaceX",
+    "created_at": "2026-11-29T15:55:49.000Z"
+   }
+  },
+  {
+   "id": "2127189807713698100",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T23:55:46.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127189807713698100",
+   "reply_to": {
+    "id": "2127064210404471013",
+    "username": "jamesdouma"
+   },
+   "kind": "reply",
+   "text": "@jamesdouma Yup",
+   "urls": [],
+   "metrics": {
+    "likes": 1370,
+    "reposts": 59,
+    "replies": 169,
+    "quotes": 8
+   },
+   "partial": true
+  },
+  {
+   "id": "2127189710548435242",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T23:55:22.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127189710548435242",
+   "kind": "repost",
+   "text": "This project has also made me realize how astronomers are so not nearly pumped about Starship enough. We’re going to the most insane fucking telescopes soon! Imagine giant constellations of mirrors. I’m so excited. https://t.co/PnJlH0ePSA",
+   "urls": [],
+   "metrics": {
+    "likes": 1105,
+    "reposts": 109,
+    "replies": 65,
+    "quotes": 6
+   },
+   "partial": true,
+   "ref": {
+    "id": "2127170096758206829",
+    "author_id": "998575387067142144",
+    "username": "willdepue",
+    "name": "will depue",
+    "created_at": "2026-11-29T22:37:26.000Z",
+    "quote": {
+     "id": "2127162390374699443",
+     "unavailable": true
+    }
+   }
+  },
+  {
+   "id": "2127189476095262942",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T23:54:27.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127189476095262942",
+   "kind": "quote",
+   "text": "True https://t.co/KVZiDZwURW",
+   "urls": [],
+   "metrics": {
+    "likes": 4989,
+    "reposts": 1058,
+    "replies": 519,
+    "quotes": 53
+   },
+   "partial": true,
+   "ref": {
+    "id": "2127128850060513754",
+    "author_id": "2565360157",
+    "username": "",
+    "name": "",
+    "created_at": "2026-11-29T19:53:32.000Z",
+    "text": "The haters will deny it, and the media will ignore it, but this is 100% true. The original sin experiment that kicked it all off was the 2015 collaboration between the Wuhan lab and Ralph Baric, in which they engineered a SARS coronavirus to make it capable of infecting humans. https://t.co/QTJIsYFxF0 https://t.co/y2XOBqwusG",
+    "quote": {
+     "id": "2127121430496108900",
+     "unavailable": true
+    }
+   }
+  },
+  {
+   "id": "2127188987387564317",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T23:52:30.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127188987387564317",
+   "kind": "repost",
+   "text": "https://t.co/dhRQhFXwtL",
+   "urls": [],
+   "metrics": {
+    "likes": 877,
+    "reposts": 117,
+    "replies": 78,
+    "quotes": 19
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127130798029504512/vid/avc1/3840x2160/pMimH99qZpTi8NO5.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127130798029504512/img/zv4rMJ5xzlPG9JY6.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127130798029504512/vid/avc1/480x270/tOLzlPaXvqYZJu05.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127130798029504512/vid/avc1/640x360/u3Nl44cWm-2kyxMF.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127130798029504512/vid/avc1/1280x720/E_IGxO0T44JuPBXX.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127130798029504512/vid/avc1/1920x1080/JGTcmGy63A1CpCox.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127130798029504512/vid/avc1/3840x2160/pMimH99qZpTi8NO5.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 27456
+    }
+   ],
+   "ref": {
+    "id": "2127135695940509738",
+    "author_id": "23707166",
+    "username": "",
+    "name": "",
+    "created_at": "2026-11-29T20:20:44.000Z"
+   }
+  },
+  {
+   "id": "2127188426923331619",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T23:50:16.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127188426923331619",
+   "kind": "quote",
+   "text": "USAID did the dirty work https://t.co/4tSoHkDxbl",
+   "urls": [],
+   "metrics": {
+    "likes": 11368,
+    "reposts": 2842,
+    "replies": 671,
+    "quotes": 104
+   },
+   "partial": true,
+   "ref": {
+    "id": "2127045158197682626",
+    "author_id": "1882890409828888576",
+    "username": "",
+    "name": "",
+    "created_at": "2026-11-29T14:20:58.000Z",
+    "text": "HE JUST EXPLAINED USAID IN 30 SECONDS\n\nThey treated USAID like a CIA slush fund, with funding you couldn't trace.\n\"Any project that was too dirty for the CIA to fund would be funded through USAID.\"\n\nWhy? Because USAID \"had a budget that didn't need congressional approval for each https://t.co/JlBvpKM7cF"
+   }
+  },
+  {
+   "id": "2127183712102109313",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T23:31:32.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127183712102109313",
+   "kind": "repost",
+   "text": "Joe Rogan just DESTROYED Bono, the Gates-funded salesman for USAID.\n\nBono, crying for USAID: \"300,000 people have already died\" from the cuts. In the same breath he admits \"it's not proven.\"\n\nRogan: \"For sure, it was a money laundering operation. For sure there was no oversight, https://t.co/rjoCzDmfTF",
+   "urls": [],
+   "metrics": {
+    "likes": 18170,
+    "reposts": 4078,
+    "replies": 1606,
+    "quotes": 214
+   },
+   "partial": true,
+   "ref": {
+    "id": "2127051949916704831",
+    "author_id": "1882890409828888576",
+    "username": "",
+    "name": "",
+    "created_at": "2026-11-29T14:47:58.000Z"
+   }
+  },
+  {
+   "id": "2127182547973276112",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T23:26:55.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127182547973276112",
+   "kind": "repost",
+   "text": "USAID funded 6,000+ journalists, 700+ media outlets, and 270+ media NGOs in 2023 ALONE.\n\nThey gave:\n- $2.6 million to the New York Times\n- $500k to the Associated Press\n- $9 million to Reuters\n- $3.2 million to the BBC\n- $32 million to Politico\n\nI always wondered how these “news",
+   "urls": [],
+   "metrics": {
+    "likes": 21409,
+    "reposts": 5695,
+    "replies": 836,
+    "quotes": 359
+   },
+   "partial": true,
+   "ref": {
+    "id": "2127182335334568213",
+    "author_id": "819432501982752768",
+    "username": "",
+    "name": "",
+    "created_at": "2026-11-29T23:26:04.000Z"
+   }
+  },
+  {
+   "id": "2127180400048877841",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T23:18:23.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127180400048877841",
+   "kind": "repost",
+   "text": "Wanna know how USAID — the biggest money laundering scam in U.S. history — worked?\n\nTens of billions of taxpayer dollars were sent to USAID. They then contracted and subcontracted to Leftist NGOs and friends of Democrats. This is where the radical programming comes in — think https://t.co/BY4ALceSge",
+   "urls": [],
+   "metrics": {
+    "likes": 4696,
+    "reposts": 1574,
+    "replies": 532,
+    "quotes": 81
+   },
+   "partial": true,
+   "ref": {
+    "id": "2127176960287944975",
+    "author_id": "101852818",
+    "username": "Eric_Schmitt",
+    "name": "Eric Schmitt",
+    "created_at": "2026-11-29T23:04:43.000Z"
+   }
+  },
+  {
+   "id": "2127175282180190430",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T22:58:02.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127175282180190430",
+   "reply_to": {
+    "id": "2127157295708590141",
+    "username": "Geiger_Capital"
+   },
+   "kind": "reply",
+   "text": "@Geiger_Capital Exactly",
+   "urls": [],
+   "metrics": {
+    "likes": 5350,
+    "reposts": 258,
+    "replies": 176,
+    "quotes": 5
+   },
+   "partial": true
+  },
+  {
+   "id": "2127159880721346711",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T21:56:50.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127159880721346711",
+   "reply_to": {
+    "id": "2127147134126608567",
+    "username": "spectatorindex"
+   },
+   "kind": "reply",
+   "text": "@spectatorindex Good",
+   "urls": [],
+   "metrics": {
+    "likes": 76621,
+    "reposts": 4015,
+    "replies": 921,
+    "quotes": 124
+   },
+   "partial": true
+  },
+  {
+   "id": "2127156892028039246",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T21:44:58.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127156892028039246",
+   "kind": "repost",
+   "text": "🚨 BREAKING OVERNIGHT: Elon Musk is amplifying shocking video of Biden USAID chief Samantha Power admitting American tax dollars were used to VET JUDGES in Ukraine on \"LGBTQI+\" and human rights criteria ‼️\n\nWhat on EARTH?!\n\n\"Part of what Ukraine is fighting for and part of what",
+   "urls": [],
+   "metrics": {
+    "likes": 21266,
+    "reposts": 8707,
+    "replies": 747,
+    "quotes": 305
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2126852629108023296/vid/avc1/1920x1080/rh0YiVB4Xyouq-vI.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2126852629108023296/img/0Jc0tBuqGIinagpP.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2126852629108023296/vid/avc1/480x270/pJSTNvlq7mECdti0.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126852629108023296/vid/avc1/640x360/TK2oEU-tVfRjlmLT.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126852629108023296/vid/avc1/1280x720/ALC4jG-q31Sx_ohf.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126852629108023296/vid/avc1/1920x1080/rh0YiVB4Xyouq-vI.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 137871
+    }
+   ],
+   "ref": {
+    "id": "2127024407532937719",
+    "author_id": "763094579491008512",
+    "username": "EricLDaugh",
+    "name": "Eric Daugherty",
+    "created_at": "2026-11-29T12:58:31.000Z"
+   }
+  },
+  {
+   "id": "2127156763489194393",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T21:44:27.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127156763489194393",
+   "reply_to": {
+    "id": "2127062638345503156",
+    "username": "zerohedge"
+   },
+   "kind": "reply",
+   "text": "@zerohedge Fake news",
+   "urls": [],
+   "metrics": {
+    "likes": 24957,
+    "reposts": 1094,
+    "replies": 505,
+    "quotes": 55
+   },
+   "partial": true
+  },
+  {
+   "id": "2127155634386911438",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T21:39:58.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127155634386911438",
+   "reply_to": {
+    "id": "2127033584842416413",
+    "username": "cgnot996"
+   },
+   "kind": "reply",
+   "text": "@cgnot996 @li9292 Cool",
+   "urls": [],
+   "metrics": {
+    "likes": 1350,
+    "reposts": 66,
+    "replies": 137,
+    "quotes": 15
+   },
+   "partial": true
+  },
+  {
+   "id": "2127147791193342189",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T21:08:48.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127147791193342189",
+   "kind": "quote",
+   "text": "What is this, Self-Awareness Day? 😂 https://t.co/qOMyuuXcOP",
+   "urls": [],
+   "metrics": {
+    "likes": 7039,
+    "reposts": 744,
+    "replies": 752,
+    "quotes": 73
+   },
+   "partial": true,
+   "ref": {
+    "id": "2127039993659142510",
+    "author_id": "91478624",
+    "username": "",
+    "name": "",
+    "created_at": "2026-11-29T14:00:27.000Z",
+    "text": "Meet the Dirty 30—the 30 Under 30 listees who’ve been charged with crimes, from crypto cons to identity theft.\nRead more: https://t.co/coqVb3YUFA\n\n📷: Drew Angerer via Getty Images, Tim Tadder for Forbes, Phillip Faraone via Getty Images, Forbes Africa, Stephanie Keith via https://t.co/z55r0p9RmP"
+   }
+  },
+  {
+   "id": "2127144441072758796",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T20:55:29.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127144441072758796",
+   "kind": "repost",
+   "text": "I wrote a song about letting AI think for us. Then I let AI make the video.\n\nOUTSOURCED THE DOUBT. Music in Suno, directed by Claude, shot with @grok Imagine, lip-sync by HeyGen.\n\nClaudia by @anabology https://t.co/jomCfdnzqB",
+   "urls": [],
+   "metrics": {
+    "likes": 3718,
+    "reposts": 701,
+    "replies": 366,
+    "quotes": 144
+   },
+   "partial": true,
+   "ref": {
+    "id": "2125541386997092378",
+    "author_id": "1716606998215544832",
+    "username": "",
+    "name": "",
+    "created_at": "2026-11-25T10:45:31.000Z"
+   }
+  },
+  {
+   "id": "2127141042663076324",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T20:41:59.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127141042663076324",
+   "kind": "quote",
+   "text": "Made with Grok Imagine https://t.co/y88vwPuO0G",
+   "urls": [],
+   "metrics": {
+    "likes": 4609,
+    "reposts": 641,
+    "replies": 958,
+    "quotes": 100
+   },
+   "partial": true,
+   "ref": {
+    "id": "2125541386997092378",
+    "author_id": "1716606998215544832",
+    "username": "",
+    "name": "",
+    "created_at": "2026-11-25T10:45:31.000Z",
+    "text": "I wrote a song about letting AI think for us. Then I let AI make the video.\n\nOUTSOURCED THE DOUBT. Music in Suno, directed by Claude, shot with @grok Imagine, lip-sync by HeyGen.\n\nClaudia by @anabology https://t.co/jomCfdnzqB"
+   }
+  },
+  {
+   "id": "2127139853993451731",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T20:37:16.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127139853993451731",
+   "kind": "repost",
+   "text": "@KnowsPascal I sometimes wonder if part of the reason late-stage Rome was sacked was because they couldn’t get a permit in time to marshal the legions",
+   "urls": [],
+   "metrics": {
+    "likes": 16771,
+    "reposts": 1224,
+    "replies": 1252,
+    "quotes": 100
+   },
+   "partial": true,
+   "ref": {
+    "id": "2067668243985137664",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-06-18T17:58:19.000Z",
+    "reply_to": {
+     "id": "2067391985443287488"
+    }
+   }
+  },
+  {
+   "id": "2127139815753986436",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T20:37:07.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127139815753986436",
+   "kind": "repost",
+   "text": "I have always been of the opinion that unpopularity earned by doing what is right is not unpopularity at all, but glory.\n\n-Cicero https://t.co/5QaZZS4Q7W",
+   "urls": [],
+   "metrics": {
+    "likes": 10756,
+    "reposts": 1718,
+    "replies": 151,
+    "quotes": 80
+   },
+   "partial": true,
+   "ref": {
+    "id": "2067391985443287488",
+    "author_id": "1445602687790186499",
+    "username": "",
+    "name": "",
+    "created_at": "2026-06-17T23:40:34.000Z"
+   }
+  },
+  {
+   "id": "2127139390552252469",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T20:35:25.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127139390552252469",
+   "kind": "repost",
+   "text": "Ben Hu, the Wuhan Institute of Virology scientist US officials reportedly identified as one of the first people sick with COVID-19, was named on $44 million in grants from Fauci's NIAID and USAID, including $38 million from USAID's PREDICT program.\n\nHis project: \"Understanding https://t.co/rs8BadGVC8",
+   "urls": [],
+   "metrics": {
+    "likes": 6090,
+    "reposts": 2077,
+    "replies": 320,
+    "quotes": 213
+   },
+   "partial": true,
+   "ref": {
+    "id": "2127104198395445718",
+    "author_id": "1085225533623783424",
+    "username": "KanekoaTheGreat",
+    "name": "KanekoaTheGreat",
+    "created_at": "2026-11-29T18:15:35.000Z"
+   }
+  },
+  {
+   "id": "2127139055314051269",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T20:34:05.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127139055314051269",
+   "reply_to": {
+    "id": "2127110234384781448",
+    "username": "XFreeze"
+   },
+   "kind": "reply",
+   "text": "@XFreeze Starbase progress is even faster, as we have an epic team already there",
+   "urls": [],
+   "metrics": {
+    "likes": 5724,
+    "reposts": 284,
+    "replies": 184,
+    "quotes": 18
+   },
+   "partial": true
+  },
+  {
+   "id": "2127138886363279411",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T20:33:25.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127138886363279411",
+   "kind": "post",
+   "text": "We are fixing a bug in the 𝕏 software that caused video dwell time on iOS to be double-counted.\n\nThis should reduce the amount of video slop you see. Sorry for the inconvenience.",
+   "urls": [],
+   "metrics": {
+    "likes": 30149,
+    "reposts": 1751,
+    "replies": 1717,
+    "quotes": 229
+   },
+   "partial": true
+  },
+  {
+   "id": "2127137766521647351",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T20:28:58.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2127137766521647351",
+   "kind": "quote",
+   "text": "Even Back to the Future didn’t do this trick https://t.co/IEeiNzulo7",
+   "urls": [],
+   "metrics": {
+    "likes": 25552,
+    "reposts": 2223,
+    "replies": 1696,
+    "quotes": 161
+   },
+   "partial": true,
+   "ref": {
+    "id": "2111034330801897759",
+    "author_id": "1943714826116603904",
+    "username": "Stellarixorine",
+    "name": "Stellarix",
+    "created_at": "2026-10-16T09:59:40.000Z",
+    "text": "This video never gets old 😍😍 https://t.co/TbF9sVPz4A"
+   }
+  },
+  {
+   "id": "2127137074759217313",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T20:26:13.000Z",
+   "lang": "en",
+   "conversation_id": "2127137074759217313",
+   "url": "https://x.com/elonmusk/status/2127137074759217313",
+   "kind": "quote",
+   "text": "Nice of Bill Nix to write me this letter",
+   "urls": [],
+   "metrics": {
+    "likes": 2925,
+    "reposts": 353,
+    "replies": 272,
+    "quotes": 29
+   },
+   "ref": {
+    "id": "2127105913467334795",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-11-29T18:22:24.000Z",
+    "text": "Elon Musk’s technical brilliance impressed the Stanford professor he once planned to work with.\n\nIn 2022, Stanford professor Bill Nix wrote to Elon after hearing him discuss battery technology. He called Elon’s explanation of the problems with using silicon in lithium batteries “spot on.” Elon's predictions for lithium-ion batteries all came true.\n\nNix had met Elon in 1995 and was the professor Elon planned to work with at Stanford.",
+    "conversation_id": "2127105913467334795",
+    "quote": {
+     "id": "2127103635465064899",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-11-29T18:13:21.000Z",
+     "text": "This doesn’t make any sense, but I think there was some weird requirement for an additional history and English course, which I would have had to do in grad school at Stanford. I wasn’t missing any physics credits.\n\nWas going to work with Prof Bill Nix in Materials Science as my home dept developing energy storage technology for electric vehicles. He wrote a letter to me a few years ago saying that my predictions for lithium-ion batteries all came true. I posted it on this platform.",
+     "reply_to": {
+      "id": "2127016658006876360",
+      "username": "rhiyddun"
+     },
+     "conversation_id": "2126927497665409210"
+    }
+   }
+  },
+  {
+   "id": "2127136700820238827",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T20:24:44.000Z",
+   "lang": "qme",
+   "conversation_id": "2127136700820238827",
+   "url": "https://x.com/elonmusk/status/2127136700820238827",
+   "kind": "quote",
+   "text": "😂",
+   "urls": [],
+   "metrics": {
+    "likes": 10875,
+    "reposts": 1050,
+    "replies": 731,
+    "quotes": 130
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYUbjiJXEAApX8L.jpg",
+     "width": 800,
+     "height": 635
+    }
+   ],
+   "ref": {
+    "id": "2127108500866126131",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-11-29T18:32:41.000Z",
+    "text": "Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️\n\nThis will provide almost a gigawatt of additional power.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2127108477075980288/vid/avc1/720x1280/aTc3NQQgC-SzGJvI.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127108477075980288/img/9h9gWv4avndMPsbz.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2127108477075980288/vid/avc1/320x568/t8uK_8Xd7BQ3ulBV.mp4",
+        "w": 320,
+        "h": 568,
+        "br": 632000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127108477075980288/vid/avc1/480x852/0VHAmeHN_FD7Itfx.mp4",
+        "w": 480,
+        "h": 852,
+        "br": 950000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127108477075980288/vid/avc1/720x1280/aTc3NQQgC-SzGJvI.mp4",
+        "w": 720,
+        "h": 1280,
+        "br": 2176000
+       }
+      ],
+      "width": 720,
+      "height": 1280,
+      "duration_ms": 4748
+     }
+    ],
+    "conversation_id": "2127108500866126131"
+   }
+  },
+  {
+   "id": "2127131441402184078",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T20:03:50.000Z",
+   "lang": "en",
+   "conversation_id": "2127131441402184078",
+   "url": "https://x.com/elonmusk/status/2127131441402184078",
+   "kind": "repost",
+   "text": "ELON MUSK: “A lot of people believe that the earth can't sustain this level of human population, which is utterly untrue. It may seem in a crowded city that there are a lot of people, but actually if you look down on an airplane and , am I over a person at any given point in time when you're on an airplane? The answer is 99.9% of the time, no.\n\nLike if you flew from LA to New York and say your job is to drop a ball on someone and hit them, you would fail. So, all of the humans on earth can fit on one floor in the city of New York. The cross-sectional area of all humans, 8 billion humans, is small. So, we have this totally wrong idea that the earth is overpopulated when in fact it is underpopulated.”",
+   "urls": [],
+   "metrics": {
+    "likes": 3989,
+    "reposts": 843,
+    "replies": 349,
+    "quotes": 52
+   },
+   "ref": {
+    "id": "2127127345656111212",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-11-29T19:47:33.000Z",
+    "conversation_id": "2127127345656111212",
+    "quote": {
+     "id": "2127122775810949552",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-11-29T19:29:24.000Z",
+     "text": "Not accurate.\n\nYou can fit all humans on Earth in the city of New York. There is plenty of room.\n\nThere are vast stretches of land with amazing beaches, great weather and no people. You can just look on Google and zoom in on the coastline.\n\nWhat you can’t do is give everyone a beach house within work distance of LA, for example, which is why Malibu is so expensive.\n\nGo further up the California coast and there is plenty of room.",
+     "reply_to": {
+      "id": "2127015584097243530",
+      "username": "IterIntellectus"
+     },
+     "conversation_id": "2127015584097243530"
+    }
+   }
+  },
+  {
+   "id": "2127124675822063741",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T19:36:57.000Z",
+   "lang": "en",
+   "conversation_id": "2127073852908089562",
+   "url": "https://x.com/elonmusk/status/2127124675822063741",
+   "reply_to": {
+    "id": "2127073852908089562",
+    "username": "herbertong"
+   },
+   "kind": "reply",
+   "text": "@herbertong @CernBasher Staggering number",
+   "urls": [],
+   "metrics": {
+    "likes": 2151,
+    "reposts": 109,
+    "replies": 150,
+    "quotes": 5
+   }
+  },
+  {
+   "id": "2127122775810949552",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T19:29:24.000Z",
+   "lang": "en",
+   "conversation_id": "2127015584097243530",
+   "url": "https://x.com/elonmusk/status/2127122775810949552",
+   "reply_to": {
+    "id": "2127015584097243530",
+    "username": "IterIntellectus"
+   },
+   "kind": "reply",
+   "text": "Not accurate.\n\nYou can fit all humans on Earth in the city of New York. There is plenty of room.\n\nThere are vast stretches of land with amazing beaches, great weather and no people. You can just look on Google and zoom in on the coastline.\n\nWhat you can’t do is give everyone a beach house within work distance of LA, for example, which is why Malibu is so expensive.\n\nGo further up the California coast and there is plenty of room.",
+   "urls": [],
+   "metrics": {
+    "likes": 6953,
+    "reposts": 460,
+    "replies": 681,
+    "quotes": 87
+   }
+  },
+  {
+   "id": "2127121430496108900",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T19:24:03.000Z",
+   "lang": "en",
+   "conversation_id": "2127121430496108900",
+   "url": "https://x.com/elonmusk/status/2127121430496108900",
+   "kind": "quote",
+   "text": "USAID funded Coronavirus research that killed millions of people!",
+   "urls": [],
+   "metrics": {
+    "likes": 36183,
+    "reposts": 10431,
+    "replies": 2051,
+    "quotes": 554
+   },
+   "ref": {
+    "id": "2127110675965325638",
+    "author_id": "1085225533623783424",
+    "username": "KanekoaTheGreat",
+    "name": "KanekoaTheGreat",
+    "created_at": "2026-11-29T18:41:19.000Z",
+    "text": "@RandPaul Asks Samantha Power: 'Did USAID Fund Coronavirus Research In Wuhan China?'\n\n\"Should we be funding the Academy of Military Medical Research in China? ...Some of the research proposals in 2018 were the Wuhan Insitute of Virology asking for money to create a virus with a furin cleavage site. A SARS-like coronavirus with a furin cleavage site. That's exactly what COVID-19 turned out to be.\"\n\n\"So we want to know if there were other research proposals you either granted or denied that were in the same vain as creating viruses that could have become COVID-19. We can't tell because you won't give us information... I now have 25 Senators that have sent you a letter, and you aren't responding... You are being dishonest.\"",
+    "conversation_id": "2127110675965325638"
+   }
+  },
+  {
+   "id": "2127119177911537985",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T19:15:06.000Z",
+   "lang": "qst",
+   "conversation_id": "2127119177911537985",
+   "url": "https://x.com/elonmusk/status/2127119177911537985",
+   "kind": "quote",
+   "text": "Yup",
+   "urls": [],
+   "metrics": {
+    "likes": 5297,
+    "reposts": 976,
+    "replies": 505,
+    "quotes": 32
+   },
+   "ref": {
+    "id": "2127109238938046737",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-11-29T18:35:36.000Z",
+    "text": "Just a reminder of where U.S. taxpayer money was being burned overseas in the name of \"humanitarian aid\" through USAID, a bloated, scam-ridden operation, along with the State Department:\n\n• $5.5 million through USAID for LGBTQI+ programming in Uganda\n• $4.52 million through USAID to Internews for \"information integrity\" programs across Kazakhstan, Tajikistan, and Uzbekistan\n• $2.96 million through the State Department for \"girl-centered climate action\" in Brazil\n• $2.04 million through USAID for LGBTQI+ and anti-stigma programs in Lesotho\n• Nearly $2 million through USAID to trans-led organizations delivering gender-affirming health care and advocacy in Guatemala\n• $1.5 million through USAID for workplace DEI programs for LGBTQI+ people in Serbia\n• $70,884 through the State Department for a live musical event in Ireland promoting DEI\n• $32,000 through the State Department for an LGBTQ+ hero comic book in Peru\n• $30,000 through the State Department for a DEI business certification program in Poland\n• $25,000 in State Department funds for a transgender-themed opera in Colombia\n• $25,000 through the State Department for LGBTQI+ asylum legal information in the United Kingdom\n• $22,000 through the State Department for LGBTQI+ storytelling and marriage equality advocacy in Thailand\n\nAnd on top of all that, a federal criminal case revealed $9.3 million to $10.1 million in USAID-funded food and relief kits in Syria were diverted straight to Al-Nusrah Front, an al-Qaeda affiliate, and other armed groups\n\nHardworking Americans paid for every dime of this, and the entire establishment lost its mind at Elon Musk for shutting the faucet off",
+    "conversation_id": "2127109238938046737"
+   }
+  },
+  {
+   "id": "2127117166172377465",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T19:07:06.000Z",
+   "lang": "en",
+   "conversation_id": "2127117166172377465",
+   "url": "https://x.com/elonmusk/status/2127117166172377465",
+   "kind": "quote",
+   "text": "Fair points",
+   "urls": [],
+   "metrics": {
+    "likes": 5361,
+    "reposts": 463,
+    "replies": 390,
+    "quotes": 24
+   },
+   "ref": {
+    "id": "2127109161745895732",
+    "author_id": "1686323288",
+    "username": "TimSweeneyEpic",
+    "name": "Tim Sweeney",
+    "created_at": "2026-11-29T18:35:18.000Z",
+    "text": "AI companies are speedrunning enshittification, anticompetitive policy imposition, attempted regulatory capture for de facto cartelization, media payola, bug blowback, and political blowback.\n\nUnlike the smartphone duopoly where bad practices continued for 18 years due to aligned anticompetitive practices, which neither Apple nor Google chose to upset until recently, AI is an intensely competitive market.\n\nAnd though the temptation to collude is strong, there are multiple highly independent players who are hyper competitive by nature, including SpaceXAI, Meta, and the Chinese model labs.\n\nAll developers must be remain extremely vigilant and vocal. The Anthropic nerfing and Google account ban hell will be good test cases. These are things a duopoly would have continued for decades, but companies will be forced to correct in days (not weeks, months, years, or decades) if developers quickly leave for greener pastures.",
+    "conversation_id": "2127109161745895732"
+   }
+  },
+  {
+   "id": "2127108781956087910",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T18:33:48.000Z",
+   "lang": "en",
+   "conversation_id": "2127108781956087910",
+   "url": "https://x.com/elonmusk/status/2127108781956087910",
+   "kind": "quote",
+   "text": "USAID funded COVID research that killed millions of people!",
+   "urls": [],
+   "metrics": {
+    "likes": 32308,
+    "reposts": 9413,
+    "replies": 1674,
+    "quotes": 608
+   },
+   "ref": {
+    "id": "2127104198395445718",
+    "author_id": "1085225533623783424",
+    "username": "KanekoaTheGreat",
+    "name": "KanekoaTheGreat",
+    "created_at": "2026-11-29T18:15:35.000Z",
+    "text": "Ben Hu, the Wuhan Institute of Virology scientist US officials reportedly identified as one of the first people sick with COVID-19, was named on $44 million in grants from Fauci's NIAID and USAID, including $38 million from USAID's PREDICT program.\n\nHis project: \"Understanding the Risk of Bat Coronavirus Emergence.\"\n\nThe CIA, FBI, and Energy Department now say COVID-19 most likely came from a lab.\n\nUSAID funded the Wuhan lab scientist studying novel bat coronaviruses, who US officials say was one of the world's first COVID-19 cases.\n\nCOVID-19 killed millions, wasted trillions, and shut down the world.\n\nObtained via FOIA by @WhiteCoatWaste\n(h/t @TheChiefNerd)",
+    "conversation_id": "2127104198395445718"
+   }
+  },
+  {
+   "id": "2127108500866126131",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T18:32:41.000Z",
+   "lang": "en",
+   "conversation_id": "2127108500866126131",
+   "url": "https://x.com/elonmusk/status/2127108500866126131",
+   "kind": "post",
+   "text": "Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️\n\nThis will provide almost a gigawatt of additional power.",
+   "urls": [],
+   "metrics": {
+    "likes": 29819,
+    "reposts": 2986,
+    "replies": 2034,
+    "quotes": 554
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127108477075980288/vid/avc1/720x1280/aTc3NQQgC-SzGJvI.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127108477075980288/img/9h9gWv4avndMPsbz.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127108477075980288/vid/avc1/320x568/t8uK_8Xd7BQ3ulBV.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127108477075980288/vid/avc1/480x852/0VHAmeHN_FD7Itfx.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127108477075980288/vid/avc1/720x1280/aTc3NQQgC-SzGJvI.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      }
+     ],
+     "width": 720,
+     "height": 1280,
+     "duration_ms": 4748
+    }
+   ]
+  },
+  {
+   "id": "2127103635465064899",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T18:13:21.000Z",
+   "lang": "en",
+   "conversation_id": "2126927497665409210",
+   "url": "https://x.com/elonmusk/status/2127103635465064899",
+   "reply_to": {
+    "id": "2127016658006876360",
+    "username": "rhiyddun"
+   },
+   "kind": "reply",
+   "text": "This doesn’t make any sense, but I think there was some weird requirement for an additional history and English course, which I would have had to do in grad school at Stanford. I wasn’t missing any physics credits.\n\nWas going to work with Prof Bill Nix in Materials Science as my home dept developing energy storage technology for electric vehicles. He wrote a letter to me a few years ago saying that my predictions for lithium-ion batteries all came true. I posted it on this platform.",
+   "urls": [],
+   "metrics": {
+    "likes": 2385,
+    "reposts": 189,
+    "replies": 156,
+    "quotes": 12
+   }
+  },
+  {
+   "id": "2127102152858562669",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T18:07:27.000Z",
+   "lang": "en",
+   "conversation_id": "2127102152858562669",
+   "url": "https://x.com/elonmusk/status/2127102152858562669",
+   "kind": "repost",
+   "text": "It’s probably not the overall meta, but I will try Trample.\n\nWill play with an early beta version of Groktimus and livestream (this could be embarrassing btw).\n\nGroktimus uses only video inputs and keyboard/mouse outputs. Next year, Optimus will be able to play video games in real-time, while using Grok for overall character build optimization and strategy.",
+   "urls": [],
+   "metrics": {
+    "likes": 4294,
+    "reposts": 310,
+    "replies": 415,
+    "quotes": 126
+   },
+   "ref": {
+    "id": "2127098052616016315",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-11-29T17:51:09.000Z",
+    "reply_to": {
+     "id": "2127084524341199356",
+     "username": "rob2628"
+    },
+    "conversation_id": "2127084524341199356"
+   }
+  },
+  {
+   "id": "2127101221215592799",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T18:03:45.000Z",
+   "lang": "qme",
+   "conversation_id": "2127083851130585251",
+   "url": "https://x.com/elonmusk/status/2127101221215592799",
+   "reply_to": {
+    "id": "2127083851130585251",
+    "username": "cb_doge"
+   },
+   "kind": "reply",
+   "text": "@cb_doge 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 1645,
+    "reposts": 79,
+    "replies": 210,
+    "quotes": 15
+   }
+  },
+  {
+   "id": "2127101207500009953",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T18:03:42.000Z",
+   "lang": "en",
+   "conversation_id": "2127101207500009953",
+   "url": "https://x.com/elonmusk/status/2127101207500009953",
+   "kind": "repost",
+   "text": "Throwback to when Elon Musk changed his 𝕏 profile to troll USAID. 🤣\n\nHe called out USAID for offering free circumcisions worldwide while charging US taxpayers ridiculously high prices.\n\nThen he renamed himself “Harry Bōlz” and changed his bio to “Circumcisions at a discount, now 50% off!”\n\n“I decided to compete for the business.” 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 2976,
+    "reposts": 483,
+    "replies": 198,
+    "quotes": 36
+   },
+   "ref": {
+    "id": "2127083851130585251",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-11-29T16:54:44.000Z",
+    "conversation_id": "2127083851130585251"
+   }
+  },
+  {
+   "id": "2127101074834120868",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T18:03:10.000Z",
+   "lang": "en",
+   "conversation_id": "2127101074834120868",
+   "url": "https://x.com/elonmusk/status/2127101074834120868",
+   "kind": "repost",
+   "text": "Does it ever go any other way",
+   "urls": [],
+   "metrics": {
+    "likes": 6007,
+    "reposts": 1017,
+    "replies": 147,
+    "quotes": 12
+   },
+   "ref": {
+    "id": "2126753569563111916",
+    "author_id": "10926202",
+    "username": "adamcarolla",
+    "name": "Adam Carolla",
+    "created_at": "2026-11-28T19:02:18.000Z",
+    "conversation_id": "2126753569563111916",
+    "quote": {
+     "id": "2126621539009175846",
+     "author_id": "1492105801",
+     "username": "chasbottom",
+     "name": "Milo™",
+     "created_at": "2026-11-28T10:17:40.000Z",
+     "text": "USAID under Samantha Power financed over 6,200 journalists across 707 media outlets as well as 279 media NGOs. Here are just a few of the MSM that got USAID money:\nReuters: $9m\nAP: $500k\nPolitico: $32m\nNYT: $2.6m\nBBC: $3.2m\nInternews: $404m https://twitter.com/mazemoore/status/2126524693620424752",
+     "conversation_id": "2126621539009175846"
+    }
+   }
+  },
+  {
+   "id": "2127100997885636771",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T18:02:52.000Z",
+   "lang": "en",
+   "conversation_id": "2127100997885636771",
+   "url": "https://x.com/elonmusk/status/2127100997885636771",
+   "kind": "repost",
+   "text": "After Elon exposed USAID his Media coverage was 96% negative.\n\nWe now know why…\n\nUSAID paid the Media $270 million.\n\n6,200 Journalists\n710 Media Outlets\n280 Media NGOs\n\nAll paid by USAID with American taxpayer dollars to push propaganda on American taxpayers.\n\nInsanely corrupt.",
+   "urls": [],
+   "metrics": {
+    "likes": 34352,
+    "reposts": 9266,
+    "replies": 492,
+    "quotes": 282
+   },
+   "ref": {
+    "id": "2126838673547153704",
+    "author_id": "2327400218",
+    "username": "C_3C_3",
+    "name": "C3",
+    "created_at": "2026-11-29T00:40:29.000Z",
+    "conversation_id": "2126838673547153704"
+   }
+  },
+  {
+   "id": "2127100782973702443",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T18:02:00.000Z",
+   "lang": "en",
+   "conversation_id": "2127100782973702443",
+   "url": "https://x.com/elonmusk/status/2127100782973702443",
+   "kind": "quote",
+   "text": "If people can’t buy food, because their Google account randomly got suspended, it’s a four-alarm fire!",
+   "urls": [],
+   "metrics": {
+    "likes": 22308,
+    "reposts": 2016,
+    "replies": 1416,
+    "quotes": 240
+   },
+   "ref": {
+    "id": "2127075055427563708",
+    "author_id": "1686323288",
+    "username": "TimSweeneyEpic",
+    "name": "Tim Sweeney",
+    "created_at": "2026-11-29T16:19:47.000Z",
+    "text": "Google needs to fix this ASAP. Like, engineers do not leave desk until fixed ASAP. It’s cancer for developer trust.",
+    "conversation_id": "2127075055427563708",
+    "quote": {
+     "id": "2127012038471987306",
+     "unavailable": true,
+     "username": "edandersen"
+    }
+   }
+  },
+  {
+   "id": "2127099941311201643",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:58:40.000Z",
+   "lang": "en",
+   "conversation_id": "2127099941311201643",
+   "url": "https://x.com/elonmusk/status/2127099941311201643",
+   "kind": "repost",
+   "text": "BREAKING: United Airlines now has Starlink installed on 735 aircraft!\n\n• 53% of daily flights with Starlink\n• 48% of its fleet equipped\n• Full rollout targeted by the end of 2027\n\nSpaceX is bringing fast, reliable Wi-Fi to more passengers, making flying even better with Starlink.",
+   "urls": [],
+   "metrics": {
+    "likes": 2651,
+    "reposts": 378,
+    "replies": 149,
+    "quotes": 28
+   },
+   "ref": {
+    "id": "2127044049941025002",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-11-29T14:16:34.000Z",
+    "conversation_id": "2127044049941025002"
+   }
+  },
+  {
+   "id": "2127099655733563424",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:57:32.000Z",
+   "lang": "en",
+   "conversation_id": "2127099655733563424",
+   "url": "https://x.com/elonmusk/status/2127099655733563424",
+   "kind": "quote",
+   "text": "Very measurable",
+   "urls": [],
+   "metrics": {
+    "likes": 8726,
+    "reposts": 1427,
+    "replies": 473,
+    "quotes": 57
+   },
+   "ref": {
+    "id": "2127095667621593428",
+    "author_id": "1485689970593468416",
+    "username": "TheRabbitHole",
+    "name": "The Rabbit Hole",
+    "created_at": "2026-11-29T17:41:41.000Z",
+    "text": "The Woke Mind Virus in the New York Times & Washington Post",
+    "conversation_id": "2127095667621593428"
+   }
+  },
+  {
+   "id": "2127099293706121333",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:56:05.000Z",
+   "lang": "en",
+   "conversation_id": "2127099293706121333",
+   "url": "https://x.com/elonmusk/status/2127099293706121333",
+   "kind": "repost",
+   "text": "INSANE 🚨 In just 4 years under Joe Biden, Democrats sent $166 BILLION to foreign countries through USAID\n\nHere are the top 10 highest paid countries USAID sent money to just from 2020-2024:\n\n- $30.8B Ukraine\n- $6.4B Ethiopia\n- $6.0B Jordan\n- $4.4B Afghanistan\n- $4.4B Democratic Republic of the Congo\n- $4.2B Yemen\n- $3.9B South Sudan\n- $3.9B Nigeria\n- $3.8B Syria\n- $3.3B Somalia\n- $52.0 billion was also disbursed to 149 additional countries\n- \"$42.9 billion more also went to global and regional programs\n\nThis is a criminal enterprise\n\nNobody should be paying an income tax. If we have this much tax money to send to foreign countries that through the USAID agency then we are being taxed way too much",
+   "urls": [],
+   "metrics": {
+    "likes": 4685,
+    "reposts": 1840,
+    "replies": 369,
+    "quotes": 145
+   },
+   "ref": {
+    "id": "2127039886033371175",
+    "author_id": "1099579684981944320",
+    "username": "WallStreetApes",
+    "name": "Wall Street Apes",
+    "created_at": "2026-11-29T14:00:01.000Z",
+    "conversation_id": "2127039886033371175"
+   }
+  },
+  {
+   "id": "2127098674518040653",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:53:38.000Z",
+   "lang": "en",
+   "conversation_id": "2127098674518040653",
+   "url": "https://x.com/elonmusk/status/2127098674518040653",
+   "kind": "quote",
+   "text": "USAID funded the coronavirus research that killed millions of people and shut down the world!",
+   "urls": [],
+   "metrics": {
+    "likes": 63121,
+    "reposts": 18255,
+    "replies": 2355,
+    "quotes": 926
+   },
+   "ref": {
+    "id": "2127097583487369489",
+    "author_id": "1085225533623783424",
+    "username": "KanekoaTheGreat",
+    "name": "KanekoaTheGreat",
+    "created_at": "2026-11-29T17:49:18.000Z",
+    "text": "USAID funneled $53 million to EcoHealth Alliance, which funded coronavirus gain-of-function research at the Wuhan Institute of Virology, in the city where COVID-19 emerged.\n\nThe CIA, FBI, and Energy Department now say COVID-19 most likely came from a lab.\n\nMillions died.\n\nTrillions were lost.\n\nLives were destroyed.\n\nUSAID had a long history as a CIA front.\n\nFormer USAID Administrator John Gilligan admitted that \"at one time, many AID field offices were infiltrated from top to bottom with CIA people.\"\n\nIn 2005, USAID published a magazine called \"Democracy Rising\" taking credit for \"supporting\" color revolutions in Ukraine, Georgia, Kyrgyzstan and Lebanon.\n\nA 2006 US Embassy cable, published by WikiLeaks, laid out a strategy in Venezuela carried out largely through USAID: \"penetrating Chavez's political base,\" \"dividing Chavismo,\" and \"isolating Chavez internationally.\"\n\nIn 2014, the Associated Press revealed that USAID secretly funded a Twitter-like platform in Cuba designed to build political opposition.\n\nFrom 2009 to 2020, USAID partnered with EcoHealth Alliance on the PREDICT program, identifying 1,200 new viruses, training nearly 7,000 people, and supporting 60 research labs worldwide.\n\nThen COVID emerged in Wuhan, home to one of those labs.\n\nIn 2022, former EcoHealth Alliance Vice President Andrew Huff alleged that EcoHealth CEO Peter Daszak had ties to the CIA.\n\nIn 2023, a CIA whistleblower alleged that six of the seven analysts on the agency's COVID team favored a lab leak, and were offered money to change their conclusion.\n\nThe CIA didn't publicly lean toward a lab origin until January 25, 2025, when new Director John Ratcliffe declassified an assessment ordered under the Biden administration.\n\nThe CIA likely buried COVID-19's lab origin because USAID money funded it.",
+    "conversation_id": "2127097583487369489"
+   }
+  },
+  {
+   "id": "2127098385580630403",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:52:29.000Z",
+   "lang": "en",
+   "conversation_id": "2127098385580630403",
+   "url": "https://x.com/elonmusk/status/2127098385580630403",
+   "kind": "quote",
+   "text": "USAID is proud of their regime change machinations that have resulted in millions of deaths!",
+   "urls": [],
+   "metrics": {
+    "likes": 11900,
+    "reposts": 3713,
+    "replies": 631,
+    "quotes": 125
+   },
+   "ref": {
+    "id": "2127091106873745790",
+    "author_id": "1085225533623783424",
+    "username": "KanekoaTheGreat",
+    "name": "KanekoaTheGreat",
+    "created_at": "2026-11-29T17:23:33.000Z",
+    "text": "In 2005, USAID published a magazine called \"Democracy Rising\" taking credit for \"supporting\" color revolutions in Ukraine, Georgia, Kyrgyzstan and Lebanon.\n\nUS aid trained thousands of journalists, lawyers, judges and party leaders, and helped fund a poll that contradicted Ukraine's official election result, among other initiatives.\n\nIn its own words:\n\n🇺🇦 UKRAINE: Orange Revolution, 2004\n• The news director of Channel 5, which covered the Maidan 15 days nonstop and was the only channel on it at first, was trained by Internews, a USAID-funded NGO\n• US aid helped pay for the poll showing Yushchenko won. Its director said the poll \"made people go to the street,\" and the Supreme Court used it to throw out the official count.\n• An election official who disavowed the government's victory had been through democracy training\n\n🇬🇪 GEORGIA: Rose Revolution, 2003\n• The Liberty Institute, US-funded since 1996, called the revolution \"the climax of these efforts\"\n• US grants paid ABA, IRI and NDI to train judges, journalists, MPs and party leaders\n• Tbilisi's former mayor: \"Under U.S. assistance, new leaders were born\"\n\n🇰🇬 KYRGYZSTAN: Tulip Revolution, 2005\n• Grants trained journalists in reporting and party members in organizing and get-out-the-vote\n\n🇱🇧 LEBANON: Cedar Revolution, 2005\n• USAID and the State Department provided election support\n\nUSAID was a regime change operation.\n\nArchived USAID website:\nhttps://web.archive.org/web/20060130080730/http://www.usaid.gov/press/frontlines/fl_jan06/democracy.htm",
+    "conversation_id": "2127091106873745790"
+   }
+  },
+  {
+   "id": "2127098052616016315",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:51:09.000Z",
+   "lang": "en",
+   "conversation_id": "2127084524341199356",
+   "url": "https://x.com/elonmusk/status/2127098052616016315",
+   "reply_to": {
+    "id": "2127084524341199356",
+    "username": "rob2628"
+   },
+   "kind": "reply",
+   "text": "It’s probably not the overall meta, but I will try Trample.\n\nWill play with an early beta version of Groktimus and livestream (this could be embarrassing btw).\n\nGroktimus uses only video inputs and keyboard/mouse outputs. Next year, Optimus will be able to play video games in real-time, while using Grok for overall character build optimization and strategy.",
+   "urls": [],
+   "metrics": {
+    "likes": 4294,
+    "reposts": 310,
+    "replies": 415,
+    "quotes": 126
+   }
+  },
+  {
+   "id": "2127095657101983773",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:41:38.000Z",
+   "lang": "en",
+   "conversation_id": "2127095657101983773",
+   "url": "https://x.com/elonmusk/status/2127095657101983773",
+   "kind": "repost",
+   "text": "This disgracefully homophobic message tells young, same-sex attracted girls they're bad and wrong for not wanting to sleep with cross-dressing, heterosexual men who've appropriated the word 'lesbian' because it gives them a pornified thrill.",
+   "urls": [],
+   "metrics": {
+    "likes": 50482,
+    "reposts": 5181,
+    "replies": 872,
+    "quotes": 219
+   },
+   "ref": {
+    "id": "2126800355010998337",
+    "author_id": "62513246",
+    "username": "jk_rowling",
+    "name": "J.K. Rowling",
+    "created_at": "2026-11-28T22:08:13.000Z",
+    "conversation_id": "2126800355010998337",
+    "quote": {
+     "id": "2126662391349858808",
+     "unavailable": true,
+     "username": "free_equal"
+    }
+   }
+  },
+  {
+   "id": "2127095392907248028",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:40:35.000Z",
+   "lang": "en",
+   "conversation_id": "2126472666718613584",
+   "url": "https://x.com/elonmusk/status/2127095392907248028",
+   "reply_to": {
+    "id": "2126472666718613584",
+    "username": "franzbruckhoff"
+   },
+   "kind": "reply",
+   "text": "@franzbruckhoff I’ve heard this from a few people",
+   "urls": [],
+   "metrics": {
+    "likes": 13534,
+    "reposts": 926,
+    "replies": 773,
+    "quotes": 553
+   }
+  },
+  {
+   "id": "2127094700360552757",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:37:50.000Z",
+   "lang": "en",
+   "conversation_id": "2127094700360552757",
+   "url": "https://x.com/elonmusk/status/2127094700360552757",
+   "kind": "repost",
+   "text": "USAID spent $75M of your own money selling you on the Ukraine war. And it worked. Lotta people still have the Ukraine flags in their bio.\nAll politics is storytelling. You can wage any war as long as you sell it first. Only one side seems to understand how this works.",
+   "urls": [],
+   "metrics": {
+    "likes": 24275,
+    "reposts": 6985,
+    "replies": 693,
+    "quotes": 187
+   },
+   "ref": {
+    "id": "2126650411394146485",
+    "author_id": "23395456",
+    "username": "spencerpratt",
+    "name": "Spencer Pratt",
+    "created_at": "2026-11-28T12:12:23.000Z",
+    "conversation_id": "2126650411394146485",
+    "quote": {
+     "id": "2117942043951415574",
+     "unavailable": true,
+     "username": "spencerpratt"
+    }
+   }
+  },
+  {
+   "id": "2127094606915379304",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:37:28.000Z",
+   "lang": "en",
+   "conversation_id": "2127094606915379304",
+   "url": "https://x.com/elonmusk/status/2127094606915379304",
+   "kind": "quote",
+   "text": "What is not obvious from these ludicrous projects is that they were actually very successful as money laundering operations and graft!\n\nThat’s why the fraudsters are so upset about cutting seemingly nonsensical programs.",
+   "urls": [],
+   "metrics": {
+    "likes": 28030,
+    "reposts": 5954,
+    "replies": 1066,
+    "quotes": 172
+   },
+   "ref": {
+    "id": "2127075967751643390",
+    "author_id": "294293982",
+    "username": "Rothmus",
+    "name": "Rothmus 🏴",
+    "created_at": "2026-11-29T16:23:24.000Z",
+    "text": "USAID wasted billions on projects that barely worked, barely existed, caused more harm than good, or funded the wrong people",
+    "conversation_id": "2127075967751643390"
+   }
+  },
+  {
+   "id": "2127093853056598064",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:34:28.000Z",
+   "lang": "en",
+   "conversation_id": "2127093853056598064",
+   "url": "https://x.com/elonmusk/status/2127093853056598064",
+   "kind": "quote",
+   "text": "Seriously",
+   "urls": [],
+   "metrics": {
+    "likes": 30314,
+    "reposts": 3414,
+    "replies": 775,
+    "quotes": 75
+   },
+   "ref": {
+    "id": "2127075274085007580",
+    "author_id": "240504013",
+    "username": "KatieMiller",
+    "name": "Katie Miller",
+    "created_at": "2026-11-29T16:20:39.000Z",
+    "text": "“I'm actually very proud of the work we've done with USAID. For example, I don't regret cutting $10 million for male circumcisions in Mozambique.\n\n“I don't know how that makes us stronger and more prosperous as a nation.\n\n“We spent $227,000 for Big Cat's YouTube channel from USAID.\n\n“We spent $14,000,000 for social cohesion in Mali, whatever the hell that means.”",
+    "conversation_id": "2127075274085007580"
+   }
+  },
+  {
+   "id": "2127093237349482827",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:32:01.000Z",
+   "lang": "en",
+   "conversation_id": "2127093237349482827",
+   "url": "https://x.com/elonmusk/status/2127093237349482827",
+   "kind": "quote",
+   "text": "Exactly",
+   "urls": [],
+   "metrics": {
+    "likes": 18050,
+    "reposts": 2537,
+    "replies": 791,
+    "quotes": 84
+   },
+   "ref": {
+    "id": "2126663474562404458",
+    "author_id": "763094579491008512",
+    "username": "EricLDaugh",
+    "name": "Eric Daugherty",
+    "created_at": "2026-11-28T13:04:18.000Z",
+    "text": "🔥 BOOM: Elon Musk just scored total vindication on DOGE dismantling USAID's fraud, and he was SPOT-ON when he destroyed this Economist interviewer for claiming \"people died\" because of it\n\n\"ZERO died because of DOGE. 0 POINT 0!\"\n\n\"When funding is stopped for a fraudulent organization, do you think they're going to say: 'Please keep funding the fraud!' Or do you think they're going to come up with a sad story that sounds sympathetic in order to get the funding restored? OBVIOUSLY it will be the latter. And that's EXACTLY what they did.\"\n\nREPORTER: The cuts certainly caused suffering\n\nELON: No.\n\nREPORTER: You don't buy that at all?\n\nELON: It caused a lot of COMPLAINING\n\nREPORTER: You don't believe any kid in Africa died because of the suddenness with which—\n\nELON: ZERO! How many NGOs could step in? There are literally tens of thousands of NGOs. The Gates Foundation has $50B. What about them? What about any number of organizations?\n\n👏🏻👏🏻",
+    "conversation_id": "2126663474562404458"
+   }
+  },
+  {
+   "id": "2127092817872695657",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:30:21.000Z",
+   "lang": "en",
+   "conversation_id": "2127092817872695657",
+   "url": "https://x.com/elonmusk/status/2127092817872695657",
+   "kind": "repost",
+   "text": "This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as military targets, the Washington Post publishes this grossly inaccurate story.\n\nTo be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened.\n\nWe told the Washington Post weeks ago that their story was false. They recklessly published this hit piece anyway. The reporters, editors and publishers at the Washington Post should be ashamed of themselves. They should retract their story and issue an apology to SpaceX, and to the American people for misleading them.",
+   "urls": [],
+   "metrics": {
+    "likes": 21979,
+    "reposts": 3679,
+    "replies": 1113,
+    "quotes": 487
+   },
+   "ref": {
+    "id": "2127083559101853960",
+    "author_id": "34743251",
+    "username": "SpaceX",
+    "name": "SpaceX",
+    "created_at": "2026-11-29T16:53:34.000Z",
+    "conversation_id": "2127083559101853960",
+    "quote": {
+     "id": "2127041347140112509",
+     "author_id": "1900557217129975808",
+     "username": "SeanParnellASW",
+     "name": "",
+     "created_at": "2026-11-29T14:05:50.000Z",
+     "text": "The Department has no record of any Central Command report to the Office of the Secretary of War on this subject.\n\nWe informed the Washington Post of this fact, but they published anyway. https://twitter.com/TaraCopp/status/2126786194319294496",
+     "conversation_id": "2127041347140112509"
+    }
+   }
+  },
+  {
+   "id": "2127092753850925069",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:30:06.000Z",
+   "lang": "en",
+   "conversation_id": "2127092753850925069",
+   "url": "https://x.com/elonmusk/status/2127092753850925069",
+   "kind": "quote",
+   "text": "Washington Post should get a fiction award",
+   "urls": [],
+   "metrics": {
+    "likes": 22275,
+    "reposts": 3736,
+    "replies": 1494,
+    "quotes": 171
+   },
+   "ref": {
+    "id": "2127091730545815867",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-11-29T17:26:02.000Z",
+    "text": "The Washington Post published an incredibly serious allegation against SpaceX despite being explicitly told by the company WEEKS AGO that the story was false\n\nThe Pentagon also informed them before publication that it had no record of any CENTCOM report to the Secretary of War's office on this subject\n\nSpaceX has no evidence, either internally or from the Pentagon, that Starlink was used by Iranian forces\n\nYet the Washington Post went ahead and published the story anyway\n\nEven worse, this comes the very same week Iran threatened Starlink again, having previously declared both SpaceX and Starlink military targets\n\nYou don't get to accuse an American company of enabling attacks against American troops and treat the burden of proof as optional\n\nThe Washington Post needs to retract the entire article and publicly apologize to SpaceX and the American people\n\nThey keep proving to themselves what a fake publication they are... They just became an incredibly good source for propaganda and fake news",
+    "conversation_id": "2127091730545815867"
+   }
+  },
+  {
+   "id": "2127092461512351966",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:28:56.000Z",
+   "lang": "en",
+   "conversation_id": "2127092461512351966",
+   "url": "https://x.com/elonmusk/status/2127092461512351966",
+   "kind": "repost",
+   "text": "ELON MUSK: \"What I've learned is that legacy media propaganda is very effective at making you believe things that aren't true.\"\n\nSend your friends links to 𝕏 so that they know what’s really going on.",
+   "urls": [],
+   "metrics": {
+    "likes": 4613,
+    "reposts": 1249,
+    "replies": 212,
+    "quotes": 39
+   },
+   "ref": {
+    "id": "2126996159411736633",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-11-29T11:06:16.000Z",
+    "conversation_id": "2126996159411736633"
+   }
+  },
+  {
+   "id": "2127092395250466878",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:28:41.000Z",
+   "lang": "en",
+   "conversation_id": "2127092395250466878",
+   "url": "https://x.com/elonmusk/status/2127092395250466878",
+   "kind": "repost",
+   "text": "BREAKING SpaceX has confirmed that the Washington Post’s Starlink-Iran story is fake news.\n\nThe Pentagon also confirmed it has no record of the military report mentioned in the story.\n\nShare this with your friends who still trust the legacy media. They deserve to know the truth.",
+   "urls": [],
+   "metrics": {
+    "likes": 4261,
+    "reposts": 1498,
+    "replies": 205,
+    "quotes": 81
+   },
+   "ref": {
+    "id": "2127088745208070301",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-11-29T17:14:10.000Z",
+    "conversation_id": "2127088745208070301"
+   }
+  },
+  {
+   "id": "2127092207714972143",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:27:56.000Z",
+   "lang": "en",
+   "conversation_id": "2127092207714972143",
+   "url": "https://x.com/elonmusk/status/2127092207714972143",
+   "kind": "repost",
+   "text": "ELON MUSK: \"Doesn't it seem weird that the legacy media all says the same thing at the same time using the same phrases. They don't even bother picking up the thesaurus.\"\n\nPeople who are not on 𝕏 have no idea what is actually happening in the world. They are living in a completely different reality.\n\nInvite your family and friends to this platform and do your part in sharing the truth.\n\nShare 𝕏 links.",
+   "urls": [],
+   "metrics": {
+    "likes": 8400,
+    "reposts": 2784,
+    "replies": 431,
+    "quotes": 112
+   },
+   "ref": {
+    "id": "2127009404805583026",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-11-29T11:58:54.000Z",
+    "conversation_id": "2127009404805583026"
+   }
+  },
+  {
+   "id": "2127092116786733280",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:27:34.000Z",
+   "lang": "en",
+   "conversation_id": "2126785755024364018",
+   "url": "https://x.com/elonmusk/status/2127092116786733280",
+   "reply_to": {
+    "id": "2126785755024364018",
+    "username": "jsolomonReports"
+   },
+   "kind": "reply",
+   "text": "@jsolomonReports Another psy op funded by your taxes",
+   "urls": [],
+   "metrics": {
+    "likes": 23672,
+    "reposts": 1484,
+    "replies": 428,
+    "quotes": 45
+   }
+  },
+  {
+   "id": "2127091961295241715",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T17:26:57.000Z",
+   "lang": "en",
+   "conversation_id": "2127091961295241715",
+   "url": "https://x.com/elonmusk/status/2127091961295241715",
+   "kind": "repost",
+   "text": "Nonprofits behind anti-Musk protest received millions in taxpayer funding: report https://justthenews.com/nation/states/nonprofits-behind-anti-musk-protest-received-millions-taxpayer-funding-report?utm_source=mux&utm_medium=social-media&utm_campaign=social-media-autopost",
+   "urls": [
+    "https://justthenews.com/nation/states/nonprofits-behind-anti-musk-protest-received-millions-taxpayer-funding-report?utm_source=mux&utm_medium=social-media&utm_campaign=social-media-autopost"
+   ],
+   "metrics": {
+    "likes": 12154,
+    "reposts": 2553,
+    "replies": 234,
+    "quotes": 102
+   },
+   "ref": {
+    "id": "2126785755024364018",
+    "author_id": "523248016",
+    "username": "jsolomonReports",
+    "name": "John Solomon",
+    "created_at": "2026-11-28T21:10:12.000Z",
+    "conversation_id": "2126785755024364018"
+   }
+  },
+  {
+   "id": "2127082747734704311",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T16:50:21.000Z",
+   "lang": "en",
+   "conversation_id": "2127082747734704311",
+   "url": "https://x.com/elonmusk/status/2127082747734704311",
+   "kind": "quote",
+   "text": "What USAID was actually doing …",
+   "urls": [],
+   "metrics": {
+    "likes": 28163,
+    "reposts": 5782,
+    "replies": 1330,
+    "quotes": 194
+   },
+   "ref": {
+    "id": "2126964562205540622",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-11-29T09:00:43.000Z",
+    "text": "USAID was one of the Biggest Money Laundering Schemes in History.\n\n• $1.5M for DEI programs in Serbia\n• $70K for a DEI musical in Ireland\n• $2.5M for electric vehicles in Vietnam\n• $47K for a transgender opera in Colombia\n• $32K for a transgender comic book in Peru\n• $2M for sex changes and LGBT activism in Guatemala\n• $6M to fund tourism in Egypt\n• Millions to EcoHealth Alliance\n• Hundreds of thousands of meals reportedly went to al Qaeda-linked fighters in Syria\n• Hundreds of millions allegedly helped projects benefiting Taliban-linked poppy cultivation in Afghanistan\n\nThe list literally goes on and on and it has all been happening for decades.",
+    "conversation_id": "2126964562205540622"
+   }
+  },
+  {
+   "id": "2127080139070816269",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T16:39:59.000Z",
+   "lang": "qst",
+   "conversation_id": "2127080139070816269",
+   "url": "https://x.com/elonmusk/status/2127080139070816269",
+   "kind": "quote",
+   "text": "Yes",
+   "urls": [],
+   "metrics": {
+    "likes": 15405,
+    "reposts": 3179,
+    "replies": 891,
+    "quotes": 86
+   },
+   "ref": {
+    "id": "2127062516811399265",
+    "author_id": "101852818",
+    "username": "Eric_Schmitt",
+    "name": "Eric Schmitt",
+    "created_at": "2026-11-29T15:29:57.000Z",
+    "text": "USAID was the Left’s slush fund to use you tax dollars to pay their friends and their NGOs.\n\nFor example, the Biden Admin awarded $4 million of your tax dollars to the far-left American Bar Association.\n\nWhat for? “Strengthening human rights, information integrity, equality, and democracy for the LGBTQI+ population in the western Balkans.” That’s what “foreign aid” means to Democrats.\n\nUSAID was a corrupt scam.",
+    "conversation_id": "2127062516811399265"
+   }
+  },
+  {
+   "id": "2127064790053105968",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T15:38:59.000Z",
+   "lang": "en",
+   "conversation_id": "2127064790053105968",
+   "url": "https://x.com/elonmusk/status/2127064790053105968",
+   "kind": "repost",
+   "text": "Yeah, Ani is back. :)",
+   "urls": [],
+   "metrics": {
+    "likes": 1583,
+    "reposts": 214,
+    "replies": 167,
+    "quotes": 61
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2125246356776275969/vid/avc1/1920x1080/Ql63VC0FLm2DDwq4.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2125246356776275969/img/GGMOweCMcgfAGVh8.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2125246356776275969/vid/avc1/480x270/eWazatLdqM7hAqsG.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2125246356776275969/vid/avc1/640x360/1qCMCc1kcWaT0yKE.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2125246356776275969/vid/avc1/1280x720/kDx7bDYkHNohCkcS.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2125246356776275969/vid/avc1/1920x1080/Ql63VC0FLm2DDwq4.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 222375
+    }
+   ],
+   "ref": {
+    "id": "2126936817245028800",
+    "author_id": "1727624024820527104",
+    "username": "",
+    "name": "",
+    "created_at": "2026-11-29T07:10:28.000Z",
+    "conversation_id": "2126936817245028800",
+    "quote": {
+     "id": "2126894633594568827",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-11-29T04:22:51.000Z",
+     "text": "@tetsuoai You came back?",
+     "reply_to": {
+      "id": "2126624413114347610",
+      "username": "tetsuoai"
+     }
+    }
+   }
+  },
+  {
+   "id": "2127064191810863317",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T15:36:36.000Z",
+   "lang": "en",
+   "conversation_id": "2127064191810863317",
+   "url": "https://x.com/elonmusk/status/2127064191810863317",
+   "kind": "repost",
+   "text": "The Department has no record of any Central Command report to the Office of the Secretary of War on this subject.\n\nWe informed the Washington Post of this fact, but they published anyway.",
+   "urls": [],
+   "metrics": {
+    "likes": 8631,
+    "reposts": 1564,
+    "replies": 509,
+    "quotes": 152
+   },
+   "ref": {
+    "id": "2127041347140112509",
+    "author_id": "1900557217129975808",
+    "username": "",
+    "name": "",
+    "created_at": "2026-11-29T14:05:50.000Z",
+    "conversation_id": "2127041347140112509",
+    "quote": {
+     "id": "2126786194319294496",
+     "unavailable": true,
+     "username": "TaraCopp"
+    }
+   }
+  },
+  {
+   "id": "2127063487121600788",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T15:33:48.000Z",
+   "lang": "en",
+   "conversation_id": "2127063487121600788",
+   "url": "https://x.com/elonmusk/status/2127063487121600788",
+   "kind": "repost",
+   "text": "All the causes quickly turn into scams",
+   "urls": [],
+   "metrics": {
+    "likes": 3288,
+    "reposts": 361,
+    "replies": 133,
+    "quotes": 11
+   },
+   "ref": {
+    "id": "2127047593632882943",
+    "author_id": "10926202",
+    "username": "adamcarolla",
+    "name": "Adam Carolla",
+    "created_at": "2026-11-29T14:30:39.000Z",
+    "conversation_id": "2127047593632882943",
+    "quote": {
+     "id": "2126907506936946723",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-11-29T05:14:00.000Z",
+     "text": "That’s what she said https://t.co/yEvfdwbRek"
+    }
+   }
+  },
+  {
+   "id": "2127063472081109385",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T15:33:45.000Z",
+   "lang": "en",
+   "conversation_id": "2127047593632882943",
+   "url": "https://x.com/elonmusk/status/2127063472081109385",
+   "reply_to": {
+    "id": "2127047593632882943",
+    "username": "adamcarolla"
+   },
+   "kind": "reply",
+   "text": "@adamcarolla Yeah",
+   "urls": [],
+   "metrics": {
+    "likes": 2030,
+    "reposts": 98,
+    "replies": 196,
+    "quotes": 14
+   }
+  },
+  {
+   "id": "2127062302830801030",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T15:29:06.000Z",
+   "lang": "en",
+   "conversation_id": "2127062302830801030",
+   "url": "https://x.com/elonmusk/status/2127062302830801030",
+   "kind": "repost",
+   "text": "USAID was one of the Biggest Money Laundering Schemes in History.\n\n• $1.5M for DEI programs in Serbia\n• $70K for a DEI musical in Ireland\n• $2.5M for electric vehicles in Vietnam\n• $47K for a transgender opera in Colombia\n• $32K for a transgender comic book in Peru\n• $2M for sex changes and LGBT activism in Guatemala\n• $6M to fund tourism in Egypt\n• Millions to EcoHealth Alliance\n• Hundreds of thousands of meals reportedly went to al Qaeda-linked fighters in Syria\n• Hundreds of millions allegedly helped projects benefiting Taliban-linked poppy cultivation in Afghanistan\n\nThe list literally goes on and on and it has all been happening for decades.",
+   "urls": [],
+   "metrics": {
+    "likes": 11999,
+    "reposts": 3475,
+    "replies": 615,
+    "quotes": 231
+   },
+   "ref": {
+    "id": "2126964562205540622",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-11-29T09:00:43.000Z",
+    "conversation_id": "2126964562205540622"
+   }
+  },
+  {
+   "id": "2126964696859193489",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T09:01:15.000Z",
+   "lang": "en",
+   "conversation_id": "2126964696859193489",
+   "url": "https://x.com/elonmusk/status/2126964696859193489",
+   "kind": "repost",
+   "text": "your prompts should feel a little delusional\n\n• make this 100x faster\n• delete half the codebase without breaking anything\n• turn every bug we've ever fixed into a property test\n• find all implicit invariants, formally prove them or find counterexamples",
+   "urls": [],
+   "metrics": {
+    "likes": 27541,
+    "reposts": 1536,
+    "replies": 901,
+    "quotes": 530
+   },
+   "ref": {
+    "id": "2126754224843473374",
+    "author_id": "2832427459",
+    "username": "poteto",
+    "name": "lauren",
+    "created_at": "2026-11-28T19:04:55.000Z",
+    "conversation_id": "2126754224843473374"
+   }
+  },
+  {
+   "id": "2126964637975433431",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T09:01:01.000Z",
+   "lang": "en",
+   "conversation_id": "2126964637975433431",
+   "url": "https://x.com/elonmusk/status/2126964637975433431",
+   "kind": "repost",
+   "text": "Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee",
+   "urls": [],
+   "metrics": {
+    "likes": 18183,
+    "reposts": 1896,
+    "replies": 1576,
+    "quotes": 179
+   },
+   "ref": {
+    "id": "2126964230603612423",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-11-29T08:59:24.000Z",
+    "conversation_id": "2126964230603612423",
+    "quote": {
+     "id": "2126767186270470290",
+     "author_id": "1543121",
+     "username": "danielmiessler",
+     "name": "",
+     "created_at": "2026-11-28T19:56:25.000Z",
+     "text": "This is great, and it's what I tell people as well.\n\nWe massively hobble our own AIs by not expecting enough from them.\n\nAssume it's a super-genius. It will let you down sometimes, but more often than not it will surprise you.\n\nAnd every month or so its capabilities will improve, so you have to keep pushing it with these types of ambitious prompts.",
+     "conversation_id": "2126767186270470290"
+    }
+   }
+  },
+  {
+   "id": "2126964230603612423",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:59:24.000Z",
+   "lang": "en",
+   "conversation_id": "2126964230603612423",
+   "url": "https://x.com/elonmusk/status/2126964230603612423",
+   "kind": "quote",
+   "text": "Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee",
+   "urls": [],
+   "metrics": {
+    "likes": 18183,
+    "reposts": 1896,
+    "replies": 1576,
+    "quotes": 179
+   },
+   "ref": {
+    "id": "2126767186270470290",
+    "author_id": "1543121",
+    "username": "danielmiessler",
+    "name": "",
+    "created_at": "2026-11-28T19:56:25.000Z",
+    "text": "This is great, and it's what I tell people as well.\n\nWe massively hobble our own AIs by not expecting enough from them.\n\nAssume it's a super-genius. It will let you down sometimes, but more often than not it will surprise you.\n\nAnd every month or so its capabilities will improve, so you have to keep pushing it with these types of ambitious prompts.",
+    "conversation_id": "2126767186270470290",
+    "quote": {
+     "id": "2126754224843473374",
+     "author_id": "2832427459",
+     "username": "poteto",
+     "name": "lauren",
+     "created_at": "2026-11-28T19:04:55.000Z",
+     "text": "your prompts should feel a little delusional\n\n• make this 100x faster\n• delete half the codebase without breaking anything\n• turn every bug we've ever fixed into a property test\n• find all implicit invariants, formally prove them or find counterexamples",
+     "conversation_id": "2126754224843473374"
+    }
+   }
+  },
+  {
+   "id": "2126963783973077475",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:57:37.000Z",
+   "lang": "en",
+   "conversation_id": "2126963783973077475",
+   "url": "https://x.com/elonmusk/status/2126963783973077475",
+   "kind": "quote",
+   "text": "Cool",
+   "urls": [],
+   "metrics": {
+    "likes": 3923,
+    "reposts": 490,
+    "replies": 494,
+    "quotes": 31
+   },
+   "ref": {
+    "id": "2126876837020368972",
+    "author_id": "101584084",
+    "username": "BrianRoemmele",
+    "name": "Brian Roemmele",
+    "created_at": "2026-11-29T03:12:08.000Z",
+    "text": "BOOM!\n\nGrok Bot is 20% of ALL AI agentic orders for Cyberweek thus far!\n\nBeats Chat GPT for the first time!\n\n- Grok Bot  20% Averge ticket $281\n- ChatGPT 18% Averge ticket $241\n(Meta had bogus results because of the intergration into its own shopping system).\n\nForter Intelligence is tracking agentic orders (orders placed by AI agents themselves) live across its merchant network during Cyber Week 2026.\n\nLive Cyber Week figures (Nov 26–29, 2026, refreshed hourly):\n\nAgentic orders: 112× vs. the same days in 2025\n\nAverage agentic order value: $224 vs. $99 for direct (human) purchases\n\nTotal GMV Forter approved (agents + people): $6.3B, +18% year-over-year\n\nWhat AI agents spend per order\n\nThis peak season the average agentic order on Forter's network is $224, against $99 for direct purchases.\n\nOver the latest 90 days it's $237 (Aug 30 – Nov 27, 2026).\n\nBy size: 26% under $50, 46% $50–$200, 18% $200–$500, 6% $500–$1,000 and 4% over $1,000.\n\nBy industry: travel $508, physical goods $249, digital goods $133 and food delivery $119.\n\nHow AI agents check out\n\nAgents buy in one of two ways. Protocol agents, ChatGPT and Google, check out through commerce protocols (OpenAI's Agentic Commerce Protocol and Google's Universal Commerce Protocol), where the store hands the agent its checkout.\n\nScraper agents, Muse, Instinct, Grok and ChatGPT Agent, drive the store's own pages like a shopper would: browse, add to cart, fill in the forms and http://pay.In the week of Nov 16, 2026, 80% of agentic orders on Forter's network went through the store's own pages and 20% through a protocol.\n\nIn the week of Aug 31, 2026, the store's pages had 12%.ACP vs UCP vs AP2 compares the protocols.\n\nGetting a store ready for agentic BFCM\n\nDon't block agents with the bots. Scraper agents look like the automation that bot rules stop, so blanket challenges on automated browsers turn their customers away on the busiest days of the year.\n\nJudge the identity and intent behind the order instead (AI agent fraud).\n\nRecognize agents that sign their requests.\n\nVisa's Trusted Agent Protocol (Visa) and Web Bot Auth (Cloudflare) let an agent prove who it is on every request.\n\nMake the store readable to agents.\n\nAgents pick products from what they can read: structured product data, prices and stock they can parse, a checkout they can complete.\n\nThe free AI readiness check scans a store for what agents need.\n\nOffer protocol checkout where you can. Protocol agents can only buy where the store supports their protocol (ACP vs UCP vs AP2).\n\nExpect fraud to automate too.\n\nThe season's fraud rings use the same tools; Black Friday fraud covers the attacks that peak over Cyber Week and how to prevent them.",
+    "conversation_id": "2126876837020368972"
+   }
+  },
+  {
+   "id": "2126962209297420386",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:51:22.000Z",
+   "lang": "en",
+   "conversation_id": "2126834685468618944",
+   "url": "https://x.com/elonmusk/status/2126962209297420386",
+   "reply_to": {
+    "id": "2126834685468618944",
+    "username": "TeslaLarry"
+   },
+   "kind": "reply",
+   "text": "@TeslaLarry @PhilipJohnston @ylecun Seriously",
+   "urls": [],
+   "metrics": {
+    "likes": 1266,
+    "reposts": 75,
+    "replies": 147,
+    "quotes": 5
+   }
+  },
+  {
+   "id": "2126962138845528497",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:51:05.000Z",
+   "lang": "en",
+   "conversation_id": "2126962138845528497",
+   "url": "https://x.com/elonmusk/status/2126962138845528497",
+   "kind": "repost",
+   "text": "never leaving this app",
+   "urls": [],
+   "metrics": {
+    "likes": 2714,
+    "reposts": 125,
+    "replies": 55,
+    "quotes": 10
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYPsIN9WkAAODNx.jpg",
+     "width": 1615,
+     "height": 1930
+    }
+   ],
+   "ref": {
+    "id": "2126803079291142450",
+    "author_id": "25246881",
+    "username": "samsheffer",
+    "name": "",
+    "created_at": "2026-11-28T22:19:02.000Z",
+    "conversation_id": "2126803079291142450"
+   }
+  },
+  {
+   "id": "2126960710957814163",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:45:25.000Z",
+   "lang": "en",
+   "conversation_id": "2126960710957814163",
+   "url": "https://x.com/elonmusk/status/2126960710957814163",
+   "kind": "quote",
+   "text": "USAID was a ball of worms",
+   "urls": [],
+   "metrics": {
+    "likes": 28733,
+    "reposts": 5582,
+    "replies": 1721,
+    "quotes": 236
+   },
+   "ref": {
+    "id": "2126956149291532778",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-11-29T08:27:17.000Z",
+    "text": "Elon Musk told the truth about USAID before anyone else, and exposed just how dark and corrupt it really was\n\n“As we dug into USAID, it became apparent that what we have here is not an apple with a worm in it, but we have actually just a ball of worms\n\nIf you have an apple with a worm in it, you can take the worm out\n\nIf you have a whole ball of worms, it's hopeless\n\nUSAID is a ball of worms. There is no apple. And when there is no apple, you just need to get rid of the whole thing\n\nThat's why it's got to go. It's beyond repair”",
+    "conversation_id": "2126956149291532778"
+   }
+  },
+  {
+   "id": "2126960498440618367",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:44:34.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126960498440618367",
+   "kind": "repost",
+   "text": "There are several cohorts in which around 1% of people do the majority of all the crimes.\n\nIn Atlanta, 0.2% of the city does 40% of the crime.\n\nIn New York City, 0.0064% do 44% of the shoplifting! https://t.co/76TuNDqUzS https://t.co/1b1tkKfPVM",
+   "urls": [],
+   "metrics": {
+    "likes": 5746,
+    "reposts": 815,
+    "replies": 149,
+    "quotes": 69
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126925103795769563",
+    "author_id": "1637507099558027267",
+    "username": "cremieuxrecueil",
+    "name": "Crémieux",
+    "created_at": "2026-11-29T06:23:55.000Z",
+    "quote": {
+     "id": "2126924415149789544",
+     "unavailable": true
+    }
+   }
+  },
+  {
+   "id": "2126959809349988797",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:41:50.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126959809349988797",
+   "reply_to": {
+    "id": "2126777617705558435",
+    "username": "aaronburnett"
+   },
+   "kind": "reply",
+   "text": "@aaronburnett 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 1249,
+    "reposts": 64,
+    "replies": 140,
+    "quotes": 9
+   },
+   "partial": true
+  },
+  {
+   "id": "2126959524456079404",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:40:42.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126959524456079404",
+   "kind": "quote",
+   "text": "Tesla Model Y is the best-selling car on Earth https://t.co/mpI2wejOIt",
+   "urls": [],
+   "metrics": {
+    "likes": 20768,
+    "reposts": 1668,
+    "replies": 1759,
+    "quotes": 236
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126716858045018223",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-11-28T16:36:26.000Z",
+    "text": "Tesla Model Y is now the #2 best-selling car in Europe in 2026, competing against every gasoline, diesel, hybrid and fully electric vehicle 🇪🇺\n\nEurope's best-selling cars from January through October 2026:\n\n• #1 Dacia Sandero - 181,080\n• #2 Tesla Model Y - 175,862\n• #3 https://t.co/C1rHoX0P5B"
+   }
+  },
+  {
+   "id": "2126958124770996237",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:35:08.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126958124770996237",
+   "reply_to": {
+    "id": "2126916572082266269",
+    "username": "BillyM2k"
+   },
+   "kind": "reply",
+   "text": "@BillyM2k @PhilipJohnston @alexisohanian @ylecun 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 658,
+    "reposts": 36,
+    "replies": 58,
+    "quotes": 6
+   },
+   "partial": true
+  },
+  {
+   "id": "2126957890967683469",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:34:12.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126957890967683469",
+   "reply_to": {
+    "id": "2126729584364208571",
+    "username": "SmartNotHard1"
+   },
+   "kind": "reply",
+   "text": "@SmartNotHard1 I almost never sing",
+   "urls": [],
+   "metrics": {
+    "likes": 6930,
+    "reposts": 212,
+    "replies": 1123,
+    "quotes": 72
+   },
+   "partial": true
+  },
+  {
+   "id": "2126957524444389667",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:32:45.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126957524444389667",
+   "kind": "quote",
+   "text": "Yes https://t.co/ueNe89gxZU",
+   "urls": [],
+   "metrics": {
+    "likes": 36442,
+    "reposts": 8115,
+    "replies": 1119,
+    "quotes": 181
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126946439217697247",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-11-29T07:48:42.000Z",
+    "text": "USAID was a criminal organization that funded bioweapons, censorship & global coups with your tax dollars.\n\nIt was never about helping the poor. It was a viper’s nest of radical-left corruption, waste, and anti-America operations.\n\n• $53 MILLION funneled to EcoHealth Alliance"
+   }
+  },
+  {
+   "id": "2126956416321847692",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:28:21.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126956416321847692",
+   "kind": "repost",
+   "text": "BREAKING: USAID Laundered Nearly $1 Trillion to George Soros and Related Organizations to Destroy America https://t.co/GD0Gw9hY7y",
+   "urls": [],
+   "metrics": {
+    "likes": 18845,
+    "reposts": 7841,
+    "replies": 1033,
+    "quotes": 561
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126719025317323176",
+    "author_id": "1663885502540398595",
+    "username": "",
+    "name": "",
+    "created_at": "2026-11-28T16:45:02.000Z"
+   }
+  },
+  {
+   "id": "2126956311023866271",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:27:56.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126956311023866271",
+   "kind": "repost",
+   "text": "USAID was just communism. People who think communism is great still love it. Those who don't, don't. https://t.co/z23hxq5heD",
+   "urls": [],
+   "metrics": {
+    "likes": 2879,
+    "reposts": 338,
+    "replies": 66,
+    "quotes": 9
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126898606334750988",
+    "author_id": "1709393467871461376",
+    "username": "xenocosmography",
+    "name": "Xenocosmography",
+    "created_at": "2026-11-29T04:38:38.000Z",
+    "quote": {
+     "id": "2126719025317323176",
+     "author_id": "1663885502540398595",
+     "username": "",
+     "name": "",
+     "created_at": "2026-11-28T16:45:02.000Z",
+     "text": "BREAKING: USAID Laundered Nearly $1 Trillion to George Soros and Related Organizations to Destroy America https://t.co/GD0Gw9hY7y"
+    }
+   }
+  },
+  {
+   "id": "2126956244984369270",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:27:40.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126956244984369270",
+   "kind": "repost",
+   "text": "Obama's AG Demands A 'DEI-Infused Nation' And Revenge On Anyone Who 'Bent The Knee' To Trump https://t.co/CnNC4CQI6v",
+   "urls": [],
+   "metrics": {
+    "likes": 1745,
+    "reposts": 406,
+    "replies": 304,
+    "quotes": 43
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126848729541996940",
+    "author_id": "18856867",
+    "username": "zerohedge",
+    "name": "zerohedge",
+    "created_at": "2026-11-29T01:20:26.000Z"
+   }
+  },
+  {
+   "id": "2126955523807588700",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T08:24:48.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126955523807588700",
+   "kind": "quote",
+   "text": "Yes https://t.co/rLCwKjm7ms",
+   "urls": [],
+   "metrics": {
+    "likes": 13498,
+    "reposts": 2626,
+    "replies": 905,
+    "quotes": 81
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126936205220606283",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-11-29T07:08:02.000Z",
+    "text": "Everything Elon warned about has come true\n\nEvery single thing\n\nUSAID hid behind \"helping children\" and \"foreign aid\" to run one of the biggest scams in history\n\nElon Musk called it:\n\n\"Tens of billions of dollars to NGOs that are essentially scams\"\n\nEven after presidential"
+   }
+  },
+  {
+   "id": "2126946485178904810",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T07:48:53.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126946485178904810",
+   "kind": "repost",
+   "text": "Legacy media isn't even pretending there's anything other than propaganda going on here. They're positively proud that there isn't. https://t.co/68sNVTUReY",
+   "urls": [],
+   "metrics": {
+    "likes": 1725,
+    "reposts": 230,
+    "replies": 73,
+    "quotes": 4
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126883787904864347",
+    "author_id": "1709393467871461376",
+    "username": "xenocosmography",
+    "name": "Xenocosmography",
+    "created_at": "2026-11-29T03:39:45.000Z",
+    "quote": {
+     "id": "2126673662036017343",
+     "unavailable": true
+    }
+   }
+  },
+  {
+   "id": "2126946336893448262",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T07:48:18.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126946336893448262",
+   "kind": "repost",
+   "text": "Throwback to 2008 ❤️\n\nElon Musk with his sister Tosca and two of his kids in their karate uniforms at SpaceX’s Hawthorne facility\n\nThe same year SpaceX nearly ran out of money before Falcon 1 finally reached orbit on its fourth attempt https://t.co/p3jFHnoG5O",
+   "urls": [],
+   "metrics": {
+    "likes": 3416,
+    "reposts": 294,
+    "replies": 161,
+    "quotes": 15
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126926410480841170",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-11-29T06:29:07.000Z"
+   }
+  },
+  {
+   "id": "2126946192798134546",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T07:47:43.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126946192798134546",
+   "kind": "repost",
+   "text": "This is what @anneapplebaum advocated for…. https://t.co/HXsgvK5xNd",
+   "urls": [],
+   "metrics": {
+    "likes": 9282,
+    "reposts": 3931,
+    "replies": 255,
+    "quotes": 60
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126692771570618836",
+    "author_id": "90480218",
+    "username": "",
+    "name": "",
+    "created_at": "2026-11-28T15:00:43.000Z",
+    "quote": {
+     "id": "2126584449483870508",
+     "unavailable": true
+    }
+   }
+  },
+  {
+   "id": "2126946140792947101",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T07:47:31.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126946140792947101",
+   "kind": "repost",
+   "text": "🚨🚨 USAID FILES: LYING FOR \"DEMOCRACY?\" 🚨\n\nWe've seen @MikeBenzCyber get bashed all day for releasing the USAID files. The tactics are familiar: accusing him of being a Russian agent, scold him for releasing \"dangerous\" documents, and so on.\n\nI made this video to juxtapose https://t.co/Q4n3apzDWk",
+   "urls": [],
+   "metrics": {
+    "likes": 21565,
+    "reposts": 8112,
+    "replies": 350,
+    "quotes": 186
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126416975677292624",
+    "author_id": "1320917783597625349",
+    "username": "DataRepublican",
+    "name": "DataRepublican (small r)",
+    "created_at": "2026-11-27T20:44:48.000Z"
+   }
+  },
+  {
+   "id": "2126945987440558537",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T07:46:54.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126945987440558537",
+   "kind": "repost",
+   "text": "🚨 The USAID files proving billions flooded overseas to subvert the will of the people in America is EXACTLY why Elon Musk was getting death threats for his work at DOGE\n\nIt all adds up now.\n\nELON AT TRUMP CABINET MEETING: \"The country will become de facto bankrupt...I'm taking https://t.co/IFQwyjHf1N",
+   "urls": [],
+   "metrics": {
+    "likes": 5156,
+    "reposts": 1536,
+    "replies": 177,
+    "quotes": 59
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126672864682086581",
+    "author_id": "763094579491008512",
+    "username": "EricLDaugh",
+    "name": "Eric Daugherty",
+    "created_at": "2026-11-28T13:41:37.000Z"
+   }
+  },
+  {
+   "id": "2126945949939376288",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T07:46:45.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126945949939376288",
+   "kind": "repost",
+   "text": "Elon Musk literally took death threats to stop America going bankrupt\n\nFebruary 26, 2025, Trump's first Cabinet meeting\n\n\"If this continues, the country will become de facto bankrupt\"\n\n\"That's the reason I'm here and taking a lot of flak and getting a lot of death threats, by the",
+   "urls": [],
+   "metrics": {
+    "likes": 2439,
+    "reposts": 438,
+    "replies": 184,
+    "quotes": 29
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126737395320287453",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-11-28T17:58:02.000Z"
+   }
+  },
+  {
+   "id": "2126945287792975923",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T07:44:07.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126945287792975923",
+   "kind": "quote",
+   "text": "True https://t.co/gz93q7ZfL4",
+   "urls": [],
+   "metrics": {
+    "likes": 8392,
+    "reposts": 2433,
+    "replies": 578,
+    "quotes": 77
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126805750383341795",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-11-28T22:29:39.000Z",
+    "text": "USAID money literally ended up in the hands of terrorists\n\nA White House fact sheet flagged spending connected to groups linked to designated terrorist organizations\n\n• $110,000 to a nonprofit linked to designated terrorist organizations, then another $78,000 after the inspector https://t.co/FwgG5u4ReA"
+   }
+  },
+  {
+   "id": "2126945169513578881",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T07:43:39.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126945169513578881",
+   "kind": "repost",
+   "text": "USAID:\n\nIt did a few good things to hide a whole lot of horrible things.\n\nIt was a slush fund for the far left. https://t.co/NAGVHmzDtm",
+   "urls": [],
+   "metrics": {
+    "likes": 11709,
+    "reposts": 1211,
+    "replies": 360,
+    "quotes": 23
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126925921701789953",
+    "author_id": "1551266822460162051",
+    "username": "BasedMikeLee",
+    "name": "Mike Lee",
+    "created_at": "2026-11-29T06:27:10.000Z",
+    "quote": {
+     "id": "2126924681093554195",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-11-29T06:22:14.000Z",
+     "text": "Money-laundering https://t.co/YGD4zxKxqo"
+    }
+   }
+  },
+  {
+   "id": "2126945092539670644",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T07:43:21.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126945092539670644",
+   "reply_to": {
+    "id": "2126925921701789953",
+    "username": "BasedMikeLee"
+   },
+   "kind": "reply",
+   "text": "@BasedMikeLee Yes, that’s why they’re so upset",
+   "urls": [],
+   "metrics": {
+    "likes": 15205,
+    "reposts": 756,
+    "replies": 299,
+    "quotes": 17
+   },
+   "partial": true
+  },
+  {
+   "id": "2126932101731602540",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T06:51:44.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126932101731602540",
+   "kind": "repost",
+   "text": "You can’t hate USAID enough https://t.co/TZY1S4aLVz",
+   "urls": [],
+   "metrics": {
+    "likes": 9208,
+    "reposts": 2794,
+    "replies": 474,
+    "quotes": 36
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126925427797320053",
+    "author_id": "1551266822460162051",
+    "username": "BasedMikeLee",
+    "name": "Mike Lee",
+    "created_at": "2026-11-29T06:25:13.000Z",
+    "quote": {
+     "id": "2126783641045057543",
+     "unavailable": true
+    }
+   }
+  },
+  {
+   "id": "2126932015484432756",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T06:51:23.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126932015484432756",
+   "kind": "quote",
+   "text": "USAID is responsible for a vast number of deaths due to their regime change operations, particularly in Ukraine https://t.co/fbqoBQbBOA",
+   "urls": [],
+   "metrics": {
+    "likes": 35400,
+    "reposts": 9621,
+    "replies": 2949,
+    "quotes": 733
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126284914949513677",
+    "author_id": "1099579684981944320",
+    "username": "WallStreetApes",
+    "name": "Wall Street Apes",
+    "created_at": "2026-11-27T12:00:02.000Z",
+    "text": "USAID was used as a weapon for regime change. Its true purpose was to use our tax money to influence elections worldwide. Between 2020-2024 USAID spent $817.4 million on overseas programs FOR FOREIGN ELECTIONS:\n\n- $49.8M Ukraine \"Ukraine Responsive and Accountable Politics Program\"\n- $41.6M Libya \"Libya Elections and Civic Education Activity\"\n- $35.5M Ethiopia \"USAID/Ethiopia Elections and Political Process Program\"\n- $28.5M Jordan \"Coperative Agreement with Consortium For Elections & Political Process Strengthening for Jordan\"\n- $23.8M Belarus \"Increasing Political Participation in Belarus Activity\"\n- $23.1M Iraq \"Iraq Provincial Elections Activity (IPEA)\"\n- $21M Georgia \"Georgia Elections and Political Processes Support Activity\"\n- $20.2M Tunisia \"Political Transition Process\"\n- $18M Burma (Myanmar) \"Strengthening Elections and Political Transition (SEPT)\"\n- $17.9M Sudan \"Improving Electoral and Political Processes for Change in Sudan Program (IEPP-Sudan)\"\n- $17.1M Armenia \"Strengthening Electoral Processes and Political Accountability\"\n- $16.8M Bangladesh \"Strengthening Political Landscape (SPL) in Bangladesh\"\n- $16.6M Sri Lanka \"Inclusive Political Processes (IPP) Activity\"\n- $16.4M Global \"Democratic Elections and Political Processes (DEPP)\"\n- $14.5M Democratic Republic of the Congo \"DRC Electoral Integrity Activity\"\n- $14.2M Nigeria \"Consortium For Elections & Political Process Strengthening\"\n- $13.7M Nigeria \"Supporting Electoral Accountability & Transparency\"\n- $13.4M Bangladesh \"Amar Vote Amar Activity\"\n- $13.2M Tanzania \"Promoting Accountable and Inclusive Politics (PAIP)\"\n- $13.2M Moldova \"Moldova Inclusive and Participatory Political Processes (MIPPP)\"\n- $13.2M Mali \"EMERGE project (Empowering Malians through elections, reform and governance efforts)\"\n- $13.2M Venezuela \"National Assembly\"\n- $13.1M El Salvador \"Electoral Integrity and Political Party Strengthening\"\n- $12.5M Nepal \"Elections and Political Parties (Niti Sambad)\"\n- $11.5M Liberia \"Elections and Civic Education Support\"\n- $11.4M Serbia \"Political Process Strengthening Activity (PPSA)\"\n- $11M Cote d'Ivoire \"Political Transition and Inclusion\"\n- $11M Global \"DRG Elections and Political Transitions Global LWA (GEPT)\"\n- $10.1M Eastern Europe Region \"Regional Elections and Political Processes II\"\n- $10M Jordan \"Civic and Political Strengthening Activity\"\n- $9.7M Iraq \"Iraq Electoral Assistance Project - IEAP\"\n- $9.5M Guatemala \"Electoral Governance and Reform\"\n- $9.3M South Sudan \"Systems to Uphold the Credibility and Constitutionality of Elections in South Sudan (SUCCESS)\"\n- $9M Venezuela \"Transparent Electoral Processes\"\n- $8.2M Senegal \"Senegal Elections Assistance Project\"\n- $8.2M Kyrgyzstan \"Kyrgyzstan Political Processes Program Follow-on, TBD\"\n- $8.1M Jordan \"Political Competition and Consensus-Building\"\n- $7.9M Guinea \"Support for The Electoral Processess (STEP) in Guinea\"\n- $7.8M Zambia \"Political Participation and Leadership Activity\"\n- $7.7M Haiti \"Haiti Elections and Political Processes Activity\"\n- $6.5M Haiti \"Haiti Electoral Security and Support Program (HESSP)\"\n- $6.2M Democratic Republic of the Congo \"New Elections Observation Activity\"\n- $5.8M Bosnia and Herzegovina \"Supporting Political Pluralism and Good Governance Processes in BiH\"\n- $5.8M Venezuela \"Transparent Electoral Processes And Good Governance Promotion In Venezuela\"\n- $5.4M Nigeria \"The Electoral Empowerment of Civil Society Project\"\n- $5.4M Nigeria \"Electoral Reforms Project\"\n- $4.9M South Africa \"Promoting Civic Education and Participation in South Africa\"\n- and about 200 more programs\n\nUSAID was used as a weapon for regime change. That was its true purpose, not feeding the hungry",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYHlEEIawAAvjiC.jpg",
+      "width": 1600,
+      "height": 1220
+     }
+    ],
+    "conversation_id": "2126284914949513677"
+   }
+  },
+  {
+   "id": "2126931738324832577",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T06:50:17.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126931738324832577",
+   "kind": "quote",
+   "text": "🎯 https://t.co/amO9AsSBir",
+   "urls": [],
+   "metrics": {
+    "likes": 20416,
+    "reposts": 3088,
+    "replies": 440,
+    "quotes": 69
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126652909672681709",
+    "author_id": "23395456",
+    "username": "spencerpratt",
+    "name": "Spencer Pratt",
+    "created_at": "2026-11-28T12:22:19.000Z",
+    "text": "The branding on USAID is just brilliant. The AID stands for “Agency for International Development”,but it makes you think it’s money for actual “aid”, as if it were all just medicine & food for starving peasants, when it was actually subversion, propaganda, and NGO money https://t.co/oOnZEJNpd4",
+    "quote": {
+     "id": "2126284914949513677",
+     "author_id": "1099579684981944320",
+     "username": "WallStreetApes",
+     "name": "Wall Street Apes",
+     "created_at": "2026-11-27T12:00:02.000Z",
+     "text": "USAID was used as a weapon for regime change. Its true purpose was to use our tax money to influence elections worldwide. Between 2020-2024 USAID spent $817.4 million on overseas programs FOR FOREIGN ELECTIONS:\n\n- $49.8M Ukraine \"Ukraine Responsive and Accountable Politics Program\"\n- $41.6M Libya \"Libya Elections and Civic Education Activity\"\n- $35.5M Ethiopia \"USAID/Ethiopia Elections and Political Process Program\"\n- $28.5M Jordan \"Coperative Agreement with Consortium For Elections & Political Process Strengthening for Jordan\"\n- $23.8M Belarus \"Increasing Political Participation in Belarus Activity\"\n- $23.1M Iraq \"Iraq Provincial Elections Activity (IPEA)\"\n- $21M Georgia \"Georgia Elections and Political Processes Support Activity\"\n- $20.2M Tunisia \"Political Transition Process\"\n- $18M Burma (Myanmar) \"Strengthening Elections and Political Transition (SEPT)\"\n- $17.9M Sudan \"Improving Electoral and Political Processes for Change in Sudan Program (IEPP-Sudan)\"\n- $17.1M Armenia \"Strengthening Electoral Processes and Political Accountability\"\n- $16.8M Bangladesh \"Strengthening Political Landscape (SPL) in Bangladesh\"\n- $16.6M Sri Lanka \"Inclusive Political Processes (IPP) Activity\"\n- $16.4M Global \"Democratic Elections and Political Processes (DEPP)\"\n- $14.5M Democratic Republic of the Congo \"DRC Electoral Integrity Activity\"\n- $14.2M Nigeria \"Consortium For Elections & Political Process Strengthening\"\n- $13.7M Nigeria \"Supporting Electoral Accountability & Transparency\"\n- $13.4M Bangladesh \"Amar Vote Amar Activity\"\n- $13.2M Tanzania \"Promoting Accountable and Inclusive Politics (PAIP)\"\n- $13.2M Moldova \"Moldova Inclusive and Participatory Political Processes (MIPPP)\"\n- $13.2M Mali \"EMERGE project (Empowering Malians through elections, reform and governance efforts)\"\n- $13.2M Venezuela \"National Assembly\"\n- $13.1M El Salvador \"Electoral Integrity and Political Party Strengthening\"\n- $12.5M Nepal \"Elections and Political Parties (Niti Sambad)\"\n- $11.5M Liberia \"Elections and Civic Education Support\"\n- $11.4M Serbia \"Political Process Strengthening Activity (PPSA)\"\n- $11M Cote d'Ivoire \"Political Transition and Inclusion\"\n- $11M Global \"DRG Elections and Political Transitions Global LWA (GEPT)\"\n- $10.1M Eastern Europe Region \"Regional Elections and Political Processes II\"\n- $10M Jordan \"Civic and Political Strengthening Activity\"\n- $9.7M Iraq \"Iraq Electoral Assistance Project - IEAP\"\n- $9.5M Guatemala \"Electoral Governance and Reform\"\n- $9.3M South Sudan \"Systems to Uphold the Credibility and Constitutionality of Elections in South Sudan (SUCCESS)\"\n- $9M Venezuela \"Transparent Electoral Processes\"\n- $8.2M Senegal \"Senegal Elections Assistance Project\"\n- $8.2M Kyrgyzstan \"Kyrgyzstan Political Processes Program Follow-on, TBD\"\n- $8.1M Jordan \"Political Competition and Consensus-Building\"\n- $7.9M Guinea \"Support for The Electoral Processess (STEP) in Guinea\"\n- $7.8M Zambia \"Political Participation and Leadership Activity\"\n- $7.7M Haiti \"Haiti Elections and Political Processes Activity\"\n- $6.5M Haiti \"Haiti Electoral Security and Support Program (HESSP)\"\n- $6.2M Democratic Republic of the Congo \"New Elections Observation Activity\"\n- $5.8M Bosnia and Herzegovina \"Supporting Political Pluralism and Good Governance Processes in BiH\"\n- $5.8M Venezuela \"Transparent Electoral Processes And Good Governance Promotion In Venezuela\"\n- $5.4M Nigeria \"The Electoral Empowerment of Civil Society Project\"\n- $5.4M Nigeria \"Electoral Reforms Project\"\n- $4.9M South Africa \"Promoting Civic Education and Participation in South Africa\"\n- and about 200 more programs\n\nUSAID was used as a weapon for regime change. That was its true purpose, not feeding the hungry",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYHlEEIawAAvjiC.jpg",
+       "width": 1600,
+       "height": 1220
+      }
+     ],
+     "conversation_id": "2126284914949513677"
+    }
+   }
+  },
+  {
+   "id": "2126931585404486025",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T06:49:41.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126931585404486025",
+   "kind": "quote",
+   "text": "USAID was a scam. Anything that seemed even remotely good was transferred to the State Department. https://t.co/m73vzE3G9Z",
+   "urls": [],
+   "metrics": {
+    "likes": 91102,
+    "reposts": 17451,
+    "replies": 2379,
+    "quotes": 407
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126778250357838324",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-11-28T20:40:23.000Z",
+    "text": "ELON MUSK: “What we found with USAID cuts, and by the way, they haven’t all been cut, the parts of USAID that we found to be even slightly useful were transferred to the State Department. So they’ve not been deleted, they’ve simply been transferred to the State Department.\n\nBut https://t.co/kZqJ9DSJZy"
+   }
+  },
+  {
+   "id": "2126926358819598417",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-29T06:28:54.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2126926358819598417",
+   "kind": "repost",
+   "text": "I'm wondering how long it will take for them to come round to arrest me\n\nI am a very strong critic of many Islamic practices, many of which are barbaric\n\nSurely this statement is illegal in Labour's Britain https://t.co/9FSiR1FT70",
+   "urls": [],
+   "metrics": {
+    "likes": 23767,
+    "reposts": 4161,
+    "replies": 798,
+    "quotes": 66
+   },
+   "partial": true,
+   "ref": {
+    "id": "2126653029332189336",
+    "author_id": "10810102",
+    "username": "JohnCleese",
+    "name": "John Cleese",
+    "created_at": "2026-11-28T12:22:48.000Z",
+    "quote": {
+     "id": "2126366777684705489",
+     "unavailable": true
+    }
+   }
+  },
   {
    "id": "2126924681093554195",
    "author_id": "44196397",
@@ -103496,8 +106590,9 @@
   }
  ],
  "last_run": {
-  "status": "no_new",
-  "at": "2026-11-29T07:11:25Z",
-  "new_posts": 0
+  "status": "running",
+  "at": "2026-11-30T01:56:42Z",
+  "new_posts": 99,
+  "handle": "elonmusk"
  }
 }

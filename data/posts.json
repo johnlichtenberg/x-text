@@ -13,12 +13,12 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127200943133606113",
    "kind": "repost",
-   "text": "Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station https://t.co/1J7TzdbzRi",
+   "text": "Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station",
    "urls": [],
    "metrics": {
-    "likes": 4666,
-    "reposts": 525,
-    "replies": 245,
+    "likes": 4680,
+    "reposts": 526,
+    "replies": 246,
     "quotes": 42
    },
    "partial": true,
@@ -28,6 +28,24 @@
      "url": "https://pbs.twimg.com/media/HYT9X5dX0AA2dxA.jpg",
      "width": 3000,
      "height": 2000
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYT9YfFXkAAqcJ3.jpg",
+     "width": 2000,
+     "height": 3000
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYT9Y4-WoAAP1_d.jpg",
+     "width": 3000,
+     "height": 2000
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYT9ZisXwAAT-Q9.jpg",
+     "width": 840,
+     "height": 1200
     }
    ],
    "ref": {
@@ -35,7 +53,8 @@
     "author_id": "34743251",
     "username": "SpaceX",
     "name": "SpaceX",
-    "created_at": "2026-11-29T18:13:45.000Z"
+    "created_at": "2026-11-29T18:13:45.000Z",
+    "conversation_id": "2127103736019566868"
    }
   },
   {
@@ -48,11 +67,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127200563053912548",
    "kind": "repost",
-   "text": "🚨 ROUTINE GREATNESS\n\nA Falcon 9 just sent 11,000 pounds of cargo to the International Space Station. Then it flew itself back and landed upright in Florida, seven and a half minutes after liftoff.\n\nThis booster has now flown NINE times.\n\nRemember when the experts said reusable https://t.co/qYYpsjkLLm",
+   "text": "🚨 ROUTINE GREATNESS\n\nA Falcon 9 just sent 11,000 pounds of cargo to the International Space Station. Then it flew itself back and landed upright in Florida, seven and a half minutes after liftoff.\n\nThis booster has now flown NINE times.\n\nRemember when the experts said reusable rockets were a fantasy? Now landing one is so normal it barely makes the news.\n\nThat's what American engineering looks like when someone is actually allowed to build.\n\nElon and SpaceX keep making the impossible boring.\n\nAmerica is winning space, and it isn't close.",
    "urls": [],
    "metrics": {
-    "likes": 2057,
-    "reposts": 296,
+    "likes": 2075,
+    "reposts": 299,
     "replies": 103,
     "quotes": 23
    },
@@ -63,13 +82,14 @@
     "username": "GuntherEagleman",
     "name": "Gunther Eagleman™",
     "created_at": "2026-11-30T00:04:36.000Z",
+    "conversation_id": "2127192031801799112",
     "quote": {
      "id": "2127069024223703375",
      "author_id": "34743251",
      "username": "SpaceX",
      "name": "SpaceX",
      "created_at": "2026-11-29T15:55:49.000Z",
-     "text": "Falcon 9’s first stage lands at LZ-40 https://t.co/3q0D9uzGs2",
+     "text": "Falcon 9’s first stage lands at LZ-40",
      "media": [
       {
        "type": "video",
@@ -111,7 +131,8 @@
        "height": 2160,
        "duration_ms": 28910
       }
-     ]
+     ],
+     "conversation_id": "2127069024223703375"
     }
    }
   },
@@ -125,11 +146,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127191436953284846",
    "kind": "repost",
-   "text": "Falcon 9’s first stage lands at LZ-40 https://t.co/3q0D9uzGs2",
+   "text": "Falcon 9’s first stage lands at LZ-40",
    "urls": [],
    "metrics": {
-    "likes": 7015,
-    "reposts": 698,
+    "likes": 7022,
+    "reposts": 699,
     "replies": 297,
     "quotes": 90
    },
@@ -181,7 +202,8 @@
     "author_id": "34743251",
     "username": "SpaceX",
     "name": "SpaceX",
-    "created_at": "2026-11-29T15:55:49.000Z"
+    "created_at": "2026-11-29T15:55:49.000Z",
+    "conversation_id": "2127069024223703375"
    }
   },
   {
@@ -218,11 +240,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127189710548435242",
    "kind": "repost",
-   "text": "This project has also made me realize how astronomers are so not nearly pumped about Starship enough. We’re going to the most insane fucking telescopes soon! Imagine giant constellations of mirrors. I’m so excited. https://t.co/PnJlH0ePSA",
+   "text": "This project has also made me realize how astronomers are so not nearly pumped about Starship enough. We’re going to the most insane fucking telescopes soon! Imagine giant constellations of mirrors. I’m so excited.",
    "urls": [],
    "metrics": {
-    "likes": 1105,
-    "reposts": 109,
+    "likes": 1106,
+    "reposts": 110,
     "replies": 65,
     "quotes": 6
    },
@@ -233,9 +255,15 @@
     "username": "willdepue",
     "name": "will depue",
     "created_at": "2026-11-29T22:37:26.000Z",
+    "conversation_id": "2127170096758206829",
     "quote": {
      "id": "2127162390374699443",
-     "unavailable": true
+     "author_id": "998575387067142144",
+     "username": "willdepue",
+     "name": "will depue",
+     "created_at": "2026-11-29T22:06:49.000Z",
+     "text": "Read in Scientific American about @joshuawolk @LukeFarritor and I’s potential discovery of a new dwarf planet in our solar system! https://twitter.com/sciam/status/2126994668185354325",
+     "conversation_id": "2127162390374699443"
     }
    }
   },
@@ -261,13 +289,27 @@
    "ref": {
     "id": "2127128850060513754",
     "author_id": "2565360157",
-    "username": "",
-    "name": "",
+    "username": "HansMahncke",
+    "name": "Hans Mahncke",
     "created_at": "2026-11-29T19:53:32.000Z",
-    "text": "The haters will deny it, and the media will ignore it, but this is 100% true. The original sin experiment that kicked it all off was the 2015 collaboration between the Wuhan lab and Ralph Baric, in which they engineered a SARS coronavirus to make it capable of infecting humans. https://t.co/QTJIsYFxF0 https://t.co/y2XOBqwusG",
+    "text": "The haters will deny it, and the media will ignore it, but this is 100% true. The original sin experiment that kicked it all off was the 2015 collaboration between the Wuhan lab and Ralph Baric, in which they engineered a SARS coronavirus to make it capable of infecting humans. That experiment was funded by USAID through Peter Daszak. This is a documented fact.\n\nIt was this experiment that Richard Ebright warned at the time would lead to a massive manmade pandemic, which is exactly what happened. In fact, USAID gave Daszak $54 million, far more than he got from Fauci or anyone else.\n\nSo, to all those claiming that USAID saved all these lives, no it did not. The truth is the opposite. USAID is the proximate cause of the greatest manmade disaster in history.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYUTXQpXwAAkrt2.png",
+      "width": 2064,
+      "height": 304
+     }
+    ],
+    "conversation_id": "2127128850060513754",
     "quote": {
      "id": "2127121430496108900",
-     "unavailable": true
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-11-29T19:24:03.000Z",
+     "text": "USAID funded Coronavirus research that killed millions of people! https://twitter.com/kanekoathegreat/status/2127110675965325638",
+     "conversation_id": "2127121430496108900"
     }
    }
   },
@@ -281,11 +323,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127188987387564317",
    "kind": "repost",
-   "text": "https://t.co/dhRQhFXwtL",
+   "text": "",
    "urls": [],
    "metrics": {
-    "likes": 877,
-    "reposts": 117,
+    "likes": 882,
+    "reposts": 119,
     "replies": 78,
     "quotes": 19
    },
@@ -335,9 +377,10 @@
    "ref": {
     "id": "2127135695940509738",
     "author_id": "23707166",
-    "username": "",
-    "name": "",
-    "created_at": "2026-11-29T20:20:44.000Z"
+    "username": "alananewhouse",
+    "name": "Alana Newhouse",
+    "created_at": "2026-11-29T20:20:44.000Z",
+    "conversation_id": "2127135695940509738"
    }
   },
   {
@@ -362,10 +405,41 @@
    "ref": {
     "id": "2127045158197682626",
     "author_id": "1882890409828888576",
-    "username": "",
-    "name": "",
+    "username": "thewakeninq",
+    "name": "American Nightmare 🇺🇸",
     "created_at": "2026-11-29T14:20:58.000Z",
-    "text": "HE JUST EXPLAINED USAID IN 30 SECONDS\n\nThey treated USAID like a CIA slush fund, with funding you couldn't trace.\n\"Any project that was too dirty for the CIA to fund would be funded through USAID.\"\n\nWhy? Because USAID \"had a budget that didn't need congressional approval for each https://t.co/JlBvpKM7cF"
+    "text": "HE JUST EXPLAINED USAID IN 30 SECONDS\n\nThey treated USAID like a CIA slush fund, with funding you couldn't trace.\n\"Any project that was too dirty for the CIA to fund would be funded through USAID.\"\n\nWhy? Because USAID \"had a budget that didn't need congressional approval for each individual expenditure.\"\n\nThen Rory Stewart, UK ex-politician, went on his own podcast crying that Turquoise Mountain, the charity his wife runs, \"had another million dollars to go and the money just stops\" when Trump shut it down.\n\nCurious, I looked it up. Turquoise Mountain got nearly $10 MILLION from a single USAID agreement for Afghan carpets and jewelry. Your tax dollars, funding carpets in Kabul while Americans can't afford groceries.\nThe loudest complainers are often the biggest grifters.\n\nOnce awake, always awake.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2127045130817261568/vid/avc1/720x566/tgCXi2ySLYGpA3M4.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127045130817261568/img/HEbggVL7qmlxX-aL.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2127045130817261568/vid/avc1/342x270/JM6JduorvaXDLH9t.mp4",
+        "w": 342,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127045130817261568/vid/avc1/456x360/oGe-jCwnooajGc-Z.mp4",
+        "w": 456,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127045130817261568/vid/avc1/720x566/tgCXi2ySLYGpA3M4.mp4",
+        "w": 720,
+        "h": 566,
+        "br": 2176000
+       }
+      ],
+      "width": 720,
+      "height": 566,
+      "duration_ms": 106511
+     }
+    ],
+    "conversation_id": "2127045158197682626"
    }
   },
   {
@@ -378,21 +452,46 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127183712102109313",
    "kind": "repost",
-   "text": "Joe Rogan just DESTROYED Bono, the Gates-funded salesman for USAID.\n\nBono, crying for USAID: \"300,000 people have already died\" from the cuts. In the same breath he admits \"it's not proven.\"\n\nRogan: \"For sure, it was a money laundering operation. For sure there was no oversight, https://t.co/rjoCzDmfTF",
+   "text": "Joe Rogan just DESTROYED Bono, the Gates-funded salesman for USAID.\n\nBono, crying for USAID: \"300,000 people have already died\" from the cuts. In the same breath he admits \"it's not proven.\"\n\nRogan: \"For sure, it was a money laundering operation. For sure there was no oversight, for sure billions of dollars are missing.\"\n\nHere's the bomb. Bono's ONE campaign is bankrolled by Bill and Melinda Gates. ONE's own 2020 report brags that it pushed Congress and Biden into \"the largest 12-month increase in foreign aid spending,\" $11.5 billion. It flooded USAID officials with 700+ letters. And Bono's friend of 20 years, Gayle Smith, ran the agency.\nGates money funds the lobby. The lobby pushes your tax dollars into USAID. Bono sells it on stage.\nThe media calls him a humanitarian. Rogan called it what it was.\n\nOnce awake, always awake.",
    "urls": [],
    "metrics": {
-    "likes": 18170,
-    "reposts": 4078,
-    "replies": 1606,
-    "quotes": 214
+    "likes": 18226,
+    "reposts": 4086,
+    "replies": 1609,
+    "quotes": 216
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127051885626511361/vid/avc1/720x356/CLSrDyCuPdLlGYTk.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127051885626511361/img/dsHK2zc7v6jI8Fmm.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127051885626511361/vid/avc1/546x270/DR253V5A0lj8SwgN.mp4",
+       "w": 546,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127051885626511361/vid/avc1/720x356/CLSrDyCuPdLlGYTk.mp4",
+       "w": 720,
+       "h": 356,
+       "br": 832000
+      }
+     ],
+     "width": 720,
+     "height": 356,
+     "duration_ms": 132982
+    }
+   ],
    "ref": {
     "id": "2127051949916704831",
     "author_id": "1882890409828888576",
-    "username": "",
-    "name": "",
-    "created_at": "2026-11-29T14:47:58.000Z"
+    "username": "thewakeninq",
+    "name": "American Nightmare 🇺🇸",
+    "created_at": "2026-11-29T14:47:58.000Z",
+    "conversation_id": "2127051949916704831"
    }
   },
   {
@@ -405,21 +504,22 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127182547973276112",
    "kind": "repost",
-   "text": "USAID funded 6,000+ journalists, 700+ media outlets, and 270+ media NGOs in 2023 ALONE.\n\nThey gave:\n- $2.6 million to the New York Times\n- $500k to the Associated Press\n- $9 million to Reuters\n- $3.2 million to the BBC\n- $32 million to Politico\n\nI always wondered how these “news",
+   "text": "USAID funded 6,000+ journalists, 700+ media outlets, and 270+ media NGOs in 2023 ALONE.\n\nThey gave:\n- $2.6 million to the New York Times\n- $500k to the Associated Press\n- $9 million to Reuters\n- $3.2 million to the BBC\n- $32 million to Politico\n\nI always wondered how these “news organizations” paid for staff, flights, and studios meanwhile I was sizing my backpack to avoid the extra $40 on my Spirit flight and brought my mom to film because I couldn’t afford a cameraman.\n\nThese “news organizations” are government-funded propaganda machines meant to cover for government corruption and push agendas. It makes sense now why they were so upset and investigated me before any fraud in our government.\n\nThis is why the media hates 𝕏 and independent journalists because it frees people from their “news.”",
    "urls": [],
    "metrics": {
-    "likes": 21409,
-    "reposts": 5695,
-    "replies": 836,
-    "quotes": 359
+    "likes": 21730,
+    "reposts": 5761,
+    "replies": 842,
+    "quotes": 361
    },
    "partial": true,
    "ref": {
     "id": "2127182335334568213",
     "author_id": "819432501982752768",
-    "username": "",
-    "name": "",
-    "created_at": "2026-11-29T23:26:04.000Z"
+    "username": "nickshirleyy",
+    "name": "Nick shirley",
+    "created_at": "2026-11-29T23:26:04.000Z",
+    "conversation_id": "2127182335334568213"
    }
   },
   {
@@ -432,21 +532,58 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127180400048877841",
    "kind": "repost",
-   "text": "Wanna know how USAID — the biggest money laundering scam in U.S. history — worked?\n\nTens of billions of taxpayer dollars were sent to USAID. They then contracted and subcontracted to Leftist NGOs and friends of Democrats. This is where the radical programming comes in — think https://t.co/BY4ALceSge",
+   "text": "Wanna know how USAID — the biggest money laundering scam in U.S. history — worked?\n\nTens of billions of taxpayer dollars were sent to USAID. They then contracted and subcontracted to Leftist NGOs and friends of Democrats. This is where the radical programming comes in — think Guatemalan sex changes, DEI programs around the world and Censorship operations.\n\nOn top of this insanity NGO execs got rich and donated money back to Democrat politicians while taxpayers are left holding the bag.\n\nIt’s infuriating, yet Democrats have said they want to supercharge this in January. The grift has to stop. No more.",
    "urls": [],
    "metrics": {
-    "likes": 4696,
-    "reposts": 1574,
-    "replies": 532,
-    "quotes": 81
+    "likes": 4728,
+    "reposts": 1584,
+    "replies": 534,
+    "quotes": 82
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127176773188096000/vid/avc1/1080x1920/sFprCUD4hVOh2zAp.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127176773188096000/img/Za6NeqaQD-yEIHk9.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127176773188096000/vid/avc1/320x568/juW9_rBwIPu7lCbt.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127176773188096000/vid/avc1/480x852/oB_updOEb1UZW_DY.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127176773188096000/vid/avc1/720x1280/u2PeGJRpQpZgm0kH.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127176773188096000/vid/avc1/1080x1920/sFprCUD4hVOh2zAp.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1920,
+     "duration_ms": 75103
+    }
+   ],
    "ref": {
     "id": "2127176960287944975",
     "author_id": "101852818",
     "username": "Eric_Schmitt",
     "name": "Eric Schmitt",
-    "created_at": "2026-11-29T23:04:43.000Z"
+    "created_at": "2026-11-29T23:04:43.000Z",
+    "conversation_id": "2127176960287944975"
    }
   },
   {
@@ -507,12 +644,12 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127156892028039246",
    "kind": "repost",
-   "text": "🚨 BREAKING OVERNIGHT: Elon Musk is amplifying shocking video of Biden USAID chief Samantha Power admitting American tax dollars were used to VET JUDGES in Ukraine on \"LGBTQI+\" and human rights criteria ‼️\n\nWhat on EARTH?!\n\n\"Part of what Ukraine is fighting for and part of what",
+   "text": "🚨 BREAKING OVERNIGHT: Elon Musk is amplifying shocking video of Biden USAID chief Samantha Power admitting American tax dollars were used to VET JUDGES in Ukraine on \"LGBTQI+\" and human rights criteria ‼️\n\nWhat on EARTH?!\n\n\"Part of what Ukraine is fighting for and part of what Russia is trying to squelch is liberalization.\"\n\n\"As we vet, as the Ukrainians vet, and we support programs to vet judges, their human rights credentials being assessed in this much more comprehensive way.\" 🤯\n\n\"The criteria by which Ukraine is going to need to meet the roadmap and so forth is going to entail much stronger protections than have existed in the past.\"\n\nA U.S. foreign aid agency was helping decide who sits on another country's courts\n\nAnd they also got involved in regime change.\n\nELON MUSK: \"USAID is responsible for a vast number of deaths due to their regime change operations, particularly in Ukraine.\"\n\nGlad DOGE SHUT IT DOWN. Release more files, ban it all by Congressional act!",
    "urls": [],
    "metrics": {
-    "likes": 21266,
-    "reposts": 8707,
-    "replies": 747,
+    "likes": 21294,
+    "reposts": 8719,
+    "replies": 748,
     "quotes": 305
    },
    "partial": true,
@@ -557,7 +694,8 @@
     "author_id": "763094579491008512",
     "username": "EricLDaugh",
     "name": "Eric Daugherty",
-    "created_at": "2026-11-29T12:58:31.000Z"
+    "created_at": "2026-11-29T12:58:31.000Z",
+    "conversation_id": "2127024407532937719"
    }
   },
   {
@@ -630,10 +768,19 @@
    "ref": {
     "id": "2127039993659142510",
     "author_id": "91478624",
-    "username": "",
-    "name": "",
+    "username": "Forbes",
+    "name": "Forbes",
     "created_at": "2026-11-29T14:00:27.000Z",
-    "text": "Meet the Dirty 30—the 30 Under 30 listees who’ve been charged with crimes, from crypto cons to identity theft.\nRead more: https://t.co/coqVb3YUFA\n\n📷: Drew Angerer via Getty Images, Tim Tadder for Forbes, Phillip Faraone via Getty Images, Forbes Africa, Stephanie Keith via https://t.co/z55r0p9RmP"
+    "text": "Meet the Dirty 30—the 30 Under 30 listees who’ve been charged with crimes, from crypto cons to identity theft.\nRead more: https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/?utm_source=ForbesMainTwitter&utm_medium=social&utm_campaign=ForbesMainTwitter\n\n📷: Drew Angerer via Getty Images, Tim Tadder for Forbes, Phillip Faraone via Getty Images, Forbes Africa, Stephanie Keith via Bloomberg, Bing Guan via Bloomberg, Guerin Blask for Forbes",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYTDgxmasAAir9D.jpg",
+      "width": 1080,
+      "height": 1350
+     }
+    ],
+    "conversation_id": "2127039993659142510"
    }
   },
   {
@@ -646,21 +793,58 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127144441072758796",
    "kind": "repost",
-   "text": "I wrote a song about letting AI think for us. Then I let AI make the video.\n\nOUTSOURCED THE DOUBT. Music in Suno, directed by Claude, shot with @grok Imagine, lip-sync by HeyGen.\n\nClaudia by @anabology https://t.co/jomCfdnzqB",
+   "text": "I wrote a song about letting AI think for us. Then I let AI make the video.\n\nOUTSOURCED THE DOUBT. Music in Suno, directed by Claude, shot with @grok Imagine, lip-sync by HeyGen.\n\nClaudia by @anabology",
    "urls": [],
    "metrics": {
-    "likes": 3718,
-    "reposts": 701,
+    "likes": 3727,
+    "reposts": 702,
     "replies": 366,
     "quotes": 144
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2125539245313912832/vid/avc1/1920x1080/LzUS4KL3QAtU1-CT.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2125539245313912832/img/cciReC_c7-iIKxbS.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2125539245313912832/vid/avc1/480x270/u3nYjGSXHcKLee7K.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2125539245313912832/vid/avc1/640x360/qJTy990P0B3U5Nyp.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2125539245313912832/vid/avc1/1280x720/GReIEFoNIFcGcHzq.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2125539245313912832/vid/avc1/1920x1080/LzUS4KL3QAtU1-CT.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 208750
+    }
+   ],
    "ref": {
     "id": "2125541386997092378",
     "author_id": "1716606998215544832",
-    "username": "",
-    "name": "",
-    "created_at": "2026-11-25T10:45:31.000Z"
+    "username": "sappyalien",
+    "name": "Alesia",
+    "created_at": "2026-11-25T10:45:31.000Z",
+    "conversation_id": "2125541386997092378"
    }
   },
   {
@@ -685,10 +869,47 @@
    "ref": {
     "id": "2125541386997092378",
     "author_id": "1716606998215544832",
-    "username": "",
-    "name": "",
+    "username": "sappyalien",
+    "name": "Alesia",
     "created_at": "2026-11-25T10:45:31.000Z",
-    "text": "I wrote a song about letting AI think for us. Then I let AI make the video.\n\nOUTSOURCED THE DOUBT. Music in Suno, directed by Claude, shot with @grok Imagine, lip-sync by HeyGen.\n\nClaudia by @anabology https://t.co/jomCfdnzqB"
+    "text": "I wrote a song about letting AI think for us. Then I let AI make the video.\n\nOUTSOURCED THE DOUBT. Music in Suno, directed by Claude, shot with @grok Imagine, lip-sync by HeyGen.\n\nClaudia by @anabology",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2125539245313912832/vid/avc1/1920x1080/LzUS4KL3QAtU1-CT.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2125539245313912832/img/cciReC_c7-iIKxbS.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2125539245313912832/vid/avc1/480x270/u3nYjGSXHcKLee7K.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2125539245313912832/vid/avc1/640x360/qJTy990P0B3U5Nyp.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2125539245313912832/vid/avc1/1280x720/GReIEFoNIFcGcHzq.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2125539245313912832/vid/avc1/1920x1080/LzUS4KL3QAtU1-CT.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 208750
+     }
+    ],
+    "conversation_id": "2125541386997092378"
    }
   },
   {
@@ -731,21 +952,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127139815753986436",
    "kind": "repost",
-   "text": "I have always been of the opinion that unpopularity earned by doing what is right is not unpopularity at all, but glory.\n\n-Cicero https://t.co/5QaZZS4Q7W",
+   "text": "I have always been of the opinion that unpopularity earned by doing what is right is not unpopularity at all, but glory.\n\n-Cicero",
    "urls": [],
    "metrics": {
-    "likes": 10756,
+    "likes": 10761,
     "reposts": 1718,
-    "replies": 151,
+    "replies": 152,
     "quotes": 80
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HLDaDiFWkAA3xeT.jpg",
+     "width": 447,
+     "height": 447
+    }
+   ],
    "ref": {
     "id": "2067391985443287488",
     "author_id": "1445602687790186499",
-    "username": "",
-    "name": "",
-    "created_at": "2026-06-17T23:40:34.000Z"
+    "username": "KnowsPascal",
+    "name": "Pascal",
+    "created_at": "2026-06-17T23:40:34.000Z",
+    "conversation_id": "2067391985443287488"
    }
   },
   {
@@ -758,21 +988,36 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127139390552252469",
    "kind": "repost",
-   "text": "Ben Hu, the Wuhan Institute of Virology scientist US officials reportedly identified as one of the first people sick with COVID-19, was named on $44 million in grants from Fauci's NIAID and USAID, including $38 million from USAID's PREDICT program.\n\nHis project: \"Understanding https://t.co/rs8BadGVC8",
+   "text": "Ben Hu, the Wuhan Institute of Virology scientist US officials reportedly identified as one of the first people sick with COVID-19, was named on $44 million in grants from Fauci's NIAID and USAID, including $38 million from USAID's PREDICT program.\n\nHis project: \"Understanding the Risk of Bat Coronavirus Emergence.\"\n\nThe CIA, FBI, and Energy Department now say COVID-19 most likely came from a lab.\n\nUSAID funded the Wuhan lab scientist studying novel bat coronaviruses, who US officials say was one of the world's first COVID-19 cases.\n\nCOVID-19 killed millions, wasted trillions, and shut down the world.\n\nObtained via FOIA by @WhiteCoatWaste\n(h/t @TheChiefNerd)",
    "urls": [],
    "metrics": {
-    "likes": 6090,
-    "reposts": 2077,
+    "likes": 6102,
+    "reposts": 2083,
     "replies": 320,
     "quotes": 213
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYT6khwa8AAHeE_.jpg",
+     "width": 1289,
+     "height": 1536
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYT8UySasAA_6Xr.jpg",
+     "width": 1061,
+     "height": 1347
+    }
+   ],
    "ref": {
     "id": "2127104198395445718",
     "author_id": "1085225533623783424",
     "username": "KanekoaTheGreat",
     "name": "KanekoaTheGreat",
-    "created_at": "2026-11-29T18:15:35.000Z"
+    "created_at": "2026-11-29T18:15:35.000Z",
+    "conversation_id": "2127104198395445718"
    }
   },
   {
@@ -844,7 +1089,38 @@
     "username": "Stellarixorine",
     "name": "Stellarix",
     "created_at": "2026-10-16T09:59:40.000Z",
-    "text": "This video never gets old 😍😍 https://t.co/TbF9sVPz4A"
+    "text": "This video never gets old 😍😍",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2111034279094628352/vid/avc1/720x1280/zXl9d08Q6wHdJWQy.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2111034279094628352/img/gE8YK3tFHGQS9xlq.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2111034279094628352/vid/avc1/320x568/MKvnOKExkNwgBGqm.mp4",
+        "w": 320,
+        "h": 568,
+        "br": 632000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2111034279094628352/vid/avc1/480x852/ld0ecGIIs-IoplOM.mp4",
+        "w": 480,
+        "h": 852,
+        "br": 950000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2111034279094628352/vid/avc1/720x1280/zXl9d08Q6wHdJWQy.mp4",
+        "w": 720,
+        "h": 1280,
+        "br": 2176000
+       }
+      ],
+      "width": 720,
+      "height": 1280,
+      "duration_ms": 32599
+     }
+    ],
+    "conversation_id": "2111034330801897759"
    }
   },
   {
@@ -872,6 +1148,14 @@
     "name": "DogeDesigner",
     "created_at": "2026-11-29T18:22:24.000Z",
     "text": "Elon Musk’s technical brilliance impressed the Stanford professor he once planned to work with.\n\nIn 2022, Stanford professor Bill Nix wrote to Elon after hearing him discuss battery technology. He called Elon’s explanation of the problems with using silicon in lithium batteries “spot on.” Elon's predictions for lithium-ion batteries all came true.\n\nNix had met Elon in 1995 and was the professor Elon planned to work with at Stanford.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYT_jSOa4AIMHKF.jpg",
+      "width": 842,
+      "height": 1149
+     }
+    ],
     "conversation_id": "2127105913467334795",
     "quote": {
      "id": "2127103635465064899",
@@ -967,11 +1251,47 @@
    "text": "ELON MUSK: “A lot of people believe that the earth can't sustain this level of human population, which is utterly untrue. It may seem in a crowded city that there are a lot of people, but actually if you look down on an airplane and , am I over a person at any given point in time when you're on an airplane? The answer is 99.9% of the time, no.\n\nLike if you flew from LA to New York and say your job is to drop a ball on someone and hit them, you would fail. So, all of the humans on earth can fit on one floor in the city of New York. The cross-sectional area of all humans, 8 billion humans, is small. So, we have this totally wrong idea that the earth is overpopulated when in fact it is underpopulated.”",
    "urls": [],
    "metrics": {
-    "likes": 3989,
-    "reposts": 843,
+    "likes": 3996,
+    "reposts": 845,
     "replies": 349,
     "quotes": 52
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127127296117235712/vid/avc1/1682x1080/mUzTh6BNqA5U6x0p.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127127296117235712/img/0P_EZe71YgYtdB0z.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127127296117235712/vid/avc1/420x270/YNLcOe_hGKUxV64c.mp4",
+       "w": 420,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127127296117235712/vid/avc1/560x360/8YpjmZRTwxRNU_xL.mp4",
+       "w": 560,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127127296117235712/vid/avc1/1120x720/-BePb7klFa8neIbv.mp4",
+       "w": 1120,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127127296117235712/vid/avc1/1682x1080/mUzTh6BNqA5U6x0p.mp4",
+       "w": 1682,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1682,
+     "height": 1080,
+     "duration_ms": 61490
+    }
+   ],
    "ref": {
     "id": "2127127345656111212",
     "author_id": "1389913567671975937",
@@ -1053,9 +1373,9 @@
    "text": "USAID funded Coronavirus research that killed millions of people!",
    "urls": [],
    "metrics": {
-    "likes": 36183,
-    "reposts": 10431,
-    "replies": 2051,
+    "likes": 36266,
+    "reposts": 10457,
+    "replies": 2055,
     "quotes": 554
    },
    "ref": {
@@ -1065,6 +1385,36 @@
     "name": "KanekoaTheGreat",
     "created_at": "2026-11-29T18:41:19.000Z",
     "text": "@RandPaul Asks Samantha Power: 'Did USAID Fund Coronavirus Research In Wuhan China?'\n\n\"Should we be funding the Academy of Military Medical Research in China? ...Some of the research proposals in 2018 were the Wuhan Insitute of Virology asking for money to create a virus with a furin cleavage site. A SARS-like coronavirus with a furin cleavage site. That's exactly what COVID-19 turned out to be.\"\n\n\"So we want to know if there were other research proposals you either granted or denied that were in the same vain as creating viruses that could have become COVID-19. We can't tell because you won't give us information... I now have 25 Senators that have sent you a letter, and you aren't responding... You are being dishonest.\"",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2127110084056821760/vid/avc1/1280x720/lN6KF9Fiqbq4lVrk.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127110084056821760/img/iI3fq0qeizwsf6XC.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2127110084056821760/vid/avc1/480x270/EAJqRbURx8jT6PT5.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127110084056821760/vid/avc1/640x360/ZovLbJXl2cBGCvMN.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127110084056821760/vid/avc1/1280x720/lN6KF9Fiqbq4lVrk.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       }
+      ],
+      "width": 1280,
+      "height": 720,
+      "duration_ms": 367552
+     }
+    ],
     "conversation_id": "2127110675965325638"
    }
   },
@@ -1149,6 +1499,20 @@
     "name": "KanekoaTheGreat",
     "created_at": "2026-11-29T18:15:35.000Z",
     "text": "Ben Hu, the Wuhan Institute of Virology scientist US officials reportedly identified as one of the first people sick with COVID-19, was named on $44 million in grants from Fauci's NIAID and USAID, including $38 million from USAID's PREDICT program.\n\nHis project: \"Understanding the Risk of Bat Coronavirus Emergence.\"\n\nThe CIA, FBI, and Energy Department now say COVID-19 most likely came from a lab.\n\nUSAID funded the Wuhan lab scientist studying novel bat coronaviruses, who US officials say was one of the world's first COVID-19 cases.\n\nCOVID-19 killed millions, wasted trillions, and shut down the world.\n\nObtained via FOIA by @WhiteCoatWaste\n(h/t @TheChiefNerd)",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYT6khwa8AAHeE_.jpg",
+      "width": 1289,
+      "height": 1536
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYT8UySasAA_6Xr.jpg",
+      "width": 1061,
+      "height": 1347
+     }
+    ],
     "conversation_id": "2127104198395445718"
    }
   },
@@ -1291,11 +1655,19 @@
    "text": "Throwback to when Elon Musk changed his 𝕏 profile to troll USAID. 🤣\n\nHe called out USAID for offering free circumcisions worldwide while charging US taxpayers ridiculously high prices.\n\nThen he renamed himself “Harry Bōlz” and changed his bio to “Circumcisions at a discount, now 50% off!”\n\n“I decided to compete for the business.” 😂",
    "urls": [],
    "metrics": {
-    "likes": 2976,
-    "reposts": 483,
+    "likes": 2979,
+    "reposts": 484,
     "replies": 198,
     "quotes": 36
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYTrfGRaMAAMgL7.jpg",
+     "width": 1125,
+     "height": 1125
+    }
+   ],
    "ref": {
     "id": "2127083851130585251",
     "author_id": "1389913567671975937",
@@ -1354,8 +1726,8 @@
    "text": "After Elon exposed USAID his Media coverage was 96% negative.\n\nWe now know why…\n\nUSAID paid the Media $270 million.\n\n6,200 Journalists\n710 Media Outlets\n280 Media NGOs\n\nAll paid by USAID with American taxpayer dollars to push propaganda on American taxpayers.\n\nInsanely corrupt.",
    "urls": [],
    "metrics": {
-    "likes": 34352,
-    "reposts": 9266,
+    "likes": 34382,
+    "reposts": 9272,
     "replies": 492,
     "quotes": 282
    },
@@ -1396,8 +1768,12 @@
     "conversation_id": "2127075055427563708",
     "quote": {
      "id": "2127012038471987306",
-     "unavailable": true,
-     "username": "edandersen"
+     "author_id": "15800716",
+     "username": "edandersen",
+     "name": "Ed Andersen",
+     "created_at": "2026-11-29T12:09:22.000Z",
+     "text": "I tried to pay for fried chicken at Family Mart on my Android phone and my entire Google Payments account got frozen, which stopped my AdSense, which suspended my YT channel from YPP\n\nI am not touching Gemini, Google Cloud or anything until all of this is untangled. Imagine a leaked Gemini API key and a post paid GCP bill dispute locking you out of 15 years of Google Photos\n\nJust horrifying. There should be zero AI or automated banning of peoples entire google accounts, just block individual services if there is an issue.",
+     "conversation_id": "2127012038471987306"
     }
    }
   },
@@ -1414,11 +1790,41 @@
    "text": "BREAKING: United Airlines now has Starlink installed on 735 aircraft!\n\n• 53% of daily flights with Starlink\n• 48% of its fleet equipped\n• Full rollout targeted by the end of 2027\n\nSpaceX is bringing fast, reliable Wi-Fi to more passengers, making flying even better with Starlink.",
    "urls": [],
    "metrics": {
-    "likes": 2651,
+    "likes": 2653,
     "reposts": 378,
-    "replies": 149,
+    "replies": 150,
     "quotes": 28
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127044006819606528/vid/avc1/1280x720/2NVMLAkNrxdmXBAc.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127044006819606528/img/m6Zj5B7rdudg5s4W.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127044006819606528/vid/avc1/480x270/ASRWc1JXy_L-qLc5.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127044006819606528/vid/avc1/640x360/44gb98P3AO_1THxv.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127044006819606528/vid/avc1/1280x720/2NVMLAkNrxdmXBAc.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 26943
+    }
+   ],
    "ref": {
     "id": "2127044049941025002",
     "author_id": "1389913567671975937",
@@ -1453,6 +1859,14 @@
     "name": "The Rabbit Hole",
     "created_at": "2026-11-29T17:41:41.000Z",
     "text": "The Woke Mind Virus in the New York Times & Washington Post",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYT2PICbQAASaby.jpg",
+      "width": 1236,
+      "height": 1076
+     }
+    ],
     "conversation_id": "2127095667621593428"
    }
   },
@@ -1469,11 +1883,19 @@
    "text": "INSANE 🚨 In just 4 years under Joe Biden, Democrats sent $166 BILLION to foreign countries through USAID\n\nHere are the top 10 highest paid countries USAID sent money to just from 2020-2024:\n\n- $30.8B Ukraine\n- $6.4B Ethiopia\n- $6.0B Jordan\n- $4.4B Afghanistan\n- $4.4B Democratic Republic of the Congo\n- $4.2B Yemen\n- $3.9B South Sudan\n- $3.9B Nigeria\n- $3.8B Syria\n- $3.3B Somalia\n- $52.0 billion was also disbursed to 149 additional countries\n- \"$42.9 billion more also went to global and regional programs\n\nThis is a criminal enterprise\n\nNobody should be paying an income tax. If we have this much tax money to send to foreign countries that through the USAID agency then we are being taxed way too much",
    "urls": [],
    "metrics": {
-    "likes": 4685,
-    "reposts": 1840,
-    "replies": 369,
+    "likes": 4690,
+    "reposts": 1843,
+    "replies": 370,
     "quotes": 145
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYSAHMEaUAAYsZP.jpg",
+     "width": 2700,
+     "height": 1760
+    }
+   ],
    "ref": {
     "id": "2127039886033371175",
     "author_id": "1099579684981944320",
@@ -1508,6 +1930,20 @@
     "name": "KanekoaTheGreat",
     "created_at": "2026-11-29T17:49:18.000Z",
     "text": "USAID funneled $53 million to EcoHealth Alliance, which funded coronavirus gain-of-function research at the Wuhan Institute of Virology, in the city where COVID-19 emerged.\n\nThe CIA, FBI, and Energy Department now say COVID-19 most likely came from a lab.\n\nMillions died.\n\nTrillions were lost.\n\nLives were destroyed.\n\nUSAID had a long history as a CIA front.\n\nFormer USAID Administrator John Gilligan admitted that \"at one time, many AID field offices were infiltrated from top to bottom with CIA people.\"\n\nIn 2005, USAID published a magazine called \"Democracy Rising\" taking credit for \"supporting\" color revolutions in Ukraine, Georgia, Kyrgyzstan and Lebanon.\n\nA 2006 US Embassy cable, published by WikiLeaks, laid out a strategy in Venezuela carried out largely through USAID: \"penetrating Chavez's political base,\" \"dividing Chavismo,\" and \"isolating Chavez internationally.\"\n\nIn 2014, the Associated Press revealed that USAID secretly funded a Twitter-like platform in Cuba designed to build political opposition.\n\nFrom 2009 to 2020, USAID partnered with EcoHealth Alliance on the PREDICT program, identifying 1,200 new viruses, training nearly 7,000 people, and supporting 60 research labs worldwide.\n\nThen COVID emerged in Wuhan, home to one of those labs.\n\nIn 2022, former EcoHealth Alliance Vice President Andrew Huff alleged that EcoHealth CEO Peter Daszak had ties to the CIA.\n\nIn 2023, a CIA whistleblower alleged that six of the seven analysts on the agency's COVID team favored a lab leak, and were offered money to change their conclusion.\n\nThe CIA didn't publicly lean toward a lab origin until January 25, 2025, when new Director John Ratcliffe declassified an assessment ordered under the Biden administration.\n\nThe CIA likely buried COVID-19's lab origin because USAID money funded it.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYTz7c0bcAAFyZX.jpg",
+      "width": 960,
+      "height": 960
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYTz8MxaAAAo1ni.png",
+      "width": 844,
+      "height": 638
+     }
+    ],
     "conversation_id": "2127097583487369489"
    }
   },
@@ -1536,6 +1972,26 @@
     "name": "KanekoaTheGreat",
     "created_at": "2026-11-29T17:23:33.000Z",
     "text": "In 2005, USAID published a magazine called \"Democracy Rising\" taking credit for \"supporting\" color revolutions in Ukraine, Georgia, Kyrgyzstan and Lebanon.\n\nUS aid trained thousands of journalists, lawyers, judges and party leaders, and helped fund a poll that contradicted Ukraine's official election result, among other initiatives.\n\nIn its own words:\n\n🇺🇦 UKRAINE: Orange Revolution, 2004\n• The news director of Channel 5, which covered the Maidan 15 days nonstop and was the only channel on it at first, was trained by Internews, a USAID-funded NGO\n• US aid helped pay for the poll showing Yushchenko won. Its director said the poll \"made people go to the street,\" and the Supreme Court used it to throw out the official count.\n• An election official who disavowed the government's victory had been through democracy training\n\n🇬🇪 GEORGIA: Rose Revolution, 2003\n• The Liberty Institute, US-funded since 1996, called the revolution \"the climax of these efforts\"\n• US grants paid ABA, IRI and NDI to train judges, journalists, MPs and party leaders\n• Tbilisi's former mayor: \"Under U.S. assistance, new leaders were born\"\n\n🇰🇬 KYRGYZSTAN: Tulip Revolution, 2005\n• Grants trained journalists in reporting and party members in organizing and get-out-the-vote\n\n🇱🇧 LEBANON: Cedar Revolution, 2005\n• USAID and the State Department provided election support\n\nUSAID was a regime change operation.\n\nArchived USAID website:\nhttps://web.archive.org/web/20060130080730/http://www.usaid.gov/press/frontlines/fl_jan06/democracy.htm",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYTqTMIacAA7wmm.jpg",
+      "width": 1046,
+      "height": 1195
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYTqT3xakAA77R8.jpg",
+      "width": 1050,
+      "height": 1643
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYTqU0-bAAA7dJ4.jpg",
+      "width": 1170,
+      "height": 1422
+     }
+    ],
     "conversation_id": "2127091106873745790"
    }
   },
@@ -1575,8 +2031,8 @@
    "text": "This disgracefully homophobic message tells young, same-sex attracted girls they're bad and wrong for not wanting to sleep with cross-dressing, heterosexual men who've appropriated the word 'lesbian' because it gives them a pornified thrill.",
    "urls": [],
    "metrics": {
-    "likes": 50482,
-    "reposts": 5181,
+    "likes": 50495,
+    "reposts": 5182,
     "replies": 872,
     "quotes": 219
    },
@@ -1589,8 +2045,20 @@
     "conversation_id": "2126800355010998337",
     "quote": {
      "id": "2126662391349858808",
-     "unavailable": true,
-     "username": "free_equal"
+     "author_id": "1410372553",
+     "username": "free_equal",
+     "name": "UN Free & Equal",
+     "created_at": "2026-11-28T13:00:00.000Z",
+     "text": "Did you know that the lesbian community is very diverse? Lesbians may have any gender expression, body type or sex characteristics. They may also be of any race or ethnicity, class or background. We celebrate them ALL! #CelebrateDiversity",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HWtZetVX0AAFm-y.jpg",
+       "width": 1080,
+       "height": 1351
+      }
+     ],
+     "conversation_id": "2126662391349858808"
     }
    }
   },
@@ -1630,11 +2098,19 @@
    "text": "USAID spent $75M of your own money selling you on the Ukraine war. And it worked. Lotta people still have the Ukraine flags in their bio.\nAll politics is storytelling. You can wage any war as long as you sell it first. Only one side seems to understand how this works.",
    "urls": [],
    "metrics": {
-    "likes": 24275,
-    "reposts": 6985,
+    "likes": 24281,
+    "reposts": 6986,
     "replies": 693,
     "quotes": 187
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYNhR09XsAACBlc.jpg",
+     "width": 1600,
+     "height": 1589
+    }
+   ],
    "ref": {
     "id": "2126650411394146485",
     "author_id": "23395456",
@@ -1644,8 +2120,42 @@
     "conversation_id": "2126650411394146485",
     "quote": {
      "id": "2117942043951415574",
-     "unavailable": true,
-     "username": "spencerpratt"
+     "author_id": "23395456",
+     "username": "spencerpratt",
+     "name": "Spencer Pratt",
+     "created_at": "2026-11-04T11:28:27.000Z",
+     "text": "We're in a new era of communication, and only one side seems to be living in it. The old guard consultant class is about to be relegated to the dustbin of history.\n\nIf you think that high prices lost the election for the right, you don't understand marketing. Humans have no problem paying a premium for a good quality brand. Notice the word \"brand\", not \"product\". Are Nikes better than New Balance? Nope. But the brand is better. And notice what happened when they tinkered with the brand and screwed their core narrative? Nike stock fell through the basement. Did the product change? Nope. The brand did.\n\nIt's not the product, it's the brand. Results don't sell the product, the storytelling does. Will these newly-elected commies lower prices? Of course not. Are they gonna get you free healthcare? No, your insurance is gonna get even worse, just like it did the last time they tried socialized medicine. They're not going to do anything they've sold you, but...like Saul Goodman said: if you're committed enough, you can make any story work.\n\nThe committed storytelling of a couple insane podcasters was enough to fracture an entire political coalition from their own side in less than 2 years...they have zero power, zero credibility, they've never actually governed anything nor produced any results, but...they're good storytellers, and that's all that matters. Are they telling a good story? No, it's atrocious, but they're telling their atrocious story effectively and compellingly.\n\nIt is 100% true that everything's too damn expensive, and we all know that inflated prices are always sticky. Does anyone know that it's entirely the result of shutting down the global economy over the flu and (both naive republicans and democrats) printing infinity dollars for several years? Nope...because nobody has effectively told that story, and it's an unsexy story to tell. \"Free stuff!\" is a VERY easy story to tell, and when everyone's gotta take out a second mortgage just to pay their insurance premiums, \"free healthcare\" is an unbeatable story. It doesn't matter that \"free healthcare\" doesn't exist and socialized medicine is a terrible product...it's not the product, it's the brand. And \"FREE!\" is a great brand.\n\nYou can't get mad at people for having the financial literacy of a 9 year old. I mean, you can, but they outnumber you a million to one, so it's not going to be productive. You need to figure out how to make an unsexy story sexy, or else the \"free stuff!\" crowd is going to eat your lunch every time. If you give people a choice between earning a six pack on a treadmill or taking Ozempic, they're gonna choose Ozempic...they don't care about the side effects. If you give people a choice between fiscal discipline or free stuff...guess what they'll pick? They don't care about the side effects.\n\nWith projected growth of 5%, the economy right now is stronger than it's been in generations. Is that the story you hear? Nope. Is that the vibe you feel? Absolutely not, especially when every time you fill up your gas tank, it feels like a diesel enema.\n\nIt's not the product, it's the brand. A great product can fall into oblivion with bad messaging...a single bad review from one effective storyteller can tank a restaurant. The \"influencer economy\" is lucrative for a reason; everybody inherently understands the importance of effective storytelling...except the right. Zohran Mamdani gets it...he has an army of influencers on staff. In a perfect metaphor of this transitional phase of old guard vs new wave political messaging, Zohran nuked the Vice President into oblivion with maybe the biggest ratio in the history of the internet. By simply posting the subway assistant meme, Mamdani got 2 MILLION likes, quoting a post from the VP that had only 10K likes. If you're reading that sentence thinking \"this is fucking ridiculous, you're talking about social media likes as political analysis now?\"...you are the problem.\n\nYes, this stuff matters. Rizz matters. The President did a masterful job of this kind of retail politics in his historic 2024 campaign...you can be angry that this is what politics has been reduced to, but you can either adapt or die.\n\n\"No the problem is, you didn't deliver enough for the American people!\" Are you a moron? Since when does anybody care about that? What have democrats delivered for Californians in the last 20 years? Unmitigated wildfires, homeless drug zombies everywhere, roads that look like Fallujah in 2004...people don't care about results. They think they care about results. That want you to believe they care about results, just as Nike wants you to believe their shoes are better than New Balance...but at the end of the day, all people really care about is the swoosh.\n\nAdapt or die.",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2117930212994236418/vid/avc1/1280x720/LFsTYjUj3UTNUxKi.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2117930212994236418/img/FCgUvvM_kTKemOLN.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2117930212994236418/vid/avc1/480x270/xw_VlfSiLs_GbT1N.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2117930212994236418/vid/avc1/640x360/z2EDCcuJYOcl-Pzy.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2117930212994236418/vid/avc1/1280x720/LFsTYjUj3UTNUxKi.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        }
+       ],
+       "width": 1280,
+       "height": 720,
+       "duration_ms": 9068
+      }
+     ],
+     "conversation_id": "2117942043951415574"
     }
    }
   },
@@ -1674,6 +2184,14 @@
     "name": "Rothmus 🏴",
     "created_at": "2026-11-29T16:23:24.000Z",
     "text": "USAID wasted billions on projects that barely worked, barely existed, caused more harm than good, or funded the wrong people",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYTkUXLXQAEe6LS.jpg",
+      "width": 1080,
+      "height": 1350
+     }
+    ],
     "conversation_id": "2127075967751643390"
    }
   },
@@ -1702,6 +2220,42 @@
     "name": "Katie Miller",
     "created_at": "2026-11-29T16:20:39.000Z",
     "text": "“I'm actually very proud of the work we've done with USAID. For example, I don't regret cutting $10 million for male circumcisions in Mozambique.\n\n“I don't know how that makes us stronger and more prosperous as a nation.\n\n“We spent $227,000 for Big Cat's YouTube channel from USAID.\n\n“We spent $14,000,000 for social cohesion in Mali, whatever the hell that means.”",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2069476534633783296/vid/avc1/1320x1028/_EcopA79IpOutoiG.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2069476534633783296/img/rLSk72nzTgzekT8j.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2069476534633783296/vid/avc1/346x270/FDmI8RyU5u48fwVa.mp4",
+        "w": 346,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2069476534633783296/vid/avc1/462x360/Bu1Cht_yBnsOK08O.mp4",
+        "w": 462,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2069476534633783296/vid/avc1/924x720/Ke2yWqN65I-Oz3MY.mp4",
+        "w": 924,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2069476534633783296/vid/avc1/1320x1028/_EcopA79IpOutoiG.mp4",
+        "w": 1320,
+        "h": 1028,
+        "br": 10368000
+       }
+      ],
+      "width": 1320,
+      "height": 1028,
+      "duration_ms": 39521
+     }
+    ],
     "conversation_id": "2127075274085007580"
    }
   },
@@ -1730,6 +2284,42 @@
     "name": "Eric Daugherty",
     "created_at": "2026-11-28T13:04:18.000Z",
     "text": "🔥 BOOM: Elon Musk just scored total vindication on DOGE dismantling USAID's fraud, and he was SPOT-ON when he destroyed this Economist interviewer for claiming \"people died\" because of it\n\n\"ZERO died because of DOGE. 0 POINT 0!\"\n\n\"When funding is stopped for a fraudulent organization, do you think they're going to say: 'Please keep funding the fraud!' Or do you think they're going to come up with a sad story that sounds sympathetic in order to get the funding restored? OBVIOUSLY it will be the latter. And that's EXACTLY what they did.\"\n\nREPORTER: The cuts certainly caused suffering\n\nELON: No.\n\nREPORTER: You don't buy that at all?\n\nELON: It caused a lot of COMPLAINING\n\nREPORTER: You don't believe any kid in Africa died because of the suddenness with which—\n\nELON: ZERO! How many NGOs could step in? There are literally tens of thousands of NGOs. The Gates Foundation has $50B. What about them? What about any number of organizations?\n\n👏🏻👏🏻",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2126663082168528896/vid/avc1/1920x1080/bXlRu9cEmp95pN79.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126663082168528896/img/gm2B9eG47OzA_Y3y.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2126663082168528896/vid/avc1/480x270/Udrh0K0NSGv1uoqi.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126663082168528896/vid/avc1/640x360/02VL-KFZpo8qaeI7.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126663082168528896/vid/avc1/1280x720/ruEVOJvNqKNnTwbf.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126663082168528896/vid/avc1/1920x1080/bXlRu9cEmp95pN79.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 127445
+     }
+    ],
     "conversation_id": "2126663474562404458"
    }
   },
@@ -1762,7 +2352,7 @@
      "id": "2127041347140112509",
      "author_id": "1900557217129975808",
      "username": "SeanParnellASW",
-     "name": "",
+     "name": "Sean Parnell",
      "created_at": "2026-11-29T14:05:50.000Z",
      "text": "The Department has no record of any Central Command report to the Office of the Secretary of War on this subject.\n\nWe informed the Washington Post of this fact, but they published anyway. https://twitter.com/TaraCopp/status/2126786194319294496",
      "conversation_id": "2127041347140112509"
@@ -1794,6 +2384,14 @@
     "name": "X Freeze",
     "created_at": "2026-11-29T17:26:02.000Z",
     "text": "The Washington Post published an incredibly serious allegation against SpaceX despite being explicitly told by the company WEEKS AGO that the story was false\n\nThe Pentagon also informed them before publication that it had no record of any CENTCOM report to the Secretary of War's office on this subject\n\nSpaceX has no evidence, either internally or from the Pentagon, that Starlink was used by Iranian forces\n\nYet the Washington Post went ahead and published the story anyway\n\nEven worse, this comes the very same week Iran threatened Starlink again, having previously declared both SpaceX and Starlink military targets\n\nYou don't get to accuse an American company of enabling attacks against American troops and treat the burden of proof as optional\n\nThe Washington Post needs to retract the entire article and publicly apologize to SpaceX and the American people\n\nThey keep proving to themselves what a fake publication they are... They just became an incredibly good source for propaganda and fake news",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYTypvNaYAAN9Wz.jpg",
+      "width": 1924,
+      "height": 2116
+     }
+    ],
     "conversation_id": "2127091730545815867"
    }
   },
@@ -1810,11 +2408,41 @@
    "text": "ELON MUSK: \"What I've learned is that legacy media propaganda is very effective at making you believe things that aren't true.\"\n\nSend your friends links to 𝕏 so that they know what’s really going on.",
    "urls": [],
    "metrics": {
-    "likes": 4613,
+    "likes": 4614,
     "reposts": 1249,
     "replies": 212,
     "quotes": 39
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2126996083851296768/vid/avc1/1280x720/VnlYhdjLrKPSi_B-.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2126996083851296768/img/Rn5rkax2Zt1kQHSR.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2126996083851296768/vid/avc1/480x270/fD_waYjkVTsDV3yI.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126996083851296768/vid/avc1/640x360/GUPPuqonIZdDB6t9.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126996083851296768/vid/avc1/1280x720/VnlYhdjLrKPSi_B-.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 59456
+    }
+   ],
    "ref": {
     "id": "2126996159411736633",
     "author_id": "1389913567671975937",
@@ -1837,11 +2465,19 @@
    "text": "BREAKING SpaceX has confirmed that the Washington Post’s Starlink-Iran story is fake news.\n\nThe Pentagon also confirmed it has no record of the military report mentioned in the story.\n\nShare this with your friends who still trust the legacy media. They deserve to know the truth.",
    "urls": [],
    "metrics": {
-    "likes": 4261,
+    "likes": 4263,
     "reposts": 1498,
     "replies": 205,
     "quotes": 81
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYTv77UbUAAgkG6.jpg",
+     "width": 1125,
+     "height": 1125
+    }
+   ],
    "ref": {
     "id": "2127088745208070301",
     "author_id": "1389913567671975937",
@@ -1864,11 +2500,41 @@
    "text": "ELON MUSK: \"Doesn't it seem weird that the legacy media all says the same thing at the same time using the same phrases. They don't even bother picking up the thesaurus.\"\n\nPeople who are not on 𝕏 have no idea what is actually happening in the world. They are living in a completely different reality.\n\nInvite your family and friends to this platform and do your part in sharing the truth.\n\nShare 𝕏 links.",
    "urls": [],
    "metrics": {
-    "likes": 8400,
-    "reposts": 2784,
+    "likes": 8408,
+    "reposts": 2786,
     "replies": 431,
     "quotes": 112
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127009372576649216/vid/avc1/720x720/G8A5BMMBXHn83s3v.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127009372576649216/img/ZeEylPZOs6JdcRKy.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127009372576649216/vid/avc1/320x320/DnOz552aJczg5qXL.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127009372576649216/vid/avc1/540x540/227i8mQqipmMqliY.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127009372576649216/vid/avc1/720x720/G8A5BMMBXHn83s3v.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      }
+     ],
+     "width": 720,
+     "height": 720,
+     "duration_ms": 56052
+    }
+   ],
    "ref": {
     "id": "2127009404805583026",
     "author_id": "1389913567671975937",
@@ -1983,6 +2649,26 @@
     "name": "Eric Schmitt",
     "created_at": "2026-11-29T15:29:57.000Z",
     "text": "USAID was the Left’s slush fund to use you tax dollars to pay their friends and their NGOs.\n\nFor example, the Biden Admin awarded $4 million of your tax dollars to the far-left American Bar Association.\n\nWhat for? “Strengthening human rights, information integrity, equality, and democracy for the LGBTQI+ population in the western Balkans.” That’s what “foreign aid” means to Democrats.\n\nUSAID was a corrupt scam.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYTKCt6XwAAC_B9.jpg",
+      "width": 1110,
+      "height": 1118
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYTKCuEX0AEPmmm.jpg",
+      "width": 1118,
+      "height": 838
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYTKCt6XcAAA_op.jpg",
+      "width": 1151,
+      "height": 888
+     }
+    ],
     "conversation_id": "2127062516811399265"
    }
   },
@@ -1999,7 +2685,7 @@
    "text": "Yeah, Ani is back. :)",
    "urls": [],
    "metrics": {
-    "likes": 1583,
+    "likes": 1584,
     "reposts": 214,
     "replies": 167,
     "quotes": 61
@@ -2043,8 +2729,8 @@
    "ref": {
     "id": "2126936817245028800",
     "author_id": "1727624024820527104",
-    "username": "",
-    "name": "",
+    "username": "ocak_naufal",
+    "name": "Naufal",
     "created_at": "2026-11-29T07:10:28.000Z",
     "conversation_id": "2126936817245028800",
     "quote": {
@@ -2057,7 +2743,8 @@
      "reply_to": {
       "id": "2126624413114347610",
       "username": "tetsuoai"
-     }
+     },
+     "conversation_id": "2126624413114347610"
     }
    }
   },
@@ -2074,22 +2761,26 @@
    "text": "The Department has no record of any Central Command report to the Office of the Secretary of War on this subject.\n\nWe informed the Washington Post of this fact, but they published anyway.",
    "urls": [],
    "metrics": {
-    "likes": 8631,
+    "likes": 8637,
     "reposts": 1564,
-    "replies": 509,
+    "replies": 510,
     "quotes": 152
    },
    "ref": {
     "id": "2127041347140112509",
     "author_id": "1900557217129975808",
-    "username": "",
-    "name": "",
+    "username": "SeanParnellASW",
+    "name": "Sean Parnell",
     "created_at": "2026-11-29T14:05:50.000Z",
     "conversation_id": "2127041347140112509",
     "quote": {
      "id": "2126786194319294496",
-     "unavailable": true,
-     "username": "TaraCopp"
+     "author_id": "2342371519",
+     "username": "TaraCopp",
+     "name": "Tara Copp",
+     "created_at": "2026-11-28T21:11:57.000Z",
+     "text": "EXCLUSIVE:  Iran was able to use Starlink to help it wage attacks against U.S. troops w/ @nakashimae @AlexHortonTX and @lizzadwoskin https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+     "conversation_id": "2126786194319294496"
     }
    }
   },
@@ -2233,8 +2924,8 @@
     "quote": {
      "id": "2126767186270470290",
      "author_id": "1543121",
-     "username": "danielmiessler",
-     "name": "",
+     "username": "DanielMiessler",
+     "name": "ᴅᴀɴɪᴇʟ ᴍɪᴇssʟᴇʀ 🛡️",
      "created_at": "2026-11-28T19:56:25.000Z",
      "text": "This is great, and it's what I tell people as well.\n\nWe massively hobble our own AIs by not expecting enough from them.\n\nAssume it's a super-genius. It will let you down sometimes, but more often than not it will surprise you.\n\nAnd every month or so its capabilities will improve, so you have to keep pushing it with these types of ambitious prompts.",
      "conversation_id": "2126767186270470290"
@@ -2262,8 +2953,8 @@
    "ref": {
     "id": "2126767186270470290",
     "author_id": "1543121",
-    "username": "danielmiessler",
-    "name": "",
+    "username": "DanielMiessler",
+    "name": "ᴅᴀɴɪᴇʟ ᴍɪᴇssʟᴇʀ 🛡️",
     "created_at": "2026-11-28T19:56:25.000Z",
     "text": "This is great, and it's what I tell people as well.\n\nWe massively hobble our own AIs by not expecting enough from them.\n\nAssume it's a super-genius. It will let you down sometimes, but more often than not it will surprise you.\n\nAnd every month or so its capabilities will improve, so you have to keep pushing it with these types of ambitious prompts.",
     "conversation_id": "2126767186270470290",
@@ -2303,6 +2994,14 @@
     "name": "Brian Roemmele",
     "created_at": "2026-11-29T03:12:08.000Z",
     "text": "BOOM!\n\nGrok Bot is 20% of ALL AI agentic orders for Cyberweek thus far!\n\nBeats Chat GPT for the first time!\n\n- Grok Bot  20% Averge ticket $281\n- ChatGPT 18% Averge ticket $241\n(Meta had bogus results because of the intergration into its own shopping system).\n\nForter Intelligence is tracking agentic orders (orders placed by AI agents themselves) live across its merchant network during Cyber Week 2026.\n\nLive Cyber Week figures (Nov 26–29, 2026, refreshed hourly):\n\nAgentic orders: 112× vs. the same days in 2025\n\nAverage agentic order value: $224 vs. $99 for direct (human) purchases\n\nTotal GMV Forter approved (agents + people): $6.3B, +18% year-over-year\n\nWhat AI agents spend per order\n\nThis peak season the average agentic order on Forter's network is $224, against $99 for direct purchases.\n\nOver the latest 90 days it's $237 (Aug 30 – Nov 27, 2026).\n\nBy size: 26% under $50, 46% $50–$200, 18% $200–$500, 6% $500–$1,000 and 4% over $1,000.\n\nBy industry: travel $508, physical goods $249, digital goods $133 and food delivery $119.\n\nHow AI agents check out\n\nAgents buy in one of two ways. Protocol agents, ChatGPT and Google, check out through commerce protocols (OpenAI's Agentic Commerce Protocol and Google's Universal Commerce Protocol), where the store hands the agent its checkout.\n\nScraper agents, Muse, Instinct, Grok and ChatGPT Agent, drive the store's own pages like a shopper would: browse, add to cart, fill in the forms and http://pay.In the week of Nov 16, 2026, 80% of agentic orders on Forter's network went through the store's own pages and 20% through a protocol.\n\nIn the week of Aug 31, 2026, the store's pages had 12%.ACP vs UCP vs AP2 compares the protocols.\n\nGetting a store ready for agentic BFCM\n\nDon't block agents with the bots. Scraper agents look like the automation that bot rules stop, so blanket challenges on automated browsers turn their customers away on the busiest days of the year.\n\nJudge the identity and intent behind the order instead (AI agent fraud).\n\nRecognize agents that sign their requests.\n\nVisa's Trusted Agent Protocol (Visa) and Web Bot Auth (Cloudflare) let an agent prove who it is on every request.\n\nMake the store readable to agents.\n\nAgents pick products from what they can read: structured product data, prices and stock they can parse, a checkout they can complete.\n\nThe free AI readiness check scans a store for what agents need.\n\nOffer protocol checkout where you can. Protocol agents can only buy where the store supports their protocol (ACP vs UCP vs AP2).\n\nExpect fraud to automate too.\n\nThe season's fraud rings use the same tools; Black Friday fraud covers the attacks that peak over Cyber Week and how to prevent them.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYQtut9bQAA1aGU.png",
+      "width": 796,
+      "height": 384
+     }
+    ],
     "conversation_id": "2126876837020368972"
    }
   },
@@ -2359,7 +3058,7 @@
     "id": "2126803079291142450",
     "author_id": "25246881",
     "username": "samsheffer",
-    "name": "",
+    "name": "Sam Sheffer",
     "created_at": "2026-11-28T22:19:02.000Z",
     "conversation_id": "2126803079291142450"
    }
@@ -2389,6 +3088,42 @@
     "name": "X Freeze",
     "created_at": "2026-11-29T08:27:17.000Z",
     "text": "Elon Musk told the truth about USAID before anyone else, and exposed just how dark and corrupt it really was\n\n“As we dug into USAID, it became apparent that what we have here is not an apple with a worm in it, but we have actually just a ball of worms\n\nIf you have an apple with a worm in it, you can take the worm out\n\nIf you have a whole ball of worms, it's hopeless\n\nUSAID is a ball of worms. There is no apple. And when there is no apple, you just need to get rid of the whole thing\n\nThat's why it's got to go. It's beyond repair”",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2126955868348665856/vid/avc1/1620x1080/8odnYioSo03Yqg5P.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126955868348665856/img/0RP3kiNe4JAgNPRb.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2126955868348665856/vid/avc1/404x270/wsOHN2BkMfgBSonM.mp4",
+        "w": 404,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126955868348665856/vid/avc1/540x360/jD9dJX5rJGiycV90.mp4",
+        "w": 540,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126955868348665856/vid/avc1/1080x720/yW8T2CgJctHiHmv3.mp4",
+        "w": 1080,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126955868348665856/vid/avc1/1620x1080/8odnYioSo03Yqg5P.mp4",
+        "w": 1620,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1620,
+      "height": 1080,
+      "duration_ms": 39766
+     }
+    ],
     "conversation_id": "2126956149291532778"
    }
   },
@@ -2402,24 +3137,46 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126960498440618367",
    "kind": "repost",
-   "text": "There are several cohorts in which around 1% of people do the majority of all the crimes.\n\nIn Atlanta, 0.2% of the city does 40% of the crime.\n\nIn New York City, 0.0064% do 44% of the shoplifting! https://t.co/76TuNDqUzS https://t.co/1b1tkKfPVM",
+   "text": "There are several cohorts in which around 1% of people do the majority of all the crimes.\n\nIn Atlanta, 0.2% of the city does 40% of the crime.\n\nIn New York City, 0.0064% do 44% of the shoplifting!",
    "urls": [],
    "metrics": {
-    "likes": 5746,
+    "likes": 5751,
     "reposts": 815,
     "replies": 149,
     "quotes": 69
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYRa52EXoAEXRVY.jpg",
+     "width": 3000,
+     "height": 2079
+    }
+   ],
    "ref": {
     "id": "2126925103795769563",
     "author_id": "1637507099558027267",
     "username": "cremieuxrecueil",
     "name": "Crémieux",
     "created_at": "2026-11-29T06:23:55.000Z",
+    "conversation_id": "2126925103795769563",
     "quote": {
      "id": "2126924415149789544",
-     "unavailable": true
+     "author_id": "1637507099558027267",
+     "username": "cremieuxrecueil",
+     "name": "Crémieux",
+     "created_at": "2026-11-29T06:21:11.000Z",
+     "text": "My latest article documents that crime is done by VERY FEW people and it explains the consequences of that.\n\nLink: https://www.cremieux.xyz/p/there-arent-many-criminals",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYRaex4W4AAt7Bm.jpg",
+       "width": 1080,
+       "height": 1920
+      }
+     ],
+     "conversation_id": "2126924415149789544"
     }
    }
   },
@@ -2472,7 +3229,16 @@
     "username": "XFreeze",
     "name": "X Freeze",
     "created_at": "2026-11-28T16:36:26.000Z",
-    "text": "Tesla Model Y is now the #2 best-selling car in Europe in 2026, competing against every gasoline, diesel, hybrid and fully electric vehicle 🇪🇺\n\nEurope's best-selling cars from January through October 2026:\n\n• #1 Dacia Sandero - 181,080\n• #2 Tesla Model Y - 175,862\n• #3 https://t.co/C1rHoX0P5B"
+    "text": "Tesla Model Y is now the #2 best-selling car in Europe in 2026, competing against every gasoline, diesel, hybrid and fully electric vehicle 🇪🇺\n\nEurope's best-selling cars from January through October 2026:\n\n• #1 Dacia Sandero - 181,080\n• #2 Tesla Model Y - 175,862\n• #3 Volkswagen Golf - 168,263\n\nModel Y registrations are up 51.6% year over year\n\nNow look at the difference in starting prices in Germany:\n\n• Dacia Sandero - €13,790\n• Tesla Model Y - €39,990\n\nDespite costing nearly THREE TIMES as much as the Dacia Sandero, Tesla Model Y is competing for the title of Europe's best-selling car\n\nModel Y has already overtaken the Volkswagen Golf and is just 5,218 vehicles away from reclaiming the #1 spot, with two months of registration data still to come",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYOds2PawAEZqDq.jpg",
+      "width": 1200,
+      "height": 1200
+     }
+    ],
+    "conversation_id": "2126716858045018223"
    }
   },
   {
@@ -2548,7 +3314,8 @@
     "username": "cb_doge",
     "name": "DogeDesigner",
     "created_at": "2026-11-29T07:48:42.000Z",
-    "text": "USAID was a criminal organization that funded bioweapons, censorship & global coups with your tax dollars.\n\nIt was never about helping the poor. It was a viper’s nest of radical-left corruption, waste, and anti-America operations.\n\n• $53 MILLION funneled to EcoHealth Alliance"
+    "text": "USAID was a criminal organization that funded bioweapons, censorship & global coups with your tax dollars.\n\nIt was never about helping the poor. It was a viper’s nest of radical-left corruption, waste, and anti-America operations.\n\n• $53 MILLION funneled to EcoHealth Alliance for gain-of-function research at the Wuhan lab - research that created COVID-19\n\n• Pushed censorship laws across Europe and pressured advertisers to boycott any media that wasn’t left-wing\n\n• Funded Smartmatic election systems + color revolutions to interfere in foreign governments (including Poland’s PiS)\n\n• Threatened Sen. Joni Ernst with lawsuits when she tried to audit their books\n\n• Approved $6 million+ in recent shady contracts (including $1.2M to Deloitte for “HR services”) while massively overcharging taxpayers for circumcisions worldwide\n\nUSAID was a Deep State slush fund.",
+    "conversation_id": "2126946439217697247"
    }
   },
   {
@@ -2561,21 +3328,24 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126956416321847692",
    "kind": "repost",
-   "text": "BREAKING: USAID Laundered Nearly $1 Trillion to George Soros and Related Organizations to Destroy America https://t.co/GD0Gw9hY7y",
-   "urls": [],
+   "text": "BREAKING: USAID Laundered Nearly $1 Trillion to George Soros and Related Organizations to Destroy America https://joehoft.com/breaking-usaid-laundered-nearly-1-trillion-george-soros/",
+   "urls": [
+    "https://joehoft.com/breaking-usaid-laundered-nearly-1-trillion-george-soros/"
+   ],
    "metrics": {
-    "likes": 18845,
-    "reposts": 7841,
-    "replies": 1033,
-    "quotes": 561
+    "likes": 18854,
+    "reposts": 7843,
+    "replies": 1034,
+    "quotes": 562
    },
    "partial": true,
    "ref": {
     "id": "2126719025317323176",
     "author_id": "1663885502540398595",
-    "username": "",
-    "name": "",
-    "created_at": "2026-11-28T16:45:02.000Z"
+    "username": "realJoeHoft",
+    "name": "Joe Hoft",
+    "created_at": "2026-11-28T16:45:02.000Z",
+    "conversation_id": "2126719025317323176"
    }
   },
   {
@@ -2588,11 +3358,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126956311023866271",
    "kind": "repost",
-   "text": "USAID was just communism. People who think communism is great still love it. Those who don't, don't. https://t.co/z23hxq5heD",
+   "text": "USAID was just communism. People who think communism is great still love it. Those who don't, don't.",
    "urls": [],
    "metrics": {
-    "likes": 2879,
-    "reposts": 338,
+    "likes": 2880,
+    "reposts": 339,
     "replies": 66,
     "quotes": 9
    },
@@ -2603,13 +3373,15 @@
     "username": "xenocosmography",
     "name": "Xenocosmography",
     "created_at": "2026-11-29T04:38:38.000Z",
+    "conversation_id": "2126898606334750988",
     "quote": {
      "id": "2126719025317323176",
      "author_id": "1663885502540398595",
-     "username": "",
-     "name": "",
+     "username": "realJoeHoft",
+     "name": "Joe Hoft",
      "created_at": "2026-11-28T16:45:02.000Z",
-     "text": "BREAKING: USAID Laundered Nearly $1 Trillion to George Soros and Related Organizations to Destroy America https://t.co/GD0Gw9hY7y"
+     "text": "BREAKING: USAID Laundered Nearly $1 Trillion to George Soros and Related Organizations to Destroy America https://joehoft.com/breaking-usaid-laundered-nearly-1-trillion-george-soros/",
+     "conversation_id": "2126719025317323176"
     }
    }
   },
@@ -2623,8 +3395,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126956244984369270",
    "kind": "repost",
-   "text": "Obama's AG Demands A 'DEI-Infused Nation' And Revenge On Anyone Who 'Bent The Knee' To Trump https://t.co/CnNC4CQI6v",
-   "urls": [],
+   "text": "Obama's AG Demands A 'DEI-Infused Nation' And Revenge On Anyone Who 'Bent The Knee' To Trump https://www.zerohedge.com/political/obamas-ag-demands-dei-infused-nation-and-revenge-anyone-who-bent-knee-trump",
+   "urls": [
+    "https://www.zerohedge.com/political/obamas-ag-demands-dei-infused-nation-and-revenge-anyone-who-bent-knee-trump"
+   ],
    "metrics": {
     "likes": 1745,
     "reposts": 406,
@@ -2637,7 +3411,8 @@
     "author_id": "18856867",
     "username": "zerohedge",
     "name": "zerohedge",
-    "created_at": "2026-11-29T01:20:26.000Z"
+    "created_at": "2026-11-29T01:20:26.000Z",
+    "conversation_id": "2126848729541996940"
    }
   },
   {
@@ -2665,7 +3440,44 @@
     "username": "XFreeze",
     "name": "X Freeze",
     "created_at": "2026-11-29T07:08:02.000Z",
-    "text": "Everything Elon warned about has come true\n\nEvery single thing\n\nUSAID hid behind \"helping children\" and \"foreign aid\" to run one of the biggest scams in history\n\nElon Musk called it:\n\n\"Tens of billions of dollars to NGOs that are essentially scams\"\n\nEven after presidential"
+    "text": "Everything Elon warned about has come true\n\nEvery single thing\n\nUSAID hid behind \"helping children\" and \"foreign aid\" to run one of the biggest scams in history\n\nElon Musk called it:\n\n\"Tens of billions of dollars to NGOs that are essentially scams\"\n\nEven after presidential executive orders paused foreign aid, USAID kept pushing money out the door\n\nTens of billions poured into government-funded NGOs with almost zero oversight\n\nOnce your tax dollars cross into those NGOs, accountability disappears\n\nSo there are no real controls and no real tracking\n\nIt's just a giant loophole built for corruption under the cover of charity\n\nPeople attacked him for trying to stop the fraud and expose the truth\n\nNow the records are public, and he was right about every single word",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/ext_tw_video/2005548436603777024/pu/vid/avc1/1080x1080/qbqjP7jvW8MEWPP6.mp4",
+      "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2005548436603777024/pu/img/k8z3ZyIljgFuRjsv.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/ext_tw_video/2005548436603777024/pu/vid/avc1/320x320/oyVJMJKzqPU-cYTX.mp4",
+        "w": 320,
+        "h": 320,
+        "br": 432000
+       },
+       {
+        "url": "https://video.twimg.com/ext_tw_video/2005548436603777024/pu/vid/avc1/540x540/c6esOId24rXVl7Ye.mp4",
+        "w": 540,
+        "h": 540,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/ext_tw_video/2005548436603777024/pu/vid/avc1/720x720/sQq33wpK1IIew0g5.mp4",
+        "w": 720,
+        "h": 720,
+        "br": 1280000
+       },
+       {
+        "url": "https://video.twimg.com/ext_tw_video/2005548436603777024/pu/vid/avc1/1080x1080/qbqjP7jvW8MEWPP6.mp4",
+        "w": 1080,
+        "h": 1080,
+        "br": 8768000
+       }
+      ],
+      "width": 1080,
+      "height": 1080,
+      "duration_ms": 55310
+     }
+    ],
+    "conversation_id": "2126936205220606283"
    }
   },
   {
@@ -2678,7 +3490,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126946485178904810",
    "kind": "repost",
-   "text": "Legacy media isn't even pretending there's anything other than propaganda going on here. They're positively proud that there isn't. https://t.co/68sNVTUReY",
+   "text": "Legacy media isn't even pretending there's anything other than propaganda going on here. They're positively proud that there isn't.",
    "urls": [],
    "metrics": {
     "likes": 1725,
@@ -2693,9 +3505,15 @@
     "username": "xenocosmography",
     "name": "Xenocosmography",
     "created_at": "2026-11-29T03:39:45.000Z",
+    "conversation_id": "2126883787904864347",
     "quote": {
      "id": "2126673662036017343",
-     "unavailable": true
+     "author_id": "1265665749076639750",
+     "username": "brianchau57",
+     "name": "Brian Chau",
+     "created_at": "2026-11-28T13:44:47.000Z",
+     "text": "They are lying about Arday\nThey are lying about the USAID files\nThey are lying about Jensen\n\nThe legacy media have fully discarded any pretense of due diligence. https://twitter.com/jonatanpallesen/status/2126659729145401595",
+     "conversation_id": "2126673662036017343"
     }
    }
   },
@@ -2709,21 +3527,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126946336893448262",
    "kind": "repost",
-   "text": "Throwback to 2008 ❤️\n\nElon Musk with his sister Tosca and two of his kids in their karate uniforms at SpaceX’s Hawthorne facility\n\nThe same year SpaceX nearly ran out of money before Falcon 1 finally reached orbit on its fourth attempt https://t.co/p3jFHnoG5O",
+   "text": "Throwback to 2008 ❤️\n\nElon Musk with his sister Tosca and two of his kids in their karate uniforms at SpaceX’s Hawthorne facility\n\nThe same year SpaceX nearly ran out of money before Falcon 1 finally reached orbit on its fourth attempt",
    "urls": [],
    "metrics": {
-    "likes": 3416,
+    "likes": 3419,
     "reposts": 294,
     "replies": 161,
     "quotes": 15
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYRcKqLaEAAE1LN.jpg",
+     "width": 1600,
+     "height": 2000
+    }
+   ],
    "ref": {
     "id": "2126926410480841170",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-11-29T06:29:07.000Z"
+    "created_at": "2026-11-29T06:29:07.000Z",
+    "conversation_id": "2126926410480841170"
    }
   },
   {
@@ -2736,10 +3563,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126946192798134546",
    "kind": "repost",
-   "text": "This is what @anneapplebaum advocated for…. https://t.co/HXsgvK5xNd",
+   "text": "This is what @anneapplebaum advocated for….",
    "urls": [],
    "metrics": {
-    "likes": 9282,
+    "likes": 9283,
     "reposts": 3931,
     "replies": 255,
     "quotes": 60
@@ -2748,12 +3575,26 @@
    "ref": {
     "id": "2126692771570618836",
     "author_id": "90480218",
-    "username": "",
-    "name": "",
+    "username": "RichardGrenell",
+    "name": "Richard Grenell",
     "created_at": "2026-11-28T15:00:43.000Z",
+    "conversation_id": "2126692771570618836",
     "quote": {
      "id": "2126584449483870508",
-     "unavailable": true
+     "author_id": "1586917820767830016",
+     "username": "_Patriot1776Q_",
+     "name": "Patriot",
+     "created_at": "2026-11-28T07:50:17.000Z",
+     "text": "🚨USAID budgeted up to $75,000,000 of your money for MEDIA in Ukraine. Not food. Not medicine. Media.\n\n$75,000,000. For views.",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYMlSM5bkAAT4Iv.jpg",
+       "width": 1600,
+       "height": 1589
+      }
+     ],
+     "conversation_id": "2126584449483870508"
     }
    }
   },
@@ -2767,7 +3608,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126946140792947101",
    "kind": "repost",
-   "text": "🚨🚨 USAID FILES: LYING FOR \"DEMOCRACY?\" 🚨\n\nWe've seen @MikeBenzCyber get bashed all day for releasing the USAID files. The tactics are familiar: accusing him of being a Russian agent, scold him for releasing \"dangerous\" documents, and so on.\n\nI made this video to juxtapose https://t.co/Q4n3apzDWk",
+   "text": "🚨🚨 USAID FILES: LYING FOR \"DEMOCRACY?\" 🚨\n\nWe've seen @MikeBenzCyber get bashed all day for releasing the USAID files. The tactics are familiar: accusing him of being a Russian agent, scold him for releasing \"dangerous\" documents, and so on.\n\nI made this video to juxtapose very real examples of how USAID workers will say one thing privately and say another thing publicly, including, yes, discussions on how color revolutions are real and Western nations do have a job in shaping who leads those nations.\n\nYet, all over 𝕏, we see USAID-aligned actors take those simple facts and twist them in any way possible to suit their narrative.\n\nI will be exploring the scholarly rationale more in an upcoming article, but the short version is, the \"democracy\" field somewhere along the way decided that a nation's legitimacy could only be conferred by \"democracy\" rather than who rules a territory. That is almost verbatim what NED's Journal of Democracy says.\n\nNot only is that hostile to the idea of Westphalian nation-states itself, it gives those who define \"democracy\" unfettered authority to define what is truth and what is not - and what is truth, always will be what advances a society as a democracy.\n\nYou will never get objective truth out of those people, because to them, objective truth doesn't exist. Only what advances \"democracy\" is truth. Keep that in mind as you engage with their narratives online. When ex-USAID workers declare that all color revolution language is Kremlin-originated, they're not denying color revolutions are real, they've decided public discussions thereof are against the interests of \"democracy.\"",
    "urls": [],
    "metrics": {
     "likes": 21565,
@@ -2776,12 +3617,43 @@
     "quotes": 186
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2126416890297749504/vid/avc1/1280x720/EN9RsWvVim9iC1aj.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2126416890297749504/img/z2D3YnrWI0OTfs7R.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2126416890297749504/vid/avc1/480x270/BaI0YVUyhDhOx3GZ.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126416890297749504/vid/avc1/640x360/36zwixp0Wv27Jusw.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126416890297749504/vid/avc1/1280x720/EN9RsWvVim9iC1aj.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 431900
+    }
+   ],
    "ref": {
     "id": "2126416975677292624",
     "author_id": "1320917783597625349",
     "username": "DataRepublican",
     "name": "DataRepublican (small r)",
-    "created_at": "2026-11-27T20:44:48.000Z"
+    "created_at": "2026-11-27T20:44:48.000Z",
+    "conversation_id": "2126416975677292624"
    }
   },
   {
@@ -2794,7 +3666,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126945987440558537",
    "kind": "repost",
-   "text": "🚨 The USAID files proving billions flooded overseas to subvert the will of the people in America is EXACTLY why Elon Musk was getting death threats for his work at DOGE\n\nIt all adds up now.\n\nELON AT TRUMP CABINET MEETING: \"The country will become de facto bankrupt...I'm taking https://t.co/IFQwyjHf1N",
+   "text": "🚨 The USAID files proving billions flooded overseas to subvert the will of the people in America is EXACTLY why Elon Musk was getting death threats for his work at DOGE\n\nIt all adds up now.\n\nELON AT TRUMP CABINET MEETING: \"The country will become de facto bankrupt...I'm taking a lot of flack, getting a LOT of death threats, by the way! If we don't do this, America will go bankrupt, that's why it has to be done.\"\n\n$0 DOLLARS for USAID-style BS especially while we are going bankrupt! @elonmusk 💯",
    "urls": [],
    "metrics": {
     "likes": 5156,
@@ -2803,12 +3675,49 @@
     "quotes": 59
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2126672237440696320/vid/avc1/1440x1080/8PxTeV-XQ0heBJTS.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2126672237440696320/img/oFBToikeH9_LY2S7.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2126672237440696320/vid/avc1/360x270/2ONoj3sA9ChziOmE.mp4",
+       "w": 360,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126672237440696320/vid/avc1/480x360/jjyM3KXFGqpc9s0U.mp4",
+       "w": 480,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126672237440696320/vid/avc1/960x720/7MJk5EWr2DQMqLhE.mp4",
+       "w": 960,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126672237440696320/vid/avc1/1440x1080/8PxTeV-XQ0heBJTS.mp4",
+       "w": 1440,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1440,
+     "height": 1080,
+     "duration_ms": 64000
+    }
+   ],
    "ref": {
     "id": "2126672864682086581",
     "author_id": "763094579491008512",
     "username": "EricLDaugh",
     "name": "Eric Daugherty",
-    "created_at": "2026-11-28T13:41:37.000Z"
+    "created_at": "2026-11-28T13:41:37.000Z",
+    "conversation_id": "2126672864682086581"
    }
   },
   {
@@ -2821,7 +3730,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126945949939376288",
    "kind": "repost",
-   "text": "Elon Musk literally took death threats to stop America going bankrupt\n\nFebruary 26, 2025, Trump's first Cabinet meeting\n\n\"If this continues, the country will become de facto bankrupt\"\n\n\"That's the reason I'm here and taking a lot of flak and getting a lot of death threats, by the",
+   "text": "Elon Musk literally took death threats to stop America going bankrupt\n\nFebruary 26, 2025, Trump's first Cabinet meeting\n\n\"If this continues, the country will become de facto bankrupt\"\n\n\"That's the reason I'm here and taking a lot of flak and getting a lot of death threats, by the way\"\n\n\"But if we don't do this, America will go bankrupt\"\n\n\"That's why it has to be done\"\n\nHe knew the backlash and did it anyway\n\nThey smeared him for asking where the money was going\n\nNow the USAID Files are sitting on the government's own website\n\nAuditors had already gone through $2.92 billion of your money\n\n• $50.6 million they couldn't even justify\n• 135 broken controls\n• 353 rule violations\n\nAnd they clawed back a pathetic $2.7 million\n\n105 UNRWA staff flagged over October 7 and Hamas's armed wing\n\nUS-funded equipment seized by the Houthis\n\nThis is what they called \"life-saving aid\"\n\nThis is what they screamed at Elon for touching\n\nHe took the death threats\nHe took the fire so the country would not go bankrupt\n\nAnd every file they release proves how right he was",
    "urls": [],
    "metrics": {
     "likes": 2439,
@@ -2830,12 +3739,49 @@
     "quotes": 29
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2126672237440696320/vid/avc1/1440x1080/8PxTeV-XQ0heBJTS.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2126672237440696320/img/oFBToikeH9_LY2S7.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2126672237440696320/vid/avc1/360x270/2ONoj3sA9ChziOmE.mp4",
+       "w": 360,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126672237440696320/vid/avc1/480x360/jjyM3KXFGqpc9s0U.mp4",
+       "w": 480,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126672237440696320/vid/avc1/960x720/7MJk5EWr2DQMqLhE.mp4",
+       "w": 960,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2126672237440696320/vid/avc1/1440x1080/8PxTeV-XQ0heBJTS.mp4",
+       "w": 1440,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1440,
+     "height": 1080,
+     "duration_ms": 64000
+    }
+   ],
    "ref": {
     "id": "2126737395320287453",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-11-28T17:58:02.000Z"
+    "created_at": "2026-11-28T17:58:02.000Z",
+    "conversation_id": "2126737395320287453"
    }
   },
   {
@@ -2863,7 +3809,16 @@
     "username": "XFreeze",
     "name": "X Freeze",
     "created_at": "2026-11-28T22:29:39.000Z",
-    "text": "USAID money literally ended up in the hands of terrorists\n\nA White House fact sheet flagged spending connected to groups linked to designated terrorist organizations\n\n• $110,000 to a nonprofit linked to designated terrorist organizations, then another $78,000 after the inspector https://t.co/FwgG5u4ReA"
+    "text": "USAID money literally ended up in the hands of terrorists\n\nA White House fact sheet flagged spending connected to groups linked to designated terrorist organizations\n\n• $110,000 to a nonprofit linked to designated terrorist organizations, then another $78,000 after the inspector general opened an investigation\n• 380,000 kits worth $9.3 to $10.1 million diverted in Syria, aid that reached the Nusra Front, an al Qaeda affiliate\n• $1.1 million through EcoHealth Alliance for work with the Wuhan Institute of Virology\n• Hundreds of millions for irrigation, farm equipment and fertilizer in Afghanistan that ended up supporting poppy farming and heroin production, benefiting the Taliban\n\nYou have no idea how much worse it gets",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYPujSKbgAAM1F8.jpg",
+      "width": 1600,
+      "height": 900
+     }
+    ],
+    "conversation_id": "2126805750383341795"
    }
   },
   {
@@ -2876,10 +3831,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126945169513578881",
    "kind": "repost",
-   "text": "USAID:\n\nIt did a few good things to hide a whole lot of horrible things.\n\nIt was a slush fund for the far left. https://t.co/NAGVHmzDtm",
+   "text": "USAID:\n\nIt did a few good things to hide a whole lot of horrible things.\n\nIt was a slush fund for the far left.",
    "urls": [],
    "metrics": {
-    "likes": 11709,
+    "likes": 11711,
     "reposts": 1211,
     "replies": 360,
     "quotes": 23
@@ -2891,13 +3846,15 @@
     "username": "BasedMikeLee",
     "name": "Mike Lee",
     "created_at": "2026-11-29T06:27:10.000Z",
+    "conversation_id": "2126925921701789953",
     "quote": {
      "id": "2126924681093554195",
      "author_id": "44196397",
      "username": "elonmusk",
      "name": "Elon Musk",
      "created_at": "2026-11-29T06:22:14.000Z",
-     "text": "Money-laundering https://t.co/YGD4zxKxqo"
+     "text": "Money-laundering https://twitter.com/therabbithole/status/2126908086220943721",
+     "conversation_id": "2126924681093554195"
     }
    }
   },
@@ -2935,11 +3892,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126932101731602540",
    "kind": "repost",
-   "text": "You can’t hate USAID enough https://t.co/TZY1S4aLVz",
+   "text": "You can’t hate USAID enough",
    "urls": [],
    "metrics": {
-    "likes": 9208,
-    "reposts": 2794,
+    "likes": 9211,
+    "reposts": 2795,
     "replies": 474,
     "quotes": 36
    },
@@ -2950,9 +3907,51 @@
     "username": "BasedMikeLee",
     "name": "Mike Lee",
     "created_at": "2026-11-29T06:25:13.000Z",
+    "conversation_id": "2126925427797320053",
     "quote": {
      "id": "2126783641045057543",
-     "unavailable": true
+     "author_id": "1813198414722588672",
+     "username": "TheSCIF",
+     "name": "The SCIF",
+     "created_at": "2026-11-28T21:01:48.000Z",
+     "text": "USAID, in conjunction with an Obama administration leftover CIA analyst, funded Trump's 2nd impeachment with YOUR taxpayer dollars through the OCCRP, whose head literally bragged about helping USAID change governments, through regime change operations in over 4 different countries.\n\nThe OCCRP, or \"Corruption Research Project Reporting Project,\" which teams up with numerous mainstream media outlets and was created with the rerouting of grant funding from the narcotics enforcement division through USAID that was essential to bringing Trump's 2nd impeachment in Decemeber of 2019.\n\nA CIA agent leftover by the Obama administration, which just happened to be the \"whistleblower,\" relied upon this fabricated information produced by the OCCRP in his initial complaint, the order of events transpired as follows:\n\n1. USAID Money funds NGOs\n2. Non-Profit News Organization Subs Out Operation\n3. News Organization Produces Fabricated Report\n4. CIA Agent Uses Fabricated Report In Trump Impeachment Memo\n\nThe OCCRP was created and funded by USAID and literally involved with domestic politics, which is strictly forbidden. Our intelligence agencies, and our foreign policy estanlishment is a big part of USAID, but USAID is not an economic development agency, it's really about establishing soft power, in an agressive way, primarily in regime change operations, which also involves election fraud.\n\nTrump's 2nd impeachment were regime change operations that the CIA and USAID had done numerous times abroad, but now being brought back home against President Donald Trump on U.S. soil.\n\nEvery conservative or person that was targeted that was in some way connected to Trump and part of slander and smear campaigns were ALL a part of regime change operations, even through social media by influencers and the mainstream media.",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2126783041943056385/vid/avc1/1920x1080/ANHpFDLf_nA971dX.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2126783041943056385/img/qnJfHB0u2TLiX1fe.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2126783041943056385/vid/avc1/480x270/OYJ-Q06wfBbBnVfx.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2126783041943056385/vid/avc1/640x360/d6i8CuW1AFYNA7hj.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2126783041943056385/vid/avc1/1280x720/tXK6-M2ykVyxQf82.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2126783041943056385/vid/avc1/1920x1080/ANHpFDLf_nA971dX.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        }
+       ],
+       "width": 1920,
+       "height": 1080,
+       "duration_ms": 322026
+      }
+     ],
+     "conversation_id": "2126783641045057543"
     }
    }
   },
@@ -3018,7 +4017,8 @@
     "username": "spencerpratt",
     "name": "Spencer Pratt",
     "created_at": "2026-11-28T12:22:19.000Z",
-    "text": "The branding on USAID is just brilliant. The AID stands for “Agency for International Development”,but it makes you think it’s money for actual “aid”, as if it were all just medicine & food for starving peasants, when it was actually subversion, propaganda, and NGO money https://t.co/oOnZEJNpd4",
+    "text": "The branding on USAID is just brilliant. The AID stands for “Agency for International Development”,but it makes you think it’s money for actual “aid”, as if it were all just medicine & food for starving peasants, when it was actually subversion, propaganda, and NGO money laundering. A lot of boomers and millennial types have been one-shotted by the brand name, alone. Now you can’t cut funding to this subversive CIA cutout without your liberal auntie thinking you’re a Nazi slapping food out of the mouths of starving children.",
+    "conversation_id": "2126652909672681709",
     "quote": {
      "id": "2126284914949513677",
      "author_id": "1099579684981944320",
@@ -3063,7 +4063,44 @@
     "username": "cb_doge",
     "name": "DogeDesigner",
     "created_at": "2026-11-28T20:40:23.000Z",
-    "text": "ELON MUSK: “What we found with USAID cuts, and by the way, they haven’t all been cut, the parts of USAID that we found to be even slightly useful were transferred to the State Department. So they’ve not been deleted, they’ve simply been transferred to the State Department.\n\nBut https://t.co/kZqJ9DSJZy"
+    "text": "ELON MUSK: “What we found with USAID cuts, and by the way, they haven’t all been cut, the parts of USAID that we found to be even slightly useful were transferred to the State Department. So they’ve not been deleted, they’ve simply been transferred to the State Department.\n\nBut many times over with USAID and other organizations, when they said, oh, well, this is going to help children or it’s going to help some disease eradication or something like that. And then when we asked for any evidence whatsoever, I say, well, please connect us with this group of children so we can talk to them and understand more about their issue. We get nothing. Where are they if they’re in trouble? We’d like to talk to them and talk to their caregivers. And then we get nothing as a response because what we find is an enormous amount of fraud and graft.”",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2126778171878260736/vid/avc1/1920x1080/Da5g5TZRsd96OfcQ.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126778171878260736/img/9mWr9fWfXyoZm0kQ.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2126778171878260736/vid/avc1/480x270/L4nJpP8u9az6SJf3.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126778171878260736/vid/avc1/640x360/EyR8FBTABYFNx-Uj.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126778171878260736/vid/avc1/1280x720/9JVHaPs83xditTVD.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126778171878260736/vid/avc1/1920x1080/Da5g5TZRsd96OfcQ.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 68011
+     }
+    ],
+    "conversation_id": "2126778250357838324"
    }
   },
   {
@@ -3076,10 +4113,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2126926358819598417",
    "kind": "repost",
-   "text": "I'm wondering how long it will take for them to come round to arrest me\n\nI am a very strong critic of many Islamic practices, many of which are barbaric\n\nSurely this statement is illegal in Labour's Britain https://t.co/9FSiR1FT70",
+   "text": "I'm wondering how long it will take for them to come round to arrest me\n\nI am a very strong critic of many Islamic practices, many of which are barbaric\n\nSurely this statement is illegal in Labour's Britain",
    "urls": [],
    "metrics": {
-    "likes": 23767,
+    "likes": 23769,
     "reposts": 4161,
     "replies": 798,
     "quotes": 66
@@ -3091,9 +4128,15 @@
     "username": "JohnCleese",
     "name": "John Cleese",
     "created_at": "2026-11-28T12:22:48.000Z",
+    "conversation_id": "2126653029332189336",
     "quote": {
      "id": "2126366777684705489",
-     "unavailable": true
+     "author_id": "1605062439715864576",
+     "username": "Sutton1Mr",
+     "name": "Tensions Rising🇬🇧🇬🇧🇬🇧",
+     "created_at": "2026-11-27T17:25:20.000Z",
+     "text": "It's so obvious what this government are trying to do here. They have gone for Tommy @TRobinsonNewEra They have gone for Danny @RealDannyTommo\nThey have gone after anyone who dares put their head above the parapet. Now they are going for Ashlea @AshleaSimonAFE. They are trying to silence all the people they see as \"leaders\" hoping that will silence the rest of us.\nWe can not let this happen. We must double our efforts to attend any demos, protests and rallies.\nIt doesn't seem like it at times. But we are winning. They are getting desperate.",
+     "conversation_id": "2126366777684705489"
     }
    }
   },
@@ -106590,9 +107633,8 @@
   }
  ],
  "last_run": {
-  "status": "running",
-  "at": "2026-11-30T01:56:42Z",
-  "new_posts": 99,
-  "handle": "elonmusk"
+  "status": "new",
+  "at": "2026-11-30T01:57:49Z",
+  "new_posts": 99
  }
 }

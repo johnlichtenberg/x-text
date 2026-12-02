@@ -18,11 +18,47 @@
     "https://neuralink.com/careers/apply/?gh_jid=8220055003&gh_src=c356a2533us"
    ],
    "metrics": {
-    "likes": 1756,
-    "reposts": 217,
-    "replies": 61,
+    "likes": 1800,
+    "reposts": 224,
+    "replies": 63,
     "quotes": 24
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127819830375936001/vid/avc1/1920x1080/auFaBdAu2iVZ5itW.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127819830375936001/img/62K2IJKbr5sPwHP5.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127819830375936001/vid/avc1/480x270/_YDs9thpUdwFgiWe.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127819830375936001/vid/avc1/640x360/ExG_7HZqklRBBYg1.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127819830375936001/vid/avc1/1280x720/7qkaeTR-p7hMZf9m.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127819830375936001/vid/avc1/1920x1080/auFaBdAu2iVZ5itW.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 65106
+    }
+   ],
    "ref": {
     "id": "2127821311150010473",
     "author_id": "2591877554",
@@ -57,6 +93,14 @@
     "name": "Tesla Manufacturing",
     "created_at": "2026-12-01T19:35:52.000Z",
     "text": "Congrats to the Fremont Factory team on building their 4 millionth vehicle!",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYejhdrWUAAIIxd.jpg",
+      "width": 4096,
+      "height": 2732
+     }
+    ],
     "conversation_id": "2127849177254109490"
    }
   },
@@ -73,10 +117,10 @@
    "text": "Groktimus is a real-time computer use model jointly developed by the SpaceXSI <> Tesla SI teams.\n\nThis model takes in real-time video pixels as input and produces raw mouse and keyboard actions as output end-to-end.\n\nIn this livestream, it's playing the new season of Diablo IV (alongside its human friends).\n\nAll actions you see are produced by the model using the same interface as humans",
    "urls": [],
    "metrics": {
-    "likes": 6623,
-    "reposts": 653,
+    "likes": 6636,
+    "reposts": 654,
     "replies": 300,
-    "quotes": 176
+    "quotes": 177
    },
    "ref": {
     "id": "2127839462671720813",
@@ -87,8 +131,12 @@
     "conversation_id": "2127839462671720813",
     "quote": {
      "id": "2127833651140583860",
-     "unavailable": true,
-     "username": "SpaceXSI"
+     "author_id": "1661523610111193088",
+     "username": "SpaceXSI",
+     "name": "SpaceX Super Intelligence",
+     "created_at": "2026-12-01T18:34:10.000Z",
+     "text": "Groktimus playing the new season of Diablo\n\nhttps://x.com/i/broadcasts/2ybpzvlpKYJlnP",
+     "conversation_id": "2127833651140583860"
     }
    }
   },
@@ -105,11 +153,47 @@
    "text": "Qualcomm CEO Cristiano Amon on partnership with @SpaceX\n\n“I'm super excited about this partnership. I love this partnership with SpaceX. I think it's a visionary team that is going to drive a lot of innovation and connectivity. It is a large-scale nationwide terrestrial network. We provide the silicon for all the radio units. We provide the accelerator cards in the digital units.”",
    "urls": [],
    "metrics": {
-    "likes": 648,
+    "likes": 650,
     "reposts": 95,
     "replies": 48,
     "quotes": 8
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127906117296734208/vid/avc1/1080x1080/Wkl94jbJomQZSX-e.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127906117296734208/img/EkLA4i73tRGNgCuI.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127906117296734208/vid/avc1/320x320/U0tjGzhLPrtmWj4f.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127906117296734208/vid/avc1/540x540/WlA2q3lgwLOSASCe.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127906117296734208/vid/avc1/720x720/JG64vWYsFnVm8ZL6.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127906117296734208/vid/avc1/1080x1080/Wkl94jbJomQZSX-e.mp4",
+       "w": 1080,
+       "h": 1080,
+       "br": 8768000
+      }
+     ],
+     "width": 1080,
+     "height": 1080,
+     "duration_ms": 22500
+    }
+   ],
    "ref": {
     "id": "2127906144786292975",
     "author_id": "1389913567671975937",
@@ -155,16 +239,30 @@
    "text": "🛰  Kyber Galaxy — when SpaceX & NVIDIA engineers collaborate\n\nThe NVL72 space edition:\n• Cut size and weight 3x\n• Highest performance GPUs (specs to come)\n• Radiation-hardened with auto recovery from soft errors\n• 72 GPUs and 36 CPUs fully connected without cables\n• Integrated liquid cooling loops that connect to the double-sided radiative heat fin\n\nFirst launch in 2027.\n\nDelivering the dream: \"The most economically compelling place to put compute will be space. Unlocking full rocket reuse with Starship will make it possible to deliver SpaceX’s Starmind satellites with super-compute to orbit at a scale that was once unimaginable.\" — @elonmusk\n\n\"Demand for accelerated computing in space is growing as agents on Earth use more tokens and satellites collect more data than they can analyze onboard. Orbital data centers can use abundant solar power and radiative cooling in space to take on inference workloads from Earth and process Earth observation data closer to its source.\" — @NVIDIA",
    "urls": [],
    "metrics": {
-    "likes": 1828,
+    "likes": 1829,
     "reposts": 271,
     "replies": 130,
     "quotes": 38
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYe2UqvboAAwWNt.jpg",
+     "width": 262,
+     "height": 512
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYe2WC6asAASvzI.jpg",
+     "width": 1045,
+     "height": 1246
+    }
+   ],
    "ref": {
     "id": "2127873079305277699",
     "author_id": "125499355",
-    "username": "",
-    "name": "",
+    "username": "FutureJurvetson",
+    "name": "Steve Jurvetson",
     "created_at": "2026-12-01T21:10:50.000Z",
     "conversation_id": "2127873079305277699"
    }
@@ -182,11 +280,47 @@
    "text": "BREAKING: NVIDIA VP Ian Buck unveils Kyber Galaxy, an AI supercomputer built in partnership with SpaceX for data centers in space.\n\n• Connects 72 Rubin GPUs and 36 Vera CPUs in a system one-third the size of its Earth-based counterpart.\n\n• Features 18 redesigned compute trays and new power distribution.\n\n• Replaces heavy cable assemblies with a compact circuit board.\n\n• Uses radiation-tolerant materials and protective coatings for space.\n\n• Runs on solar power, with radiators releasing heat into space.",
    "urls": [],
    "metrics": {
-    "likes": 2763,
-    "reposts": 411,
+    "likes": 2767,
+    "reposts": 412,
     "replies": 149,
     "quotes": 45
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127859228866195456/vid/avc1/1652x1080/pwwESADicou6Yqlp.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127859228866195456/img/YCN5zOUQEokrbBuE.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127859228866195456/vid/avc1/412x270/QdtgX5tCDfWKiL_S.mp4",
+       "w": 412,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127859228866195456/vid/avc1/550x360/fSRaJoQP5oLhB1Cf.mp4",
+       "w": 550,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127859228866195456/vid/avc1/1100x720/_djUAr2KtzIvZvis.mp4",
+       "w": 1100,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127859228866195456/vid/avc1/1652x1080/pwwESADicou6Yqlp.mp4",
+       "w": 1652,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1652,
+     "height": 1080,
+     "duration_ms": 433783
+    }
+   ],
    "ref": {
     "id": "2127859649085104336",
     "author_id": "1389913567671975937",
@@ -209,11 +343,47 @@
    "text": "Grok Bot now acts as soon as an event happens.\n\nA prospect replies, an invoice gets paid, a teammate Slacks you, and Bot starts work right away instead of checking your apps on a schedule.",
    "urls": [],
    "metrics": {
-    "likes": 8113,
-    "reposts": 488,
-    "replies": 1755,
-    "quotes": 380
+    "likes": 8123,
+    "reposts": 489,
+    "replies": 1758,
+    "quotes": 381
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127821559096344576/vid/avc1/1920x1080/4ZpdL988skvXJZVn.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127821559096344576/img/ZmKwtTDndagWQjTL.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127821559096344576/vid/avc1/480x270/egEO3NEi-AdOmczZ.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127821559096344576/vid/avc1/640x360/1gPHgcLhpkt-24EX.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127821559096344576/vid/avc1/1280x720/shvKwMRWQSoZhohQ.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127821559096344576/vid/avc1/1920x1080/4ZpdL988skvXJZVn.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 25433
+    }
+   ],
    "ref": {
     "id": "2127825509849743636",
     "author_id": "2085838061347217408",
@@ -236,11 +406,47 @@
    "text": "🔊 Big announcement:\n\nClaudia, the AI popstar, is now a voice on @Grok!\n\nGrok Voice is a top tier voice model, try it out on web or mobile!",
    "urls": [],
    "metrics": {
-    "likes": 1767,
+    "likes": 1768,
     "reposts": 256,
     "replies": 238,
     "quotes": 111
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127828335925350401/vid/avc1/1080x1708/uJEESFYMqDi4UI8z.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127828335925350401/img/DewHYq5mNLNnIEfQ.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127828335925350401/vid/avc1/320x506/rc5mWk4rzD93eK-7.mp4",
+       "w": 320,
+       "h": 506,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127828335925350401/vid/avc1/480x758/X7gZsnzdrEA_Ikfi.mp4",
+       "w": 480,
+       "h": 758,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127828335925350401/vid/avc1/720x1138/rWExg69qCowVQ7eW.mp4",
+       "w": 720,
+       "h": 1138,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127828335925350401/vid/avc1/1080x1708/uJEESFYMqDi4UI8z.mp4",
+       "w": 1080,
+       "h": 1708,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1708,
+     "duration_ms": 23740
+    }
+   ],
    "ref": {
     "id": "2127828355005219316",
     "author_id": "1650509966388731904",
@@ -263,16 +469,52 @@
    "text": "Everyone is asking what artificial intelligence will become. But what about us?\n\nIn the premiere of God Coded, @liel sits down with @elonmusk to discuss faith, technology, and what humanity stands to gain—or lose.\n\nFull episode out now. Watch:",
    "urls": [],
    "metrics": {
-    "likes": 3098,
-    "reposts": 614,
+    "likes": 3099,
+    "reposts": 615,
     "replies": 226,
     "quotes": 146
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127760779650678784/vid/avc1/1920x1080/BZDc0dNgtSg9onMt.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127760779650678784/img/rSJEFeote053bfUW.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127760779650678784/vid/avc1/480x270/vW4tv_lA-3sR1nqL.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127760779650678784/vid/avc1/640x360/pqd2wmURWhpuRTes.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127760779650678784/vid/avc1/1280x720/6S5lEypckLDZNbOp.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127760779650678784/vid/avc1/1920x1080/BZDc0dNgtSg9onMt.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 3543018
+    }
+   ],
    "ref": {
     "id": "2127761344137232463",
     "author_id": "28254715",
-    "username": "",
-    "name": "",
+    "username": "tabletmag",
+    "name": "Tablet Magazine",
     "created_at": "2026-12-01T13:46:50.000Z",
     "conversation_id": "2127761344137232463"
    }
@@ -290,16 +532,16 @@
    "text": "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.\n\nFine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)",
    "urls": [],
    "metrics": {
-    "likes": 98682,
-    "reposts": 8408,
-    "replies": 4057,
-    "quotes": 4652
+    "likes": 98820,
+    "reposts": 8420,
+    "replies": 4063,
+    "quotes": 4653
    },
    "ref": {
     "id": "2127828099622695164",
     "author_id": "15506669",
-    "username": "",
-    "name": "",
+    "username": "JeffBezos",
+    "name": "Jeff Bezos",
     "created_at": "2026-12-01T18:12:06.000Z",
     "conversation_id": "2127828099622695164"
    }
@@ -378,11 +620,25 @@
    "text": "Construction update for @Tesla’s new $10 billion solar manufacturing plant in Texas.\n\nTesla also plans to build a $3 billion polysilicon refinery nearby, which will help the company build a vertically integrated solar manufacturing supply chain in America.\n\nPretty amazing how many huge projects Tesla and SpaceX have underway in Texas right now.",
    "urls": [],
    "metrics": {
-    "likes": 2338,
-    "reposts": 257,
-    "replies": 139,
+    "likes": 2340,
+    "reposts": 258,
+    "replies": 140,
     "quotes": 23
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYeM8UpaUAASRck.jpg",
+     "width": 1320,
+     "height": 724
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYeM8UxboAACe-r.jpg",
+     "width": 739,
+     "height": 721
+    }
+   ],
    "ref": {
     "id": "2127824424908865788",
     "author_id": "243013409",
@@ -397,6 +653,42 @@
      "name": "S.E. Robinson, Jr.",
      "created_at": "2026-12-01T17:24:30.000Z",
      "text": "TESLA CRYSTAL SUN: Fort Bend County, TX - November 28th, 2026\n\nIt was a beautiful windy day at Tesla's $10.1 billion Project Crystal Sun solar-cell and panel factory in Fort Bend County, Texas. Earthworks continue as the main clearings expand and become leveled for future foundation work.\n\nOf note, last week news dropped that Tesla has proposed a $3.1 billion polysilicon plant in Nueces County near Robstown, TX. This is right down the highway from the Tesla Lithium Refinery. Polysilicon is the ultra-high-purity silicon used to make solar cells and is the \"upstream component\" of Tesla’s domestic solar manufacturing.\n\nVertical Integration!\n\nPlease subscribe here and to my YouTube channel to support the content. Thank you and enjoy!",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2127810200304222208/vid/avc1/2560x1440/UKL5almptTkgx5ps.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2127810200304222208/img/6t425Hpm7DwvwjJE.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2127810200304222208/vid/avc1/480x270/ByxNUzI1gzsK9m_U.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127810200304222208/vid/avc1/640x360/JEX2X0DanqS9vf_i.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127810200304222208/vid/avc1/1280x720/Yu_v1KF5My4wxvAI.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127810200304222208/vid/avc1/2560x1440/UKL5almptTkgx5ps.mp4",
+         "w": 2560,
+         "h": 1440,
+         "br": 10368000
+        }
+       ],
+       "width": 2560,
+       "height": 1440,
+       "duration_ms": 994489
+      }
+     ],
      "conversation_id": "2127816117729083658"
     }
    }
@@ -414,11 +706,85 @@
    "text": "do NOT ask Gemini 4 Neon to rate your intelligence based on your past chats.\n\nthis model has zero chill 😭",
    "urls": [],
    "metrics": {
-    "likes": 8951,
-    "reposts": 540,
+    "likes": 8966,
+    "reposts": 541,
     "replies": 681,
     "quotes": 193
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdF33wb0AIqDU8.png",
+     "width": 720,
+     "height": 675
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdF393bMAAYVvv.png",
+     "width": 720,
+     "height": 630
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdF4ClbcAIUa8H.png",
+     "width": 720,
+     "height": 569
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdF4HMbgAAbFlU.png",
+     "width": 720,
+     "height": 535
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdF4LoaEAAlO_5.png",
+     "width": 720,
+     "height": 606
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdF4RlagAE-0se.png",
+     "width": 720,
+     "height": 541
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdF4SEaoAAE40p.png",
+     "width": 720,
+     "height": 682
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdF4U4agAAxBXd.png",
+     "width": 720,
+     "height": 645
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdF4asbkAA7rOd.png",
+     "width": 720,
+     "height": 641
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdF4dhaMAAsIAK.png",
+     "width": 720,
+     "height": 598
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdF4hgaQAErItS.png",
+     "width": 720,
+     "height": 631
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYdF4hubwAAzFHA.png",
+     "width": 720,
+     "height": 613
+    }
+   ],
    "ref": {
     "id": "2127746263752081758",
     "author_id": "1507383467696594944",
@@ -499,11 +865,47 @@
    "text": "Elon Musk explains how Rome forgot how to build aqueducts, how Asimov's Foundation inspired him to preserve humanity's knowledge in space, how Constantinople's scrolls sparked the Renaissance, and why we must reach the stars before the next dark age:\n\n\"Right now, we're at peak civilization, at least from a technological standpoint... But there's always some chance of a major natural disaster or a world war... or some superintelligence goes wrong and destroys us all. It's not 0% probability.\"\n\n\"At one point Rome could build these incredible structures, aqueducts... and then they forgot how to do all these things. We had 500 years there of floundering in mud. That's a long time.\"\n\n\"If you knew there's going to be a dark age, what actions could you take to shorten the dark age?... That's why I think we probably want to take... all the knowledge of Earth and preserve it in some way on the Moon, on Mars, and in deep space.\"\n\n\"With the fall of Constantinople... a whole bunch of scholars came to Western Europe and brought a bunch of scrolls with them. That's part of what ushered in the Renaissance.\"\n\n\"We need to maximize the future light cone of consciousness on this upcycle. Not have to wait for some potential future upcycle, which may or may not happen. I think we need to strike while the iron's hot.\"\n\nFull interview:",
    "urls": [],
    "metrics": {
-    "likes": 3887,
-    "reposts": 656,
+    "likes": 3891,
+    "reposts": 657,
     "replies": 148,
     "quotes": 40
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127800436652658689/vid/avc1/1920x1080/B9a83G_o-TA-cK6z.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127800436652658689/img/WzXpvbnAzLtHMU1u.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127800436652658689/vid/avc1/480x270/0mNqji2fAVIIirU9.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127800436652658689/vid/avc1/640x360/TH1tlU9cfB0VYsxr.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127800436652658689/vid/avc1/1280x720/dCrDXysijQkoPsGF.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127800436652658689/vid/avc1/1920x1080/B9a83G_o-TA-cK6z.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 319616
+    }
+   ],
    "ref": {
     "id": "2127803701922529577",
     "author_id": "1085225533623783424",
@@ -515,9 +917,45 @@
      "id": "2127761344137232463",
      "author_id": "28254715",
      "username": "tabletmag",
-     "name": "",
+     "name": "Tablet Magazine",
      "created_at": "2026-12-01T13:46:50.000Z",
      "text": "Everyone is asking what artificial intelligence will become. But what about us?\n\nIn the premiere of God Coded, @liel sits down with @elonmusk to discuss faith, technology, and what humanity stands to gain—or lose.\n\nFull episode out now. Watch:",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2127760779650678784/vid/avc1/1920x1080/BZDc0dNgtSg9onMt.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2127760779650678784/img/rSJEFeote053bfUW.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2127760779650678784/vid/avc1/480x270/vW4tv_lA-3sR1nqL.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127760779650678784/vid/avc1/640x360/pqd2wmURWhpuRTes.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127760779650678784/vid/avc1/1280x720/6S5lEypckLDZNbOp.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127760779650678784/vid/avc1/1920x1080/BZDc0dNgtSg9onMt.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        }
+       ],
+       "width": 1920,
+       "height": 1080,
+       "duration_ms": 3543018
+      }
+     ],
      "conversation_id": "2127761344137232463"
     }
    }
@@ -535,11 +973,47 @@
    "text": "TESLA CRYSTAL SUN: Fort Bend County, TX - November 28th, 2026\n\nIt was a beautiful windy day at Tesla's $10.1 billion Project Crystal Sun solar-cell and panel factory in Fort Bend County, Texas. Earthworks continue as the main clearings expand and become leveled for future foundation work.\n\nOf note, last week news dropped that Tesla has proposed a $3.1 billion polysilicon plant in Nueces County near Robstown, TX. This is right down the highway from the Tesla Lithium Refinery. Polysilicon is the ultra-high-purity silicon used to make solar cells and is the \"upstream component\" of Tesla’s domestic solar manufacturing.\n\nVertical Integration!\n\nPlease subscribe here and to my YouTube channel to support the content. Thank you and enjoy!",
    "urls": [],
    "metrics": {
-    "likes": 1149,
-    "reposts": 170,
+    "likes": 1151,
+    "reposts": 172,
     "replies": 72,
     "quotes": 22
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127810200304222208/vid/avc1/2560x1440/UKL5almptTkgx5ps.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127810200304222208/img/6t425Hpm7DwvwjJE.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127810200304222208/vid/avc1/480x270/ByxNUzI1gzsK9m_U.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127810200304222208/vid/avc1/640x360/JEX2X0DanqS9vf_i.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127810200304222208/vid/avc1/1280x720/Yu_v1KF5My4wxvAI.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127810200304222208/vid/avc1/2560x1440/UKL5almptTkgx5ps.mp4",
+       "w": 2560,
+       "h": 1440,
+       "br": 10368000
+      }
+     ],
+     "width": 2560,
+     "height": 1440,
+     "duration_ms": 994489
+    }
+   ],
    "ref": {
     "id": "2127816117729083658",
     "author_id": "1234183597583740929",
@@ -562,7 +1036,7 @@
    "text": "A lot of p(Doomers) argue that super intelligent AI will kill all humans by looking at the example of how humans treat ants.\n\nPerhaps they don’t realize that ants are the most numerous insect on the planet with 20 quadrillion individuals. But for the occasional picnic, Humans seem relatively uninterested in wiping them off the Earth.\n\nSo we could be okay people.",
    "urls": [],
    "metrics": {
-    "likes": 2763,
+    "likes": 2764,
     "reposts": 247,
     "replies": 419,
     "quotes": 43
@@ -570,8 +1044,8 @@
    "ref": {
     "id": "2127727249323360657",
     "author_id": "17427779",
-    "username": "",
-    "name": "",
+    "username": "seanonolennon",
+    "name": "Seán Ono Lennon",
     "created_at": "2026-12-01T11:31:22.000Z",
     "conversation_id": "2127727249323360657"
    }
@@ -601,6 +1075,14 @@
     "name": "X Freeze",
     "created_at": "2026-12-01T07:21:29.000Z",
     "text": "Starlink just helped rescuers locate two men stranded overnight in the snow in Kazakhstan, in an area with ZERO mobile coverage\n\nTheir vehicle became trapped in a snowdrift about 15 km from Bozaygyr in the Akmola region\n\nThe absence of mobile connectivity made locating the stranded vehicle particularly difficult, but the rescue team had Starlink installed on its own vehicle\n\nUsing Starlink, rescuers located the two men, reached them in all-terrain vehicles, towed their car out of the snow and brought both men to safety\n\nNeither required medical attention\n\nHaving Starlink installed on emergency response vehicles is proving incredibly valuable in rescue operations across remote areas where conventional communication networks don't reach\n\nStarlink saves lives ❤️",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYb7dGpW0AAf23m.jpg",
+      "width": 3000,
+      "height": 4000
+     }
+    ],
     "conversation_id": "2127664365029499378"
    }
   },
@@ -622,6 +1104,42 @@
     "replies": 200,
     "quotes": 51
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127757241084502016/vid/avc1/1920x1080/7jgHmeIoyftetDko.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127757241084502016/img/9N7JqJlVAFSA7V73.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127757241084502016/vid/avc1/480x270/1N5djMv1LfO5PvZp.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127757241084502016/vid/avc1/640x360/tKPRE35gUrGwrFn9.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127757241084502016/vid/avc1/1280x720/J-Xo2E4cAB3K_HQW.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127757241084502016/vid/avc1/1920x1080/7jgHmeIoyftetDko.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 80152
+    }
+   ],
    "ref": {
     "id": "2127757581578080677",
     "author_id": "1389913567671975937",
@@ -644,7 +1162,7 @@
    "text": "In 2002, similar to @NickKristof's series of columns on @elonmusk, he wrote a series falsely accusing a man of murdering five people via anthrax letters.\n\nWhen the FBI arrested a different man than the one Kristof accused, he finally apologized in 2008.",
    "urls": [],
    "metrics": {
-    "likes": 2727,
+    "likes": 2729,
     "reposts": 472,
     "replies": 73,
     "quotes": 11
@@ -658,8 +1176,12 @@
     "conversation_id": "2127702847789904092",
     "quote": {
      "id": "2127646745031053696",
-     "unavailable": true,
-     "username": "elonmusk"
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-12-01T06:11:28.000Z",
+     "text": "Nicholas Kristof is indeed a propagandist clown.\n\nBy his own math, he murders hundreds of children per day by not sending his daily income to Africa!\n\nHe is also an incredibly racist, patronizing, disgusting jackass, who thinks people in Africa are too stupid to save themselves without the help of White men like himself.",
+     "conversation_id": "2127646745031053696"
     }
    }
   },
@@ -676,16 +1198,58 @@
    "text": "I was genuinely confused why FSD v15 randomly started reversing in the parking lot… until the car in front of us backed out. It saw the spot opening up before I did.",
    "urls": [],
    "metrics": {
-    "likes": 5553,
-    "reposts": 373,
+    "likes": 5555,
+    "reposts": 375,
     "replies": 179,
     "quotes": 47
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127203175795195904/vid/avc1/3840x2160/gz677byWfqkJjhr5.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127203175795195904/img/iQ7UxcFrNvpI0c45.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127203175795195904/vid/avc1/480x270/AHveqpMldH5DKAsP.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127203175795195904/vid/avc1/640x360/V6b9m8x3RV61f3Ca.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127203175795195904/vid/avc1/1280x720/TGvGjrUkD5mOAG2e.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127203175795195904/vid/avc1/1920x1080/EqIAfSQK8Fn_FWeu.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127203175795195904/vid/avc1/3840x2160/gz677byWfqkJjhr5.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 48203
+    }
+   ],
    "ref": {
     "id": "2127203657271943193",
     "author_id": "164866905",
-    "username": "",
-    "name": "",
+    "username": "scotsrule08",
+    "name": "Spencer",
     "created_at": "2026-11-30T00:50:48.000Z",
     "conversation_id": "2127203657271943193"
    }
@@ -703,11 +1267,19 @@
    "text": "Jason Oppenheim, founder of Oppenheim Group ($5B+ in real estate sales), has just purchased multiple Model Ys for his employees after he was blown away by FSD.\n\nJason last month: \"Tesla's self-driving is life-changing. It's so safe. It's 8x safer than the average driver. There's nothing more important than the safety of you and your loved ones. Let's make our communities safer. I hope you'll at least consider going and getting a test drive.\"\n\n🔥",
    "urls": [],
    "metrics": {
-    "likes": 4388,
+    "likes": 4389,
     "reposts": 385,
     "replies": 145,
     "quotes": 21
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYaF76AaMAA0tTd.jpg",
+     "width": 2048,
+     "height": 1536
+    }
+   ],
    "ref": {
     "id": "2127536403999240551",
     "author_id": "243013409",
@@ -730,11 +1302,47 @@
    "text": "Elon Musk wants to back up Earth’s knowledge on the Moon and Mars in case humanity faces another dark age.\n\n“We don’t want to have a dark age, full of the Roman Empire type of thing, where at one point, Rome could build these incredible structures, aqueducts, and that incredible engineering all around. And then they forgot how to do all these things. And pretty much Europe was floundering in mud for quite a while there. And after floundering in mud for several hundred years, it eventually exceeded the technology of the Romans. But we had like, you know, 500 years there of floundering in mud. That’s a long time. So hopefully we don’t have another 500 years of floundering in mud.\n\nThat’s why I think we probably want to have one take as much, maybe all the knowledge of Earth and encapsulate it, preserve it in some way on the Moon, on Mars and in deep space.”",
    "urls": [],
    "metrics": {
-    "likes": 2699,
+    "likes": 2700,
     "reposts": 476,
     "replies": 298,
     "quotes": 44
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127759495967444993/vid/avc1/1920x1080/qJLQMKlJK4QWyN6o.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127759495967444993/img/th30AgTVDsIYsS7m.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127759495967444993/vid/avc1/480x270/3-9sza5rnpWdxDSU.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127759495967444993/vid/avc1/640x360/pw0Np6sas6oMPl5P.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127759495967444993/vid/avc1/1280x720/azWV5IUtssrU6xKx.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127759495967444993/vid/avc1/1920x1080/qJLQMKlJK4QWyN6o.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 209492
+    }
+   ],
    "ref": {
     "id": "2127759583829717048",
     "author_id": "1389913567671975937",
@@ -757,11 +1365,35 @@
    "text": "Even the Mainstream Media is now confirming USAID was one of the largest money laundering options in history and was used to fund Covid 19\n\n“We just got our hands on the USAID files — Senators are calling this the biggest money laundering scam perpetrated on the American taxpayer in US history”\n\n“The Democrats and the media told us killing USAID would kill millions. You're not going to believe this, or maybe you will, but since USAID ended, Humans are living longer and are less hungry. That's according to the World Health Organization. Sex changes are down, but life expectancy is up.\n\nTurns out the money being used to save lives was just being laundered to the left. You know, NGOs, activists, the EcoHealth Alliance. Remember them? The Fauci cutout that funded the lab in Wuhan? USAID gave EcoHealth Alliance $50 million. Patient zero, the first guy to ever get COVID, Wuhan's top scientist, got millions from us. No wonder they covered it up”\n\n- USAID funded EcoHealth\n- EcoHealth funded the COVID 19 lab in Wuhan\n- EcoHealth CEO had ties to the CIA\n- CIA confirmed Covid 19 came from the Wuhan lab but analysts were paid to lie\n- CIA likely buried Covid 19 origins because USAID paid for Covid 19\n\nWhere is the accountability",
    "urls": [],
    "metrics": {
-    "likes": 6522,
-    "reposts": 2557,
+    "likes": 6529,
+    "reposts": 2561,
     "replies": 311,
     "quotes": 110
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127690330480979968/vid/avc1/480x852/eVsOkMkyg5Ww7CMR.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127690330480979968/img/BA4XRl6YGt4lI4MH.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127690330480979968/vid/avc1/320x568/cwTilqtmFvCs4eD8.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127690330480979968/vid/avc1/480x852/eVsOkMkyg5Ww7CMR.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      }
+     ],
+     "width": 480,
+     "height": 852,
+     "duration_ms": 142825
+    }
+   ],
    "ref": {
     "id": "2127757107625865243",
     "author_id": "1099579684981944320",
@@ -799,7 +1431,12 @@
     "conversation_id": "2127749329909911850",
     "quote": {
      "id": "2127706594309980434",
-     "unavailable": true
+     "author_id": "1897072581301424128",
+     "username": "nvidianewsroom",
+     "name": "NVIDIA Newsroom",
+     "created_at": "2026-12-01T10:09:17.000Z",
+     "text": "🆕 Announcing the NVIDIA Space Computing platform, featuring NVIDIA Kyber Galaxy infrastructure codesigned with @SpaceX. 🛰️\n\nNews from #NVIDIAGTC: https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform?ncid=so-twit-904654",
+     "conversation_id": "2127706594309980434"
     }
    }
   },
@@ -828,6 +1465,14 @@
     "name": "X Freeze",
     "created_at": "2026-12-01T11:44:22.000Z",
     "text": "SpaceX and NVIDIA have officially unveiled their jointly developed supercomputer designed to bring Super Intelligence (SI) compute into space at massive scale\n\nMeet Kyber Galaxy, a space-qualified computing platform based on NVIDIA's Vera Rubin NVL72 architecture, specifically engineered for orbital data centers.\n\nThe engineering behind it:\n\n• 72 NVIDIA Rubin GPUs and 36 Vera CPUs connected through NVLink as a unified computing system\n• One-third the size and weight of its terrestrial counterpart\n• Approximately 500 kg per computing system\n• Compact, cableless and radiation-tolerant architecture\n• Automatic recovery from radiation-induced errors\n• Integrated into 100% solar-powered SpaceX satellites in low Earth orbit\n• Liquid cooling loops and deployable radiators to dissipate heat into space\n• The same CUDA software ecosystem across Earth and orbit\n\nElon Musk: \"The most economically compelling place to put compute will be space\"\n\nElon explained that achieving full Starship reusability will enable SpaceX to deploy its Starmind satellites at a previously unimaginable scale\n\nThese orbital data centers will provide additional inference capacity for workloads on Earth while processing satellite data directly in orbit\n\nThe first launch is targeted for 2027\n\nThe SpaceX and NVIDIA partnership will also establish a reference architecture for other companies developing orbital data centers\n\nWhile SpaceX is already building gigawatts of SI compute infrastructure on Earth, Elon is working toward a future where the availability of terrestrial power and cooling no longer defines the scale at which Super Intelligence infrastructure grows",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYc3oPjbkAAezte.jpg",
+      "width": 1600,
+      "height": 900
+     }
+    ],
     "conversation_id": "2127730522420109500"
    }
   },
@@ -844,11 +1489,47 @@
    "text": "BREAKING: Tesla sales in France surged 479% in November! 🇫🇷\n\n9,211 Teslas were registered, up from 1,591 a year earlier, far outpacing the overall market’s 13% growth.\n\nModel Y was France’s best-selling car across ALL powertrains, with 8,692 registrations.",
    "urls": [],
    "metrics": {
-    "likes": 2523,
+    "likes": 2524,
     "reposts": 370,
     "replies": 147,
     "quotes": 31
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127678956065415168/vid/avc1/1078x1022/NuONf3GGP8woPazY.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127678956065415168/img/fUOudHMLqkaIn3oL.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127678956065415168/vid/avc1/284x270/IN3UvRxjvH4ZyV5u.mp4",
+       "w": 284,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127678956065415168/vid/avc1/378x360/97NnnhQmVwNt6DBb.mp4",
+       "w": 378,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127678956065415168/vid/avc1/758x720/hgzdAMRmk5WFskWu.mp4",
+       "w": 758,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127678956065415168/vid/avc1/1078x1022/NuONf3GGP8woPazY.mp4",
+       "w": 1078,
+       "h": 1022,
+       "br": 10368000
+      }
+     ],
+     "width": 1078,
+     "height": 1022,
+     "duration_ms": 15092
+    }
+   ],
    "ref": {
     "id": "2127678977846448149",
     "author_id": "1389913567671975937",
@@ -879,10 +1560,66 @@
    "ref": {
     "id": "2127323512234995747",
     "author_id": "2025883216746536960",
-    "username": "techyaizen",
-    "name": "",
+    "username": "TechyAizen",
+    "name": "Aizen",
     "created_at": "2026-11-30T08:47:03.000Z",
     "text": "Bro just roasted the entire AI industry.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYXFZwWaoAESyMV.jpg",
+      "width": 1080,
+      "height": 960
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYXFaLUb0AAE674.jpg",
+      "width": 1080,
+      "height": 880
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYXFaliaAAAEeAv.jpg",
+      "width": 1080,
+      "height": 973
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYXFa_8awAAFMI8.jpg",
+      "width": 1080,
+      "height": 1092
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYXFbZ4aMAEki9k.jpg",
+      "width": 1080,
+      "height": 1024
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYXFb0-aAAAs3V-.jpg",
+      "width": 1080,
+      "height": 1118
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYXFcUBaUAAy-pY.jpg",
+      "width": 1080,
+      "height": 1186
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYXFcx6akAAFClk.jpg",
+      "width": 1080,
+      "height": 1182
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYXFdOfboAAC5wP.jpg",
+      "width": 1080,
+      "height": 1057
+     }
+    ],
     "conversation_id": "2127323512234995747"
    }
   },
@@ -964,8 +1701,8 @@
    "ref": {
     "id": "2127461490450170041",
     "author_id": "874969926",
-    "username": "",
-    "name": "",
+    "username": "PeterJennings88",
+    "name": "Peter Jennings",
     "created_at": "2026-11-30T17:55:20.000Z",
     "conversation_id": "2127461490450170041"
    }
@@ -991,10 +1728,46 @@
    "ref": {
     "id": "2127580589209371123",
     "author_id": "56561449",
-    "username": "jessebwatters",
-    "name": "",
+    "username": "JesseBWatters",
+    "name": "Jesse Watters",
     "created_at": "2026-12-01T01:48:35.000Z",
     "text": "NEW: The \"USAID FILES\" are OUT and they're EXPLOSIVE 🔥\n\nUSAID spent MILLIONS on a GLOBAL CENSORSHIP CAMPAIGN... to STOP CONSERVATIVE MEDIA.\n\n\"The BIGGEST Money Laundering Scam perpetrated on the American Taxpayer... IN HISTORY\"\n\nINSANE! 🤯",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2127580431721619456/vid/avc1/1920x1080/rrlXfCjni8ldz9xE.mp4?tag=16",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127580431721619456/img/F5tdBF3OU3FzmrqW.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2127580431721619456/vid/avc1/480x270/Ck9Kd7sI1yls25fe.mp4?tag=16",
+        "w": 480,
+        "h": 270,
+        "br": 288000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127580431721619456/vid/avc1/640x360/eBgg2JhOrEF8z1qn.mp4?tag=16",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127580431721619456/vid/avc1/1280x720/tlq7n1w0VoacLNEC.mp4?tag=16",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127580431721619456/vid/avc1/1920x1080/rrlXfCjni8ldz9xE.mp4?tag=16",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 362012
+     }
+    ],
     "conversation_id": "2127580589209371123"
    }
   },
@@ -1011,11 +1784,19 @@
    "text": "Biden’s USAID shoveled more than $3 billion into Somalia.\n\nNearly three-quarters of the implementing partners were blacked out on the public database.\n\nA UN investigation examined 55 IDP camps and found “widespread and systemic” post-delivery diversion at every single one. Gatekeepers were shaking down desperate families for up to half the cash aid meant to keep them alive.\n\nGAO later reported that USAID never completed a proper fraud-risk assessment for Somalia and that the mission wasn’t even doing basic financial reviews. Their answer to systemic fraud was to just give MORE of YOUR money away.\n\nTransparency International has ranked the country the most corrupt on earth for years.\n\nAmerican taxpayers funded a black-box transfer system in one of the world’s most lawless places, and the only people who seem to have gotten richer are the warlords in Somalia and the left-wing NGOs.\n\nEnough.",
    "urls": [],
    "metrics": {
-    "likes": 4889,
+    "likes": 4890,
     "reposts": 1602,
     "replies": 289,
     "quotes": 113
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZJ4YvWgAEr3FV.jpg",
+     "width": 1420,
+     "height": 770
+    }
+   ],
    "ref": {
     "id": "2127469113010221471",
     "author_id": "101852818",
@@ -1066,6 +1847,42 @@
     "replies": 233,
     "quotes": 50
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127486449075585024/vid/avc1/1918x1070/lSom_3vV6Cn1BfcV.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127486449075585024/img/6sswO_ohmRYVZCnA.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127486449075585024/vid/avc1/482x270/HV4kUZ33kaAl1bCu.mp4",
+       "w": 482,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127486449075585024/vid/avc1/644x360/4p4BwjXeUo1E27Hu.mp4",
+       "w": 644,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127486449075585024/vid/avc1/1290x720/kZRgxOZ1nHGin109.mp4",
+       "w": 1290,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127486449075585024/vid/avc1/1918x1070/lSom_3vV6Cn1BfcV.mp4",
+       "w": 1918,
+       "h": 1070,
+       "br": 10368000
+      }
+     ],
+     "width": 1918,
+     "height": 1070,
+     "duration_ms": 26078
+    }
+   ],
    "ref": {
     "id": "2127486546794500101",
     "author_id": "1389913567671975937",
@@ -1100,6 +1917,36 @@
     "name": "DogeDesigner",
     "created_at": "2026-12-01T00:36:57.000Z",
     "text": "BREAKING: Honduras’ President Nasry Asfura announced plans to connect 8,000 schools with Starlink.\n\nThe government aims to bring internet and digital learning tools to students in rural and remote communities, opening new educational opportunities.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2127562544365936640/vid/avc1/720x900/ZmpevjFmLMnN5Gaa.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127562544365936640/img/3uSP0dLe9FnBbcEn.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2127562544365936640/vid/avc1/320x400/78HthyCCh5XqUx5f.mp4",
+        "w": 320,
+        "h": 400,
+        "br": 632000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127562544365936640/vid/avc1/480x600/-S5LHGmnd5GWrSSd.mp4",
+        "w": 480,
+        "h": 600,
+        "br": 950000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127562544365936640/vid/avc1/720x900/ZmpevjFmLMnN5Gaa.mp4",
+        "w": 720,
+        "h": 900,
+        "br": 2176000
+       }
+      ],
+      "width": 720,
+      "height": 900,
+      "duration_ms": 15716
+     }
+    ],
     "conversation_id": "2127562560522309869"
    }
   },
@@ -1128,6 +1975,14 @@
     "name": "DogeDesigner",
     "created_at": "2026-11-30T16:49:25.000Z",
     "text": "Deaths in Africa DECREASED after USAID funding was cut, because they’re no longer able to push for violent revolution to install leftist regimes!",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYYz2lsbAAQrFHz.jpg",
+      "width": 1125,
+      "height": 1125
+     }
+    ],
     "conversation_id": "2127444901109629294"
    }
   },
@@ -1149,6 +2004,54 @@
     "replies": 178,
     "quotes": 122
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127132323309350912/vid/avc1/1280x720/EXqVPRkh9IKrSqnO.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127132323309350912/img/V465rtFh0KsWGFw0.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127132323309350912/vid/avc1/480x270/oVnh2lTbkhGAezrI.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127132323309350912/vid/avc1/640x360/Qf4KiSmEwoIDimzX.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127132323309350912/vid/avc1/1280x720/EXqVPRkh9IKrSqnO.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 27747
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYUZhWkasAABlty.jpg",
+     "width": 2110,
+     "height": 1187
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYUZj2naoAAb0Vz.jpg",
+     "width": 1628,
+     "height": 1737
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYUZmpXaQAAHqiW.jpg",
+     "width": 2025,
+     "height": 1337
+    }
+   ],
    "ref": {
     "id": "2127138371445387341",
     "author_id": "1085225533623783424",
@@ -1171,11 +2074,19 @@
    "text": "SpaceX says the Washington Post's Iran-Starlink story is \"patently false.\"\n\nThe Pentagon says it's false.\n\nThe author, Ellen Nakashima, has a long record of anonymous-source stories aimed at smearing Trump and the people around him:\n\n2016: \"Secret CIA assessment\" says Russia wanted Trump to win. Anonymous officials. In 2025, a declassified DNI memo said the leak behind it \"falsely alleges\" what the CIA concluded, as officials began \"leaking blatantly false intelligence to the Washington Post.\"\n\n2017: The leaked Carter Page FISA warrant. The DOJ inspector general later found 17 significant errors and omissions in the FBI's applications, and DOJ admitted two of the renewals were invalid.\n\n2017: \"Sessions discussed campaign matters with Russian ambassador.\" Anonymous officials describing a Russian diplomat's own intercepted account. DOJ called it a \"wholly uncorroborated intelligence intercept.\"\n\n2021: Reported that the FBI warned Giuliani he was a Russian target. It didn't happen. The Post corrected it two days later.\n\n2025: Hegseth's \"kill them all\" order. The key claim came from two anonymous sources. The admiral who ran the strike told Congress there was no such order.\n\n2026: Iran used Starlink to attack U.S. forces. Anonymous sources again. SpaceX: \"Because it never happened.\"\n\nIt's called the fake news because the same reporters keep using anonymous sources to smear people.\n\nOnce you see it, you see it everywhere.",
    "urls": [],
    "metrics": {
-    "likes": 3895,
-    "reposts": 1032,
+    "likes": 3896,
+    "reposts": 1033,
     "replies": 181,
-    "quotes": 58
+    "quotes": 59
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYaiRCAakAAGo3T.jpg",
+     "width": 2406,
+     "height": 2817
+    }
+   ],
    "ref": {
     "id": "2127571343067713748",
     "author_id": "1085225533623783424",
@@ -1198,8 +2109,8 @@
    "text": "Nicholas Kristof is indeed a propagandist clown.\n\nBy his own math, he murders hundreds of children per day by not sending his daily income to Africa!\n\nHe is also an incredibly racist, patronizing, disgusting jackass, who thinks people in Africa are too stupid to save themselves without the help of White men like himself.",
    "urls": [],
    "metrics": {
-    "likes": 60261,
-    "reposts": 7939,
+    "likes": 60298,
+    "reposts": 7944,
     "replies": 2282,
     "quotes": 275
    },
@@ -1207,9 +2118,45 @@
     "id": "2127523325157195894",
     "author_id": "17995040",
     "username": "benshapiro",
-    "name": "",
+    "name": "Ben Shapiro",
     "created_at": "2026-11-30T22:01:02.000Z",
     "text": "Nicholas Kristof of The New York Times is now accusing @elonmusk of killing nearly a million children a year. Because he is a propagandist idiot.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2127523042821558272/vid/avc1/1920x1080/cxiIppqAdJzu3SUy.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127523042821558272/img/hVM-Kapfo60tljqO.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2127523042821558272/vid/avc1/480x270/L6IFblQCf9hSuqvb.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127523042821558272/vid/avc1/640x360/2l_iDFA63MxpXF3h.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127523042821558272/vid/avc1/1280x720/CeBpHs3ISFPA-u8p.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127523042821558272/vid/avc1/1920x1080/cxiIppqAdJzu3SUy.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 447613
+     }
+    ],
     "conversation_id": "2127523325157195894"
    }
   },
@@ -1254,6 +2201,14 @@
     "replies": 454,
     "quotes": 267
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYY-nU1bQAADGTX.jpg",
+     "width": 1125,
+     "height": 1125
+    }
+   ],
    "ref": {
     "id": "2127456729663422501",
     "author_id": "1389913567671975937",
@@ -1299,9 +2254,9 @@
    "text": "Follow the USAID money and you’ll see why so many people never wanted the aid industry to end.",
    "urls": [],
    "metrics": {
-    "likes": 27963,
-    "reposts": 8345,
-    "replies": 869,
+    "likes": 27977,
+    "reposts": 8351,
+    "replies": 870,
     "quotes": 677
    },
    "media": [
@@ -1337,8 +2292,8 @@
    "ref": {
     "id": "2127539040295792864",
     "author_id": "31541321",
-    "username": "",
-    "name": "",
+    "username": "magattew",
+    "name": "Magatte Wade",
     "created_at": "2026-11-30T23:03:29.000Z",
     "conversation_id": "2127539040295792864"
    }
@@ -1361,6 +2316,42 @@
     "replies": 111,
     "quotes": 25
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127495278223872000/vid/avc1/1918x1070/l3W6thP9P4qZ6FgM.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127495278223872000/img/Y51GlkQEHiZNZaGh.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127495278223872000/vid/avc1/482x270/J-rOguFomyoGfHWC.mp4",
+       "w": 482,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127495278223872000/vid/avc1/644x360/M6wkHIfsR14mfEnr.mp4",
+       "w": 644,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127495278223872000/vid/avc1/1290x720/05EjlKkvrCdRKFHS.mp4",
+       "w": 1290,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127495278223872000/vid/avc1/1918x1070/l3W6thP9P4qZ6FgM.mp4",
+       "w": 1918,
+       "h": 1070,
+       "br": 10368000
+      }
+     ],
+     "width": 1918,
+     "height": 1070,
+     "duration_ms": 325033
+    }
+   ],
    "ref": {
     "id": "2127495775026565176",
     "author_id": "1389913567671975937",
@@ -1388,6 +2379,14 @@
     "replies": 87,
     "quotes": 24
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYYqlJMaYAEHJUC.jpg",
+     "width": 1600,
+     "height": 900
+    }
+   ],
    "ref": {
     "id": "2127434700344180801",
     "author_id": "1818311005698678784",
@@ -1410,11 +2409,47 @@
    "text": "🚨 KIMBAL MUSK: “It is an interesting life having Elon as my brother. He is my best friend. He is honestly the funniest person I know. His humour is thoughtful, it is almost kind in the way he is funny and laughs with people.\n\nI think if you follow him on X, you will see a lot of that in his post, but that is not what people talk about. They will talk about his approach to business or whatever. I think the most, just laughing with him is one of my favourite parts of my life. When we are together, we do not talk about business because we have enough of that. We spend time with our kids and we just laugh.”",
    "urls": [],
    "metrics": {
-    "likes": 21431,
+    "likes": 21436,
     "reposts": 2270,
     "replies": 684,
     "quotes": 106
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127530878809284608/vid/avc1/1920x1080/MZCVuI3USur1orMt.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127530878809284608/img/bMWMPqBCjiI4Bnw3.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127530878809284608/vid/avc1/480x270/MOUOWTefHP7NSANp.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127530878809284608/vid/avc1/640x360/tX5idMB9Nmi0LDm3.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127530878809284608/vid/avc1/1280x720/WsqCL-_7tbdN95i0.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127530878809284608/vid/avc1/1920x1080/MZCVuI3USur1orMt.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 66771
+    }
+   ],
    "ref": {
     "id": "2127530969746055596",
     "author_id": "1389913567671975937",
@@ -1458,21 +2493,64 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127549190494658865",
    "kind": "repost",
-   "text": "Today, Cursor becomes Grok Build.\n\nWe also rewrote it from scratch. It’s 3-10x faster and uses less memory. https://t.co/RhEnATsj6i",
+   "text": "Today, Cursor becomes Grok Build.\n\nWe also rewrote it from scratch. It’s 3-10x faster and uses less memory.",
    "urls": [],
    "metrics": {
     "likes": 36678,
     "reposts": 3410,
-    "replies": 2605,
-    "quotes": 3529
+    "replies": 2606,
+    "quotes": 3530
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127455302085758976/vid/avc1/3840x2160/CCPm-Scit8-1spbl.mp4",
+     "poster": "https://pbs.twimg.com/media/HYZLEH9WIAIfj-s.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127455302085758976/vid/avc1/480x270/xyhuMtl8Plh3QRJt.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127455302085758976/vid/avc1/640x360/P-6OQ6CApqkzWf4u.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127455302085758976/vid/avc1/1280x720/YUw4rEQ8jUJvYxKb.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127455302085758976/vid/avc1/1920x1080/X4daZf7YdkbRe0O8.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127455302085758976/vid/avc1/3840x2160/CCPm-Scit8-1spbl.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 2400,
+     "height": 1260,
+     "duration_ms": 170879
+    }
+   ],
    "ref": {
     "id": "2127470300136964424",
     "author_id": "1695890961094909952",
-    "username": "cursor_ai",
-    "name": "Cursor",
-    "created_at": "2026-11-30T18:30:20.000Z"
+    "username": "build",
+    "name": "Grok Build",
+    "created_at": "2026-11-30T18:30:20.000Z",
+    "conversation_id": "2127470300136964424"
    }
   },
   {
@@ -1537,7 +2615,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127447780356710812",
    "kind": "repost",
-   "text": "Tesla continues to dominate Spain's fully electric car rankings, securing both the #1 and #2 spots in 2026 🇪🇸\n\nSpain's best-selling EVs from January 1 through November 26, including their starting prices:\n\n• #1 Tesla Model 3 — 11,664 | €36,990\n• #2 Tesla Model Y — 6,073 | https://t.co/3f7pEgXzih",
+   "text": "Tesla continues to dominate Spain's fully electric car rankings, securing both the #1 and #2 spots in 2026 🇪🇸\n\nSpain's best-selling EVs from January 1 through November 26, including their starting prices:\n\n• #1 Tesla Model 3 — 11,664 | €36,990\n• #2 Tesla Model Y — 6,073 | €40,990\n• #3 BYD Dolphin Surf — 5,181 | ~€20,000\n\nYear-over-year registration growth:\n\n• Tesla Model 3 — +32.9%\n• Tesla Model Y — +18.4%\n\nDespite costing nearly twice as much as the BYD Dolphin Surf, the Tesla Model 3 has recorded more than twice as many registrations\n\nTesla is also Spain's #1 EV brand for November so far, with 2,822 registrations, while the Model 3 leads the monthly model rankings with 2,038 registrations\n\nThe Model 3 and Model Y alone account for over 13% of all fully electric passenger-car registrations in Spain in 2026",
    "urls": [],
    "metrics": {
     "likes": 1891,
@@ -1546,12 +2624,21 @@
     "quotes": 19
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYYMKTRaEAAYj2_.jpg",
+     "width": 3840,
+     "height": 2160
+    }
+   ],
    "ref": {
     "id": "2127401253772951800",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-11-30T13:55:58.000Z"
+    "created_at": "2026-11-30T13:55:58.000Z",
+    "conversation_id": "2127401253772951800"
    }
   },
   {
@@ -1576,10 +2663,11 @@
    "ref": {
     "id": "2127032329948541208",
     "author_id": "1958091993428676608",
-    "username": "",
-    "name": "",
+    "username": "multiplanet1",
+    "name": "Race 🕊️",
     "created_at": "2026-11-29T13:30:00.000Z",
-    "text": "SpaceX bought an entire village in south Texas to build a spaceport. They offered every resident a buyout. Most people took the money and left. A few refused. And the way Elon handled the holdouts says something about him that most people wouldn't expect.\n\nBoca Chica Village was"
+    "text": "SpaceX bought an entire village in south Texas to build a spaceport. They offered every resident a buyout. Most people took the money and left. A few refused. And the way Elon handled the holdouts says something about him that most people wouldn't expect.\n\nBoca Chica Village was a tiny community of about 30 homes near the southern tip of Texas, overlooking the Gulf of Mexico. When SpaceX decided to build its Starship launch facility there, they needed the land. They offered every homeowner three times the market value of their property.\n\nMost residents accepted. For many of them, it was a life-changing amount of money for a home in a remote area with limited services. But a handful of residents refused. They had lived there for decades. It was their home. No amount of money was going to change that.\n\nSpaceX could have used eminent domain. They could have pressured the county. They could have made life uncomfortable enough that the holdouts would leave. That's what most companies with that kind of power and that kind of timeline would have done.\n\nInstead, Elon told his team to work around them. If someone doesn't want to sell, they don't have to sell. SpaceX adjusted its construction plans. The holdout homes still stand. Some residents watch Starship test flights from their backyards.\n\nA local who stayed described an afternoon where debris from a test flight landed in his yard. He called SpaceX. Within an hour, a team was there cleaning it up and asking if he was okay. He said they treated him like a neighbor, not an obstacle.\n\nElon could have forced them out. He had the money, the lawyers, and the precedent. Instead, he told his team to build a spaceport around a few houses that didn't want to move. Power isn't measured by what you take. It's measured by what you have the ability to take and choose not to.",
+    "conversation_id": "2127032329948541208"
    }
   },
   {
@@ -1607,7 +2695,16 @@
     "username": "WallStreetApes",
     "name": "Wall Street Apes",
     "created_at": "2026-11-30T12:00:05.000Z",
-    "text": "WOW 🚨 After the Taliban took over Afghanistan in August 2021, USAID kept the money flowing. USAID sent $2.5 BILLION of our tax money from 2022-2024 to the Taliban\n\nUSAID actually sent MORE to Taliban-run Afghanistan in 2023 ($1.09 billion) than in 2021, the year before the https://t.co/om2E2EOCCI"
+    "text": "WOW 🚨 After the Taliban took over Afghanistan in August 2021, USAID kept the money flowing. USAID sent $2.5 BILLION of our tax money from 2022-2024 to the Taliban\n\nUSAID actually sent MORE to Taliban-run Afghanistan in 2023 ($1.09 billion) than in 2021, the year before the takeover\n\nUSAID hid who received $1.76 billion of it, 69% of all the money. $1.59 billion went through UN agencies, and the UN has been flying shrink-wrapped US dollars into Kabul, up to $40 million at a time PER WEEK\n\n$819M in 2021\n$861M in 2022\n$1.09B in 2023\n$597M in 2024\n$426M more in 2025\n\nHere are the top 1programs USAID paid for in Taliban-run Afghanistan from 2022-2024:\n\n- $833.1M Afghanistan program (title & recipients redacted by USAID)\n- $705.9M Emergency food assistance (World Food Program and a redacted UN agency)\n- $549.4M Humanitarian assistance (recipients mostly redacted)\n- $68.4M Emergency humanitarian assistance (recipients mostly redacted)\n- $61.7M \"National Health Technical Assistance Program\" (US nonprofit, name redacted)\n- $55.0M \"Urban Health Initiative\" (US.l nonprofit, name redacted)\n$40.0M Education system support (UNICEF)\n- $21.3M \"Enabling Environment for Women's Rights and Women's Participation\" (UN Women)\n- $15.7M Multi-country emergency response (UN agency, name redacted)\n- $8.5M \"Livelihood Advancement of Marginalized Populations\" (U.S. nonprofit, name redacted)\n\nEvery person involved in sending this money from America to the Taliban run government should be rotting in prison",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYXAkX3bMAAR5dx.jpg",
+      "width": 1200,
+      "height": 782
+     }
+    ],
+    "conversation_id": "2127372088453525872"
    }
   },
   {
@@ -1620,7 +2717,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127439262010507424",
    "kind": "repost",
-   "text": "USAID literally funneled American taxpayer money into coronavirus research at the Wuhan Institute of Virology right before COVID-19 shut down the entire planet\n\nIn its own May 6, 2021 letter, USAID admitted $1.1 million of your money flowed through EcoHealth Alliance straight https://t.co/X25a29pt1h",
+   "text": "USAID literally funneled American taxpayer money into coronavirus research at the Wuhan Institute of Virology right before COVID-19 shut down the entire planet\n\nIn its own May 6, 2021 letter, USAID admitted $1.1 million of your money flowed through EcoHealth Alliance straight into the Wuhan lab between 2009 and 2019\n\nA federal investigation then exposed massive oversight failures around EcoHealth Alliance\n\nToday, the FBI, the Department of Energy, and the CIA all assess a lab-related origin for COVID-19, a pandemic that has killed over 7.1 million people worldwide\n\nAmerican taxpayers were forced to bankroll coronavirus research at a Chinese lab with broken oversight, millions died, and anyone who asked questions was smeared as a conspiracy theorist\n\nUSAID hid behind \"humanitarian aid\" while funding this. Shutting it down was the bare minimum",
    "urls": [],
    "metrics": {
     "likes": 3121,
@@ -1629,12 +2726,21 @@
     "quotes": 54
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYYch_RaUAARvWQ.jpg",
+     "width": 1600,
+     "height": 900
+    }
+   ],
    "ref": {
     "id": "2127419252504510921",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-11-30T15:07:29.000Z"
+    "created_at": "2026-11-30T15:07:29.000Z",
+    "conversation_id": "2127419252504510921"
    }
   },
   {
@@ -1647,7 +2753,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127437007588929969",
    "kind": "repost",
-   "text": "https://t.co/2pU7UhNWfW",
+   "text": "",
    "urls": [],
    "metrics": {
     "likes": 64075,
@@ -1691,7 +2797,8 @@
     "author_id": "27260086",
     "username": "justinbieber",
     "name": "Justin Bieber",
-    "created_at": "2026-11-29T21:21:00.000Z"
+    "created_at": "2026-11-29T21:21:00.000Z",
+    "conversation_id": "2127150860119707719"
    }
   },
   {
@@ -1719,7 +2826,38 @@
     "username": "cb_doge",
     "name": "DogeDesigner",
     "created_at": "2026-11-30T13:16:59.000Z",
-    "text": "Starlink helped rescue a couple stranded at sea after their yacht’s engine failed. ♥️\n\nFred, 67, and Caroline, 65, were aboard Mustang Sally when engine trouble left them drifting between Venezuela and Trinidad and Tobago, struggling to reach safety. There was no mobile signal. https://t.co/L3RPQ3z1eG"
+    "text": "Starlink helped rescue a couple stranded at sea after their yacht’s engine failed. ♥️\n\nFred, 67, and Caroline, 65, were aboard Mustang Sally when engine trouble left them drifting between Venezuela and Trinidad and Tobago, struggling to reach safety. There was no mobile signal.\n\nUsing Starlink, Fred sent a message for help and stayed in contact with rescue coordinator Jesse James, who alerted the Coast Guard and helped arrange their rescue. Both were brought safely to shore.\n\nJames called Starlink “a game changer.”\n\nFar out at sea, Starlink provided the vital connection between people in danger and the help they needed.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2127391426002690048/vid/avc1/720x720/uY_SjCyd-5cHmN6H.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127391426002690048/img/n4kSuEm7dmUlNbFA.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2127391426002690048/vid/avc1/320x320/cV6nyauAaVYTSP3B.mp4",
+        "w": 320,
+        "h": 320,
+        "br": 432000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127391426002690048/vid/avc1/540x540/Gksm420-sWfOyNDe.mp4",
+        "w": 540,
+        "h": 540,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127391426002690048/vid/avc1/720x720/uY_SjCyd-5cHmN6H.mp4",
+        "w": 720,
+        "h": 720,
+        "br": 1280000
+       }
+      ],
+      "width": 720,
+      "height": 720,
+      "duration_ms": 8933
+     }
+    ],
+    "conversation_id": "2127391443899801973"
    }
   },
   {
@@ -1744,10 +2882,47 @@
    "ref": {
     "id": "2126817329644204490",
     "author_id": "31541321",
-    "username": "",
-    "name": "",
+    "username": "magattew",
+    "name": "Magatte Wade",
     "created_at": "2026-11-28T23:15:40.000Z",
-    "text": "Everyone is finally following the USAID money.\n\nAfricans have been asking where it goes for decades. In 2014 I was part of Poverty, Inc. (@PovertyINC), a documentary about what aid actually does on the ground, and it holds up even better today.\n\nBillions in aid never made it to https://t.co/K9B9jErU9O"
+    "text": "Everyone is finally following the USAID money.\n\nAfricans have been asking where it goes for decades. In 2014 I was part of Poverty, Inc. (@PovertyINC), a documentary about what aid actually does on the ground, and it holds up even better today.\n\nBillions in aid never made it to the poor, and some of it kept them poor by putting local farmers and businesses out of work.\n\nWatch the full documentary right here on X.\n\n(Featuring Paul Kagame, Hernando de Soto, Muhammad Yunus and more):",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2126796047208833024/vid/avc1/1920x1080/hkefoDTCRnAtrCSK.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2126796047208833024/img/1OKdJsxnBD9Exv2a.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2126796047208833024/vid/avc1/480x270/XO5rPZk5bc0nkUaX.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126796047208833024/vid/avc1/640x360/IZt2_OInrGIrMxAl.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126796047208833024/vid/avc1/1280x720/YpIl0MPTIAyCRpvD.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2126796047208833024/vid/avc1/1920x1080/hkefoDTCRnAtrCSK.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 4594176
+     }
+    ],
+    "conversation_id": "2126817329644204490"
    }
   },
   {
@@ -1784,7 +2959,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127305853518913735",
    "kind": "repost",
-   "text": "BREAKING: Air New Zealand just posted this video to announce FREE Starlink Wi-Fi across its entire jet fleet! 🇳🇿\n\nDomestic rollout starts early 2027, international jets follow mid-2027, with all jets connected by the end of 2028.\n\nAnother big win for Starlink. https://t.co/6FGKVRWqRp",
+   "text": "BREAKING: Air New Zealand just posted this video to announce FREE Starlink Wi-Fi across its entire jet fleet! 🇳🇿\n\nDomestic rollout starts early 2027, international jets follow mid-2027, with all jets connected by the end of 2028.\n\nAnother big win for Starlink.",
    "urls": [],
    "metrics": {
     "likes": 2776,
@@ -1793,12 +2968,43 @@
     "quotes": 39
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127305162142457856/vid/avc1/720x846/M0AGf5ILYAyETVtf.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127305162142457856/img/BQ21xJs1QEwUztNX.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127305162142457856/vid/avc1/320x376/_30lAdQxu4AcFqGo.mp4",
+       "w": 320,
+       "h": 376,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127305162142457856/vid/avc1/480x564/4vrO1HU1o_rdOZHn.mp4",
+       "w": 480,
+       "h": 564,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127305162142457856/vid/avc1/720x846/M0AGf5ILYAyETVtf.mp4",
+       "w": 720,
+       "h": 846,
+       "br": 2176000
+      }
+     ],
+     "width": 720,
+     "height": 846,
+     "duration_ms": 15360
+    }
+   ],
    "ref": {
     "id": "2127305184238096428",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-11-30T07:34:13.000Z"
+    "created_at": "2026-11-30T07:34:13.000Z",
+    "conversation_id": "2127305184238096428"
    }
   },
   {
@@ -1811,7 +3017,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127305785679954297",
    "kind": "repost",
-   "text": "Starlink is bringing FREE high-speed Wi-Fi to Air New Zealand’s entire domestic and international jet fleet 🇳🇿\n\nThe rollout timeline:\n\n• Early 2027 - Domestic jets\n• Mid-2027 - International jets\n• End of 2028 - Entire jet fleet equipped\n\nDuring its Starlink trials, Air New https://t.co/51zw9wyFGe",
+   "text": "Starlink is bringing FREE high-speed Wi-Fi to Air New Zealand’s entire domestic and international jet fleet 🇳🇿\n\nThe rollout timeline:\n\n• Early 2027 - Domestic jets\n• Mid-2027 - International jets\n• End of 2028 - Entire jet fleet equipped\n\nDuring its Starlink trials, Air New Zealand was particularly impressed by the speed, reliability and range of things passengers were able to do online\n\nPassengers will be able to stream live sports, browse the internet, work online and stay connected with family and friends at 35,000 feet, completely free of charge\n\nStarlink is rapidly making free, high-speed internet the new standard for air travel",
    "urls": [],
    "metrics": {
     "likes": 1984,
@@ -1820,12 +3026,21 @@
     "quotes": 16
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYT-WKfbsAASJik.jpg",
+     "width": 1600,
+     "height": 1198
+    }
+   ],
    "ref": {
     "id": "2127104587685626143",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-11-29T18:17:08.000Z"
+    "created_at": "2026-11-29T18:17:08.000Z",
+    "conversation_id": "2127104587685626143"
    }
   },
   {
@@ -1838,7 +3053,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127304417984868688",
    "kind": "repost",
-   "text": "The most impressive thing Elon/Tesla has done was predicting when FSD would be good enough for unsupervised drives and built a platform and capacity to meet FSD at that finish line (Cybercab). Parallel development.  Remember when Cybercab was unveiled FSD was at version 13. That https://t.co/W7GYscxMC4",
+   "text": "The most impressive thing Elon/Tesla has done was predicting when FSD would be good enough for unsupervised drives and built a platform and capacity to meet FSD at that finish line (Cybercab). Parallel development.  Remember when Cybercab was unveiled FSD was at version 13. That version was actually causing me to lose faith. It wasn’t great. It wasn’t until October of 2025 when v14 came out that most people started to believe Tesla had solved self-driving. Yet somehow the team knew years before we did and planned for that inevitability.  Cybercab met v14/15 at the finish line. Most manufacturers would have waited to see if the software was going to pan out. That decision would have cost them years.\nThere is only Tesla 💪",
    "urls": [],
    "metrics": {
     "likes": 1932,
@@ -1850,12 +3065,21 @@
    "ref": {
     "id": "2127160526908105203",
     "author_id": "17808423",
-    "username": "",
-    "name": "",
+    "username": "rhensing",
+    "name": "Electric CyberFarmer (soon) 😳",
     "created_at": "2026-11-29T21:59:25.000Z",
+    "conversation_id": "2127160526908105203",
     "quote": {
      "id": "2127149466268606525",
-     "unavailable": true
+     "author_id": "24405165",
+     "username": "jamesdouma",
+     "name": "jimmah",
+     "created_at": "2026-11-29T21:15:27.000Z",
+     "text": "I do not expect FSD to be rapidly commoditized by new AI. Tesla has at a minimum a multi-year lead on the only approach that can ramp quickly.  To take market share a competitor needs to grow faster than Robotaxi, and the longer they take to start the faster they have to be.  Tesla was able to overtake Waymo’s 10 year lead in a year by growing 10x faster.  But it’s not possible for a competitor to grow 10x faster than cybercab can ramp - probably not even 2x.  So I don’t expect anyone to close the gap.  There will be competition in places that Tesla is blocked, but where it is allowed Tesla is on track to dominate.\n\nCybercab, with its production method and its factory aren’t incidental to Robotaxi. Tesla saw the AI tsunami coming and part of the response was this ultra-fast to ramp ultra-low cost platform. It makes ramp speed at low operational cost the critical factor, and in that respect cybercab has no peer.  And none will soon be forthcoming because the gap is huge.\n\nAlso - Tesla isn’t standing still.  They can use new AI as well or better than almost anyone.  So that gap isn’t going to close either.",
+     "reply_to": {
+      "id": "2127115493576466878"
+     },
+     "conversation_id": "2127115493576466878"
     }
    }
   },
@@ -1944,7 +3168,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127298350517256286",
    "kind": "repost",
-   "text": "Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for internet are ALL in urban areas 🇲🇽\n\nHere's where the state's school internet rollout stands:\n\n• Rural schools — 100% connected through Starlink across all 43 https://t.co/MrH3ORlfnN",
+   "text": "Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for internet are ALL in urban areas 🇲🇽\n\nHere's where the state's school internet rollout stands:\n\n• Rural schools — 100% connected through Starlink across all 43 municipalities\n• February 2024 — Program launched to connect 1,365 rural schools across 40 municipalities\n• Urban schools still waiting — Around 700\n• January 2027 — Target for 100% statewide school connectivity\n• 3,000 tablets to be rotated among schools for online math and reading\n\nThe remote rural classrooms that are usually the last to get internet already have high-speed access, while hundreds of city schools are still waiting\n\nStarlink has eliminated the geographical disadvantage for rural schools across an entire Mexican state, bringing students online without having to wait for traditional internet infrastructure to reach them",
    "urls": [],
    "metrics": {
     "likes": 1487,
@@ -1953,12 +3177,21 @@
     "quotes": 15
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYWKUEEaMAAhTPa.jpg",
+     "width": 1080,
+     "height": 1350
+    }
+   ],
    "ref": {
     "id": "2127258488296571318",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-11-30T04:28:40.000Z"
+    "created_at": "2026-11-30T04:28:40.000Z",
+    "conversation_id": "2127258488296571318"
    }
   },
   {
@@ -2007,13 +3240,19 @@
    "ref": {
     "id": "2127224795125207273",
     "author_id": "2214652482",
-    "username": "",
-    "name": "",
+    "username": "RampCapitalLLC",
+    "name": "Ramp Capital",
     "created_at": "2026-11-30T02:14:47.000Z",
-    "text": "Since I’ve been using agents for past few months, specifically @bot, I essentially stopped checking my Gmail (I used to check it hourly).\n\nI have agents set to flag and alert me to important things and mark as read and file unimportant things (>95% of email). I have it give me https://t.co/lh9472DQpZ",
+    "text": "Since I’ve been using agents for past few months, specifically @bot, I essentially stopped checking my Gmail (I used to check it hourly).\n\nI have agents set to flag and alert me to important things and mark as read and file unimportant things (>95% of email). I have it give me summaries from schools and teachers and action items on a twice daily basis (morning and night).\n\nI also use it to draft replies in which I review and edit them before I send but I tell it what I want to say via voice chat. Most times I don’t even have to make an edit because it’s usually perfect.\n\nEmail as we currently know it is going away if you use agents. There’s no reason to waste time in that interface anymore.",
+    "conversation_id": "2127224795125207273",
     "quote": {
      "id": "2127145132570902816",
-     "unavailable": true
+     "author_id": "1717671858521194496",
+     "username": "signulll",
+     "name": "signüll",
+     "created_at": "2026-11-29T20:58:14.000Z",
+     "text": "this is how my life has changed in the last year or so:\n\n- i haven't manually checked my email in prolly 6 months now. literally have not opened gmail. this is why newsletters are a dying business & will be obsolete at some point soon (see story below).\n\n- i rarely, if ever browse the \"open web\" myself. i click on links here but if they look interesting i send them to my agent to do something with (my agents are intelligent enough to decide what i want & when i want it based on my habits & prefs). the browser is no longer a meaningful destination for me at all, i hate using a browser & i hate browsing the web.\n\n- i build everything i need with a handful of tools provided by the big labs (i won't specify which ones because i am not paid by any of them).\n\n- that means most of the software i regularly use for my personal life i built & i obviously use these tools to build software / media etc for our company.\n\n- there is virtually nothing in my life that doesn't first flow through with an llm except for feeds of content that i consume (mostly x now & reddit). all long form runs through llm first. all discovery largely happens through llm's as well.\n\n- i browse a handful of social networks primarily to understand culture & ppl. you should do it for entertainment but with limits. i do it because this is a personal interest of mine.\n\n- i rarely if ever watch tv. the only time i sit in front of a tv is when we host movie nights. i love watching stuff like south park but i consume it on my ipad a ton. if friends recommend a show, i add it to a queue to watch at some point, i have a long queue right now.\n\n- my entertainment consists of a large amount of reading for the most part, a lot is short form reading but a lot is long form that i make myself using llm's. i read books only if i get through first chapter in a short period of time.\n\n- i share things & create memories with close friends through our little social network inside imessage called mosaic (a lot of fun features are coming this week & every week thereafter). we will ship like no ones business.\n\n- i write everything using a custom app i built across all my devices. it’s a wonderful distraction free environment specifically tweaked & designed around how i think & write.\n\n- i use amazon for all functional purchases without second thought. for anything aesthetic, i have my agents discover beautiful interesting things that might improve my enjoyment of life (or if i come across anything on the internet that i might want to buy, i send it to my agents). i only buy apparel from two brands, that's it. during the week, i have a uniform. on weekends it sometimes changes.\n\n- i rarely if ever drink alcohol unless it's something special like good wine or an insanely well crafted cocktail or i am hanging out with ppl i enjoy the company of.\n\ni am an outlier, obviously, but these will be the norms for most ppl i suspect in one way or another.\n\nthe point of this post is that the world is changing incredibly fast. what once felt like an indispensable part of daily life can become entirely irrelevant without you even noticing in a heartbeat.",
+     "conversation_id": "2127145132570902816"
     }
    }
   },
@@ -2099,7 +3338,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127293442019467305",
    "kind": "repost",
-   "text": "My Optimus dream.\n\nA single drone shot.\n\nOver a seemingly real neighborhood. Looks like mine and yours, but might be on the back lot at Universal Studios.\n\nIt ducks into a kid's bedroom where he is playing an Optimus.\n\nDucks out of bedroom and heads into kitchen, where one is https://t.co/ekjhpf1zLa",
+   "text": "My Optimus dream.\n\nA single drone shot.\n\nOver a seemingly real neighborhood. Looks like mine and yours, but might be on the back lot at Universal Studios.\n\nIt ducks into a kid's bedroom where he is playing an Optimus.\n\nDucks out of bedroom and heads into kitchen, where one is making dinner.\n\nAnd into garage where it is helping someone rebuild an old Harley.\n\nOut into the street where one is playing football with his other son.\n\nDown the street and you see one collecting fruit off of one of the trees. And another is using a leaf blower to collect leaves into a pile.\n\nContinuing down the street, it sees one hop out of a Cybercab and deliver a package. Across the street another Cybercab is delivering dinner.\n\nAnd through the window of another house, where a team is cleaning up the bedroom.\n\nIn the dining room several are serving a party. One is making exotic drinks for guests, like we saw at WeRobot two years ago.\n\nA dance team is entertaining a crowd out back.\n\nDrone shot continues over the houses into a commercial zone, where it dives into a martial arts studio where a team of them are teaching kids how to perform a judo throw.\n\nOut the front door and into another, a music store, where Optimus is playing guitar and drums urging you to come in and add your skill.\n\nAfter a few seconds of that, the drone continues down the street to a factory, where it flies through a door and reveals a whole factory of Optimus helping a team of humans build transformers for datacenters. Or something similarly complex to build.\n\nThen the dream ends and the screen says \"$100 an hour starting in late 2027.\"\n\nThen I realize that the cost of a $30,000 robot is only a couple of dollars per hour.\n\nSo the dream gets bigger.\n\nHey @elonmusk I bet you have Neuralink hooked up in your dreams. Like thinking \"I'd like to have a Diet Coke\" and an Optimus brings one over.\n\nWorth $10 an hour?\n\nIt certainly would be to show off to my family for a few hours a week.\n\nHey @Bot can you burn some tokens and make this movie for me?",
    "urls": [],
    "metrics": {
     "likes": 1207,
@@ -2114,6 +3353,7 @@
     "username": "Scobleizer",
     "name": "Robert Scoble",
     "created_at": "2026-11-30T05:57:04.000Z",
+    "conversation_id": "2127280735530975305",
     "quote": {
      "id": "2127098052616016315",
      "author_id": "44196397",
@@ -2139,11 +3379,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127292928003633354",
    "kind": "repost",
-   "text": "Liftoff! https://t.co/pEwn33YtBp",
+   "text": "Liftoff!",
    "urls": [],
    "metrics": {
     "likes": 11121,
-    "reposts": 1103,
+    "reposts": 1104,
     "replies": 349,
     "quotes": 100
    },
@@ -2195,7 +3435,8 @@
     "author_id": "34743251",
     "username": "SpaceX",
     "name": "SpaceX",
-    "created_at": "2026-11-30T04:24:19.000Z"
+    "created_at": "2026-11-30T04:24:19.000Z",
+    "conversation_id": "2127257393876566343"
    }
   },
   {
@@ -2220,10 +3461,47 @@
    "ref": {
     "id": "2127176788128444877",
     "author_id": "1793191394275700736",
-    "username": "",
-    "name": "",
+    "username": "Debrahj37",
+    "name": "Debby J",
     "created_at": "2026-11-29T23:04:01.000Z",
-    "text": "Fun fact, Chris Farley intentionally did not tell the other actors that the table was breakable.\nSo those were their true reactions. https://t.co/1phVas3457"
+    "text": "Fun fact, Chris Farley intentionally did not tell the other actors that the table was breakable.\nSo those were their true reactions.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2127176596985409536/vid/avc1/1920x1080/smyNfAdmjatJ5HDn.mp4",
+      "poster": "https://pbs.twimg.com/media/HYU_2D1XEAIA7CD.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2127176596985409536/vid/avc1/480x270/Kdm_sfcOJJKEobhb.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127176596985409536/vid/avc1/640x360/shAFHCXd5uSXIC4k.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127176596985409536/vid/avc1/1280x720/ZFCqsqMR42zZayFs.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127176596985409536/vid/avc1/1920x1080/smyNfAdmjatJ5HDn.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 346653
+     }
+    ],
+    "conversation_id": "2127176788128444877"
    }
   },
   {
@@ -2236,11 +3514,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127264060601184281",
    "kind": "repost",
-   "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship https://t.co/2CGO01Hawh",
+   "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship",
    "urls": [],
    "metrics": {
     "likes": 8064,
-    "reposts": 784,
+    "reposts": 785,
     "replies": 324,
     "quotes": 124
    },
@@ -2292,7 +3570,8 @@
     "author_id": "34743251",
     "username": "SpaceX",
     "name": "SpaceX",
-    "created_at": "2026-11-30T04:32:50.000Z"
+    "created_at": "2026-11-30T04:32:50.000Z",
+    "conversation_id": "2127259535353995654"
    }
   },
   {
@@ -2341,9 +3620,10 @@
    "ref": {
     "id": "2127216632137470384",
     "author_id": "843586794155196416",
-    "username": "",
-    "name": "",
-    "created_at": "2026-11-30T01:42:21.000Z"
+    "username": "satofishi",
+    "name": "Chun",
+    "created_at": "2026-11-30T01:42:21.000Z",
+    "conversation_id": "2127216632137470384"
    }
   },
   {
@@ -2356,21 +3636,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127239491551441400",
    "kind": "repost",
-   "text": "There are 125,361 emails between USAID and EcoHealth Alliance. Does Congress really want the White House to post every single one? https://t.co/xuItJvgqNp",
+   "text": "There are 125,361 emails between USAID and EcoHealth Alliance. Does Congress really want the White House to post every single one?",
    "urls": [],
    "metrics": {
-    "likes": 33475,
+    "likes": 33476,
     "reposts": 7816,
     "replies": 1525,
     "quotes": 285
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYVfDFMXQAEQk7c.jpg",
+     "width": 1555,
+     "height": 466
+    }
+   ],
    "ref": {
     "id": "2127211063334584644",
     "author_id": "1599510806680535042",
     "username": "MikeBenzCyber",
     "name": "Mike Benz",
-    "created_at": "2026-11-30T01:20:13.000Z"
+    "created_at": "2026-11-30T01:20:13.000Z",
+    "conversation_id": "2127211063334584644"
    }
   },
   {
@@ -2383,7 +3672,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127238543772934498",
    "kind": "repost",
-   "text": "How come MacKenzie Bezos didn't end world hunger????\n\nShe doesn't even have a company to run to distract her https://t.co/ZJTKN90hN4",
+   "text": "How come MacKenzie Bezos didn't end world hunger????\n\nShe doesn't even have a company to run to distract her",
    "urls": [],
    "metrics": {
     "likes": 27629,
@@ -2392,12 +3681,21 @@
     "quotes": 73
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYJkbiXacAEhMtR.jpg",
+     "width": 945,
+     "height": 1046
+    }
+   ],
    "ref": {
     "id": "2126883598942851568",
     "author_id": "1369186945469870081",
-    "username": "",
-    "name": "",
-    "created_at": "2026-11-29T03:39:00.000Z"
+    "username": "GenericSnarky",
+    "name": "Mr. Reply Guy",
+    "created_at": "2026-11-29T03:39:00.000Z",
+    "conversation_id": "2126883598942851568"
    }
   },
   {
@@ -2410,7 +3708,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127238312217743528",
    "kind": "repost",
-   "text": "Cygnus XL separation confirmed. The spacecraft is expected to reach the @Space_Station for capture on Tuesday, December 1 at 2:35 a.m. ET https://t.co/5OPZC9bo7E",
+   "text": "Cygnus XL separation confirmed. The spacecraft is expected to reach the @Space_Station for capture on Tuesday, December 1 at 2:35 a.m. ET",
    "urls": [],
    "metrics": {
     "likes": 8260,
@@ -2419,12 +3717,55 @@
     "quotes": 91
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127070954060648448/vid/avc1/3840x2160/QIkiQqGK_9-cb0o7.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127070954060648448/img/Ju4kxzYxPwQ0BjRK.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127070954060648448/vid/avc1/480x270/gRALeS-aZLev4Iab.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127070954060648448/vid/avc1/640x360/3-8tYQJRmX9TPNw6.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127070954060648448/vid/avc1/1280x720/rUUn8zagMu0vaIRL.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127070954060648448/vid/avc1/1920x1080/URUi6BSUCoV2PKC2.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127070954060648448/vid/avc1/3840x2160/QIkiQqGK_9-cb0o7.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 24750
+    }
+   ],
    "ref": {
     "id": "2127071288443244762",
     "author_id": "34743251",
     "username": "SpaceX",
     "name": "SpaceX",
-    "created_at": "2026-11-29T16:04:48.000Z"
+    "created_at": "2026-11-29T16:04:48.000Z",
+    "conversation_id": "2127071288443244762"
    }
   },
   {
@@ -2437,7 +3778,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127236680138813847",
    "kind": "repost",
-   "text": "In 2013, the New York Times published a review claiming the Tesla Model S ran out of battery on a test drive and had to be towed. Elon Musk responded by releasing the car's onboard data logs. The logs showed the reviewer had driven in circles, ignored charging instructions, and",
+   "text": "In 2013, the New York Times published a review claiming the Tesla Model S ran out of battery on a test drive and had to be towed. Elon Musk responded by releasing the car's onboard data logs. The logs showed the reviewer had driven in circles, ignored charging instructions, and fabricated parts of the story. It was the first time a CEO publicly destroyed a major media outlet with their own product's data.\n\nJohn Broder, a Times reporter, wrote a piece describing a road trip in a Model S along the East Coast. He claimed the car ran out of range, left him stranded in cold weather, and had to be loaded onto a flatbed truck. The article was devastating. It reinforced every fear the public had about electric cars: that they don't work, that the range is a lie, and that you'll be stranded on the highway.\n\nElon didn't issue a press release. He didn't send a letter to the editor. He published the car's data logs. Every Tesla records detailed telemetry: speed, battery level, temperature settings, GPS coordinates, charging behavior. The data told a completely different story than the review.\n\nThe logs showed that Broder had driven past charging stations without stopping. That he had turned up the cabin heat to maximum while claiming he was trying to conserve range. That at one point he had driven in circles in a parking lot, apparently to drain the battery further. The article's narrative didn't match the car's memory. And the car's memory was time-stamped and irrefutable.\n\nThe New York Times issued a partial defense of Broder's account but the damage was done. The public had seen raw data contradict a trusted newspaper in real time. It was one of the earliest and most dramatic examples of a company using its own technology to publicly fact-check the media.\n\nElon didn't just defend his car. He demonstrated a new form of accountability: when every product you make is also a recording device, the truth has a timestamp. And no press badge can override a data log.",
    "urls": [],
    "metrics": {
     "likes": 20174,
@@ -2449,9 +3790,10 @@
    "ref": {
     "id": "2127092224177434730",
     "author_id": "2004895532079288321",
-    "username": "",
-    "name": "",
-    "created_at": "2026-11-29T17:28:00.000Z"
+    "username": "chiggerboss",
+    "name": "Chigger Boss",
+    "created_at": "2026-11-29T17:28:00.000Z",
+    "conversation_id": "2127092224177434730"
    }
   },
   {
@@ -2488,7 +3830,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127220795449770020",
    "kind": "repost",
-   "text": "Colossus 2 is now connected to the TVA grid. Welcome aboard, @SpaceX! ⚡ With large-scale battery storage on site, the project brings American energy and technology together to help the U.S. lead in Super Intelligence while keeping the grid reliable and power affordable for https://t.co/iea4Otoknt",
+   "text": "Colossus 2 is now connected to the TVA grid. Welcome aboard, @SpaceX! ⚡ With large-scale battery storage on site, the project brings American energy and technology together to help the U.S. lead in Super Intelligence while keeping the grid reliable and power affordable for people across the Tennessee Valley.",
    "urls": [],
    "metrics": {
     "likes": 7967,
@@ -2503,6 +3845,7 @@
     "username": "TVAnews",
     "name": "Tennessee Valley Authority",
     "created_at": "2026-11-29T23:29:33.000Z",
+    "conversation_id": "2127183212132925751",
     "quote": {
      "id": "2127108500866126131",
      "author_id": "44196397",
@@ -110287,9 +111630,8 @@
   }
  ],
  "last_run": {
-  "status": "running",
-  "at": "2026-12-02T01:53:11Z",
-  "new_posts": 86,
-  "handle": "elonmusk"
+  "status": "new",
+  "at": "2026-12-02T01:53:48Z",
+  "new_posts": 86
  }
 }

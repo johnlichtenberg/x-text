@@ -1,7 +1,261 @@
 {
  "id": "2026-11-p3",
- "updated_at": "2026-12-02T01:01:20Z",
+ "updated_at": "2026-12-02T01:53:48Z",
  "posts": [
+  {
+   "id": "2121003595856257245",
+   "username": "StephenEllis_PR",
+   "name": "𝙎𝙩𝙚𝙥𝙝𝙚𝙣 🆅🅾🅻🆂 ᴾᵘᵉʳᵗᵒ ᴿⁱᶜᵒ",
+   "created_at": "2026-11-12T22:13:58.000Z",
+   "lang": "en",
+   "url": "https://x.com/StephenEllis_PR/status/2121003595856257245",
+   "kind": "reply",
+   "text": "@mattyp Lastly I also cannot merge subscriptions. I still however am use Grok Bot with my old subscription",
+   "urls": [],
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2121003117932138790",
+    "username": "StephenEllis_PR"
+   }
+  },
+  {
+   "id": "2120996676160897376",
+   "username": "JeffersonEarlX",
+   "name": "@JeffersonEarl",
+   "created_at": "2026-11-12T21:46:28.000Z",
+   "lang": "en",
+   "url": "https://x.com/JeffersonEarlX/status/2120996676160897376",
+   "kind": "reply",
+   "text": "@mattyp @alexmichael Where can I tell you guys my account details? Mine is a cursor account through Grokbot and @House10X",
+   "urls": [],
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120953457394036990",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120992457630326841",
+   "username": "willdepue",
+   "name": "will depue",
+   "created_at": "2026-11-12T21:29:42.000Z",
+   "lang": "en",
+   "url": "https://x.com/willdepue/status/2120992457630326841",
+   "kind": "post",
+   "text": "I have a major result to share.\n\nI’ve found conclusive forensic evidence that the top 4 Chinese AI labs—DeepSeek, Moonshot, MiniMax and Ant Group—have built their newest models on NVIDIA’s most advanced Blackwell chips, which are barred from export to China.\n\nThis sounds insane, but I discovered that almost every AI model carries a hidden signature of the GPU that trained it. When a model is first set up, the starting values of its weights are laid out in a pattern that depends on the exact GPU. Each combination of GPU and seed number produces a unique pattern—a sort of fingerprint of the hardware used to create the model. Traces of that pattern survive training into the published model.\n\nAgain, this evidence isn’t based on any insider information or leaking. It’s based on a forensic analysis of the model weights released by the companies themselves.\n\nI searched more than six trillion combinations of chip layout and seed number and matched them to open-weights models. In doing so, I found conclusive evidence that six Chinese AI models—including DeepSeek-V4-Pro, Kimi K3, and MiniMax-M3—were initialized on NVIDIA Blackwell systems. Four of the models match Grace Blackwell, the GB200 and GB300 parts in NVIDIA’s flagship liquid-cooled rack-scale systems.\n\nI then verified these results on real hardware. Running unmodified PyTorch with the seeds I’d recovered, a Blackwell B300 reproduced DeepSeek-V4-Flash’s untouched starting weights bit for bit, and a rented GB200 reproduced Kimi K3’s to a correlation of 0.999995. A Hopper H100 reproduced none of DeepSeek-V4-Flash’s, and changing the seed by one broke the match. (DeepSeek’s seed is 953049583 by the way.) The method also was verified to match 24 known open-weights models to the hardware that developers said they used.\n\nIt is exceedingly unlikely that these results are a coincidence. Across six trillion combinations, the best accidental match should reach only about 8 sigma (i.e., eight standard deviations above what random chance would produce). The real matches range from 49 to 1,385 sigma, and even the weakest single test hits 20.\n\nThese were data-center-scale training runs. With some analysis of release schedules and model details, I estimate that the largest, Kimi K3 and DeepSeek-V4-Pro, used 2,000 to 3,000 Blackwell GPUs each. Clusters of this size cost on the order of $150 to $200 million each to buy, and across these labs alone would add up to more than half a billion dollars of export-controlled GPUs, not counting experimental compute or otherwise. It’s quite likely that we see multi-billion dollar expenditure on export-controlled GPUs.\n\nI am highly confident in this result, and it has been independently verified by senior researchers at OpenAI and Anthropic. You can read the full report at http://unemploymentlabs.com/checkpoint-forensics.\n\nThere is much more I’ve identified about these models through other forms of checkpoint forensics like this, and will have more to share soon.",
+   "urls": [],
+   "metrics": {
+    "likes": 35577,
+    "reposts": 5469,
+    "replies": 1524,
+    "quotes": 1892
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HW9GgJ_WcAA9m3I.jpg",
+     "width": 2400,
+     "height": 1362
+    }
+   ]
+  },
+  {
+   "id": "2120986614708973834",
+   "username": "rebeccakgoode",
+   "name": "Rebecca K Goode",
+   "created_at": "2026-11-12T21:06:29.000Z",
+   "lang": "en",
+   "url": "https://x.com/rebeccakgoode/status/2120986614708973834",
+   "kind": "reply",
+   "text": "Same thing for me - been waiting about a month with no resolution and no human response for weeks 😩 @poteto @mattyp @CMN_XAI_Support\n\n$300 refund for unauthorized charge for an ultra seat on our team plan. T-H88086, T-H89208 and T-I16853. Initially reached out 10/19. All three are the same issue (invoice 72CEE72E02). No reply to my 11/8 or 11/11 emails, and Cheska's last update was 10/30.  Has been tossed around from Sam (AI) to Kat Guerra-Antolin to Cheska... but I receive no followup, no response or am told the team is too busy.\n\nBox restarts and data loss: T-J84937. URGENT follow-up went out 11/11 at 7:47 PM ET. Still waiting on a human.",
+   "urls": [],
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120944376839033164",
+    "username": "poteto"
+   }
+  },
+  {
+   "id": "2120969679384768956",
+   "username": "thenickdel",
+   "name": "Nick",
+   "created_at": "2026-11-12T19:59:11.000Z",
+   "lang": "en",
+   "url": "https://x.com/thenickdel/status/2120969679384768956",
+   "kind": "reply",
+   "text": "@Coach_JDL @bot @mattyp @poteto Having issues as well, can't use any of the paid models despite being on the Ultra plan and having plenty of usage left too. Not seeing anything on https://status.x.ai/ though",
+   "urls": [
+    "https://status.x.ai/"
+   ],
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120969089321668624",
+    "username": "Coach_JDL"
+   }
+  },
+  {
+   "id": "2120968557886673163",
+   "username": "starshipmarz",
+   "name": "StarshipMarz",
+   "created_at": "2026-11-12T19:54:44.000Z",
+   "lang": "en",
+   "url": "https://x.com/starshipmarz/status/2120968557886673163",
+   "kind": "reply",
+   "text": "@mattyp @RichardMcKay @bot On SuperGrok Heavy and weeks with no response from support, would also appreciate attention",
+   "urls": [],
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120947461678391539",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120967710528135361",
+   "username": "StephenEllis_PR",
+   "name": "𝙎𝙩𝙚𝙥𝙝𝙚𝙣 🆅🅾🅻🆂 ᴾᵘᵉʳᵗᵒ ᴿⁱᶜᵒ",
+   "created_at": "2026-11-12T19:51:22.000Z",
+   "lang": "en",
+   "url": "https://x.com/StephenEllis_PR/status/2120967710528135361",
+   "kind": "reply",
+   "text": "@mattyp Matt!!!! Restore access for Grok Bot for Puerto Rico. After the subscription merge no new people can sign up for Grok Bot. Got friends and family that want to sign up. Thanks!",
+   "urls": [],
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120953404310913453",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120966206928859426",
+   "username": "xenappblog",
+   "name": "Trond Eirik Haavarstein",
+   "created_at": "2026-11-12T19:45:24.000Z",
+   "lang": "en",
+   "url": "https://x.com/xenappblog/status/2120966206928859426",
+   "kind": "reply",
+   "text": "@mattyp An old device with @omarchy is perfect for this.",
+   "urls": [],
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120953404310913453",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120964660019249282",
+   "username": "amirsadjady",
+   "name": "Amir | Unreached",
+   "created_at": "2026-11-12T19:39:15.000Z",
+   "lang": "en",
+   "url": "https://x.com/amirsadjady/status/2120964660019249282",
+   "kind": "reply",
+   "text": "@mattyp every dusty mac mini in a drawer just got a promotion",
+   "urls": [],
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120953404310913453",
+    "username": "mattyp"
+   }
+  },
+  {
+   "id": "2120960564315005390",
+   "username": "Aluminumwraith",
+   "name": "Aluminum Wraith",
+   "created_at": "2026-11-12T19:22:58.000Z",
+   "lang": "en",
+   "url": "https://x.com/Aluminumwraith/status/2120960564315005390",
+   "kind": "reply",
+   "text": "@GMErectheus @CMN_XAI_Support @mattyp @poteto It's good to see people getting help!",
+   "urls": [],
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120959734199022008",
+    "username": "GMErectheus"
+   }
+  },
+  {
+   "id": "2120960429895938550",
+   "username": "a_carpenter",
+   "name": "Aaron Carpenter",
+   "created_at": "2026-11-12T19:22:26.000Z",
+   "lang": "en",
+   "url": "https://x.com/a_carpenter/status/2120960429895938550",
+   "kind": "post",
+   "text": "@mattyp can you help - i've got a private grokbot account and a teams account trhough work - my login for work is tied to my paid cursor ultra account (which was folded into the teams account at work) i had to set up my personal account using a second login, but can't unify accross my grok/x.com/cursor accounts because the paid login is now a team account - help!",
+   "urls": [],
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   }
+  },
+  {
+   "id": "2120960407334781383",
+   "username": "ReputeraAI",
+   "name": "ReputeraAI",
+   "created_at": "2026-11-12T19:22:21.000Z",
+   "lang": "en",
+   "url": "https://x.com/ReputeraAI/status/2120960407334781383",
+   "kind": "reply",
+   "text": "@alexmichael They are using bots :)",
+   "urls": [],
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2120952142345523311",
+    "username": "alexmichael"
+   }
+  },
   {
    "id": "2120959534537871653",
    "username": "ericzakariasson",

@@ -1,7 +1,464 @@
 {
  "id": "2026-11-p2",
- "updated_at": "2026-12-02T01:01:20Z",
+ "updated_at": "2026-12-02T01:53:48Z",
  "posts": [
+  {
+   "id": "2124265988397125991",
+   "username": "beffjezos",
+   "name": "Beff (e/acc)",
+   "created_at": "2026-11-21T22:17:33.000Z",
+   "lang": "en",
+   "url": "https://x.com/beffjezos/status/2124265988397125991",
+   "kind": "reply",
+   "text": "@elonmusk Are you going to shove a giant Starship into Uranus",
+   "urls": [],
+   "metrics": {
+    "likes": 1397,
+    "reposts": 24,
+    "replies": 22,
+    "quotes": 7
+   },
+   "reply_to": {
+    "id": "2124241570451054609",
+    "username": "elonmusk"
+   },
+   "conversation_id": "2124241570451054609"
+  },
+  {
+   "id": "2124265368491340253",
+   "username": "JakaBavdek",
+   "name": "Jaka Bavdek",
+   "created_at": "2026-11-21T22:15:05.000Z",
+   "lang": "en",
+   "url": "https://x.com/JakaBavdek/status/2124265368491340253",
+   "kind": "post",
+   "text": "Let’s see what happened in Europe in the past 2 months",
+   "urls": [],
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXroFwdXoAAIfcD.jpg",
+     "width": 1536,
+     "height": 2048
+    }
+   ],
+   "conversation_id": "2124265368491340253"
+  },
+  {
+   "id": "2124265097313046867",
+   "username": "garrytan",
+   "name": "Garry Tan",
+   "created_at": "2026-11-21T22:14:00.000Z",
+   "lang": "en",
+   "url": "https://x.com/garrytan/status/2124265097313046867",
+   "kind": "quote",
+   "text": "You can just automate your work and it’s so easy tbh",
+   "urls": [],
+   "metrics": {
+    "likes": 809,
+    "reposts": 27,
+    "replies": 84,
+    "quotes": 4
+   },
+   "ref": {
+    "id": "2124263805169414273",
+    "author_id": "2051458835773267968",
+    "username": "gbrainio",
+    "name": "GBrain",
+    "created_at": "2026-11-21T22:08:52.000Z",
+    "text": "What one YC startup's GBrain does every day:\n\n- files every sales call into team memory by 7pm\n- ingests and filters both founders' inboxes 3X a day\n- turns every feature buyers ask for on calls into a product page, linked to the call it came from\n- writes up what's been added to staging vs production each night\n\n850+ pages in three weeks.\nhttps://gbrain.io/skills?playbook=founders&utm_source=gbrainio_x&utm_campaign=team-checklist&v=2",
+    "conversation_id": "2124263805169414273"
+   },
+   "conversation_id": "2124265097313046867"
+  },
+  {
+   "id": "2124262291512447211",
+   "username": "KettlebellDan",
+   "name": "Dan",
+   "created_at": "2026-11-21T22:02:51.000Z",
+   "lang": "en",
+   "url": "https://x.com/KettlebellDan/status/2124262291512447211",
+   "kind": "post",
+   "text": "do you guys notice video on 𝕏 absolutely taking off right now",
+   "urls": [],
+   "metrics": {
+    "likes": 227,
+    "reposts": 7,
+    "replies": 68,
+    "quotes": 3
+   },
+   "conversation_id": "2124262291512447211"
+  },
+  {
+   "id": "2124261869200589024",
+   "username": "Scobleizer",
+   "name": "Robert Scoble",
+   "created_at": "2026-11-21T22:01:11.000Z",
+   "lang": "en",
+   "url": "https://x.com/Scobleizer/status/2124261869200589024",
+   "kind": "quote",
+   "text": "Gaussian Splats lead to more trust.\n\nA neural network makes the digital twin around you that Tesla just announced/demonstrated here.\n\nOr, rather, joins the real world that it is collecting from your car's cameras and mixing it into a digital twin it has already imaged of the road ahead and real world around you.\n\nThis is a software platform that will let Tesla continue to run ahead of anyone attempting to compete for years.\n\nPeople keep asking me why Robotaxi will be better than Waymo, or Zoox, or other vehicles that come out of China.\n\nBecause soon the neural network will gather road data from other vehicles and join that into the visualization too.\n\nImagine a house fire starts in San Francisco.\n\nA Tesla rolls by. Images the house fire for its own display. But it knows that is different than the \"ground truth\" digital twin of the house that it captured sometime in the past.\n\nIt shares just that house and fire with the network.\n\nAll of a sudden, if you are somewhere else in the city and you see a plume of smoke you can zoom in on the display to see what's causing that. And there is a visualization of the house burning.\n\nThen the firetrucks arrive.\n\nAnd another Tesla rolls by. And captures the changes happening, and shares that with the network.\n\nThen the first responders start laying hose, and closing streets, around the fire, and start working to extinguish the fire.\n\nEveryone can watch to see what's happening in that neighborhood as more Tesla's roll by.\n\nAnd someday Optimus will join the digital twin. So, if an Optimus walks by the scene, that data gets put onto the network.\n\nWhen my neighbor's house caught fire I watched all this. And the owner was out front recording his house burning before the trucks even arrived on his phone.\n\nImagine that someone capturing it for X was live streaming it here.\n\nThat visual data could be incorporated too.\n\nEverything you see on the visualization is a voxel.\n\nComputer vision can watch all voxels and understand the changes in the real world.\n\nAnd report it to everyone.\n\nAnd can even incorporate first reponder radio from https://somafm.com/scanner/\n\nSo everyone knows what is going on and can see it on their phones, glasses, or Tesla screens.\n\nWhat was just announced is a new way to render the city in real time.\n\nImagine you can zoom into your favorite BBQ or Burritto joint and see how long the line is before you even take a Robotaxi there.\n\nIn Austin I took a Cybercab to one of its BBQ places and when I got there learned there was a two hour line.\n\nImagine that the Robotaxi app would be able to show you, in real time, the line and estimate it accurately based on historical data.\n\nBack in 2005 a Microsoft Researcher showed me a system that could predict how long it would take you to get to Seattle over the bridge based on historical data. That saved a lot of people pain going across the bridge, but it wasn't real time.\n\nBetween Microsoft's campus today and Seattle are hundreds of Teslas on the road right now.\n\nThis is why I say the fleet is what matters from here on and why others won't be able to catch up.\n\nNo other robot platform has Grok. Has X. Has an AI team that is executing on this this way.\n\nMy consumer research shows that trust is a huge reason why people will switch from Uber to Tesla, or Waymo to Tesla.\n\nThe one that shows consumers more things about the city around them will gain more trust.\n\nWhen I took a Cybercab to Austin City Limits a few weeks ago it didn't tell me how to get to the entrance of the festival. Or what it looked like. Or how long the lines were. Or how to get a pedicab to travel the mile from where it dropped me off to the front gate.\n\nI predict that it will within a year.\n\nAnd I only trust my life to Tesla's AI every day. Waymo every once in a while. (If you use an autonomous vehicle you are trusting your life to AI).\n\nThat trust will grow as it shows us the real world in more and more detail.\n\nAnd only Elon has all the pieces to increase that trust.\n\nNow, when Optimus comes? It will do the same in your home.\n\nImagine you have 15 plants, like we do in our home, to water.\n\nSome need watering every day. Others need watering every week.\n\nImagine walking around a digital twin of your home and clicking on each plant and telling it \"water this one every week.\"\n\nAmong many other things, like doing a security detail. \"Check the oven after we leave and make sure it is properly turned off.\" Or \"when we leave, check the garage door, gate, and front door are properly secured.\"\n\nAll of this work leads to this.\n\nIt is why I don't see any real competition coming for Tesla robots.\n\nTrust is the game. Trust improves with better safety and visualizations.\n\nAll this will be obvious to everyone within two years. Especially in cities of the future that allow autonomous vehicles.\n\nAnd being in such a city will even improve your life. You'll be able to pull out your phone and see what's going on in your city even if you don't have a robot or use an autonomous vehicle.\n\nThe data will come from a Tesla rolling by. Or a Tesla owner standing in line. Or an Optimus robot walking around doing tasks for its owner.\n\nThe fleet is the game. No one else will be able to match it in America.",
+   "urls": [
+    "https://somafm.com/scanner/"
+   ],
+   "metrics": {
+    "likes": 1102,
+    "reposts": 112,
+    "replies": 58,
+    "quotes": 20
+   },
+   "ref": {
+    "id": "2124222447855743019",
+    "author_id": "13298072",
+    "username": "Tesla",
+    "name": "Tesla",
+    "created_at": "2026-11-21T19:24:32.000Z",
+    "text": "FSD v15 now starting to roll out – upgrading every part of the end-to-end driving network\n\nSafety\n25x better handling of safety critical cases\n\nTesla Reality View \nAdds a live visualization of the drive that lets you see & control what FSD is planning to do\n\nNavigation for start & end of the trip now learns end-to-end from fleet route preferences. Later v15 releases will expand this to the entire route.\n\nYou also should notice better detection of signs, animals, debris, potholes and standing water, plus more natural speed handling in school zones and inclement weather.\n\nLastly, FSD can now slow for speed cameras & Bike Rack Mode lets you enable FSD w/ bike racks or similar hitch accessories",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2124221674111512576/vid/avc1/3840x2160/paG-_6HblizxnFgC.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2124221674111512576/img/jtjoJUSLKl6Nz6dX.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2124221674111512576/vid/avc1/480x270/q3da8s2G4pFdyIbp.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2124221674111512576/vid/avc1/640x360/Y4p4f2zCeQbtzbVf.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2124221674111512576/vid/avc1/1280x720/CB-ZGrFnTWyL0d6a.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2124221674111512576/vid/avc1/1920x1080/exp2P2D1CbcW1xU7.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2124221674111512576/vid/avc1/3840x2160/paG-_6HblizxnFgC.mp4",
+        "w": 3840,
+        "h": 2160,
+        "br": 25128000
+       }
+      ],
+      "width": 3840,
+      "height": 2160,
+      "duration_ms": 46506
+     }
+    ],
+    "conversation_id": "2124222447855743019"
+   },
+   "conversation_id": "2124261869200589024"
+  },
+  {
+   "id": "2124256557840080961",
+   "username": "parker__conrad",
+   "name": "Parker Conrad",
+   "created_at": "2026-11-21T21:40:04.000Z",
+   "lang": "en",
+   "url": "https://x.com/parker__conrad/status/2124256557840080961",
+   "kind": "post",
+   "text": "You may know that if your Grok @bot is on a phone call, it can ping you for more information.\n\nDid you know that you can also write to it while it's on the phone? Great for if you forgot to add something or want to steer the call in a given direction.\n\nVideo made by my bot :)",
+   "urls": [],
+   "metrics": {
+    "likes": 66,
+    "reposts": 3,
+    "replies": 9,
+    "quotes": 2
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2124254587095826432/vid/avc1/1920x1080/2VNZLZgZRC4m6LBD.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2124254587095826432/img/cpRJM4BmNRvtQWb1.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2124254587095826432/vid/avc1/480x270/8B4TLzDi56UdBJYw.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2124254587095826432/vid/avc1/640x360/lHGwiamfO7ps3Fmw.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2124254587095826432/vid/avc1/1280x720/riDj9zEwpXqg1Tqu.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2124254587095826432/vid/avc1/1920x1080/2VNZLZgZRC4m6LBD.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 19000
+    }
+   ],
+   "conversation_id": "2124256557840080961"
+  },
+  {
+   "id": "2124246742644461569",
+   "username": "fchollet",
+   "name": "François Chollet",
+   "created_at": "2026-11-21T21:01:04.000Z",
+   "lang": "en",
+   "url": "https://x.com/fchollet/status/2124246742644461569",
+   "kind": "quote",
+   "text": "Either you believe the AI buildout is over, that AI was a flash in the pan, and that the need for compute has already peaked... or this a rare buying opportunity.\n\nReminder: GPU spot prices keep rising and it's hard to secure capacity. HBM and DRAM production is effectively sold out through 2029, with chip and memory supply projected to stay tight until well into the 2030s.\n\nAI research isn't slowing down: frontier training compute is doubling every ~5 months, and model capabilities are scaling over twice as fast as they did pre-reasoning. Inference is profitable with 70-85% margins, and demand is growing geometrically. Each new model generation unlocks new use cases.\n\nI'm not even an AI booster, just being realistic here.",
+   "urls": [],
+   "metrics": {
+    "likes": 4844,
+    "reposts": 340,
+    "replies": 333,
+    "quotes": 64
+   },
+   "ref": {
+    "id": "2123956975281352725",
+    "author_id": "485550903",
+    "username": "TradexWhisperer",
+    "name": "Trade Whisperer",
+    "created_at": "2026-11-21T01:49:38.000Z",
+    "text": "WTF\n\n$SNDK 2.2x\n$SKHY 2.6x\n$MU 2.8x\n\nSandisk can buy back half its market cap in JUST 12 MONTHS.\n\n$COST is 44x for hot dogs and bulk toilet paper.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HXnOa16bUAATVgK.png",
+      "width": 759,
+      "height": 773
+     }
+    ],
+    "conversation_id": "2123956975281352725"
+   },
+   "conversation_id": "2124246742644461569"
+  },
+  {
+   "id": "2124245389549170879",
+   "username": "mynameisyahia",
+   "name": "Yahia Bakour",
+   "created_at": "2026-11-21T20:55:42.000Z",
+   "lang": "en",
+   "url": "https://x.com/mynameisyahia/status/2124245389549170879",
+   "kind": "post",
+   "text": "> founder\n> go to office\n> looks founded to me\n> go home",
+   "urls": [],
+   "metrics": {
+    "likes": 2195,
+    "reposts": 92,
+    "replies": 17,
+    "quotes": 2
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2092036622514581504/vid/avc1/576x576/byIuJRQRM9fKCGf2.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2092036622514581504/img/iz7wFunLVx2ub43t.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2092036622514581504/vid/avc1/320x320/7KMVgneLkGdy590S.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2092036622514581504/vid/avc1/576x576/byIuJRQRM9fKCGf2.mp4",
+       "w": 576,
+       "h": 576,
+       "br": 832000
+      }
+     ],
+     "width": 576,
+     "height": 576,
+     "duration_ms": 9196
+    }
+   ],
+   "conversation_id": "2124245389549170879"
+  },
+  {
+   "id": "2124237500709531726",
+   "username": "DilreetR",
+   "name": "Dilreet Raju",
+   "created_at": "2026-11-21T20:24:21.000Z",
+   "lang": "en",
+   "url": "https://x.com/DilreetR/status/2124237500709531726",
+   "kind": "quote",
+   "text": "The hardest I’ve ever worked in my life was helping codesign the vision encoder to squeeze out the last few percents of MFU from AI4.\n\nHuge shoutout to the team and @aelluswamy for getting V15 out!",
+   "urls": [],
+   "metrics": {
+    "likes": 3846,
+    "reposts": 158,
+    "replies": 128,
+    "quotes": 16
+   },
+   "ref": {
+    "id": "2124222447855743019",
+    "author_id": "13298072",
+    "username": "Tesla",
+    "name": "Tesla",
+    "created_at": "2026-11-21T19:24:32.000Z",
+    "text": "FSD v15 now starting to roll out – upgrading every part of the end-to-end driving network\n\nSafety\n25x better handling of safety critical cases\n\nTesla Reality View \nAdds a live visualization of the drive that lets you see & control what FSD is planning to do\n\nNavigation for start & end of the trip now learns end-to-end from fleet route preferences. Later v15 releases will expand this to the entire route.\n\nYou also should notice better detection of signs, animals, debris, potholes and standing water, plus more natural speed handling in school zones and inclement weather.\n\nLastly, FSD can now slow for speed cameras & Bike Rack Mode lets you enable FSD w/ bike racks or similar hitch accessories",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2124221674111512576/vid/avc1/3840x2160/paG-_6HblizxnFgC.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2124221674111512576/img/jtjoJUSLKl6Nz6dX.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2124221674111512576/vid/avc1/480x270/q3da8s2G4pFdyIbp.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2124221674111512576/vid/avc1/640x360/Y4p4f2zCeQbtzbVf.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2124221674111512576/vid/avc1/1280x720/CB-ZGrFnTWyL0d6a.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2124221674111512576/vid/avc1/1920x1080/exp2P2D1CbcW1xU7.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2124221674111512576/vid/avc1/3840x2160/paG-_6HblizxnFgC.mp4",
+        "w": 3840,
+        "h": 2160,
+        "br": 25128000
+       }
+      ],
+      "width": 3840,
+      "height": 2160,
+      "duration_ms": 46506
+     }
+    ],
+    "conversation_id": "2124222447855743019"
+   },
+   "conversation_id": "2124237500709531726"
+  },
+  {
+   "id": "2124236067905917083",
+   "username": "gbtechnologia",
+   "name": "Grant Brown",
+   "created_at": "2026-11-21T20:18:39.000Z",
+   "lang": "en",
+   "url": "https://x.com/gbtechnologia/status/2124236067905917083",
+   "kind": "post",
+   "text": "My @Tesla Model Y saved my wife and son’s life yesterday. I do not have words to express my gratitude for the great gift they gave me, I will never be able to thank them enough. If you know a Tesla employee please give them a hug and thank them on my behalf. God bless Tesla.",
+   "urls": [],
+   "metrics": {
+    "likes": 2367,
+    "reposts": 114,
+    "replies": 56,
+    "quotes": 7
+   },
+   "conversation_id": "2124236067905917083"
+  },
+  {
+   "id": "2124234873489760509",
+   "username": "anzep13",
+   "name": "anze",
+   "created_at": "2026-11-21T20:13:54.000Z",
+   "lang": "en",
+   "url": "https://x.com/anzep13/status/2124234873489760509",
+   "kind": "reply",
+   "text": "@larsencc Let’s gremo",
+   "urls": [],
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2124221111516971377",
+    "username": "larsencc"
+   },
+   "conversation_id": "2124221111516971377"
+  },
+  {
+   "id": "2124234838639288518",
+   "username": "aaronburnett",
+   "name": "Aaron Burnett",
+   "created_at": "2026-11-21T20:13:46.000Z",
+   "lang": "en",
+   "url": "https://x.com/aaronburnett/status/2124234838639288518",
+   "kind": "quote",
+   "text": "How certain are you that you aren’t living inside the self driving simulation of someone’s car?",
+   "urls": [],
+   "metrics": {
+    "likes": 594,
+    "reposts": 18,
+    "replies": 28,
+    "quotes": 4
+   },
+   "ref": {
+    "id": "2124226258196103492",
+    "author_id": "243013409",
+    "username": "SawyerMerritt",
+    "name": "Sawyer Merritt",
+    "created_at": "2026-11-21T19:39:40.000Z",
+    "text": "Here are the new FSD visualizations in FSD V15. It continuously streams a view from an arbitrary virtual camera situated above your vehicle.\n\nUpcoming navigation turns display directly in the driving visualization. Turn signals are quieter and fade out after a few clicks.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HXrD1FoWEAAsvNN.jpg",
+      "width": 1648,
+      "height": 1032
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HXrD3d5XIAEtEu6.jpg",
+      "width": 1674,
+      "height": 1100
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HXrD7NVXcAA5waa.jpg",
+      "width": 1104,
+      "height": 708
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HXrD-sJXsAAysqX.jpg",
+      "width": 1118,
+      "height": 728
+     }
+    ],
+    "conversation_id": "2124226258196103492"
+   },
+   "conversation_id": "2124234838639288518"
+  },
   {
    "id": "2124234358676771099",
    "username": "Liv_Boeree",
@@ -11491,260 +11948,6 @@
      "duration_ms": 14033
     }
    ]
-  },
-  {
-   "id": "2121003595856257245",
-   "username": "StephenEllis_PR",
-   "name": "𝙎𝙩𝙚𝙥𝙝𝙚𝙣 🆅🅾🅻🆂 ᴾᵘᵉʳᵗᵒ ᴿⁱᶜᵒ",
-   "created_at": "2026-11-12T22:13:58.000Z",
-   "lang": "en",
-   "url": "https://x.com/StephenEllis_PR/status/2121003595856257245",
-   "kind": "reply",
-   "text": "@mattyp Lastly I also cannot merge subscriptions. I still however am use Grok Bot with my old subscription",
-   "urls": [],
-   "metrics": {
-    "likes": 0,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2121003117932138790",
-    "username": "StephenEllis_PR"
-   }
-  },
-  {
-   "id": "2120996676160897376",
-   "username": "JeffersonEarlX",
-   "name": "@JeffersonEarl",
-   "created_at": "2026-11-12T21:46:28.000Z",
-   "lang": "en",
-   "url": "https://x.com/JeffersonEarlX/status/2120996676160897376",
-   "kind": "reply",
-   "text": "@mattyp @alexmichael Where can I tell you guys my account details? Mine is a cursor account through Grokbot and @House10X",
-   "urls": [],
-   "metrics": {
-    "likes": 1,
-    "reposts": 0,
-    "replies": 2,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2120953457394036990",
-    "username": "mattyp"
-   }
-  },
-  {
-   "id": "2120992457630326841",
-   "username": "willdepue",
-   "name": "will depue",
-   "created_at": "2026-11-12T21:29:42.000Z",
-   "lang": "en",
-   "url": "https://x.com/willdepue/status/2120992457630326841",
-   "kind": "post",
-   "text": "I have a major result to share.\n\nI’ve found conclusive forensic evidence that the top 4 Chinese AI labs—DeepSeek, Moonshot, MiniMax and Ant Group—have built their newest models on NVIDIA’s most advanced Blackwell chips, which are barred from export to China.\n\nThis sounds insane, but I discovered that almost every AI model carries a hidden signature of the GPU that trained it. When a model is first set up, the starting values of its weights are laid out in a pattern that depends on the exact GPU. Each combination of GPU and seed number produces a unique pattern—a sort of fingerprint of the hardware used to create the model. Traces of that pattern survive training into the published model.\n\nAgain, this evidence isn’t based on any insider information or leaking. It’s based on a forensic analysis of the model weights released by the companies themselves.\n\nI searched more than six trillion combinations of chip layout and seed number and matched them to open-weights models. In doing so, I found conclusive evidence that six Chinese AI models—including DeepSeek-V4-Pro, Kimi K3, and MiniMax-M3—were initialized on NVIDIA Blackwell systems. Four of the models match Grace Blackwell, the GB200 and GB300 parts in NVIDIA’s flagship liquid-cooled rack-scale systems.\n\nI then verified these results on real hardware. Running unmodified PyTorch with the seeds I’d recovered, a Blackwell B300 reproduced DeepSeek-V4-Flash’s untouched starting weights bit for bit, and a rented GB200 reproduced Kimi K3’s to a correlation of 0.999995. A Hopper H100 reproduced none of DeepSeek-V4-Flash’s, and changing the seed by one broke the match. (DeepSeek’s seed is 953049583 by the way.) The method also was verified to match 24 known open-weights models to the hardware that developers said they used.\n\nIt is exceedingly unlikely that these results are a coincidence. Across six trillion combinations, the best accidental match should reach only about 8 sigma (i.e., eight standard deviations above what random chance would produce). The real matches range from 49 to 1,385 sigma, and even the weakest single test hits 20.\n\nThese were data-center-scale training runs. With some analysis of release schedules and model details, I estimate that the largest, Kimi K3 and DeepSeek-V4-Pro, used 2,000 to 3,000 Blackwell GPUs each. Clusters of this size cost on the order of $150 to $200 million each to buy, and across these labs alone would add up to more than half a billion dollars of export-controlled GPUs, not counting experimental compute or otherwise. It’s quite likely that we see multi-billion dollar expenditure on export-controlled GPUs.\n\nI am highly confident in this result, and it has been independently verified by senior researchers at OpenAI and Anthropic. You can read the full report at http://unemploymentlabs.com/checkpoint-forensics.\n\nThere is much more I’ve identified about these models through other forms of checkpoint forensics like this, and will have more to share soon.",
-   "urls": [],
-   "metrics": {
-    "likes": 35577,
-    "reposts": 5469,
-    "replies": 1524,
-    "quotes": 1892
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HW9GgJ_WcAA9m3I.jpg",
-     "width": 2400,
-     "height": 1362
-    }
-   ]
-  },
-  {
-   "id": "2120986614708973834",
-   "username": "rebeccakgoode",
-   "name": "Rebecca K Goode",
-   "created_at": "2026-11-12T21:06:29.000Z",
-   "lang": "en",
-   "url": "https://x.com/rebeccakgoode/status/2120986614708973834",
-   "kind": "reply",
-   "text": "Same thing for me - been waiting about a month with no resolution and no human response for weeks 😩 @poteto @mattyp @CMN_XAI_Support\n\n$300 refund for unauthorized charge for an ultra seat on our team plan. T-H88086, T-H89208 and T-I16853. Initially reached out 10/19. All three are the same issue (invoice 72CEE72E02). No reply to my 11/8 or 11/11 emails, and Cheska's last update was 10/30.  Has been tossed around from Sam (AI) to Kat Guerra-Antolin to Cheska... but I receive no followup, no response or am told the team is too busy.\n\nBox restarts and data loss: T-J84937. URGENT follow-up went out 11/11 at 7:47 PM ET. Still waiting on a human.",
-   "urls": [],
-   "metrics": {
-    "likes": 2,
-    "reposts": 0,
-    "replies": 2,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2120944376839033164",
-    "username": "poteto"
-   }
-  },
-  {
-   "id": "2120969679384768956",
-   "username": "thenickdel",
-   "name": "Nick",
-   "created_at": "2026-11-12T19:59:11.000Z",
-   "lang": "en",
-   "url": "https://x.com/thenickdel/status/2120969679384768956",
-   "kind": "reply",
-   "text": "@Coach_JDL @bot @mattyp @poteto Having issues as well, can't use any of the paid models despite being on the Ultra plan and having plenty of usage left too. Not seeing anything on https://status.x.ai/ though",
-   "urls": [
-    "https://status.x.ai/"
-   ],
-   "metrics": {
-    "likes": 0,
-    "reposts": 0,
-    "replies": 2,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2120969089321668624",
-    "username": "Coach_JDL"
-   }
-  },
-  {
-   "id": "2120968557886673163",
-   "username": "starshipmarz",
-   "name": "StarshipMarz",
-   "created_at": "2026-11-12T19:54:44.000Z",
-   "lang": "en",
-   "url": "https://x.com/starshipmarz/status/2120968557886673163",
-   "kind": "reply",
-   "text": "@mattyp @RichardMcKay @bot On SuperGrok Heavy and weeks with no response from support, would also appreciate attention",
-   "urls": [],
-   "metrics": {
-    "likes": 0,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2120947461678391539",
-    "username": "mattyp"
-   }
-  },
-  {
-   "id": "2120967710528135361",
-   "username": "StephenEllis_PR",
-   "name": "𝙎𝙩𝙚𝙥𝙝𝙚𝙣 🆅🅾🅻🆂 ᴾᵘᵉʳᵗᵒ ᴿⁱᶜᵒ",
-   "created_at": "2026-11-12T19:51:22.000Z",
-   "lang": "en",
-   "url": "https://x.com/StephenEllis_PR/status/2120967710528135361",
-   "kind": "reply",
-   "text": "@mattyp Matt!!!! Restore access for Grok Bot for Puerto Rico. After the subscription merge no new people can sign up for Grok Bot. Got friends and family that want to sign up. Thanks!",
-   "urls": [],
-   "metrics": {
-    "likes": 0,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2120953404310913453",
-    "username": "mattyp"
-   }
-  },
-  {
-   "id": "2120966206928859426",
-   "username": "xenappblog",
-   "name": "Trond Eirik Haavarstein",
-   "created_at": "2026-11-12T19:45:24.000Z",
-   "lang": "en",
-   "url": "https://x.com/xenappblog/status/2120966206928859426",
-   "kind": "reply",
-   "text": "@mattyp An old device with @omarchy is perfect for this.",
-   "urls": [],
-   "metrics": {
-    "likes": 6,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2120953404310913453",
-    "username": "mattyp"
-   }
-  },
-  {
-   "id": "2120964660019249282",
-   "username": "amirsadjady",
-   "name": "Amir | Unreached",
-   "created_at": "2026-11-12T19:39:15.000Z",
-   "lang": "en",
-   "url": "https://x.com/amirsadjady/status/2120964660019249282",
-   "kind": "reply",
-   "text": "@mattyp every dusty mac mini in a drawer just got a promotion",
-   "urls": [],
-   "metrics": {
-    "likes": 3,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2120953404310913453",
-    "username": "mattyp"
-   }
-  },
-  {
-   "id": "2120960564315005390",
-   "username": "Aluminumwraith",
-   "name": "Aluminum Wraith",
-   "created_at": "2026-11-12T19:22:58.000Z",
-   "lang": "en",
-   "url": "https://x.com/Aluminumwraith/status/2120960564315005390",
-   "kind": "reply",
-   "text": "@GMErectheus @CMN_XAI_Support @mattyp @poteto It's good to see people getting help!",
-   "urls": [],
-   "metrics": {
-    "likes": 2,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2120959734199022008",
-    "username": "GMErectheus"
-   }
-  },
-  {
-   "id": "2120960429895938550",
-   "username": "a_carpenter",
-   "name": "Aaron Carpenter",
-   "created_at": "2026-11-12T19:22:26.000Z",
-   "lang": "en",
-   "url": "https://x.com/a_carpenter/status/2120960429895938550",
-   "kind": "post",
-   "text": "@mattyp can you help - i've got a private grokbot account and a teams account trhough work - my login for work is tied to my paid cursor ultra account (which was folded into the teams account at work) i had to set up my personal account using a second login, but can't unify accross my grok/x.com/cursor accounts because the paid login is now a team account - help!",
-   "urls": [],
-   "metrics": {
-    "likes": 1,
-    "reposts": 0,
-    "replies": 2,
-    "quotes": 0
-   }
-  },
-  {
-   "id": "2120960407334781383",
-   "username": "ReputeraAI",
-   "name": "ReputeraAI",
-   "created_at": "2026-11-12T19:22:21.000Z",
-   "lang": "en",
-   "url": "https://x.com/ReputeraAI/status/2120960407334781383",
-   "kind": "reply",
-   "text": "@alexmichael They are using bots :)",
-   "urls": [],
-   "metrics": {
-    "likes": 0,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2120952142345523311",
-    "username": "alexmichael"
-   }
   }
  ]
 }

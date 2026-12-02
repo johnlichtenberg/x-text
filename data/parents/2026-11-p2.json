@@ -1,7 +1,69 @@
 {
  "id": "2026-11-p2",
- "updated_at": "2026-11-30T01:57:41Z",
+ "updated_at": "2026-12-02T01:01:20Z",
  "posts": [
+  {
+   "id": "2124234358676771099",
+   "username": "Liv_Boeree",
+   "name": "Liv Boeree",
+   "created_at": "2026-11-21T20:11:52.000Z",
+   "lang": "en",
+   "url": "https://x.com/Liv_Boeree/status/2124234358676771099",
+   "kind": "post",
+   "text": "Re the Riemann hypothesis I just find it very funny that some brilliant tizzy German dude in the 1800s decided to go so deep down one absurdly specific yet kinda arbitrary mathematical rabbit hole of whether all the zeros fit on the 1/2 line of a complex number function and it nerdsniped enough of the other tizzies so much that ~170 years later the world cares so much it influences the market cap of a trillion dollar AI company & possibly the direction of the light cone",
+   "urls": [],
+   "metrics": {
+    "likes": 8445,
+    "reposts": 344,
+    "replies": 184,
+    "quotes": 38
+   },
+   "conversation_id": "2124234358676771099"
+  },
+  {
+   "id": "2124230802238283905",
+   "username": "overthecoversss",
+   "name": "niqqa",
+   "created_at": "2026-11-21T19:57:44.000Z",
+   "lang": "en",
+   "url": "https://x.com/overthecoversss/status/2124230802238283905",
+   "kind": "quote",
+   "text": "Real devs use claude code extension in vs code",
+   "urls": [],
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "ref": {
+    "id": "2124018063708430538",
+    "author_id": "1899375311680372736",
+    "username": "larsencc",
+    "name": "Larsen Cundric",
+    "created_at": "2026-11-21T05:52:23.000Z",
+    "text": "accidentally opened vscode",
+    "media": [
+     {
+      "type": "animated_gif",
+      "url": "https://video.twimg.com/tweet_video/HXQrETzWkAABKjo.mp4",
+      "poster": "https://pbs.twimg.com/tweet_video_thumb/HXQrETzWkAABKjo.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/tweet_video/HXQrETzWkAABKjo.mp4",
+        "w": 320,
+        "h": 426,
+        "br": 0
+       }
+      ],
+      "width": 320,
+      "height": 426
+     }
+    ],
+    "conversation_id": "2124018063708430538"
+   },
+   "conversation_id": "2124230802238283905"
+  },
   {
    "id": "2124229689799782404",
    "username": "AIDRIVR",
@@ -11682,56 +11744,6 @@
    "reply_to": {
     "id": "2120952142345523311",
     "username": "alexmichael"
-   }
-  },
-  {
-   "id": "2120959534537871653",
-   "username": "ericzakariasson",
-   "name": "eric zakariasson",
-   "created_at": "2026-11-12T19:18:53.000Z",
-   "lang": "en",
-   "url": "https://x.com/ericzakariasson/status/2120959534537871653",
-   "kind": "post",
-   "text": "grok bot now support prefilled messages from links!\n\nput one in a shortcut, a note, or another app and it opens your bot with the message drafted for you\n\ntry it out here: https://cursor.com/grok-bot/link/v1/prompt?text=Explain%20how%20https%3A%2F%2Fdocs.x.ai%2Fgrok-bot%2Fdeep-links%20works",
-   "urls": [
-    "https://cursor.com/grok-bot/link/v1/prompt?text=Explain%20how%20https%3A%2F%2Fdocs.x.ai%2Fgrok-bot%2Fdeep-links%20works"
-   ],
-   "metrics": {
-    "likes": 157,
-    "reposts": 5,
-    "replies": 21,
-    "quotes": 2
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2120959512484163584/vid/avc1/1620x1080/2al8VC7A16ZsiD4t.mp4?tag=16",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2120959512484163584/img/LNTPB518kllWfgiK.jpg",
-     "width": 3240,
-     "height": 2160,
-     "duration_ms": 9083
-    }
-   ]
-  },
-  {
-   "id": "2120959436684394921",
-   "username": "luthi3n_",
-   "name": "Christian",
-   "created_at": "2026-11-12T19:18:29.000Z",
-   "lang": "en",
-   "url": "https://x.com/luthi3n_/status/2120959436684394921",
-   "kind": "reply",
-   "text": "@mattyp @bot @mattyp Not in a rush, but could you escalate T-J46948? I'm mostly looking for an explanation of what happened, a confirmation it won't happen again, and a fix for my account. Support sees Pro, but I'm paying for Ultra.",
-   "urls": [],
-   "metrics": {
-    "likes": 0,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "reply_to": {
-    "id": "2119474599708827957",
-    "username": "mattyp"
    }
   }
  ]

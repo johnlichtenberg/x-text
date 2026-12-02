@@ -1,7 +1,138 @@
 {
  "id": "2026-11-p3",
- "updated_at": "2026-11-30T01:56:30Z",
+ "updated_at": "2026-12-02T01:01:07Z",
  "posts": [
+  {
+   "id": "2124474606702473263",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-22T12:06:31.000Z",
+   "lang": "en",
+   "conversation_id": "2124301719798731119",
+   "url": "https://x.com/elonmusk/status/2124474606702473263",
+   "reply_to": {
+    "id": "2124301719798731119",
+    "username": "tslaming"
+   },
+   "kind": "reply",
+   "text": "@tslaming AI4 costs twice as much now due to memory and storage price hikes",
+   "urls": [],
+   "metrics": {
+    "likes": 3552,
+    "reposts": 190,
+    "replies": 210,
+    "quotes": 44
+   }
+  },
+  {
+   "id": "2124474435977482737",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-22T12:05:51.000Z",
+   "lang": "en",
+   "conversation_id": "2124474435977482737",
+   "url": "https://x.com/elonmusk/status/2124474435977482737",
+   "kind": "repost",
+   "text": "Out of everything posted about FSD v15 so far, one line from @elonmusk deserves way more attention than it's getting: \"This is real-time AI video generation (no gaming engine!) using just half of one AI4 TRIP accelerator. Let that sink in …\" 🔥\n\nHalf of one accelerator is the part worth sitting with. Once you see the numbers behind it, Reality View stops looking like a fancy new screen and starts looking like one of the most impressive things Tesla has ever shipped.\n\n🎬 THE SCREEN IS NOW GENERATED LIVE\n\nFor years, FSD's screen worked like a video game. Software took a list of what the car detected and dropped stock 3D models in the right spots: a gray car here, a lane line there.\n\nReality View tosses that playbook out the window. The car's AI now generates the video itself, frame after frame, as you drive, with no game engine anywhere in the loop.\n\nBetter yet, the picture comes from the same end-to-end model that's doing the driving. That's the single neural network that turns camera video into steering and braking, and now it paints your screen, too.\n\n⚙️ WHAT A TRIP ACTUALLY IS\n\nThe standard AI4 computer carries two self-driving chips, and each chip packs three custom neural processors Tesla calls TRIP accelerators. That's six in all.\n\nAnd that's where Reality View gets made: right on the self-driving computer, instead of the infotainment chip that runs your maps and music.\n\nEach TRIP is basically an arena packed with tiny calculators, all cranking through the multiply-and-add math that neural networks run on. Teardowns count 9,216 of them per TRIP, lined up in a 96-by-96 grid and firing 2.2 billion times a second.\n\nEach calculator handles two operations per tick, so one TRIP works out to 9,216 × 2 × 2.2 billion, or roughly 40 trillion operations every second.\n\nHalf of one comes to about 20 trillion, roughly a twelfth of the whole computer's neural muscle.\n\n📏 WHY THAT NUMBER IS RIDICULOUS\n\nTwenty trillion operations per second sounds enormous, until you see what else runs on that kind of budget.\n\nThe Neural Engine inside Apple's iPhone 15 Pro is rated at 35 trillion operations per second. So on paper, the slice of compute painting Reality View has less raw AI muscle than the AI chip in a 2023 phone.\n\nCompanies don't all count these numbers the same way, so it's a ballpark, but it shows just how little compute this is.\n\nAt the other end of the scale sits Nvidia's H100, one of the data-center workhorses powering today's AI boom. It's rated at about 1,979 trillion 8-bit operations per second in its standard mode, the same kind of math a TRIP runs, which puts half a TRIP at roughly 1% of one H100.\n\nThat gap matters because AI video is one of the toughest jobs in AI. Many AI video generators still take minutes to produce a single clip, as the researchers behind the real-time system MotionStream point out.\n\nEven MotionStream, built specifically for speed, streams roughly 17 to 29 frames per second at 480p, and about 10 at 720p, while eating up an entire H100.\n\nMeanwhile, Tesla is streaming a live, photorealistic view of the real road on roughly 1% of that chip's rated power, inside a moving car.\n\nIn other words, Reality View runs on less compute than a phone's AI chip, inside a computer whose main job is driving.\n\nThere's a fair asterisk here. Those research models dream up whole scenes from a prompt or a single image, while Tesla's renderer starts with a driving brain that already knows exactly what's around the car. Tesla also hasn't shared the view's resolution or frame rate.\n\nAnd even on the most generous estimates of AI4's power, half a TRIP still works out to only about 2% of one H100.\n\nEither way, live generated video on a sliver of a car computer would have sounded like science fiction not long ago.\n\n🔍 HOW IT CAN BE THIS CHEAP\n\nTesla hasn't spelled out how it works, but it has left plenty of breadcrumbs.\n\nFSD's network has been building its own 3D picture of the world for a while now, something Tesla showed off at the ICCV conference in October 2025. That picture includes 3D Gaussians, millions of soft little blobs of color that can rebuild a scene you can view from any angle.\n\nTesla also built its own Gaussian splatting system that can rebuild a scene from the car's cameras in a fraction of a second.\n\nReality View streams its picture from a virtual camera that can sit anywhere above the car, and showing a scene from an angle no real camera has is exactly what those 3D blobs are great at.\n\nEven Elon seems to like that theory: he called a description of Reality View as a neural, Gaussian-splat digital twin \"pretty accurate\", and it lines up with every other clue.\n\nIf that's the trick, the hard part is done before the screen ever needs a picture. The driving brain understands the scene, and the visualization just paints what it already knows.\n\nThat would explain the other shocker. Reality View swapped every separate signal behind the old screen for one end-to-end visualization, and it still uses less compute than the bare-bones 2020 visualization did.\n\n🚗 WHY TESLA CARES SO MUCH\n\nv15 is Tesla's large model, built to squeeze every ounce of performance out of HW4. On a chip working that hard, a screen that costs half of one TRIP leaves nearly everything else for the driving.\n\nAnd it's a flex, too. The AI4 computer costs about $650 by Elon's own figure, and that same box now drives the car and paints live video of the world at the same time.\n\nThis is only the start. Elon says Tesla vehicles will share traffic knowledge and combine it with Grok's real-time 𝕏 feed, even giving you a heads-up about what's happening at your destination.\n\nA view this cheap to generate is the perfect canvas for that kind of shared knowledge.\n\nElon asked everyone to let that sink in, and the math earns it: half of one accelerator in a $650 computer is painting the real world live while FSD drives.",
+   "urls": [],
+   "metrics": {
+    "likes": 2342,
+    "reposts": 539,
+    "replies": 103,
+    "quotes": 31
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXsJJroakAAeOdd.jpg",
+     "width": 1199,
+     "height": 1150
+    }
+   ],
+   "ref": {
+    "id": "2124301719798731119",
+    "author_id": "358834522",
+    "username": "tslaming",
+    "name": "Ming",
+    "created_at": "2026-11-22T00:39:32.000Z",
+    "conversation_id": "2124301719798731119",
+    "quote": {
+     "id": "2124270426402836626",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-11-21T22:35:11.000Z",
+     "text": "This is real-time AI video generation (no gaming engine!) using just half of one AI4 TRIP accelerator. Let that sink in … https://twitter.com/aelluswamy/status/2124230700547326435",
+     "conversation_id": "2124270426402836626"
+    }
+   }
+  },
+  {
+   "id": "2124473914621403637",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-22T12:03:46.000Z",
+   "lang": "en",
+   "conversation_id": "2124473914621403637",
+   "url": "https://x.com/elonmusk/status/2124473914621403637",
+   "kind": "repost",
+   "text": "SpaceX is planning an absolutely massive 6-gigawatt supercomputing campus in Arizona, designed to operate with ZERO industrial water consumption\n\nAnd the engineering behind this is absolutely insane\n\nThe proposed campus near Willcox includes:\n\n• 747 acres of land\n• Nine supercomputing buildings, each ~493,000 sq ft\n• Up to 6 GW of electrical demand across four phases\n• Up to 24 GWh of battery energy storage\n• Dry cooling without conventional cooling towers\n• ZERO industrial groundwater use under its proposed operating plan\n• Just 7–10 acre-feet of estimated annual operational water consumption\n• ~$3.6 BILLION in planned grid infrastructure upgrades\n• ~1,000 permanent jobs and up to 5,500 construction workers\n\nAll of this is being planned in the middle of the Arizona desert\n\nBuilding superintelligence infrastructure at this scale goes far beyond installing millions of GPUs\n\nIt means securing enormous amounts of electricity, building advanced cooling systems, expanding the power grid and solving engineering challenges that come with operating at gigawatt scale\n\nA single 6 GW campus with 24 GWh of battery storage, designed to operate with minimal on-site water consumption\n\nSpaceX is taking superintelligence infrastructure to an entirely different level",
+   "urls": [],
+   "metrics": {
+    "likes": 3661,
+    "reposts": 654,
+    "replies": 207,
+    "quotes": 46
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXqv2TraoAEytzl.jpg",
+     "width": 2400,
+     "height": 2508
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXqv22gbsAAPcll.jpg",
+     "width": 2420,
+     "height": 1870
+    }
+   ],
+   "ref": {
+    "id": "2124203543242719564",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-11-21T18:09:25.000Z",
+    "conversation_id": "2124203543242719564"
+   }
+  },
+  {
+   "id": "2124473622651904202",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-22T12:02:37.000Z",
+   "lang": "en",
+   "conversation_id": "2123837434852933696",
+   "url": "https://x.com/elonmusk/status/2124473622651904202",
+   "reply_to": {
+    "id": "2123837434852933696",
+    "username": "WarMachineRR"
+   },
+   "kind": "reply",
+   "text": "@WarMachineRR Interesting",
+   "urls": [],
+   "metrics": {
+    "likes": 4841,
+    "reposts": 377,
+    "replies": 402,
+    "quotes": 18
+   }
+  },
   {
    "id": "2124473230245458178",
    "author_id": "44196397",
@@ -13059,151 +13190,6 @@
      "conversation_id": "2123094261566734489"
     },
     "conversation_id": "2123103002181706058"
-   }
-  },
-  {
-   "id": "2123317647106609205",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-11-19T07:29:11.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2123317647106609205",
-   "reply_to": {
-    "id": "2123184309137965524",
-    "username": "sundarpichai"
-   },
-   "kind": "reply",
-   "text": "@sundarpichai Neon seems to be a banger!",
-   "urls": [],
-   "metrics": {
-    "likes": 3947,
-    "reposts": 233,
-    "replies": 154,
-    "quotes": 20
-   },
-   "partial": true
-  },
-  {
-   "id": "2123316265175728588",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-11-19T07:23:41.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2123316265175728588",
-   "kind": "repost",
-   "text": "HMD Trucking has taken delivery of its FIRST Tesla Semi from a 50-truck order in Illinois\n\nBefore committing to the order, HMD tested the Semi for 4,000 miles hauling real freight\n\nThe results:\n\n• 1.74 kWh/mile average efficiency\n• Significantly lower estimated energy costs than diesel on regional routes\n• No engine oil, fuel filters, or exhaust aftertreatment\n• Reduced brake wear thanks to regenerative braking\n\nThe first truck arrived on November 2, becoming the first Tesla Semi officially registered in Illinois\n\nAnd the other 49 are on their way\n\nNow comes one of the toughest real-world tests yet\n\nA full Chicago winter\n\nFreezing temperatures, heavy snow, icy roads, and demanding freight operations\n\nHMD is putting Tesla Semi to work in conditions that will truly test its capabilities\n\nFrom summer testing to commercial freight operations in the Midwest, Tesla Semi is entering an entirely new chapter",
-   "urls": [],
-   "metrics": {
-    "likes": 1353,
-    "reposts": 180,
-    "replies": 76,
-    "quotes": 14
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXbCvbAbQAAwDpF.jpg",
-     "width": 1000,
-     "height": 667
-    }
-   ],
-   "ref": {
-    "id": "2123098403882319946",
-    "author_id": "1818311005698678784",
-    "username": "XFreeze",
-    "name": "X Freeze",
-    "created_at": "2026-11-18T16:57:59.000Z",
-    "conversation_id": "2123098403882319946"
-   }
-  },
-  {
-   "id": "2123298515573207075",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-11-19T06:13:09.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2123298515573207075",
-   "kind": "quote",
-   "text": "Yes.\n\nOnly questions are how fast the singularity will grow and to what size. https://t.co/48ZVNOT6cn",
-   "urls": [],
-   "metrics": {
-    "likes": 11385,
-    "reposts": 1207,
-    "replies": 1479,
-    "quotes": 163
-   },
-   "partial": true,
-   "ref": {
-    "id": "2123069165334675742",
-    "author_id": "998575387067142144",
-    "username": "willdepue",
-    "name": "will depue",
-    "created_at": "2026-11-18T15:01:48.000Z",
-    "text": "guys we're in the fucking singularity. oh my god. i just forget sometimes and then wake up in the middle of the night like oh my god its all happening",
-    "conversation_id": "2123069165334675742"
-   }
-  },
-  {
-   "id": "2123297185160933681",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-11-19T06:07:52.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2123297185160933681",
-   "kind": "repost",
-   "text": "Ford is officially in the battery business.  We’ll be the first to deliver LFP batteries in the U.S. for mainstream consumer automotive use and I couldn’t be prouder of the @Ford team. They've started battery cell production at BlueOval Battery Park Michigan and are shipping our first LFP prismatic cells to Louisville Assembly Plant where they'll power #FordFathom prototypes.\n\nThis is a significant step for us. We’re building capability to deliver batteries for more affordable electric vehicles and applying that same LFP technology and manufacturing expertise to build a new energy storage business with Ford Energy.\n\nCongratulations to our talented team on this milestone!\n\nLearn more from Charles Poon, vice president of Hardware Engineering at Ford: https://www.fromtheroad.ford.com/us/en/articles/2026/ford-fathom-lfp-prismatic-battery-cells-ship",
-   "urls": [
-    "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-fathom-lfp-prismatic-battery-cells-ship"
-   ],
-   "metrics": {
-    "likes": 3049,
-    "reposts": 278,
-    "replies": 277,
-    "quotes": 57
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXbOoffWEAAaTMo.jpg",
-     "width": 4096,
-     "height": 2731
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXbOu-9WQAAlJQ6.jpg",
-     "width": 4096,
-     "height": 2731
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXbPOH4XoAAbfz8.jpg",
-     "width": 4096,
-     "height": 2730
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HXbPPuxWgAAvalI.jpg",
-     "width": 4096,
-     "height": 2730
-    }
-   ],
-   "ref": {
-    "id": "2123114023810166928",
-    "author_id": "1106321031566893057",
-    "username": "jimfarley98",
-    "name": "Jim Farley",
-    "created_at": "2026-11-18T18:00:03.000Z",
-    "conversation_id": "2123114023810166928"
    }
   }
  ]

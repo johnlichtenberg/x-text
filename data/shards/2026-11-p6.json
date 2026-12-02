@@ -1,7 +1,175 @@
 {
  "id": "2026-11-p6",
- "updated_at": "2026-11-30T01:56:30Z",
+ "updated_at": "2026-12-02T01:01:07Z",
  "posts": [
+  {
+   "id": "2120584535423565889",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-11T18:28:46.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2120584535423565889",
+   "kind": "quote",
+   "text": "Hire Grok @Bot as a colleague and give it your hardest tasks! https://t.co/yYTjZPGTiC",
+   "urls": [],
+   "metrics": {
+    "likes": 6943,
+    "reposts": 597,
+    "replies": 1036,
+    "quotes": 119
+   },
+   "partial": true,
+   "ref": {
+    "id": "2120582957782200586",
+    "author_id": "2085838061347217408",
+    "username": "bot",
+    "name": "Grok Bot",
+    "created_at": "2026-11-11T18:22:30.000Z",
+    "text": "Introducing Grok Bot 1.0. AI teammates that work alongside your whole team.\n\nShare Bots, collaborate with them in Slack and Teams, invite them to meetings, and watch them learn and become more helpful.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2120580701489889280/vid/avc1/1920x1080/BDhW_GY4lPxCEeGk.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2120580701489889280/img/prTmn-AYcXRsQ0Xa.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2120580701489889280/vid/avc1/480x270/-EA45RM1UgIL5ANG.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2120580701489889280/vid/avc1/640x360/mw2mvdvgA9cxD2z7.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2120580701489889280/vid/avc1/1280x720/grA3hzlYxZVXWgDr.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2120580701489889280/vid/avc1/1920x1080/BDhW_GY4lPxCEeGk.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 79100
+     }
+    ],
+    "conversation_id": "2120582957782200586"
+   }
+  },
+  {
+   "id": "2120584325431456095",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-11T18:27:56.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2120584325431456095",
+   "reply_to": {
+    "id": "2120562729820061856",
+    "username": "ChrisJBakke"
+   },
+   "kind": "reply",
+   "text": "@ChrisJBakke Fair point tbh",
+   "urls": [],
+   "metrics": {
+    "likes": 5947,
+    "reposts": 112,
+    "replies": 213,
+    "quotes": 15
+   },
+   "partial": true
+  },
+  {
+   "id": "2120583986116427980",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-11-11T18:26:35.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2120583986116427980",
+   "reply_to": {
+    "id": "2120405949014028506",
+    "username": "yunta_tsai"
+   },
+   "kind": "reply",
+   "text": "@yunta_tsai 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 1319,
+    "reposts": 57,
+    "replies": 129,
+    "quotes": 6
+   },
+   "partial": true
+  },
+  {
+   "id": "2120582957782200586",
+   "author_id": "2085838061347217408",
+   "username": "bot",
+   "name": "Grok Bot",
+   "created_at": "2026-11-11T18:22:30.000Z",
+   "lang": "en",
+   "conversation_id": "2120582957782200586",
+   "url": "https://x.com/bot/status/2120582957782200586",
+   "kind": "post",
+   "text": "Introducing Grok Bot 1.0. AI teammates that work alongside your whole team.\n\nShare Bots, collaborate with them in Slack and Teams, invite them to meetings, and watch them learn and become more helpful.",
+   "urls": [],
+   "metrics": {
+    "likes": 14784,
+    "reposts": 1293,
+    "replies": 2679,
+    "quotes": 987
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2120580701489889280/vid/avc1/1920x1080/BDhW_GY4lPxCEeGk.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2120580701489889280/img/prTmn-AYcXRsQ0Xa.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2120580701489889280/vid/avc1/480x270/-EA45RM1UgIL5ANG.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2120580701489889280/vid/avc1/640x360/mw2mvdvgA9cxD2z7.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2120580701489889280/vid/avc1/1280x720/grA3hzlYxZVXWgDr.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2120580701489889280/vid/avc1/1920x1080/BDhW_GY4lPxCEeGk.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 79100
+    }
+   ]
+  },
   {
    "id": "2120582866413514912",
    "author_id": "44196397",
@@ -11959,98 +12127,6 @@
    "urls": [],
    "metrics": {
     "likes": 1,
-    "reposts": 0,
-    "replies": 0,
-    "quotes": 0
-   }
-  },
-  {
-   "id": "2119488324754890904",
-   "author_id": "1518984544421965824",
-   "username": "mattyp",
-   "name": "matt palmer",
-   "created_at": "2026-11-08T17:52:49.000Z",
-   "lang": "en",
-   "conversation_id": "2119474599708827957",
-   "url": "https://x.com/mattyp/status/2119488324754890904",
-   "reply_to": {
-    "id": "2119482796330877121",
-    "username": "jorsisu"
-   },
-   "kind": "reply",
-   "text": "@jorsisu @bot @NousResearch @OpenBot_ We will keep improving",
-   "urls": [],
-   "metrics": {
-    "likes": 1,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   }
-  },
-  {
-   "id": "2119488271248240966",
-   "author_id": "1518984544421965824",
-   "username": "mattyp",
-   "name": "matt palmer",
-   "created_at": "2026-11-08T17:52:36.000Z",
-   "lang": "en",
-   "conversation_id": "2119474599708827957",
-   "url": "https://x.com/mattyp/status/2119488271248240966",
-   "reply_to": {
-    "id": "2119482840522109071",
-    "username": "CTMike78"
-   },
-   "kind": "reply",
-   "text": "@CTMike78 @bot We will earn that trust back, thank you",
-   "urls": [],
-   "metrics": {
-    "likes": 1,
-    "reposts": 0,
-    "replies": 0,
-    "quotes": 0
-   }
-  },
-  {
-   "id": "2119488221440848074",
-   "author_id": "1518984544421965824",
-   "username": "mattyp",
-   "name": "matt palmer",
-   "created_at": "2026-11-08T17:52:24.000Z",
-   "lang": "en",
-   "conversation_id": "2119474599708827957",
-   "url": "https://x.com/mattyp/status/2119488221440848074",
-   "reply_to": {
-    "id": "2119482848747139292",
-    "username": "macmodeirl"
-   },
-   "kind": "reply",
-   "text": "@macmodeirl @bot W’s in the chat",
-   "urls": [],
-   "metrics": {
-    "likes": 7,
-    "reposts": 0,
-    "replies": 0,
-    "quotes": 0
-   }
-  },
-  {
-   "id": "2119488166621266175",
-   "author_id": "1518984544421965824",
-   "username": "mattyp",
-   "name": "matt palmer",
-   "created_at": "2026-11-08T17:52:11.000Z",
-   "lang": "en",
-   "conversation_id": "2119474599708827957",
-   "url": "https://x.com/mattyp/status/2119488166621266175",
-   "reply_to": {
-    "id": "2119482876286636468",
-    "username": "padbor"
-   },
-   "kind": "reply",
-   "text": "@padbor @bot Thank you Boris",
-   "urls": [],
-   "metrics": {
-    "likes": 7,
     "reposts": 0,
     "replies": 0,
     "quotes": 0

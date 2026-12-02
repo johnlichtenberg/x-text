@@ -1,6 +1,6 @@
 {
  "id": "2026-11-p1",
- "updated_at": "2026-11-30T01:57:41Z",
+ "updated_at": "2026-12-02T01:01:20Z",
  "posts": [
   {
    "id": "2127157295708590141",
@@ -3674,6 +3674,28 @@
    "conversation_id": "2125858270296285463"
   },
   {
+   "id": "2125848885809783075",
+   "username": "MrSinatra_MDW",
+   "name": "Mr Sinatra",
+   "created_at": "2026-11-26T07:07:25.000Z",
+   "lang": "qam",
+   "url": "https://x.com/MrSinatra_MDW/status/2125848885809783075",
+   "kind": "reply",
+   "text": "@MarsHomestead @larsencc",
+   "urls": [],
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2125765790930784698",
+    "username": "MarsHomestead"
+   },
+   "conversation_id": "2125765790930784698"
+  },
+  {
    "id": "2125833507444322557",
    "username": "vespro_exe",
    "name": "Vespro 👾",
@@ -3817,6 +3839,38 @@
     "conversation_id": "2125671356339499494"
    },
    "conversation_id": "2125749668889944432"
+  },
+  {
+   "id": "2125745082129330515",
+   "username": "samlambert",
+   "name": "Sam Lambert",
+   "created_at": "2026-11-26T00:14:56.000Z",
+   "lang": "zxx",
+   "url": "https://x.com/samlambert/status/2125745082129330515",
+   "kind": "post",
+   "text": "",
+   "urls": [],
+   "metrics": {
+    "likes": 1175,
+    "reposts": 27,
+    "replies": 33,
+    "quotes": 6
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYAp3C1a8AANFFF.jpg",
+     "width": 1656,
+     "height": 1656
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYAp3ssb0AA0QwK.jpg",
+     "width": 1656,
+     "height": 1656
+    }
+   ],
+   "conversation_id": "2125745082129330515"
   },
   {
    "id": "2125697506436858118",
@@ -12380,68 +12434,6 @@
     "conversation_id": "2124226258196103492"
    },
    "conversation_id": "2124234838639288518"
-  },
-  {
-   "id": "2124234358676771099",
-   "username": "Liv_Boeree",
-   "name": "Liv Boeree",
-   "created_at": "2026-11-21T20:11:52.000Z",
-   "lang": "en",
-   "url": "https://x.com/Liv_Boeree/status/2124234358676771099",
-   "kind": "post",
-   "text": "Re the Riemann hypothesis I just find it very funny that some brilliant tizzy German dude in the 1800s decided to go so deep down one absurdly specific yet kinda arbitrary mathematical rabbit hole of whether all the zeros fit on the 1/2 line of a complex number function and it nerdsniped enough of the other tizzies so much that ~170 years later the world cares so much it influences the market cap of a trillion dollar AI company & possibly the direction of the light cone",
-   "urls": [],
-   "metrics": {
-    "likes": 8445,
-    "reposts": 344,
-    "replies": 184,
-    "quotes": 38
-   },
-   "conversation_id": "2124234358676771099"
-  },
-  {
-   "id": "2124230802238283905",
-   "username": "overthecoversss",
-   "name": "niqqa",
-   "created_at": "2026-11-21T19:57:44.000Z",
-   "lang": "en",
-   "url": "https://x.com/overthecoversss/status/2124230802238283905",
-   "kind": "quote",
-   "text": "Real devs use claude code extension in vs code",
-   "urls": [],
-   "metrics": {
-    "likes": 4,
-    "reposts": 0,
-    "replies": 1,
-    "quotes": 0
-   },
-   "ref": {
-    "id": "2124018063708430538",
-    "author_id": "1899375311680372736",
-    "username": "larsencc",
-    "name": "Larsen Cundric",
-    "created_at": "2026-11-21T05:52:23.000Z",
-    "text": "accidentally opened vscode",
-    "media": [
-     {
-      "type": "animated_gif",
-      "url": "https://video.twimg.com/tweet_video/HXQrETzWkAABKjo.mp4",
-      "poster": "https://pbs.twimg.com/tweet_video_thumb/HXQrETzWkAABKjo.jpg",
-      "variants": [
-       {
-        "url": "https://video.twimg.com/tweet_video/HXQrETzWkAABKjo.mp4",
-        "w": 320,
-        "h": 426,
-        "br": 0
-       }
-      ],
-      "width": 320,
-      "height": 426
-     }
-    ],
-    "conversation_id": "2124018063708430538"
-   },
-   "conversation_id": "2124230802238283905"
   }
  ]
 }

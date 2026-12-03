@@ -12,21 +12,32 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128354515200172314",
    "kind": "repost",
-   "text": "Tip: tell your @bot to go through our newest guides and recommend best practices for your Bots\n\nhttps://t.co/SnFaTWgkGB https://t.co/vdOyQBYxDm",
-   "urls": [],
+   "text": "Tip: tell your @bot to go through our newest guides and recommend best practices for your Bots\n\nhttps://grok.com/guides/bot",
+   "urls": [
+    "https://grok.com/guides/bot"
+   ],
    "metrics": {
-    "likes": 3603,
-    "reposts": 169,
-    "replies": 1509,
-    "quotes": 61
+    "likes": 3627,
+    "reposts": 173,
+    "replies": 1520,
+    "quotes": 62
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYimz-LWEAE0mkj.jpg",
+     "width": 2460,
+     "height": 1704
+    }
+   ],
    "ref": {
     "id": "2128134475250827449",
     "author_id": "21714538",
     "username": "benln",
     "name": "Ben Lang",
-    "created_at": "2026-12-02T14:29:32.000Z"
+    "created_at": "2026-12-02T14:29:32.000Z",
+    "conversation_id": "2128134475250827449"
    }
   },
   {
@@ -39,21 +50,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128324117158121885",
    "kind": "repost",
-   "text": "Starlink V3 satellites are so massive that just two, fully deployed and placed end-to-end, nearly match the height of the entire Starship rocket\n\nStarship V3 stands about 124 meters tall. Each Starlink V3 spans about 60 meters with its solar arrays deployed\n\nTwo end-to-end add up https://t.co/FlG9FDSYPJ",
+   "text": "Starlink V3 satellites are so massive that just two, fully deployed and placed end-to-end, nearly match the height of the entire Starship rocket\n\nStarship V3 stands about 124 meters tall. Each Starlink V3 spans about 60 meters with its solar arrays deployed\n\nTwo end-to-end add up to 120 meters\n\nThey’re so massive that only Starship is capable of launching them",
    "urls": [],
    "metrics": {
-    "likes": 1560,
-    "reposts": 227,
+    "likes": 1564,
+    "reposts": 229,
     "replies": 129,
     "quotes": 16
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYi7iu1a4AA5sHT.jpg",
+     "width": 1080,
+     "height": 1350
+    }
+   ],
    "ref": {
     "id": "2128157037003682190",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-12-02T15:59:11.000Z"
+    "created_at": "2026-12-02T15:59:11.000Z",
+    "conversation_id": "2128157037003682190"
    }
   },
   {
@@ -90,7 +110,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128221428369723712",
    "kind": "repost",
-   "text": "What blew me away about conversation between @elonmusk & @liel was seamless way they moved  between German philosophy, SciFi, movies, Engineering, Science, Math, Hitchhiker's Guide to the Galaxy, Animal Farm, Judaism, Christianity and God.\n\nEpisode should be called Polymaths in https://t.co/DVDhqkvOrs",
+   "text": "What blew me away about conversation between @elonmusk & @liel was seamless way they moved  between German philosophy, SciFi, movies, Engineering, Science, Math, Hitchhiker's Guide to the Galaxy, Animal Farm, Judaism, Christianity and God.\n\nEpisode should be called Polymaths in search of God!",
    "urls": [],
    "metrics": {
     "likes": 1702,
@@ -102,9 +122,10 @@
    "ref": {
     "id": "2128207069610406025",
     "author_id": "17837248",
-    "username": "",
-    "name": "",
+    "username": "mikeeisenberg",
+    "name": "Michael Eisenberg",
     "created_at": "2026-12-02T19:18:00.000Z",
+    "conversation_id": "2128207069610406025",
     "quote": {
      "id": "2127761344137232463",
      "author_id": "28254715",
@@ -162,7 +183,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128174056138809423",
    "kind": "repost",
-   "text": "Tesla took the top TWO spots in Italy’s fully electric car market in November 🇮🇹\n\nModel 3 and Model Y registrations grew 44% combined, even as Italy’s overall BEV market fell 36% year over year\n\nNovember rankings:\n\n• #1 Model 3 — 1,004 registrations, UP 4.5%\n• #2 Model Y — 828 https://t.co/kIdOMpNLdi",
+   "text": "Tesla took the top TWO spots in Italy’s fully electric car market in November 🇮🇹\n\nModel 3 and Model Y registrations grew 44% combined, even as Italy’s overall BEV market fell 36% year over year\n\nNovember rankings:\n\n• #1 Model 3 — 1,004 registrations, UP 4.5%\n• #2 Model Y — 828 registrations, UP 167%\n• #3 Leapmotor T03 — 639 registrations\n\nTogether, Tesla’s two models went from 1,271 registrations in November 2025 to 1,832 this November\n\nThat gave them 18.8% of Italy’s new fully electric car registrations.....nearly 1 in 5\n\nModel 3 took the top spot, while Model Y delivered most of the growth, adding 518 registrations compared with a year earlier",
    "urls": [],
    "metrics": {
     "likes": 1799,
@@ -171,12 +192,21 @@
     "quotes": 16
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYiWeZRbQAESIgO.jpg",
+     "width": 1600,
+     "height": 1067
+    }
+   ],
    "ref": {
     "id": "2128116279882166709",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-12-02T13:17:14.000Z"
+    "created_at": "2026-12-02T13:17:14.000Z",
+    "conversation_id": "2128116279882166709"
    }
   },
   {
@@ -189,21 +219,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128173903612928478",
    "kind": "repost",
-   "text": "Grateful for all Warren taught us! Keep learning, think for the long term, and use what you have to make a difference for others.\n\nMy thoughts are with his family and friends, and the entire community. https://t.co/iPfYNYm9KP",
+   "text": "Grateful for all Warren taught us! Keep learning, think for the long term, and use what you have to make a difference for others.\n\nMy thoughts are with his family and friends, and the entire community.",
    "urls": [],
    "metrics": {
-    "likes": 20135,
+    "likes": 20137,
     "reposts": 1131,
     "replies": 285,
     "quotes": 46
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYfXgYja0AATVD1.jpg",
+     "width": 1920,
+     "height": 2560
+    }
+   ],
    "ref": {
     "id": "2127906938143011054",
     "author_id": "20571756",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-01T23:25:23.000Z"
+    "username": "satyanadella",
+    "name": "Satya Nadella",
+    "created_at": "2026-12-01T23:25:23.000Z",
+    "conversation_id": "2127906938143011054"
    }
   },
   {
@@ -240,21 +279,58 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128173593163182205",
    "kind": "repost",
-   "text": "BREAKING: Jensen Huang gets a close look at NVIDIA and SpaceX's supercomputer for data centers in space.\n\nAt GTC, NVIDIA VP Ian Buck explains to Jensen how Kyber Galaxy was redesigned to be just one-third the size of its Earth-based counterpart. https://t.co/JaNemRQCBq",
+   "text": "BREAKING: Jensen Huang gets a close look at NVIDIA and SpaceX's supercomputer for data centers in space.\n\nAt GTC, NVIDIA VP Ian Buck explains to Jensen how Kyber Galaxy was redesigned to be just one-third the size of its Earth-based counterpart.",
    "urls": [],
    "metrics": {
-    "likes": 12632,
+    "likes": 12637,
     "reposts": 1434,
     "replies": 325,
     "quotes": 147
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128168138198093825/vid/avc1/1080x1208/cvEEfnVT8YeqPl1Y.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128168138198093825/img/JUO_fYdLw6yPiVNg.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128168138198093825/vid/avc1/320x356/xJ8aovMm-crhTO7t.mp4",
+       "w": 320,
+       "h": 356,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128168138198093825/vid/avc1/480x536/VjpocaulyqOULHgy.mp4",
+       "w": 480,
+       "h": 536,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128168138198093825/vid/avc1/720x804/j8zeH7esRl4vfqUB.mp4",
+       "w": 720,
+       "h": 804,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128168138198093825/vid/avc1/1080x1208/cvEEfnVT8YeqPl1Y.mp4",
+       "w": 1080,
+       "h": 1208,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1208,
+     "duration_ms": 42383
+    }
+   ],
    "ref": {
     "id": "2128168443266711622",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-02T16:44:30.000Z"
+    "created_at": "2026-12-02T16:44:30.000Z",
+    "conversation_id": "2128168443266711622"
    }
   },
   {
@@ -306,7 +382,38 @@
     "username": "XFreeze",
     "name": "X Freeze",
     "created_at": "2026-12-02T07:49:06.000Z",
-    "text": "Elon Musk reveals the deeper purpose connecting Tesla, SpaceX, 𝕏 and everything else he’s building: expanding the future of consciousness\n\n“At least aspirationally, I’m trying to take the set of actions that maximize the future light cone of consciousness. Although, it might not https://t.co/9X4gOboc9Y"
+    "text": "Elon Musk reveals the deeper purpose connecting Tesla, SpaceX, 𝕏 and everything else he’s building: expanding the future of consciousness\n\n“At least aspirationally, I’m trying to take the set of actions that maximize the future light cone of consciousness. Although, it might not seem like that to some people, obviously\n\nBut that’s my goal: maximize the future light cone of consciousness. Seems like a good goal\n\nIt’s unlikely our consciousness stays exactly even. So it’s either going to decline, or it’s going to grow. And I vote for grow”",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128033011442892800/vid/avc1/1280x720/W4nGg6afIGJS9PrX.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128033011442892800/img/8V4_Zl6M2cJti7X3.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2128033011442892800/vid/avc1/480x270/jEfugm4XloLDAC67.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128033011442892800/vid/avc1/640x360/qj7Hp0qAsrmVO58-.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128033011442892800/vid/avc1/1280x720/W4nGg6afIGJS9PrX.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       }
+      ],
+      "width": 1280,
+      "height": 720,
+      "duration_ms": 64030
+     }
+    ],
+    "conversation_id": "2128033704996110608"
    }
   },
   {
@@ -343,21 +450,58 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128160641538220279",
    "kind": "repost",
-   "text": "Elon Musk predicts SpaceX will be deploying more SI compute in space each year than the entire cumulative total operating on Earth within five years\n\n“Five years from now, my prediction is we will launch and be operating every year more AI in space than the cumulative total on",
+   "text": "Elon Musk predicts SpaceX will be deploying more SI compute in space each year than the entire cumulative total operating on Earth within five years\n\n“Five years from now, my prediction is we will launch and be operating every year more AI in space than the cumulative total on Earth”\n\n“I would expect it to be at least... a few hundred gigawatts per year of AI in space and rising”\n\n“I think you can get to around a terawatt a year of AI in space before you start having fuel supply challenges for the rocket”",
    "urls": [],
    "metrics": {
-    "likes": 3365,
+    "likes": 3366,
     "reposts": 489,
     "replies": 196,
     "quotes": 44
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2019476619518263297/vid/avc1/1080x1080/U0DNICc5MMiXcKuU.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2019476619518263297/img/0bgYXmRhxH9ytZy8.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2019476619518263297/vid/avc1/320x320/oWLentdM69n862LN.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2019476619518263297/vid/avc1/540x540/CPkD95TjcAGib1iQ.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2019476619518263297/vid/avc1/720x720/c6VGr8D2Aw9Hdsab.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2019476619518263297/vid/avc1/1080x1080/U0DNICc5MMiXcKuU.mp4",
+       "w": 1080,
+       "h": 1080,
+       "br": 8768000
+      }
+     ],
+     "width": 1440,
+     "height": 1440,
+     "duration_ms": 42701
+    }
+   ],
    "ref": {
     "id": "2128117219825684539",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-12-02T13:20:58.000Z"
+    "created_at": "2026-12-02T13:20:58.000Z",
+    "conversation_id": "2128117219825684539"
    }
   },
   {
@@ -370,10 +514,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128151829041340540",
    "kind": "repost",
-   "text": "Remember, no man who says he's trans could be the slightest danger to vulnerable women. There are no examples of trans-identified men harming females. It simply never happens. https://t.co/zvaqBJiX3H",
+   "text": "Remember, no man who says he's trans could be the slightest danger to vulnerable women. There are no examples of trans-identified men harming females. It simply never happens.",
    "urls": [],
    "metrics": {
-    "likes": 41701,
+    "likes": 41704,
     "reposts": 5166,
     "replies": 696,
     "quotes": 105
@@ -385,9 +529,15 @@
     "username": "jk_rowling",
     "name": "J.K. Rowling",
     "created_at": "2026-12-01T14:47:37.000Z",
+    "conversation_id": "2127776638071124222",
     "quote": {
      "id": "2127756522155561024",
-     "unavailable": true
+     "author_id": "1482775223414198273",
+     "username": "reduxx",
+     "name": "REDUXX",
+     "created_at": "2026-12-01T13:27:41.000Z",
+     "text": "A woman has filed a lawsuit after being sexually assaulted in an ambulance by a transgender first responder.\n\n\"Jamilia Raye\" Hurford, who is now classified as a \"female\" sex offender, raped the victim while she was strapped down to a stretcher.\n\nhttps://reduxx.info/michigan-woman-sues-ambulance-service-after-being-raped-by-transgender-emt-while-being-transported-to-hospital/",
+     "conversation_id": "2127756522155561024"
     }
    }
   },
@@ -449,7 +599,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128150649443606972",
    "kind": "repost",
-   "text": "Warren Buffett was the second most important man in my life. And coming in second here is not the consolation prize, as man number one was responsible for my very existence.\n\nOn September 21st, last year, I sent Warren a thank you note, which can be found below. Very often, we",
+   "text": "Warren Buffett was the second most important man in my life. And coming in second here is not the consolation prize, as man number one was responsible for my very existence.\n\nOn September 21st, last year, I sent Warren a thank you note, which can be found below. Very often, we wait too long to say nice things about people who are important to us. The common practice is to get together after someone has died to say the really nice things about them that they should hear while they are living, so I tried to do that in my letter to him.\n\nWarren was a giant of a man in many respects. I am grateful for his words, advice, and the many examples he set, and for the handful or so of opportunities I got to spend real time with him.\n\nHe enriched many millions with his wisdom and shareholder returns, but most significantly, his principles for living and conducting oneself in life, which are continually amplified on social media and will live on forever.\n\nJust this morning in the gym, a Buffett clip appeared on my phone, and I said to myself, I need to write him another note, but I unfortunately didn’t get a chance today.\n\nI did a podcast this evening and I was asked about Warren. After expressing how important he has been to me, I shared my concern about how much longer we will have the benefit of his existence. When I left the studio, my phone was blowing up with the news.\n\nWe need more great humans like Warren. He was and will remain an incredible model human being for me and millions of others. I am grateful for having had the opportunity to be on earth at the same time as him, and for our paths to have crossed periodically.\n\nRest in peace, Mr. Buffett. What a wonderful life you have had and have shared with all of us!\n\n------------------------------------------------------------\nSeptember 21, 2025\n\nDear Warren,\n\nI have been intending to write you a thank you note for some time, but the import of doing so and getting it right caused me to procrastinate.  A letter of this import should also be written on paper and delivered by hand, but in the interest of time, I am using a more modern method of delivery.\n\nYou have been an incredibly pivotal person in my life despite our only having spent a handful or so of moments together and it was therefore very important to me to get the words right.  I can’t promise I will do so here, but I will do my best. In short, I could not be more grateful for what I have learned from you and where this incredible education you have given me has taken me in life.\n\nI became aware of your existence in college when a classmate from Omaha explained who you were.  I didn’t do any further research on you until a good friend of my dad’s recommended that I read The Intelligent Investor.  I found the book and the subject matter fascinating and I wanted to learn more. You were the natural next step in my education.  I read your letters to shareholders and did my best to find transcripts of your speeches, and any of your words in print, on videocassette or otherwise.  I met you for the first time when you came to speak at Harvard Business School I believe in 1991.   I began attending the Berkshire meetings shortly thereafter.\n\nFrom all of the these opportunities to engage with you, I learned how to be an investor and built an amazing career.  As importantly, I learned lifelong values that have enabled me to live a spectacular life having created four wonderful daughters, built and maintained wonderful friendships, and ultimately found the love of my life, Neri Oxman, to whom I have been married for six years and with whom I have a beautiful child.\n\nI have often answered many challenging questions for myself in business and in life by asking:  “What would Warren do?”  And the answers have been my North Star.  You have been the most important man in my life other than my father who was a great man.  Having two great men to guide me has given me a massive competitive advantage in life.\n\nSomeday when they write your epitaph – and I hope that day is many years from now during which you enjoy good health – you will be known as much for your teachings as for your investment acumen.  Hundreds of millions and perhaps billions of people around the world have been the beneficiaries of your insights and teachings.  The world is a remarkably better place because of your existence.\n\nI greatly admire how you have lived your life and the value you have delivered to mankind.  The economic value you have created is incalculable as it is well beyond the shareholder value creation at Berkshire.  Your investment principles and the guidance you have shared on capital allocation, accounting, compensation design, partnership, and business management have greatly influenced how businesses are owned, governed, and operated around the globe driving shareholder value, employment, outperformance and ultimately the global economy.  While your contribution to business and the global economy is remarkable, your wisdom and teachings on life outside of the board room are easily as significant.   You have had a massive beneficent impact on the world and we all could not be more grateful to you for your work on our society’s behalf.\n\nI have always believed that the goal of one’s life should be one of great and enduring positive impact.  Is the world a better place by virtue of one’s existence?  As measured by this test, you take home the trophy.  It is so well-deserved and I expect would be so humbly received.\n\nThank you Warren for everything you have done for me, my family, and for the world. You have been an incredible inspiration for me and millions of others.\n\nThank you! Thank you! Thank you!\n\nSincerely,\n\nBill",
    "urls": [],
    "metrics": {
     "likes": 31969,
@@ -461,9 +611,10 @@
    "ref": {
     "id": "2127933961632452863",
     "author_id": "880412538625810432",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-02T01:12:46.000Z"
+    "username": "BillAckman",
+    "name": "Bill Ackman",
+    "created_at": "2026-12-02T01:12:46.000Z",
+    "conversation_id": "2127933961632452863"
    }
   },
   {
@@ -500,7 +651,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128149548279455911",
    "kind": "repost",
-   "text": "Tesla Fremont hit 4 million vehicles faster than GM Fremont and NUMMI ever did - despite starting with a low-volume vehicle instead of a high-volume mainstream vehicle! 💪🏼 https://t.co/C0r2mlRHxF",
+   "text": "Tesla Fremont hit 4 million vehicles faster than GM Fremont and NUMMI ever did - despite starting with a low-volume vehicle instead of a high-volume mainstream vehicle! 💪🏼",
    "urls": [],
    "metrics": {
     "likes": 1886,
@@ -512,9 +663,10 @@
    "ref": {
     "id": "2128034439095808163",
     "author_id": "18495948",
-    "username": "",
-    "name": "",
+    "username": "roshanthomas",
+    "name": "Roshan Thomas",
     "created_at": "2026-12-02T07:52:01.000Z",
+    "conversation_id": "2128034439095808163",
     "quote": {
      "id": "2127849177254109490",
      "author_id": "1715438862460194816",
@@ -544,7 +696,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128149512556593329",
    "kind": "repost",
-   "text": "“I love this partnership with SpaceX.”\n\n— Qualcomm CEO Cristiano Amon, speaking at the UBS Global Technology and AI Conference on December 1, 2026 https://t.co/IsPqOvcUZC",
+   "text": "“I love this partnership with SpaceX.”\n\n— Qualcomm CEO Cristiano Amon, speaking at the UBS Global Technology and AI Conference on December 1, 2026",
    "urls": [],
    "metrics": {
     "likes": 1059,
@@ -553,12 +705,21 @@
     "quotes": 3
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYiy2IzaQAEpNp0.jpg",
+     "width": 1600,
+     "height": 1067
+    }
+   ],
    "ref": {
     "id": "2128147473915105741",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-12-02T15:21:11.000Z"
+    "created_at": "2026-12-02T15:21:11.000Z",
+    "conversation_id": "2128147473915105741"
    }
   },
   {
@@ -595,21 +756,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128149326820262226",
    "kind": "repost",
-   "text": "Warren Buffett was one of a kind. He believed in Apple when others didn't, and was a man of extraordinary wisdom, kindness, and integrity. We will miss him greatly, and may he rest in peace. https://t.co/MzPnj8vt9k",
+   "text": "Warren Buffett was one of a kind. He believed in Apple when others didn't, and was a man of extraordinary wisdom, kindness, and integrity. We will miss him greatly, and may he rest in peace.",
    "urls": [],
    "metrics": {
-    "likes": 151142,
+    "likes": 151147,
     "reposts": 10313,
     "replies": 1854,
     "quotes": 672
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYfavdvbsAAAupw.jpg",
+     "width": 2089,
+     "height": 1671
+    }
+   ],
    "ref": {
     "id": "2127909918565126393",
     "author_id": "1636590253",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-01T23:37:13.000Z"
+    "username": "tim_cook",
+    "name": "Tim Cook",
+    "created_at": "2026-12-01T23:37:13.000Z",
+    "conversation_id": "2127909918565126393"
    }
   },
   {
@@ -637,7 +807,38 @@
     "username": "XFreeze",
     "name": "X Freeze",
     "created_at": "2026-12-01T15:49:05.000Z",
-    "text": "Elon Musk on how briefly human civilization has existed and why entire alien civilizations could have flourished for millions of years and disappeared long before we arrived\n\nConsider the sheer difference in timescales:\n\n• Age of the universe — 13.8 billion years\n• Age of Earth https://t.co/WO4JklqKOo"
+    "text": "Elon Musk on how briefly human civilization has existed and why entire alien civilizations could have flourished for millions of years and disappeared long before we arrived\n\nConsider the sheer difference in timescales:\n\n• Age of the universe — 13.8 billion years\n• Age of Earth — 4.5 billion years\n• Human civilization since the emergence of writing — ~5,500 years\n\nHuman civilization has existed for roughly one millionth of Earth's existence\n\n“So if we were to encounter an alien civilization that had been around for.....maybe they lived for 10 million years, and they died out a million years ago.....that would have been a really good run compared to our mere 5,500 years”\n\nEven 100 million years is a relatively short period compared to the age of the universe, a concept explored in Iain M. Banks's Culture series, which Elon describes as probably the best envisioning of the future he's ever read\n\nLiel Leibovitz brought up a fascinating perspective:\n\n“So you’re saying our mistake is looking for aliens in space when we should be looking for them in time”\n\nEntire civilizations could have risen, reached extraordinary levels of technological advancement and disappeared long before human civilization even began\n\nWhen asked what the meaning and purpose of human life will be in a future of technological abundance:\n\n“I guess we’ll find out. But if we’re not part of the future, we definitely won’t find out”",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2127791308488249345/vid/avc1/1280x720/5zXtRAjBNdS36WTm.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127791308488249345/img/eDuXODGR0hRIoOwu.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2127791308488249345/vid/avc1/480x270/FM0h12B8qUwsOMOz.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127791308488249345/vid/avc1/640x360/pIdljLZOyP-xbL7a.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2127791308488249345/vid/avc1/1280x720/5zXtRAjBNdS36WTm.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       }
+      ],
+      "width": 1280,
+      "height": 720,
+      "duration_ms": 152600
+     }
+    ],
+    "conversation_id": "2127792106119024863"
    }
   },
   {
@@ -650,21 +851,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128148984984432640",
    "kind": "repost",
-   "text": "Warren Buffett was a legend. An icon. A giant.\n\nHe was also my friend and mentor and hero.\n\nThere was no one like him. Yes, he was the greatest business mind of a generation. Yes, he was a great philanthropist who always gave back. Yes, he had a fantastic sense of humor that came https://t.co/fIlAdRQWfk",
+   "text": "Warren Buffett was a legend. An icon. A giant.\n\nHe was also my friend and mentor and hero.\n\nThere was no one like him. Yes, he was the greatest business mind of a generation. Yes, he was a great philanthropist who always gave back. Yes, he had a fantastic sense of humor that came with his wisdom.\n\nBut what inspired me most about Warren is that everything he did, he did with JOY.\n\nHe found joy in his work, he found joy in his family, he found joy in mentoring people like me.\n\nWhatever he did, he had a fantastic time. I don’t think I ever heard him complain.\n\nThere is so much we can all learn from him, but if you learn one thing, I hope it’s that you should be looking for joy in everything you do, not complaints.\n\nI always say I'm not a self-made man. Everything I have accomplished, I did with the help of others, and Warren was one of those people. Whenever I needed him, he was ready to help, so yesterday when the world lost a legend, I lost a friend.\n\nWhen I ran for governor in 2003, Warren came on to advise me on the economy and endorsed me, even though we came from different political parties. That’s the kind of man he was.\n\nPeople always say “He’s no longer with us”, but I hate that. Warren is always going to be with us - the lessons, the work, the family, the people he mentored. His legacy will never die.\n\nMy thoughts are with his family.",
    "urls": [],
    "metrics": {
-    "likes": 30371,
+    "likes": 30380,
     "reposts": 2954,
     "replies": 618,
     "quotes": 160
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYivqhqXoAA1DmZ.jpg",
+     "width": 2048,
+     "height": 1627
+    }
+   ],
    "ref": {
     "id": "2128143974997045677",
     "author_id": "12044602",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-02T15:07:17.000Z"
+    "username": "Schwarzenegger",
+    "name": "Arnold Schwarzenegger",
+    "created_at": "2026-12-02T15:07:17.000Z",
+    "conversation_id": "2128143974997045677"
    }
   },
   {
@@ -677,21 +887,52 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128148792512073799",
    "kind": "repost",
-   "text": "Elon Musk on why he trusts physics over astrology, and how astrology actually makes sense under one fascinating scenario: we’re living in a video game with only 12 playable characters\n\n“I generally believe things that.....or at least the usefulness of beliefs is proportionate to https://t.co/foGDyWL1Gk",
+   "text": "Elon Musk on why he trusts physics over astrology, and how astrology actually makes sense under one fascinating scenario: we’re living in a video game with only 12 playable characters\n\n“I generally believe things that.....or at least the usefulness of beliefs is proportionate to their predictive power.\n\nSo with physics, you have very, very good predictive power. Force equals mass times acceleration. Or as I like to think of it, acceleration equals force over mass. It will tell you how fast that car is going to go with very good accuracy. So that’s a good predictive rule.\n\nWhereas astrology does not seem to have good predictive power.\n\nI did hear one explanation, though, for why astrology might be true, which is that if we’re in a video game and there are only 12 characters and you had to pick one, then it does have predictive power.\n\nBecause just like you’d pick, are you a cleric or a magic user or a fighter?”\n\nLiel Leibovitz: “A Terran, a Protoss, or a Zerg…”\n\nElon Musk: “Yeah, exactly. And so if there are only 12 and you picked one of them, and each one has these properties, then yes, it would have predictive power. Because the programmer basically had 12\n\nI happen to be Cancer, which is the worst sign. Who came up with that name? It’s not cool like Leo or something like that. It’s the same word as a deadly disease”",
    "urls": [],
    "metrics": {
-    "likes": 1655,
+    "likes": 1656,
     "reposts": 204,
     "replies": 155,
     "quotes": 34
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128035098872397824/vid/avc1/1280x720/0ItLbdXDzVZs9vu-.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128035098872397824/img/FTG64Pw9WrxngMdK.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128035098872397824/vid/avc1/480x270/veqgYkjrRoS_Ls8z.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128035098872397824/vid/avc1/640x360/wivS1Rs5dQWyEom-.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128035098872397824/vid/avc1/1280x720/0ItLbdXDzVZs9vu-.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 82800
+    }
+   ],
    "ref": {
     "id": "2128035466285125828",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-12-02T07:56:06.000Z"
+    "created_at": "2026-12-02T07:56:06.000Z",
+    "conversation_id": "2128035466285125828"
    }
   },
   {
@@ -704,7 +945,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128148394707427353",
    "kind": "repost",
-   "text": "BREAKING: Starlink is bringing internet to 67 locations across Indonesia’s remote Papua Highlands.\n\nHelping students learn, families stay connected and local businesses reach more customers.\n\nSpaceX is opening a world of opportunity for communities deep in the mountains. ♥️ https://t.co/nXuBvfkGZ1",
+   "text": "BREAKING: Starlink is bringing internet to 67 locations across Indonesia’s remote Papua Highlands.\n\nHelping students learn, families stay connected and local businesses reach more customers.\n\nSpaceX is opening a world of opportunity for communities deep in the mountains. ♥️",
    "urls": [],
    "metrics": {
     "likes": 1411,
@@ -713,12 +954,43 @@
     "quotes": 18
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128047845525868544/vid/avc1/720x720/fGp3V4Ts3sAjfLqt.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128047845525868544/img/W5tSy7FaRiCvjoPx.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128047845525868544/vid/avc1/320x320/1XJKF4FQ8287u5j4.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128047845525868544/vid/avc1/540x540/2GcGcB3ORK0TMrA-.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128047845525868544/vid/avc1/720x720/fGp3V4Ts3sAjfLqt.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      }
+     ],
+     "width": 720,
+     "height": 720,
+     "duration_ms": 10133
+    }
+   ],
    "ref": {
     "id": "2128047870284853661",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-02T08:45:24.000Z"
+    "created_at": "2026-12-02T08:45:24.000Z",
+    "conversation_id": "2128047870284853661"
    }
   },
   {
@@ -755,10 +1027,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128148277224948170",
    "kind": "repost",
-   "text": "In 2014, I flew to Omaha to have lunch with Warren Buffett. I was so excited about our conversation that I immediately wrote a long email to my team. I’ve never shared it publicly, but today feels like the right day to.\n\n—\n\nJune 27, 2014\n\nI was expecting a one hour lunch, and I",
+   "text": "In 2014, I flew to Omaha to have lunch with Warren Buffett. I was so excited about our conversation that I immediately wrote a long email to my team. I’ve never shared it publicly, but today feels like the right day to.\n\n—\n\nJune 27, 2014\n\nI was expecting a one hour lunch, and I would have flown to Omaha to spend 20 minutes with Warren. Our one-hour lunch turned into 4 hours.\n\nSpending time with Warren Buffett offered a simplicity and understanding of the universe. It's fun to develop complex or contrarian theories. With Warren, everything becomes simpler and clearer.\n\nThe reason I was able to meet with him is that Tracy Britt Cool, his protégé, reached out to us after Warren was getting complaints from shareholders that hotels had 3 night minimums for the Berkshire Hathaway conference, and that they were price gouging. Warren said he felt like the mother bear, and his shareholders were his cubs. He thought of Airbnb as a way to allow more people to visit Omaha.\n\nThe day started out with me staying at an Airbnb just 8 blocks from his office. It was raining, and as I walked into his office, I thought I had the wrong address. His office is nestled in an old, 50 year old building.\n\nAs he jokes, it's not that he buys cheap suits, it's that they look cheap on him. He had a whimsical orange tie with birds on it. All else was quite traditional about him. He is extremely affable and self-deprecating. He insists he cannot predict the future, or what future disruptions will materialize.\n\nOne of the most surprising things I discovered is how Warren Buffett spends his day. I assumed I would be one of 10 or 15 meetings that day. Tracy said that he almost never takes meetings, and often does just one meeting or phone call a day, and sometimes less. Apparently, he spends most of his time reading the news, and also reading up on his companies. He turns down just about every meeting request he gets.\n\nTracy brought me into Warren's office, and I started out by showing Warren the Airbnb I was staying in on my iPad. We were in his drop-ceiling office. There were 50 years of charm, history, and memorabilia everywhere that you could not escape. He literally had been in this building for 50 years. I sat down on a couch in his office, which is not much bigger than my bedroom. In front of his desk was a large, old, boxy TV that looked like it was at least 15 years old. There were no computers anywhere.\n\nSomething became immediately clear about Warren. Whether he had succeeded 50 years ago or not, he would still be living in the same house, working in the same office, wearing the same clothes. The only difference in his lifestyle would be how he flies. This low-key connection to the people who buy the products from the companies he owns could perhaps be part of his success, though he insists it's just what makes him happy, and claims not to think much about it.\n\nWarren said that he was my age when he bought his house and moved into this office. Fifty years later, he still lives there. I asked him why. He said that if money could buy more happiness and a better lifestyle, he would. But he was perfectly happy, so after a point, it didn't buy him anything. He said his lifestyle only changed in two ways: he flies privately, and he doesn't have to worry about money. All else is the same.\n\nWe spent the first 90 minutes in his office. It looked not much bigger than our office at 142 10th St. Along the walls are all of the memorabilia from the last 50 years. Actually, it is 50% museum with old photos and stock certificates, and 50% sports memorabilia that athletes send him. He was particularly proud to have one of Shaq's shoes. I told him my design firm worked on a shoe for him.\n\nThe conversation then moved to Airbnb and how our business worked. I explained that we had 161 homes in Omaha. We talked about the model. I showed Warren the most popular listing in Omaha. It was a tiny house, no larger than a car, but very quaint with the charm of an enchanted treehouse. He joked that he should put one in his backyard for the conference.\n\nWarren thinks that we need to do two things: make sure customers keep having great experiences, and invest in the brand. Investing in the brand would keep coming up throughout our conversation. He said it takes a lot to get into customers' heads so they think of you, but once they do, it's very powerful.\n\nWarren clearly felt like investing in the brand was one of the most important things you could do. He is one of the largest owners of Coca Cola in the world (or perhaps the largest). He said Coca-Cola is primarily successful because of the brand.\n\nAs he put it, companies initially succeed because they make customers happy with their product. Customers associate happiness (or some other feeling) to that brand. But it is primarily the brand, and not the quality of the product, that endures, as long as the product quality is sufficient. He used as an example how you could reverse engineer Coca-Cola now, but people love Coke and have no reason to switch. He said it is the brand, and everything it stands for, and not the secret formula, that is its enduring moat.\n\nWarren said that in the early days, Coca-Cola spent 30% of revenue on brand and marketing. I think this was in the 1930s. They would literally paint the sides of barns. Nearly a century later, Coca-Cola is perhaps the world's most recognized brand.\n\nHe said that the most important moat is very often the brand. He used See's Candy as another example. Every year on December 26, they have raised prices for 30+ years. And every year, people pay it. Why? See's Candy means something special on the West Coast. See's was originally built on the product quality, but they aren't the only ones who make chocolate in California. But their brand, and everything that it stands for, has created an enduring moat.\n\nSimilarly, he talked about how Hershey's is popular in the US, but not the UK. Cadbury is popular in the UK, but not the US. I asked him if it was taste or brand. He wasn't sure, but we both agreed it was probably brand.\n\nAfter discussing the importance of getting a brand into people's heads, he said that as long as you have happy customers, you will be okay. As he said, \"No one ever went out of business because they had happy customers.\" Then he joked that he was once delivering this line at a graduation, and Lloyd Blankfein whispered in his ear, \"BlackBerry.\" He acknowledged this theory is occasionally proven wrong, but only when a disruptive new technology comes around and convinces people they need something they never thought they did. He says that he tries not to figure out what the next disruption will be, and instead invest in companies that have great brands, happy customers, and are not at an obvious risk of disruption.\n\nI asked Warren who were the great CEOs. He mentioned Jeff Bezos. He also mentioned Walt Disney. He recalled a story of when he was not much older than me. He had purchased a small amount of Disney, and Walt agreed to meet this young shareholder. As Warren retold it, he had no reason to actually meet him, but did anyway. This was how I was feeling about our meeting upon hearing this story. Why was he meeting me?\n\nThe year was 1965. Walt was supposed to just spend 30 minutes with him, but ended up spending over three hours with him. Warren wrote a diary of the day, and years later sent his journal entry to Bob Iger.\n\nWarren told me that good CEOs are consistently right, and they can inspire people to work for a long time for the leader, and follow them wherever they go. Jeff Bezos, Steve Jobs, and Walt Disney were all CEOs that could do this. He said that culture is everything. You cannot succeed long term without it. Every company he invests in has a strong culture, or at least from what he can infer. \"People want to believe in what they are working for,\" he says.\n\nA pretty surreal moment was riding in a car with him. There was no chauffeur. I just sat in the back of Tracy's SUV, and Warren sat in the front. We went to lunch at the restaurant in a Hilton. Kind of ironic, but he seemed to like the restaurant. We were there for probably 2.5 hours in a private room. He ordered an iced tea and a bacon hamburger.\n\nOver lunch, I showed Warren my iPhone, and we went through my apps. He was genuinely curious about the market for the phones, and what the app ecosystem looked like. I showed him how Uber worked, and he said that he would definitely use it.\n\nWe talked about the sharing economy, the shift away from mass production, and towards the empowerment of people as brands. I told Warren about how my grandfather used to do this. He said he did as well. I asked what he meant. Apparently, he stayed in a house for $1 a night provided by the YMCA when he used to visit New York as a kid.\n\nBrian\n\n—\n\nIn 1965, Walt Disney was generous with his time when a young Warren Buffett came to visit him. Nearly 50 years later, Warren showed me that same generosity.\n\nI'll never forget that day.\n\nThank you, Warren.",
    "urls": [],
    "metrics": {
-    "likes": 18810,
+    "likes": 18812,
     "reposts": 2121,
     "replies": 555,
     "quotes": 396
@@ -769,7 +1041,8 @@
     "author_id": "12901712",
     "username": "bchesky",
     "name": "Brian Chesky",
-    "created_at": "2026-12-02T02:43:29.000Z"
+    "created_at": "2026-12-02T02:43:29.000Z",
+    "conversation_id": "2127956794337366041"
    }
   },
   {
@@ -782,7 +1055,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128146651600843248",
    "kind": "repost",
-   "text": "Is the nation-state eroding?\n\nElon Musk raises a fundamental question: What happens when a country loses its national identity and becomes little more than an economic zone? https://t.co/NgNubbZMAW",
+   "text": "Is the nation-state eroding?\n\nElon Musk raises a fundamental question: What happens when a country loses its national identity and becomes little more than an economic zone?",
    "urls": [],
    "metrics": {
     "likes": 1393,
@@ -791,12 +1064,49 @@
     "quotes": 19
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127813626857758720/vid/avc1/1080x1920/mNFFMTmZynNRCA9h.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127813626857758720/img/NYEmYN9hoz6SVIee.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127813626857758720/vid/avc1/320x568/kE1_qRqJsM3Tn4Uk.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127813626857758720/vid/avc1/480x852/AxY6BRMWji4fvQNi.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127813626857758720/vid/avc1/720x1280/GOUCb4l8QwwODmNT.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127813626857758720/vid/avc1/1080x1920/mNFFMTmZynNRCA9h.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1920,
+     "duration_ms": 54679
+    }
+   ],
    "ref": {
     "id": "2127855256700633329",
     "author_id": "28254715",
     "username": "tabletmag",
     "name": "Tablet Magazine",
-    "created_at": "2026-12-01T20:00:01.000Z"
+    "created_at": "2026-12-01T20:00:01.000Z",
+    "conversation_id": "2127855256700633329"
    }
   },
   {
@@ -809,21 +1119,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128144099165491310",
    "kind": "repost",
-   "text": "BREAKING: SpaceX pays $20 MILLION to support Louisiana schools and local services.\n\nVermilion Parish’s official records confirm SpaceX’s one-time infrastructure payment was received on November 24, 2026.\n\n• $7,812,816 to the School Board\n• $8,792,046 to parish government\n• https://t.co/TTvt3gnevG",
+   "text": "BREAKING: SpaceX pays $20 MILLION to support Louisiana schools and local services.\n\nVermilion Parish’s official records confirm SpaceX’s one-time infrastructure payment was received on November 24, 2026.\n\n• $7,812,816 to the School Board\n• $8,792,046 to parish government\n• $1,943,506 to the Sheriff\n• $614,617 to the harbor district\n• $547,122 to the parish assessor\n• $289,893 to the fresh water district\n\nMillions from SpaceX are already reaching the public bodies serving Louisiana families.",
    "urls": [],
    "metrics": {
-    "likes": 3313,
-    "reposts": 654,
+    "likes": 3314,
+    "reposts": 655,
     "replies": 199,
     "quotes": 57
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYiLtEaaIAAFKkV.jpg",
+     "width": 1125,
+     "height": 1125
+    }
+   ],
    "ref": {
     "id": "2128104437520670911",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-02T12:30:10.000Z"
+    "created_at": "2026-12-02T12:30:10.000Z",
+    "conversation_id": "2128104437520670911"
    }
   },
   {
@@ -860,7 +1179,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128050008067104871",
    "kind": "repost",
-   "text": "Elon Musk says AI powered by a fraction of the Sun’s energy could outthink trillions of humans combined.\n\n“Even if humanity continues to expand, and there are trillions of humans, still, we could not possibly be anywhere close to the amount of intelligence that will be digital. https://t.co/1CSqZWuRnK",
+   "text": "Elon Musk says AI powered by a fraction of the Sun’s energy could outthink trillions of humans combined.\n\n“Even if humanity continues to expand, and there are trillions of humans, still, we could not possibly be anywhere close to the amount of intelligence that will be digital. If you are able to harness some meaningful percentage of the sun’s power and convert that at high efficiency into intelligence, how much intelligence would that be? And it’s, yeah, like quadrillions more than human. Some very big, very big number.” “I think that we can increase the intelligence of humans dramatically. So, probably by at least one order of magnitude, maybe more.”",
    "urls": [],
    "metrics": {
     "likes": 2628,
@@ -869,12 +1188,49 @@
     "quotes": 42
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127786522930020352/vid/avc1/1920x1080/xOyHJ4oQa5fVQcTD.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127786522930020352/img/LmWhq7LbBYpkKOem.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127786522930020352/vid/avc1/480x270/hC7uN2OWIyapKV8J.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127786522930020352/vid/avc1/640x360/uAZJF1cutBR4D2i_.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127786522930020352/vid/avc1/1280x720/4RZDI-TM3rlXWGTm.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127786522930020352/vid/avc1/1920x1080/xOyHJ4oQa5fVQcTD.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 107558
+    }
+   ],
    "ref": {
     "id": "2127786565875442160",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-01T15:27:04.000Z"
+    "created_at": "2026-12-01T15:27:04.000Z",
+    "conversation_id": "2127786565875442160"
    }
   },
   {
@@ -887,7 +1243,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128047806745358745",
    "kind": "repost",
-   "text": "Starlink now connects 1,863 schools across Honduras 🇭🇳\n\nPresident Nasry Asfura shared the latest figures after Elon highlighted Starlink connecting schools:\n\n• 1,863 schools already connected\n• 6,137 more to connect\n• 8,000-school target nationwide\n\nThe wider education program https://t.co/ym5fdc4uQp",
+   "text": "Starlink now connects 1,863 schools across Honduras 🇭🇳\n\nPresident Nasry Asfura shared the latest figures after Elon highlighted Starlink connecting schools:\n\n• 1,863 schools already connected\n• 6,137 more to connect\n• 8,000-school target nationwide\n\nThe wider education program also includes:\n\n• 60,000 Google software licenses for teachers\n• 10 million textbooks targeted for February 1, 2027\n• A Digital Teacher’s Guide\n\nStarlink is providing the connection that gives more students and teachers access to those digital tools, including in communities far from traditional internet infrastructure\n\nPresident Nasry Asfura:\n\n“Estamos conectando Honduras con el conocimiento, la tecnología y las oportunidades”\n\n“We are connecting Honduras with knowledge, technology and opportunities”",
    "urls": [],
    "metrics": {
     "likes": 1613,
@@ -896,12 +1252,49 @@
     "quotes": 17
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128022851961917440/vid/avc1/1080x1080/zyWQ8HYrT0rwSEr1.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128022851961917440/img/PTgSMqLn37a8p99T.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128022851961917440/vid/avc1/320x320/sMajnjNmxCMAAbUy.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128022851961917440/vid/avc1/540x540/MIdLAHlNwwvyFmx4.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128022851961917440/vid/avc1/720x720/QvM-6o47H7wgCXFB.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128022851961917440/vid/avc1/1080x1080/zyWQ8HYrT0rwSEr1.mp4",
+       "w": 1080,
+       "h": 1080,
+       "br": 8768000
+      }
+     ],
+     "width": 1080,
+     "height": 1080,
+     "duration_ms": 10000
+    }
+   ],
    "ref": {
     "id": "2128022869322195321",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-12-02T07:06:03.000Z"
+    "created_at": "2026-12-02T07:06:03.000Z",
+    "conversation_id": "2128022869322195321"
    }
   },
   {
@@ -938,7 +1331,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127994459237540190",
    "kind": "repost",
-   "text": "Elon Musk on what he's most afraid of losing in life\n\nLiel Leibovitz: “You spend a lot of your time trying to protect humanity from various sorts of catastrophes. What are you most afraid of losing?”\n\nElon Musk: “Well, I guess my kids and my mind. I don’t want to lose my mind https://t.co/xH8B2wPbRS",
+   "text": "Elon Musk on what he's most afraid of losing in life\n\nLiel Leibovitz: “You spend a lot of your time trying to protect humanity from various sorts of catastrophes. What are you most afraid of losing?”\n\nElon Musk: “Well, I guess my kids and my mind. I don’t want to lose my mind\n\nBut you always have to consider there’s some chance you might be insane. If you’re ever convinced that you’re not insane, you might be a goner at that point\n\nInsane people are convinced that they’re not insane”",
    "urls": [],
    "metrics": {
     "likes": 3004,
@@ -947,12 +1340,43 @@
     "quotes": 41
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127774335142424576/vid/avc1/1280x720/sgbFQTnAF5hTydA9.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127774335142424576/img/WHGq2T-MCZakbwhg.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127774335142424576/vid/avc1/480x270/57vOz2HAkYNdsU4X.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127774335142424576/vid/avc1/640x360/IubKBlhih974hDZe.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127774335142424576/vid/avc1/1280x720/sgbFQTnAF5hTydA9.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 29800
+    }
+   ],
    "ref": {
     "id": "2127774505993126355",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-12-01T14:39:09.000Z"
+    "created_at": "2026-12-01T14:39:09.000Z",
+    "conversation_id": "2127774505993126355"
    }
   },
   {
@@ -965,7 +1389,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127993801721671702",
    "kind": "repost",
-   "text": "Making friends with my Uber driver https://t.co/u1I7L3d9dN",
+   "text": "Making friends with my Uber driver",
    "urls": [],
    "metrics": {
     "likes": 10424,
@@ -980,14 +1404,111 @@
      "url": "https://pbs.twimg.com/media/HYZmA-7XkAAJiiM.jpg",
      "width": 1290,
      "height": 1072
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA-9W0AA7LZm.jpg",
+     "width": 1290,
+     "height": 948
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA-9WAAAd8vt.jpg",
+     "width": 1290,
+     "height": 857
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA-6XoAAJqci.jpg",
+     "width": 1290,
+     "height": 847
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA_HXsAATOp2.jpg",
+     "width": 1290,
+     "height": 1044
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA-8XgAAjwry.jpg",
+     "width": 1290,
+     "height": 1006
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA_AXcAAis2D.jpg",
+     "width": 1290,
+     "height": 803
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA-_XUAAU2rY.jpg",
+     "width": 1290,
+     "height": 1146
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA-6WMAAGRs4.jpg",
+     "width": 1290,
+     "height": 934
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA_XWIAA_2td.jpg",
+     "width": 1290,
+     "height": 1145
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA-9WkAAgvWI.jpg",
+     "width": 1290,
+     "height": 944
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA-9WAAE5qcf.jpg",
+     "width": 1290,
+     "height": 1003
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA-7XMAAFLC_.jpg",
+     "width": 1290,
+     "height": 1061
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA-4WgAAaPXa.jpg",
+     "width": 1290,
+     "height": 987
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA_AWUAEaQ7U.jpg",
+     "width": 1290,
+     "height": 938
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA-8XIAApbKe.jpg",
+     "width": 1290,
+     "height": 982
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZmA_BWEAAJ4gK.jpg",
+     "width": 1290,
+     "height": 455
     }
    ],
    "ref": {
     "id": "2127523526097895697",
     "author_id": "4005762262",
-    "username": "",
-    "name": "",
-    "created_at": "2026-11-30T22:01:50.000Z"
+    "username": "TomScibelli",
+    "name": "Tommy Smokes",
+    "created_at": "2026-11-30T22:01:50.000Z",
+    "conversation_id": "2127523526097895697"
    }
   },
   {
@@ -1000,7 +1521,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127979466379215277",
    "kind": "repost",
-   "text": "Take your scroll to the skies ✈️ Free inflight Wi-Fi powered by @Starlink starts rolling out on selected jets from early 2027, with installations progressing across our domestic and international fleets through to the end of 2028. https://t.co/LdwcDHgfN8",
+   "text": "Take your scroll to the skies ✈️ Free inflight Wi-Fi powered by @Starlink starts rolling out on selected jets from early 2027, with installations progressing across our domestic and international fleets through to the end of 2028.",
    "urls": [],
    "metrics": {
     "likes": 1491,
@@ -1009,12 +1530,21 @@
     "quotes": 12
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYZgF24bgAAQ34C.jpg",
+     "width": 1200,
+     "height": 675
+    }
+   ],
    "ref": {
     "id": "2127493617162109213",
     "author_id": "19617105",
-    "username": "",
-    "name": "",
-    "created_at": "2026-11-30T20:02:59.000Z"
+    "username": "FlyAirNZ",
+    "name": "Air New Zealand",
+    "created_at": "2026-11-30T20:02:59.000Z",
+    "conversation_id": "2127493617162109213"
    }
   },
   {
@@ -1027,7 +1557,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127979048550985888",
    "kind": "repost",
-   "text": "As the world's largest satellite constellation operator, we are deeply committed to space safety. Starlink operates with the most conservative maneuver thresholds in the industry, publicly shares its high-precision ephemerides, and has introduced a space safety service to ease https://t.co/jo1Fo9aJu9",
+   "text": "As the world's largest satellite constellation operator, we are deeply committed to space safety. Starlink operates with the most conservative maneuver thresholds in the industry, publicly shares its high-precision ephemerides, and has introduced a space safety service to ease coordination with other satellite operators and launch service providers.\n\nThe Starlink team has also raised its safety criteria to require all satellites to have continuous contact with the ground. We are commanding ~1,000 satellites into a controlled deorbit to align to this requirement. All Starlink satellites are designed to fully demise on re-entry. All of the new deorbiting satellites will maintain active collision avoidance through descent, with reentries targeted over the open ocean and away from populated islands, in coordination with other operators and @US_SpaceCom.",
    "urls": [],
    "metrics": {
     "likes": 6034,
@@ -1042,9 +1572,23 @@
     "username": "Starlink",
     "name": "Starlink",
     "created_at": "2026-12-01T22:57:39.000Z",
+    "conversation_id": "2127899959060222013",
     "quote": {
      "id": "2124630191775363362",
-     "unavailable": true
+     "author_id": "4375247427",
+     "username": "ApoStructura",
+     "name": "ApoStructura",
+     "created_at": "2026-11-22T22:24:46.000Z",
+     "text": "Fun fact, since SpaceX started launching Starlink the number of orbital debris has *decreased*.\n\nSpaceX launched 2/3rd of all satellites in orbit and managed to create virtually no debris.  https://twitter.com/turk182_remixed/status/2124620210590433699",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HXwz5gRXAAAIcIE.jpg",
+       "width": 3200,
+       "height": 1800
+      }
+     ],
+     "conversation_id": "2124630191775363362"
     }
    }
   },
@@ -1113,7 +1657,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127955576655327475",
    "kind": "repost",
-   "text": "Megapack 3 is rolling off the line at our newest Megafactory in Brookshire, Texas\n\nThe facility is designed to produce up to 200 Megapack 3 units per week - equivalent to approximately 50 GWh annually - and will be Tesla’s largest Megapack manufacturing facility https://t.co/GOC1QhcD2j",
+   "text": "Megapack 3 is rolling off the line at our newest Megafactory in Brookshire, Texas\n\nThe facility is designed to produce up to 200 Megapack 3 units per week - equivalent to approximately 50 GWh annually - and will be Tesla’s largest Megapack manufacturing facility",
    "urls": [],
    "metrics": {
     "likes": 5822,
@@ -1122,12 +1666,55 @@
     "quotes": 102
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127882831728873472/vid/avc1/3840x2160/m8BLZdcquryinZhM.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127882831728873472/img/lkwd3tMn7-xBT37s.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127882831728873472/vid/avc1/480x270/3B6iYsDQQ1RDRb84.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127882831728873472/vid/avc1/640x360/hEpAya45ffDWjjFu.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127882831728873472/vid/avc1/1280x720/ua6DovzyklRFE-Vp.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127882831728873472/vid/avc1/1920x1080/j0bBNreE6JQhPusa.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127882831728873472/vid/avc1/3840x2160/m8BLZdcquryinZhM.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 67774
+    }
+   ],
    "ref": {
     "id": "2127884262154383590",
     "author_id": "1618601297510383616",
     "username": "Tesla_Megapack",
     "name": "Tesla Megapack",
-    "created_at": "2026-12-01T21:55:16.000Z"
+    "created_at": "2026-12-01T21:55:16.000Z",
+    "conversation_id": "2127884262154383590"
    }
   },
   {
@@ -1140,7 +1727,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127951726770790579",
    "kind": "repost",
-   "text": "I’ve worked in Microsoft, Amazon, Toyota and Tesla. I have never observed a more ethical company inside than Tesla. https://t.co/5Q0DZxnxJ3",
+   "text": "I’ve worked in Microsoft, Amazon, Toyota and Tesla. I have never observed a more ethical company inside than Tesla.",
    "urls": [],
    "metrics": {
     "likes": 6938,
@@ -1152,9 +1739,10 @@
    "ref": {
     "id": "2127606191304102000",
     "author_id": "1157675014792945664",
-    "username": "",
-    "name": "",
+    "username": "JoeJustice",
+    "name": "JoeJustice 💪🦾",
     "created_at": "2026-12-01T03:30:19.000Z",
+    "conversation_id": "2127606191304102000",
     "quote": {
      "id": "2127032329948541208",
      "author_id": "1958091993428676608",
@@ -1256,7 +1844,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2127948616639873382",
    "kind": "repost",
-   "text": "playing alongside ai for the new Diablo season, pretty fun, I'm tefsorc lol https://t.co/lMGeKHUriC",
+   "text": "playing alongside ai for the new Diablo season, pretty fun, I'm tefsorc lol",
    "urls": [],
    "metrics": {
     "likes": 1197,
@@ -1268,9 +1856,10 @@
    "ref": {
     "id": "2127834577435832442",
     "author_id": "535358285",
-    "username": "",
-    "name": "",
+    "username": "DavidSHolz",
+    "name": "David",
     "created_at": "2026-12-01T18:37:51.000Z",
+    "conversation_id": "2127834577435832442",
     "quote": {
      "id": "2127833651140583860",
      "author_id": "1661523610111193088",

@@ -1,18 +1,19 @@
 {
- "updated_at": "2026-12-05T02:09:27Z",
- "post_count": 3196,
+ "updated_at": "2026-12-05T07:43:10Z",
+ "post_count": 3227,
  "accounts": 14,
  "last_run": {
-  "status": "new",
-  "at": "2026-12-05T02:10:22Z",
-  "new_posts": 125
+  "status": "running",
+  "at": "2026-12-05T07:43:17Z",
+  "new_posts": 31,
+  "handle": "elonmusk"
  },
  "shards": [
   {
    "id": "2026-12",
    "file": "shards/2026-12.json",
-   "count": 220,
-   "newest_id": "2129035015367377199",
+   "count": 251,
+   "newest_id": "2129113688900587662",
    "oldest_id": "2127559775059915136"
   },
   {
@@ -79,63 +80,6 @@
    "oldest_id": "2105713240701538538"
   }
  ],
- "parent_shards": [
-  {
-   "id": "2026-12",
-   "file": "parents/2026-12.json",
-   "count": 41,
-   "newest_id": "2129016006614073622",
-   "oldest_id": "2127570316436349267"
-  },
-  {
-   "id": "2026-11-p1",
-   "file": "parents/2026-11-p1.json",
-   "count": 400,
-   "newest_id": "2127530969746055596",
-   "oldest_id": "2124268805077836266"
-  },
-  {
-   "id": "2026-11-p2",
-   "file": "parents/2026-11-p2.json",
-   "count": 400,
-   "newest_id": "2124265988397125991",
-   "oldest_id": "2121034947280753090"
-  },
-  {
-   "id": "2026-11-p3",
-   "file": "parents/2026-11-p3.json",
-   "count": 184,
-   "newest_id": "2121003595856257245",
-   "oldest_id": "2116732487833411999"
-  },
-  {
-   "id": "2026-10",
-   "file": "parents/2026-10.json",
-   "count": 2,
-   "newest_id": "2116188677307334925",
-   "oldest_id": "2109626149659693173"
-  },
-  {
-   "id": "2026-09",
-   "file": "parents/2026-09.json",
-   "count": 2,
-   "newest_id": "2102429084928381263",
-   "oldest_id": "2100293815915421761"
-  },
-  {
-   "id": "2026-08",
-   "file": "parents/2026-08.json",
-   "count": 1,
-   "newest_id": "2091215831216869501",
-   "oldest_id": "2091215831216869501"
-  },
-  {
-   "id": "2023-12",
-   "file": "parents/2023-12.json",
-   "count": 1,
-   "newest_id": "1731918127355556334",
-   "oldest_id": "1731918127355556334"
-  }
- ],
- "version": "af1b8841aa493ff5624a6bbeb0e29673a0708a98608404d583c7d201c704d3da"
+ "parent_shards": [],
+ "version": "832b0613882397a1ac06295ae11865e54f2be9e36a3f5835b4d1d99b5d51f720"
 }

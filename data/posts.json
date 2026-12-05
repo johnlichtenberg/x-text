@@ -16,10 +16,10 @@
    "text": "",
    "urls": [],
    "metrics": {
-    "likes": 9035,
-    "reposts": 923,
-    "replies": 56,
-    "quotes": 13
+    "likes": 9144,
+    "reposts": 940,
+    "replies": 68,
+    "quotes": 14
    },
    "media": [
     {
@@ -33,7 +33,7 @@
     "id": "2128897943058911379",
     "author_id": "4914384040",
     "username": "TheBabylonBee",
-    "name": "",
+    "name": "The Babylon Bee",
     "created_at": "2026-12-04T17:03:17.000Z",
     "conversation_id": "2128897943058911379"
    }
@@ -53,11 +53,19 @@
     "https://trib.al/ljR4xZd"
    ],
    "metrics": {
-    "likes": 1666,
-    "reposts": 236,
-    "replies": 219,
-    "quotes": 97
+    "likes": 1719,
+    "reposts": 245,
+    "replies": 241,
+    "quotes": 101
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYuIE00WkAAmITT.jpg",
+     "width": 1200,
+     "height": 675
+    }
+   ],
    "ref": {
     "id": "2128944874279809036",
     "author_id": "380285402",
@@ -119,8 +127,12 @@
     "conversation_id": "2128888507024474202",
     "quote": {
      "id": "2128570317757161866",
-     "unavailable": true,
-     "username": "jgebbia"
+     "author_id": "11417802",
+     "username": "jgebbia",
+     "name": "Joe Gebbia",
+     "created_at": "2026-12-03T19:21:25.000Z",
+     "text": "Hundreds of thousands of Trump Accounts are being claimed a day. Parents, set up your kid’s future here https://TrumpAccounts.gov 🇺🇸 https://twitter.com/altcap/status/2128485011921723453",
+     "conversation_id": "2128570317757161866"
     }
    }
   },
@@ -137,9 +149,9 @@
    "text": "We often say @Bot is \"like\" a personal assistant, but changes like this are closing the gap. Increasingly, Bot *is* a real-world personal assistant.\n\nThe world doesn't have to change to adopt Bots. Bots are adapting to fit the world as it already is.",
    "urls": [],
    "metrics": {
-    "likes": 170,
-    "reposts": 24,
-    "replies": 14,
+    "likes": 187,
+    "reposts": 26,
+    "replies": 16,
     "quotes": 0
    },
    "ref": {
@@ -151,7 +163,48 @@
     "conversation_id": "2128964878333530416",
     "quote": {
      "id": "2128928386970255681",
-     "unavailable": true
+     "author_id": "2085838061347217408",
+     "username": "bot",
+     "name": "Grok Bot",
+     "created_at": "2026-12-04T19:04:15.000Z",
+     "text": "A few quality-of-life updates to Grok Bot.\n\nGrok Bot can now make calls from your own phone number.",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/1920x1080/rU5F4LdCK6Vg_IRG.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2128911451700301824/img/-SzgFYQOz58vHFjR.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/480x270/iqX0Yk5TcMhmPrC5.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/640x360/l0Yduk_tLUaqgElP.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/1280x720/GOL-wciQk8miZbwJ.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/1920x1080/rU5F4LdCK6Vg_IRG.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        }
+       ],
+       "width": 1920,
+       "height": 1080,
+       "duration_ms": 23966
+      }
+     ],
+     "conversation_id": "2128928386970255681"
     }
    }
   },
@@ -191,11 +244,19 @@
    "text": "Grok Bot on iOS can now connect to Apple Health.\n\nUse it to track workouts, sync data from other apps, and ask questions about your health.",
    "urls": [],
    "metrics": {
-    "likes": 5292,
-    "reposts": 284,
-    "replies": 1177,
-    "quotes": 215
+    "likes": 5319,
+    "reposts": 286,
+    "replies": 1185,
+    "quotes": 216
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYuXtORakAAqyHi.jpg",
+     "width": 4096,
+     "height": 2304
+    }
+   ],
    "ref": {
     "id": "2128962106926243931",
     "author_id": "2085838061347217408",
@@ -264,11 +325,19 @@
    "text": "I was not following this incident closely until today\n\nThe facts seem quite bad\n\nWhen we are soft on crime we get more of it\n\nWhen we have a two-tier justice system resentment boils over\n\nI have no words for Jacky Jie Cai Liang’s family 💔",
    "urls": [],
    "metrics": {
-    "likes": 1599,
-    "reposts": 143,
-    "replies": 100,
+    "likes": 1638,
+    "reposts": 147,
+    "replies": 106,
     "quotes": 13
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYunK9gWwAA1MpX.jpg",
+     "width": 986,
+     "height": 948
+    }
+   ],
    "ref": {
     "id": "2128992976361922862",
     "author_id": "143134601",
@@ -437,11 +506,41 @@
    "text": "BREAKING: Starlink will connect 15 universities and higher institutes in DR Congo.\n\nThe government handed over Starlink kits in Beni, North Kivu to expand high-speed internet access for students, lecturers and researchers, supporting academic research and access to knowledge.",
    "urls": [],
    "metrics": {
-    "likes": 556,
+    "likes": 561,
     "reposts": 110,
     "replies": 76,
     "quotes": 8
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128984191421599745/vid/avc1/720x720/gi8JsxC2oRgagZgr.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128984191421599745/img/0BcDpihMO4oqnoEH.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128984191421599745/vid/avc1/320x320/E28aVFyIGgrNewma.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128984191421599745/vid/avc1/540x540/UbTVdbZdUbJ4sBbG.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128984191421599745/vid/avc1/720x720/gi8JsxC2oRgagZgr.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      }
+     ],
+     "width": 720,
+     "height": 720,
+     "duration_ms": 8600
+    }
+   ],
    "ref": {
     "id": "2128984216381862317",
     "author_id": "1389913567671975937",
@@ -492,11 +591,47 @@
    "text": "BREAKING: President Trump just praised SpaceX and Tesla’s $17 billion Terafab project in Texas.\n\n“SpaceX and Tesla are spending $17 billion to build a colossal semiconductor facility in Texas. That's Elon.\n\nMore money is being invested in the United States right now than has ever been invested in any country at any time. I just view it very simply as jobs, jobs, jobs.”",
    "urls": [],
    "metrics": {
-    "likes": 3485,
-    "reposts": 575,
+    "likes": 3498,
+    "reposts": 576,
     "replies": 120,
     "quotes": 25
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128954020282982400/vid/avc1/1488x1080/qyg723qByI5BH13l.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128954020282982400/img/SII9d0sK3eyUsMN8.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128954020282982400/vid/avc1/372x270/1FsZxfdMehb5m6TU.mp4",
+       "w": 372,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128954020282982400/vid/avc1/496x360/mz8UqKLjGs_uwW33.mp4",
+       "w": 496,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128954020282982400/vid/avc1/992x720/E_7iZVirfuOacYgt.mp4",
+       "w": 992,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128954020282982400/vid/avc1/1488x1080/qyg723qByI5BH13l.mp4",
+       "w": 1488,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1488,
+     "height": 1080,
+     "duration_ms": 23150
+    }
+   ],
    "ref": {
     "id": "2128954063098409459",
     "author_id": "1389913567671975937",
@@ -555,11 +690,19 @@
    "text": "BREAKING: Cochise County staff recommends approval of SpaceX’s $50 billion Colossus 3 AI data center in Arizona.\n\nThe recommendation includes 13 conditions covering power supply, water protection, emergency response and other community safeguards.\n\nSpaceX projects major benefits for the community:\n\n• Approximately 5,500 construction jobs at peak and 1,000 permanent positions\n• $3.6 billion in grid upgrades funded by SpaceX\n• $250 million in first-year county sales taxes\n• $34 million–$103 million in annual property tax revenue\n• Up to 24 GWh of battery storage supporting the campus and grid.\n\nThe proposed campus near Willcox would feature up to nine supercomputing buildings across four phases.\n\nThe Planning & Zoning Commission is scheduled to vote December 9.",
    "urls": [],
    "metrics": {
-    "likes": 1401,
+    "likes": 1409,
     "reposts": 254,
     "replies": 88,
     "quotes": 14
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYuYoqVboAAIzXo.jpg",
+     "width": 923,
+     "height": 923
+    }
+   ],
    "ref": {
     "id": "2128963082924040513",
     "author_id": "1389913567671975937",
@@ -610,6 +753,14 @@
     "replies": 141,
     "quotes": 19
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYuR9O_bEAA1pdw.jpg",
+     "width": 2400,
+     "height": 2320
+    }
+   ],
    "ref": {
     "id": "2128955736290181173",
     "author_id": "1818311005698678784",
@@ -942,6 +1093,14 @@
     "name": "a16z",
     "created_at": "2026-12-04T20:00:10.000Z",
     "text": "The X surge is going global too\n\nTime spent per user since January, ex-US:\n- X up about 20%\n- Instagram up about 5%\n- TikTok, YouTube, and Reddit down\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYuF4rAbIAAEiNh.jpg",
+      "width": 2000,
+      "height": 1362
+     }
+    ],
     "conversation_id": "2128942460063957061",
     "quote": {
      "id": "2128909705645101132",
@@ -998,9 +1157,9 @@
    "text": "Grok @bot can actually place the call then connect to your cell to finish the call and you can hand it back.\n\nIt’s actually incredible for dealing with companies with terrible customer service.",
    "urls": [],
    "metrics": {
-    "likes": 1308,
+    "likes": 1310,
     "reposts": 106,
-    "replies": 102,
+    "replies": 103,
     "quotes": 14
    },
    "ref": {
@@ -1012,8 +1171,12 @@
     "conversation_id": "2128940746946248930",
     "quote": {
      "id": "2128937885139124481",
-     "unavailable": true,
-     "username": "polymarket"
+     "author_id": "1261335549215989760",
+     "username": "Polymarket",
+     "name": "Polymarket",
+     "created_at": "2026-12-04T19:42:00.000Z",
+     "text": "JUST IN: Grok Bot can now make phone calls on your behalf using your own phone number.",
+     "conversation_id": "2128937885139124481"
     }
    }
   },
@@ -1041,6 +1204,24 @@
      "url": "https://pbs.twimg.com/media/HYtRiUyWoAAR03w.jpg",
      "width": 840,
      "height": 1200
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYtRiUnWQAI6a6_.jpg",
+     "width": 2000,
+     "height": 3000
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYtRiUwWQAE0KSS.jpg",
+     "width": 840,
+     "height": 1200
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYtRiWrWQAMMIMQ.jpg",
+     "width": 2000,
+     "height": 3000
     }
    ],
    "ref": {
@@ -1147,11 +1328,19 @@
    "text": "France’s Transport Minister endorses Tesla’s FSD technology, highlighting its massive potential to make European roads safer 🇫🇷",
    "urls": [],
    "metrics": {
-    "likes": 3588,
-    "reposts": 267,
+    "likes": 3589,
+    "reposts": 268,
     "replies": 93,
     "quotes": 16
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYs5hbObIAAL645.jpg",
+     "width": 2560,
+     "height": 1280
+    }
+   ],
    "ref": {
     "id": "2128858502319984986",
     "author_id": "1818311005698678784",
@@ -1290,10 +1479,40 @@
    "urls": [],
    "metrics": {
     "likes": 3176,
-    "reposts": 562,
+    "reposts": 563,
     "replies": 152,
     "quotes": 38
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128841995850498048/vid/avc1/1126x618/ke-QF0FdT0izWwya.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128841995850498048/img/Cpc2mn8KfB9BgKaV.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128841995850498048/vid/avc1/490x270/UBvrKJSfyMUX1NiU.mp4",
+       "w": 490,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128841995850498048/vid/avc1/654x360/2DOrKAMHSFkhyHhJ.mp4",
+       "w": 654,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128841995850498048/vid/avc1/1126x618/ke-QF0FdT0izWwya.mp4",
+       "w": 1126,
+       "h": 618,
+       "br": 2176000
+      }
+     ],
+     "width": 1126,
+     "height": 618,
+     "duration_ms": 159801
+    }
+   ],
    "ref": {
     "id": "2128842096866218450",
     "author_id": "1389913567671975937",
@@ -1416,7 +1635,7 @@
    "text": "A guess: the new result is a way to run Shor's algorithm (or a variant) efficiently on classical computers, so all non-PQ crypto is at risk.  RSA, elliptic curves, and DH are all breakable if you can run Shor.",
    "urls": [],
    "metrics": {
-    "likes": 1913,
+    "likes": 1914,
     "reposts": 177,
     "replies": 102,
     "quotes": 31
@@ -1424,8 +1643,8 @@
    "ref": {
     "id": "2128580966876623163",
     "author_id": "14081052",
-    "username": "",
-    "name": "",
+    "username": "tlbtlbtlb",
+    "name": "Trevor Blackwell",
     "created_at": "2026-12-03T20:03:44.000Z",
     "conversation_id": "2128580966876623163"
    }
@@ -1545,9 +1764,51 @@
    "metrics": {
     "likes": 2480,
     "reposts": 296,
-    "replies": 130,
+    "replies": 131,
     "quotes": 21
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/3840x2160/WPoPh9JVfsgTp1xX.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128461961176457216/img/v8Nv9vnXQz4XtNFo.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/480x270/fJ_X7BFoAx2SuB6N.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/640x360/fSopr9MFrdPHvbLb.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/1280x720/RFpS-lQK9fH7LS5h.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/1920x1080/JDqt8dRk-ODeocJw.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/3840x2160/WPoPh9JVfsgTp1xX.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 208841
+    }
+   ],
    "ref": {
     "id": "2128550418502578524",
     "author_id": "1263491240336769026",
@@ -1594,21 +1855,58 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128758333796675785",
    "kind": "repost",
-   "text": "BREAKING: SpaceX debunks five major myths about Starlink in India.\n\n❌ MYTH 1 - Starlink rejects Indian security rules\n\n✅ Every security condition was accepted as part of its Indian licence. Following its compliance demonstration, all questions were answered and no unaddressed https://t.co/vHdlzTtT9o",
+   "text": "BREAKING: SpaceX debunks five major myths about Starlink in India.\n\n❌ MYTH 1 - Starlink rejects Indian security rules\n\n✅ Every security condition was accepted as part of its Indian licence. Following its compliance demonstration, all questions were answered and no unaddressed requirements have been communicated.\n\n❌ MYTH 2 - Starlink never demonstrated security compliance\n\n✅ Its initial Indian network underwent an October 2025 audit. Compliance was demonstrated to over 30 Indian security and telecom representatives on October 30–31.\n\n❌ MYTH 3 - Unauthorised Starlink kits can operate freely in India\n\n✅ Unauthorised terminals cannot receive service in Indian territory. Once commercial service begins, terminals will require India-based accounts and mandatory Know Your Customer checks.\n\n❌ MYTH 4 - Satellite lasers bypass Indian gateways\n\n✅ All Indian traffic must reach an Indian gateway before connecting to the wider internet. Lasers carry traffic towards those gateways, including from remote areas.\n\n❌ MYTH 5 - Indian user information goes overseas\n\n✅ Indian user information stays in India. Access is restricted to Indian personnel within the country, with access monitored and logged.\n\nIndia needs Starlink. The wait has already been too long. Hope the government grants the remaining approvals soon so Starlink can bring reliable internet to more people, especially in rural and remote communities.",
    "urls": [],
    "metrics": {
     "likes": 1550,
     "reposts": 243,
-    "replies": 153,
+    "replies": 154,
     "quotes": 26
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128555368754315264/vid/avc1/1080x1080/Bm_T-rcqrutBMlMe.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128555368754315264/img/KYvvzKilIncBYKOH.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128555368754315264/vid/avc1/320x320/Bkl09o2OyTb5M52b.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128555368754315264/vid/avc1/540x540/p7sskbfwkMwC1aLC.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128555368754315264/vid/avc1/720x720/IKhVIq1hZXv71hRx.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128555368754315264/vid/avc1/1080x1080/Bm_T-rcqrutBMlMe.mp4",
+       "w": 1080,
+       "h": 1080,
+       "br": 8768000
+      }
+     ],
+     "width": 1080,
+     "height": 1080,
+     "duration_ms": 9760
+    }
+   ],
    "ref": {
     "id": "2128555918183067886",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-03T18:24:12.000Z"
+    "created_at": "2026-12-03T18:24:12.000Z",
+    "conversation_id": "2128555918183067886"
    }
   },
   {
@@ -1645,21 +1943,64 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128749218772697393",
    "kind": "repost",
-   "text": "Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June.\n\nVolume production still targeting late 2028.\n\nAt full scale, Terafab will stretch across 100M sq ft as the largest building of any kind on Earth.\n\nAfter 2032, it https://t.co/tRqJM3Mvv1",
+   "text": "Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June.\n\nVolume production still targeting late 2028.\n\nAt full scale, Terafab will stretch across 100M sq ft as the largest building of any kind on Earth.\n\nAfter 2032, it will produce 1 million wafers a month",
    "urls": [],
    "metrics": {
-    "likes": 11583,
+    "likes": 11586,
     "reposts": 1216,
     "replies": 336,
     "quotes": 205
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/3840x2160/ZNVFDdm1nNs15PL8.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128605845588172800/img/mr7cD5oAZOHpj_TD.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/480x270/K3e_TLOyL8BkrgKm.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/640x360/Ut5vw8phQC_AOm2t.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/1280x720/pl51OmC6siBxKDFr.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/1920x1080/Bm2ThsEeWX2zr40v.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/3840x2160/ZNVFDdm1nNs15PL8.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 32323
+    }
+   ],
    "ref": {
     "id": "2128606123565748272",
     "author_id": "13298072",
     "username": "Tesla",
     "name": "Tesla",
-    "created_at": "2026-12-03T21:43:42.000Z"
+    "created_at": "2026-12-03T21:43:42.000Z",
+    "conversation_id": "2128606123565748272"
    }
   },
   {
@@ -1684,10 +2025,19 @@
    "ref": {
     "id": "2128700941511651776",
     "author_id": "788107483306942464",
-    "username": "",
-    "name": "",
+    "username": "c_valenzuelab",
+    "name": "Cristóbal Valenzuela",
     "created_at": "2026-12-04T04:00:28.000Z",
-    "text": "2026 so far https://t.co/ViJZHzQg7B"
+    "text": "2026 so far",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYqqOZeXkAA7GWn.jpg",
+      "width": 1320,
+      "height": 1424
+     }
+    ],
+    "conversation_id": "2128700941511651776"
    }
   },
   {
@@ -1700,10 +2050,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128748065905672691",
    "kind": "repost",
-   "text": "The New York Times tried to bury the Tesla Model S in 2013, and the car itself caught them doing it.\n\nFebruary 8, 2013. John M. Broder publishes \"Stalled on the E.V. Highway\" in the Times. Freezing weather, a Model S that gives up on I-95, and a photo of the car on a flatbed https://t.co/03V6gfiJot",
+   "text": "The New York Times tried to bury the Tesla Model S in 2013, and the car itself caught them doing it.\n\nFebruary 8, 2013. John M. Broder publishes \"Stalled on the E.V. Highway\" in the Times. Freezing weather, a Model S that gives up on I-95, and a photo of the car on a flatbed truck. The exact picture every EV hater wanted on paper.\n\nElon's answer three days later: \"NYTimes article about Tesla range in cold is fake. Vehicle logs tell true story that he didn't actually charge to max & took a long detour.\"\n\nThen he did what no CEO had done to the Times before. He published the car's logs.\n\nAccording to Tesla's data, the battery never actually ran out, not even when Broder called the flatbed. Broder wrote that he set cruise control at 54 mph. The logs show 65 to 81 mph for most of the trip. He wrote that he turned the heat down to save range. The logs show him turning it up, to 74 F. Before the last 61 mile leg he unplugged while the screen showed 32 miles of range, then drove past a public charger while the car kept warning him it was low.\n\nWould you leave a gas station with half the fuel you need and then skip the next pump?\n\nNow the part the Times never put in that article. In 2012 Broder had already written that \"the state of the electric car is dismal.\" He sat down in Tesla's sedan with his verdict already published.\n\nThe Times sent its own public editor, Margaret Sullivan, to look into it. She defended his good faith. Then she asked whether he used good judgment along the way and answered herself: \"Not especially.\" She also said he took \"casual and imprecise notes.\" That was the test drive the paper of record put its name on.\n\nNo retraction. The piece is still up on their site, 13 years later.\n\nSame paper, same method, new target every month. They still write the conclusion first and go looking for the facts after. The only thing that changed is that we don't need their permission anymore. We have the data and we have X, and we keep throwing it back in their face.",
    "urls": [],
    "metrics": {
-    "likes": 3564,
+    "likes": 3565,
     "reposts": 453,
     "replies": 100,
     "quotes": 23
@@ -1715,9 +2065,15 @@
     "username": "TheCaptainEli",
     "name": "Captain Eli",
     "created_at": "2026-12-03T07:51:36.000Z",
+    "conversation_id": "2128396719029174683",
     "quote": {
      "id": "301049593385340928",
-     "unavailable": true
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2013-02-11T19:26:30.000Z",
+     "text": "NYTimes article about Tesla range in cold is fake. Vehicle logs tell true story that he didn't actually charge to max & took a long detour.",
+     "conversation_id": "301049593385340928"
     }
    }
   },
@@ -1731,7 +2087,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128747981805695322",
    "kind": "repost",
-   "text": "1 MILLION families claimed Trump accounts in just 5 days after Elon Musk’s SpaceX share announcement, says Brad Gerstner.\n\n“I don’t think until last week when Elon and SpaceX said they were going to give two shares to every family in America, I don’t even think most Americans https://t.co/utqjnzyu1m",
+   "text": "1 MILLION families claimed Trump accounts in just 5 days after Elon Musk’s SpaceX share announcement, says Brad Gerstner.\n\n“I don’t think until last week when Elon and SpaceX said they were going to give two shares to every family in America, I don’t even think most Americans knew this existed. We literally had a million families do this in the last five days alone. Athletes were talking about it. Celebrities were talking about it. We’re doing this podcast. Everybody is now talking about this.”",
    "urls": [],
    "metrics": {
     "likes": 2719,
@@ -1740,12 +2096,49 @@
     "quotes": 27
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128390313127600128/vid/avc1/1920x1080/-hXuXCqFKiaaMz52.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128390313127600128/img/5v7GHY_9YuAgpCSL.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128390313127600128/vid/avc1/480x270/VWOXaDwPUAT4IpiJ.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128390313127600128/vid/avc1/640x360/3oCPWFEYyGRL-UBJ.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128390313127600128/vid/avc1/1280x720/iptdP_KGj_DBFXzJ.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128390313127600128/vid/avc1/1920x1080/-hXuXCqFKiaaMz52.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 37345
+    }
+   ],
    "ref": {
     "id": "2128390358082142683",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-03T07:26:19.000Z"
+    "created_at": "2026-12-03T07:26:19.000Z",
+    "conversation_id": "2128390358082142683"
    }
   },
   {
@@ -1758,7 +2151,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128747811491733619",
    "kind": "repost",
-   "text": "Brad Gerstner says Elon Musk's SpaceX share offer \"melted down the government servers\" as a million Trump accounts were claimed in five days\n\n\"First, let's remember, these things only launched five months ago, okay? And we have 72 million open, and we have 8 million that have https://t.co/CiezhIZZpQ",
+   "text": "Brad Gerstner says Elon Musk's SpaceX share offer \"melted down the government servers\" as a million Trump accounts were claimed in five days\n\n\"First, let's remember, these things only launched five months ago, okay? And we have 72 million open, and we have 8 million that have been claimed, and a million were claimed in the last five days.\"\n\n\"So literally, we melted down the government servers this weekend, because when Elon said, 'I'm going to give free SpaceX stock to these kids,' literally everybody said, 'Hold on a second. Hold everything. I want to figure out what the hell this is, and I want to get it for my kids.'\"\n\n\"So I have a positive spin on that, which is everybody's just starting to get attention. I mean, listen, I'm here, right? Nobody's been having these conversations about these things. They were just like, 'Oh, Trump accounts must be a scam. I'm not going to pay attention to it.'\"\n\n\"Now people are starting to realize it's not a scam. This is administered by the US Treasury. If you believe in Social Security, you ought to believe in these accounts. It's the exact same entity that's administering both of them.\"",
    "urls": [],
    "metrics": {
     "likes": 1973,
@@ -1767,12 +2160,49 @@
     "quotes": 26
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128384136490704896/vid/avc1/1920x1080/0UJxczGMAfw93S2k.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128384136490704896/img/8v48xOvAhlYcjyVy.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128384136490704896/vid/avc1/480x270/q7KQ4PssAxdTq8aZ.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128384136490704896/vid/avc1/640x360/9tz6562kgYppkxZE.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128384136490704896/vid/avc1/1280x720/FRcEwUn2atsnHvNS.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128384136490704896/vid/avc1/1920x1080/0UJxczGMAfw93S2k.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 52018
+    }
+   ],
    "ref": {
     "id": "2128384170435194897",
     "author_id": "2066250685512110080",
     "username": "firesidealpha",
     "name": "Fireside Alpha",
-    "created_at": "2026-12-03T07:01:44.000Z"
+    "created_at": "2026-12-03T07:01:44.000Z",
+    "conversation_id": "2128384170435194897"
    }
   },
   {
@@ -1800,7 +2230,44 @@
     "username": "cb_doge",
     "name": "DogeDesigner",
     "created_at": "2026-12-03T22:29:44.000Z",
-    "text": "Elon Musk says conventional money may no longer be relevant in 10 years.\n\n“If you’ve got an economy that is, say, a thousand times bigger than the current economy, it will mean that you’ve completely saturated human demand. And at that scale, I think it will be too clunky for the https://t.co/cmwXJPaW1u"
+    "text": "Elon Musk says conventional money may no longer be relevant in 10 years.\n\n“If you’ve got an economy that is, say, a thousand times bigger than the current economy, it will mean that you’ve completely saturated human demand. And at that scale, I think it will be too clunky for the superintelligences to use dollars. It would be like using gold coins or something like that…\n\n“That’s why I think money in the conventional sense is unlikely to be relevant. Maybe it will be in some small way, in the sense that gold still has value today, silver still has value today, but it’s pretty rare that you would exchange gold with somebody for a product. And that’s why I think, 10 years from now, it’s not obvious to me that currency in the conventional sense will be relevant. I think it most likely will not. But, you know, a lot can happen in 10 years.”",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128617575244591104/vid/avc1/1920x1080/dL0CV2SJseCi3tEx.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128617575244591104/img/nRYNkvHdhKv91CKX.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2128617575244591104/vid/avc1/480x270/IT6H2ZAldDWEB4lQ.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128617575244591104/vid/avc1/640x360/ZkGQ9BEcV3JyYua_.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128617575244591104/vid/avc1/1280x720/x5U0DoiZD0YuMd_s.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128617575244591104/vid/avc1/1920x1080/dL0CV2SJseCi3tEx.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 158357
+     }
+    ],
+    "conversation_id": "2128617711307751558"
    }
   },
   {
@@ -1813,21 +2280,58 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128710400179093691",
    "kind": "repost",
-   "text": "Here’s Elon Musk’s full speech at Tesla’s 2026 Annual Shareholder Meeting today:\n\n0:07 Amazing abundance vision\n1:40 Universal high income, Star Trek future\n3:10 Better healthcare, explore stars\n4:20 Debt solved only by SI + robots\n5:40 Join Tesla for abundance\n7:00 Cybercabs, https://t.co/S4Rm9PSO72",
+   "text": "Here’s Elon Musk’s full speech at Tesla’s 2026 Annual Shareholder Meeting today:\n\n0:07 Amazing abundance vision\n1:40 Universal high income, Star Trek future\n3:10 Better healthcare, explore stars\n4:20 Debt solved only by SI + robots\n5:40 Join Tesla for abundance\n7:00 Cybercabs, lithium, Semi\n8:30 10M vehicles + flying car\n9:50 Focus autonomy/robotics\n11:20 Scaling production is hard\n12:50 100GW solar + batteries + EVs\n14:10 Power Core + Crystal Sun\n15:50 FSD V15: 1.7M users, 7x safer\n17:20 EU/China approval, save 1M lives\n18:50 Cybercab every 5-10s\n20:10 Optimus ~80% revenue\n21:40 Optimus challenges + Fremont line\n23:00 Scaled Optimus Q4 next year\n24:20 TerraFab for chips\n25:20 Thanks team & shareholders",
    "urls": [],
    "metrics": {
-    "likes": 6684,
-    "reposts": 1444,
+    "likes": 6687,
+    "reposts": 1445,
     "replies": 280,
     "quotes": 121
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128616665122504704/vid/avc1/1902x1126/ZeASgpp2gpOueU_W.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128616665122504704/img/b6ln-TJL4m6NUSo2.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128616665122504704/vid/avc1/456x270/ddgcSQUjadq4IHzU.mp4",
+       "w": 456,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128616665122504704/vid/avc1/608x360/mV-rwFLjT-UekC3w.mp4",
+       "w": 608,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128616665122504704/vid/avc1/1216x720/a7bvdfzoXtcbEAWH.mp4",
+       "w": 1216,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128616665122504704/vid/avc1/1902x1126/ZeASgpp2gpOueU_W.mp4",
+       "w": 1902,
+       "h": 1126,
+       "br": 10368000
+      }
+     ],
+     "width": 1902,
+     "height": 1126,
+     "duration_ms": 1548471
+    }
+   ],
    "ref": {
     "id": "2128617557418725601",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-03T22:29:08.000Z"
+    "created_at": "2026-12-03T22:29:08.000Z",
+    "conversation_id": "2128617557418725601"
    }
   },
   {
@@ -1888,7 +2392,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128708562075488756",
    "kind": "repost",
-   "text": "BREAKING: Tesla becomes the FIRST imported car brand to surpass 100,000 registrations in South Korea in a single year. 🇰🇷\n\n• 111,019 registrations through November, nearly DOUBLE the same period last year\n• One in three imported cars registered this year is a Tesla\n• Model Y https://t.co/iqM6M62Hke",
+   "text": "BREAKING: Tesla becomes the FIRST imported car brand to surpass 100,000 registrations in South Korea in a single year. 🇰🇷\n\n• 111,019 registrations through November, nearly DOUBLE the same period last year\n• One in three imported cars registered this year is a Tesla\n• Model Y leads South Korea’s entire passenger car market through November with 90,499 registrations.\n\nTesla’s Model Y is leading on Hyundai and Kia’s home turf.",
    "urls": [],
    "metrics": {
     "likes": 2519,
@@ -1897,12 +2401,49 @@
     "quotes": 43
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128473704887963648/vid/avc1/1080x1080/PvOTSoVaX__Wh9W1.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128473704887963648/img/MVJlRy4dUPTH049J.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128473704887963648/vid/avc1/320x320/gh7QX1J-IfmJkrSM.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128473704887963648/vid/avc1/540x540/AMHZuWwZ3pXMNHUa.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128473704887963648/vid/avc1/720x720/XRCcWXOnZmHk6NQG.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128473704887963648/vid/avc1/1080x1080/PvOTSoVaX__Wh9W1.mp4",
+       "w": 1080,
+       "h": 1080,
+       "br": 8768000
+      }
+     ],
+     "width": 1080,
+     "height": 1080,
+     "duration_ms": 9514
+    }
+   ],
    "ref": {
     "id": "2128473735154074061",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-03T12:57:38.000Z"
+    "created_at": "2026-12-03T12:57:38.000Z",
+    "conversation_id": "2128473735154074061"
    }
   },
   {
@@ -1915,10 +2456,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128708461613457561",
    "kind": "repost",
-   "text": "This statement, from a very, very impressive person,\nshows that the BBC edited her interview with them\nin a way that aligned with their hidden woke agenda\n\nUtterly disgraceful\n\nThe BBC are not to be trusted https://t.co/5PVCCIm9Iw",
+   "text": "This statement, from a very, very impressive person,\nshows that the BBC edited her interview with them\nin a way that aligned with their hidden woke agenda\n\nUtterly disgraceful\n\nThe BBC are not to be trusted",
    "urls": [],
    "metrics": {
-    "likes": 17026,
+    "likes": 17028,
     "reposts": 3158,
     "replies": 354,
     "quotes": 61
@@ -1930,9 +2471,15 @@
     "username": "JohnCleese",
     "name": "John Cleese",
     "created_at": "2026-12-04T01:56:15.000Z",
+    "conversation_id": "2128669679698731271",
     "quote": {
      "id": "2128585842956361861",
-     "unavailable": true
+     "author_id": "211675022",
+     "username": "Miss_Snuffy",
+     "name": "Katharine Birbalsingh",
+     "created_at": "2026-12-03T20:23:06.000Z",
+     "text": "Last night, I did a pre-record for BBC Newsnight. I spoke about how two thirds of Labour voters do not want children to give up a language and history at age 14.\n\nI spoke of how Ramsey McDonald, the first Labour PM, was inspired to enter politics when he read Walter Scott and how the Labour leader JR Clynes once lost his job at the mill for secretly reading Milton’s Paradise Lost.\n\nLabour used to value an academic education filled with spelling, grammar and knowledge.\n\nI spoke of how my Michaela teachers are devastated by these reforms because the basics will be pulled from their subjects and they know what this means for the poor ever being able to access higher learning.\n\nWas any of that aired?\n\nNo.\n\nThe BBC cut it all.\n\nThey only let you hear what they want you to hear. I presume this doesn’t just apply to my interview. It will apply to everything.",
+     "conversation_id": "2128585842956361861"
     }
    }
   },
@@ -1946,7 +2493,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128707723059736864",
    "kind": "repost",
-   "text": "🚨BREAKING: Calls are growing for former USAID chief Samantha Power to be investigated after her net worth jumped from $6.7 million to $30 million while she made just $180,000 a year.\n\nIn three years under Biden, her wealth exploded — right as USAID oversaw hundreds of billions https://t.co/wfU5brBeTC",
+   "text": "🚨BREAKING: Calls are growing for former USAID chief Samantha Power to be investigated after her net worth jumped from $6.7 million to $30 million while she made just $180,000 a year.\n\nIn three years under Biden, her wealth exploded — right as USAID oversaw hundreds of billions in global funding now under intense scrutiny.\n\nWho else thinks all this USAID crap is crazy! I mean really we have given billions to other countries while our deficit keeps rising. We are paying interest on money we are giving away and we have food insecurity and bad Healthcare. Our country has wasted more money than most countries ever seen. Yet they want more taxes and give less benefits.\n\nWhat do you think about all this money they have spent?",
    "urls": [],
    "metrics": {
     "likes": 27160,
@@ -1955,12 +2502,21 @@
     "quotes": 457
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYiIbenXMAAjVLF.jpg",
+     "width": 470,
+     "height": 652
+    }
+   ],
    "ref": {
     "id": "2128100832998510900",
     "author_id": "1665107911243071488",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-02T12:15:51.000Z"
+    "username": "GOP_is_Gutless",
+    "name": "GRANDPA’s FREE ADVICE",
+    "created_at": "2026-12-02T12:15:51.000Z",
+    "conversation_id": "2128100832998510900"
    }
   },
   {
@@ -1973,7 +2529,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128707141670498723",
    "kind": "repost",
-   "text": "It’s now over 2 M last 5 days - & accelerating!  Parents realize just like social security but better for kids. Download app & claim their kids acct - get free @SpaceX shares & save $10 per week - could be $50k by age 18!  🚀🇺🇸 @USTreasury https://t.co/iHuUXnS4PA",
+   "text": "It’s now over 2 M last 5 days - & accelerating!  Parents realize just like social security but better for kids. Download app & claim their kids acct - get free @SpaceX shares & save $10 per week - could be $50k by age 18!  🚀🇺🇸 @USTreasury",
    "urls": [],
    "metrics": {
     "likes": 2427,
@@ -1988,9 +2544,15 @@
     "username": "altcap",
     "name": "Brad Gerstner",
     "created_at": "2026-12-03T13:42:26.000Z",
+    "conversation_id": "2128485011921723453",
     "quote": {
      "id": "2128391879607619750",
-     "unavailable": true
+     "author_id": "1071484733543079936",
+     "username": "Kalshi",
+     "name": "Kalshi",
+     "created_at": "2026-12-03T07:32:22.000Z",
+     "text": "BREAKING: Brad Gerstner says over 1 million families claimed Trump Accounts in 5 days after SpaceX shares announcement",
+     "conversation_id": "2128391879607619750"
     }
    }
   },
@@ -2004,8 +2566,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128707122418311447",
    "kind": "repost",
-   "text": "Hundreds of thousands of Trump Accounts are being claimed a day. Parents, set up your kid’s future here https://t.co/w3MRPIi40d 🇺🇸 https://t.co/y6cVB1CbDc",
-   "urls": [],
+   "text": "Hundreds of thousands of Trump Accounts are being claimed a day. Parents, set up your kid’s future here https://TrumpAccounts.gov 🇺🇸",
+   "urls": [
+    "https://TrumpAccounts.gov"
+   ],
    "metrics": {
     "likes": 2103,
     "reposts": 288,
@@ -2019,13 +2583,15 @@
     "username": "jgebbia",
     "name": "Joe Gebbia",
     "created_at": "2026-12-03T19:21:25.000Z",
+    "conversation_id": "2128570317757161866",
     "quote": {
      "id": "2128485011921723453",
      "author_id": "19082500",
      "username": "altcap",
      "name": "Brad Gerstner",
      "created_at": "2026-12-03T13:42:26.000Z",
-     "text": "It’s now over 2 M last 5 days - & accelerating!  Parents realize just like social security but better for kids. Download app & claim their kids acct - get free @SpaceX shares & save $10 per week - could be $50k by age 18!  🚀🇺🇸 @USTreasury https://t.co/iHuUXnS4PA"
+     "text": "It’s now over 2 M last 5 days - & accelerating!  Parents realize just like social security but better for kids. Download app & claim their kids acct - get free @SpaceX shares & save $10 per week - could be $50k by age 18!  🚀🇺🇸 @USTreasury https://twitter.com/kalshi/status/2128391879607619750",
+     "conversation_id": "2128485011921723453"
     }
    }
   },
@@ -2039,7 +2605,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128706909658329567",
    "kind": "repost",
-   "text": "The Tesla Model Y was the #1 best-selling car in November across all powertrains (gas, hybrid and electric) in these countries:\n\n• Australia\n• France\n• Ireland\n• Netherlands\n• Norway https://t.co/GuNI4bR574",
+   "text": "The Tesla Model Y was the #1 best-selling car in November across all powertrains (gas, hybrid and electric) in these countries:\n\n• Australia\n• France\n• Ireland\n• Netherlands\n• Norway",
    "urls": [],
    "metrics": {
     "likes": 2450,
@@ -2048,12 +2614,21 @@
     "quotes": 33
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYl9vH_XEAAwuQO.jpg",
+     "width": 1538,
+     "height": 1508
+    }
+   ],
    "ref": {
     "id": "2128370792312312204",
     "author_id": "243013409",
     "username": "SawyerMerritt",
     "name": "Sawyer Merritt",
-    "created_at": "2026-12-03T06:08:34.000Z"
+    "created_at": "2026-12-03T06:08:34.000Z",
+    "conversation_id": "2128370792312312204"
    }
   },
   {
@@ -2066,8 +2641,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128705603107164388",
    "kind": "repost",
-   "text": "Follow @americagov for updates on the https://t.co/e55dXUjzKp platform https://t.co/bFGixnGmAS",
-   "urls": [],
+   "text": "Follow @americagov for updates on the https://America.gov platform",
+   "urls": [
+    "https://America.gov"
+   ],
    "metrics": {
     "likes": 4492,
     "reposts": 639,
@@ -2081,9 +2658,15 @@
     "username": "as400495",
     "name": "Edward Coristine",
     "created_at": "2026-12-03T18:00:00.000Z",
+    "conversation_id": "2128549829639090643",
     "quote": {
      "id": "2128537758327054652",
-     "unavailable": true
+     "author_id": "2104583504239509504",
+     "username": "americagov",
+     "name": "America.gov",
+     "created_at": "2026-12-03T17:12:02.000Z",
+     "text": "Hello, America. 👋 🇺🇸",
+     "conversation_id": "2128537758327054652"
     }
    }
   },
@@ -2097,7 +2680,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128705479321018556",
    "kind": "repost",
-   "text": "BREAKING: Elon Musk says he thinks “Bitcoin’s long-term future is good” https://t.co/3oYTA76zul",
+   "text": "BREAKING: Elon Musk says he thinks “Bitcoin’s long-term future is good”",
    "urls": [],
    "metrics": {
     "likes": 2453,
@@ -2147,7 +2730,8 @@
     "author_id": "534023",
     "username": "alx",
     "name": "ALX 🇺🇸",
-    "created_at": "2026-12-03T22:07:15.000Z"
+    "created_at": "2026-12-03T22:07:15.000Z",
+    "conversation_id": "2128612052306420064"
    }
   },
   {
@@ -2160,7 +2744,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128704705467449550",
    "kind": "repost",
-   "text": "Tesla's solar fab is going to make 100 GW of solar *EVERY YEAR*\n\nThat's 2x as much as the current U.S. install rate, and it will all be made in America. https://t.co/cgqOC1VW9Y https://t.co/zC72FOyAZR",
+   "text": "Tesla's solar fab is going to make 100 GW of solar *EVERY YEAR*\n\nThat's 2x as much as the current U.S. install rate, and it will all be made in America.",
    "urls": [],
    "metrics": {
     "likes": 1597,
@@ -2169,19 +2753,71 @@
     "quotes": 11
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYpz7tFX0AAmG5k.jpg",
+     "width": 1600,
+     "height": 970
+    }
+   ],
    "ref": {
     "id": "2128643156484764035",
     "author_id": "1123808797556920325",
-    "username": "",
-    "name": "",
+    "username": "JessePeltan",
+    "name": "Jesse Peltan",
     "created_at": "2026-12-04T00:10:51.000Z",
+    "conversation_id": "2128643156484764035",
     "quote": {
      "id": "2128602962062905759",
      "author_id": "13298072",
      "username": "Tesla",
      "name": "Tesla",
      "created_at": "2026-12-03T21:31:08.000Z",
-     "text": "Solar is the fastest-growing source of electricity in history\n\nWe turn sand into high-efficiency cells, all in the US, at the world's largest integrated solar factory. Initial goal of 100 GW/year.\n\nInfinite energy to power infinite production! https://t.co/dHURgRjCFe"
+     "text": "Solar is the fastest-growing source of electricity in history\n\nWe turn sand into high-efficiency cells, all in the US, at the world's largest integrated solar factory. Initial goal of 100 GW/year.\n\nInfinite energy to power infinite production!",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2128602853917007872/vid/avc1/3840x2160/PLTAXC5bUn2ARXQm.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2128602853917007872/img/mWN5-5aONloHEMM2.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2128602853917007872/vid/avc1/480x270/Q_OXfBebMRrciAgO.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128602853917007872/vid/avc1/640x360/U4eCM6FvtuyfF5rs.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128602853917007872/vid/avc1/1280x720/tBYv3hCXF-_N96Rr.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128602853917007872/vid/avc1/1920x1080/4VutNPCTdspaHyG_.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128602853917007872/vid/avc1/3840x2160/PLTAXC5bUn2ARXQm.mp4",
+         "w": 3840,
+         "h": 2160,
+         "br": 25128000
+        }
+       ],
+       "width": 3840,
+       "height": 2160,
+       "duration_ms": 11511
+      }
+     ],
+     "conversation_id": "2128602962062905759"
     }
    }
   },
@@ -2195,21 +2831,64 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128704682671345705",
    "kind": "repost",
-   "text": "Solar is the fastest-growing source of electricity in history\n\nWe turn sand into high-efficiency cells, all in the US, at the world's largest integrated solar factory. Initial goal of 100 GW/year.\n\nInfinite energy to power infinite production! https://t.co/dHURgRjCFe",
+   "text": "Solar is the fastest-growing source of electricity in history\n\nWe turn sand into high-efficiency cells, all in the US, at the world's largest integrated solar factory. Initial goal of 100 GW/year.\n\nInfinite energy to power infinite production!",
    "urls": [],
    "metrics": {
-    "likes": 9041,
+    "likes": 9043,
     "reposts": 1001,
     "replies": 208,
     "quotes": 114
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128602853917007872/vid/avc1/3840x2160/PLTAXC5bUn2ARXQm.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128602853917007872/img/mWN5-5aONloHEMM2.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128602853917007872/vid/avc1/480x270/Q_OXfBebMRrciAgO.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128602853917007872/vid/avc1/640x360/U4eCM6FvtuyfF5rs.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128602853917007872/vid/avc1/1280x720/tBYv3hCXF-_N96Rr.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128602853917007872/vid/avc1/1920x1080/4VutNPCTdspaHyG_.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128602853917007872/vid/avc1/3840x2160/PLTAXC5bUn2ARXQm.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 11511
+    }
+   ],
    "ref": {
     "id": "2128602962062905759",
     "author_id": "13298072",
     "username": "Tesla",
     "name": "Tesla",
-    "created_at": "2026-12-03T21:31:08.000Z"
+    "created_at": "2026-12-03T21:31:08.000Z",
+    "conversation_id": "2128602962062905759"
    }
   },
   {
@@ -2222,7 +2901,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128704588257878301",
    "kind": "repost",
-   "text": "Elon Musk says that HW3 @Tesla owners who bought FSD outright will be able to transfer FSD to a new car, and that they will also be able to get a discount on a new Tesla car purchase. https://t.co/992RrSUpbi",
+   "text": "Elon Musk says that HW3 @Tesla owners who bought FSD outright will be able to transfer FSD to a new car, and that they will also be able to get a discount on a new Tesla car purchase.",
    "urls": [],
    "metrics": {
     "likes": 6916,
@@ -2231,12 +2910,21 @@
     "quotes": 156
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYpVjGXWAAAPIYG.jpg",
+     "width": 1204,
+     "height": 1048
+    }
+   ],
    "ref": {
     "id": "2128609366844547528",
     "author_id": "243013409",
     "username": "SawyerMerritt",
     "name": "Sawyer Merritt",
-    "created_at": "2026-12-03T21:56:35.000Z"
+    "created_at": "2026-12-03T21:56:35.000Z",
+    "conversation_id": "2128609366844547528"
    }
   },
   {
@@ -2249,7 +2937,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128704539734024665",
    "kind": "repost",
-   "text": "BREAKING: SpaceX confirms Boca Chica Beach would remain public under its proposed Texas land deal.\n\nSpaceX has submitted an offer to buy state-managed land surrounding its Starbase launch site.\n\nThe proposal aims to:\n\n• Improve safety around Starbase\n• Permanently protect https://t.co/6ipZWRQ9gH",
+   "text": "BREAKING: SpaceX confirms Boca Chica Beach would remain public under its proposed Texas land deal.\n\nSpaceX has submitted an offer to buy state-managed land surrounding its Starbase launch site.\n\nThe proposal aims to:\n\n• Improve safety around Starbase\n• Permanently protect approximately 600 acres of sensitive coastal habitat\n• Fund a new Texas state park in the Rio Grande Valley through the sale proceeds\n• Support local parks through a proposed $5 million grant program in Cameron County and across the region\n\nBoca Chica Beach would:\n• Be excluded from the transaction\n• Remain state-owned\n• Stay open to the public\n\nThe proposed sale requires state review and approval, with an opportunity for public comment before a decision.\n\nMore protection for coastal habitat. More resources for Texas parks. A safer future for Starbase.",
    "urls": [],
    "metrics": {
     "likes": 1644,
@@ -2258,12 +2946,21 @@
     "quotes": 17
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYpwgoFaMAEyOKg.jpg",
+     "width": 923,
+     "height": 923
+    }
+   ],
    "ref": {
     "id": "2128637487514075372",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-03T23:48:19.000Z"
+    "created_at": "2026-12-03T23:48:19.000Z",
+    "conversation_id": "2128637487514075372"
    }
   },
   {
@@ -2291,7 +2988,50 @@
     "username": "OwenSparks",
     "name": "Owen Sparks",
     "created_at": "2026-12-03T17:44:36.000Z",
-    "text": "Tesla built a mobile Tesla Diner that looks like Robovan and towed by Cybertruck! https://t.co/KgKiX260QE"
+    "text": "Tesla built a mobile Tesla Diner that looks like Robovan and towed by Cybertruck!",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128545595077844992/vid/avc1/3840x2160/02nwmjJe8xNaIggG.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128545595077844992/img/jXe6k5ZVqTn_I_S1.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2128545595077844992/vid/avc1/480x270/CcVhY_piwGjzvWSY.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128545595077844992/vid/avc1/640x360/zA_rOn-hO5SVziIs.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128545595077844992/vid/avc1/1280x720/Fnlifruo9Xst2Np4.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128545595077844992/vid/avc1/1920x1080/ANNXze-sJwOlJjx8.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128545595077844992/vid/avc1/3840x2160/02nwmjJe8xNaIggG.mp4",
+        "w": 3840,
+        "h": 2160,
+        "br": 25128000
+       }
+      ],
+      "width": 3840,
+      "height": 2160,
+      "duration_ms": 53085
+     }
+    ],
+    "conversation_id": "2128545954173198793"
    }
   },
   {
@@ -2353,8 +3093,12 @@
     "conversation_id": "2128594798525272571",
     "quote": {
      "id": "2128560764260659509",
-     "unavailable": true,
-     "username": "brivael"
+     "author_id": "1874492187070615552",
+     "username": "brivael",
+     "name": "Brivael Le Pogam",
+     "created_at": "2026-12-03T18:43:27.000Z",
+     "text": "Funny to watch the same journalist interview Elon Musk and Bill Gates a few months apart.\n\nElon got 90 minutes of prosecution. \"People loathe you.\" Interruptions, gotchas, a trial.\n\nBill gets soft lighting, warm nods, and a free platform to call Musk a liar.\n\nI think they're starting to feel it. The world they built over the last 30 years, where the right people get the friendly interview and the wrong people get the tribunal, is cracking. And Gates has more reasons than most to be nervous. This is a man who kept meeting Jeffrey Epstein after Epstein's conviction, then called it a \"huge mistake\" once it came out. The questions aren't going away, and he knows it.\n\nGates says USAID did incredible work. Let's look at how that work was actually done. By USAID's own numbers, barely 1 dollar in 10 went directly to local organizations in the countries it was supposed to help. The rest flowed through a galaxy of Washington contractors, consultants, intermediaries and NGOs. That's why the screaming is so loud. DOGE didn't just cut aid, it cut salaries: an entire class of people paid for decades to \"fight poverty\", with poverty still there at the end of every contract.\n\nAnd that's the core problem. When your budget depends on the problem existing, you have no incentive to solve it. Worse, you have every incentive to block anyone who actually might.\n\nGates is the perfect example. The man who lectures the world about climate bet around $500M against Tesla, the company doing more than anyone to actually decarbonize transport. Musk's version of the green transition is simple: invent technologies that are better and cleaner, and let people choose them. Gates' version is conferences, foundations, and a short position against the guy doing the work.\n\nSame pattern during Covid. His foundation held equity in BioNTech while he pushed back against waiving vaccine patents for poor countries. Philanthropy on stage, portfolio backstage.\n\nThat's what Gates embodies: crony capitalism, regulatory capture, and permanent virtue signaling. Not a benefactor of humanity. A businessman who learned to hack the system and get thanked for it.\n\nMusk solves problems by building. Rockets that land. Electric cars nobody thought could scale. Internet beamed to places governments abandoned. Value created, then sold to people who choose to buy it.\n\nAnd underneath it all, two opposite views of humanity. For one, more humans is the problem to be managed. For the other, more humans is the whole point.\n\nThe world Musk leaves us will be a million times better than the one Gates is designing for us.\n\nBuilders vs managers. Pick your side.",
+     "conversation_id": "2128560764260659509"
     }
    }
   },
@@ -2376,6 +3120,14 @@
     "replies": 80,
     "quotes": 30
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYoB2UrakAA3X0H.jpg",
+     "width": 1125,
+     "height": 1125
+    }
+   ],
    "ref": {
     "id": "2128515817390350743",
     "author_id": "1389913567671975937",
@@ -2410,6 +3162,42 @@
     "name": "DogeDesigner",
     "created_at": "2026-12-03T15:29:45.000Z",
     "text": "BREAKING: Bolivian government announces @Starlink rollout for 393 schools, set to benefit nearly 100,000 students.\n\nBolivia’s Ministry of Education has signed agreements with 35 municipalities in Oruro to implement the Aula Conectada program.\n\n• Starlink antennas will be installed at 219 educational buildings housing 393 school units.\n\n• Nearly 100,000 students are expected to benefit from internet access at school.\n\n• Teachers will gain access to digital resources to strengthen reading, writing and mathematics.\n\n• The initiative will expand connectivity in rural communities, including those previously without internet.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128511982907412480/vid/avc1/1080x1080/sjX3TdufgRfvxT3E.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128511982907412480/img/m6a2lhuTHIGk_aEY.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2128511982907412480/vid/avc1/320x320/d3FQPPWA2bcuUBBV.mp4",
+        "w": 320,
+        "h": 320,
+        "br": 432000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128511982907412480/vid/avc1/540x540/64vxKGQbJUaGyVG-.mp4",
+        "w": 540,
+        "h": 540,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128511982907412480/vid/avc1/720x720/9pXkzrr5rguN5uqx.mp4",
+        "w": 720,
+        "h": 720,
+        "br": 1280000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128511982907412480/vid/avc1/1080x1080/sjX3TdufgRfvxT3E.mp4",
+        "w": 1080,
+        "h": 1080,
+        "br": 8768000
+       }
+      ],
+      "width": 1080,
+      "height": 1080,
+      "duration_ms": 15500
+     }
+    ],
     "conversation_id": "2128512018890309786"
    }
   },
@@ -2471,8 +3259,48 @@
     "conversation_id": "2128610119516819603",
     "quote": {
      "id": "2128601321032810728",
-     "unavailable": true,
-     "username": "sawyermerritt"
+     "author_id": "243013409",
+     "username": "SawyerMerritt",
+     "name": "Sawyer Merritt",
+     "created_at": "2026-12-03T21:24:37.000Z",
+     "text": "Elon Musk: \"We promised we'd build a Tesla Semi that is long range. We are now making that vehicle. There were some prominent individuals that said such things were impossible. I won't name any names, but it turns out they're wrong.\"\n\nBill Gates 😂",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2128600904601419776/vid/avc1/1906x1068/xHy0I3YxfGgQjV3Z.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2128600904601419776/img/VQK1qjIYUtB9FdMN.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2128600904601419776/vid/avc1/480x270/Akdw0toLs0oejyFG.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128600904601419776/vid/avc1/642x360/65rip49VIPeBWIQD.mp4",
+         "w": 642,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128600904601419776/vid/avc1/1284x720/DM8PDe8B-FmU49NR.mp4",
+         "w": 1284,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128600904601419776/vid/avc1/1906x1068/xHy0I3YxfGgQjV3Z.mp4",
+         "w": 1906,
+         "h": 1068,
+         "br": 10368000
+        }
+       ],
+       "width": 1906,
+       "height": 1068,
+       "duration_ms": 21038
+      }
+     ],
+     "conversation_id": "2128601321032810728"
     }
    }
   },
@@ -2528,7 +3356,7 @@
     "id": "2128203294971740198",
     "author_id": "1312805643498258433",
     "username": "DigitalDaisyX",
-    "name": "",
+    "name": "Digital Daisy🌸",
     "created_at": "2026-12-02T19:03:00.000Z",
     "conversation_id": "2128203294971740198"
    }
@@ -2558,6 +3386,42 @@
     "name": "DogeDesigner",
     "created_at": "2026-12-03T22:39:21.000Z",
     "text": "ELON MUSK: Tesla FSD is like a magic cat that looks like a normal cat.\n\n“It’s a good-looking car, but it looks kind of normal. It’s kind of like having a magic cat. So let’s say you’ve got a magic cat, and you tell your friends, ‘I have a magic cat that can sing and dance, and you can talk to it, and it can drive a car.’ And people are like, ‘There’s no way you’ve got a cat that can sing and dance and talk and drive a car. That’s impossible.’\n\n“…And people are like, ‘No way,’ until you actually see it do that, because that’s the profundity of a car just driving itself through complicated city environments, and navigating through a parking lot and finding a tough parking spot. … FSD is like the magic cat that looks like a normal cat.”",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128620042132787200/vid/avc1/1916x1126/ZvI7srXVTkWI0V3T.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128620042132787200/img/NqJISO8rsZdYZfDu.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2128620042132787200/vid/avc1/458x270/u7-9VZZiUMo0NCxU.mp4",
+        "w": 458,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128620042132787200/vid/avc1/612x360/tHnpF8giQ_lQKBp2.mp4",
+        "w": 612,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128620042132787200/vid/avc1/1224x720/TPxJX_XPBozRYu_q.mp4",
+        "w": 1224,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128620042132787200/vid/avc1/1916x1126/ZvI7srXVTkWI0V3T.mp4",
+        "w": 1916,
+        "h": 1126,
+        "br": 10368000
+       }
+      ],
+      "width": 1916,
+      "height": 1126,
+      "duration_ms": 101833
+     }
+    ],
     "conversation_id": "2128620128518717552"
    }
   },
@@ -2597,11 +3461,53 @@
    "text": "There are now over 1,000 Cybercabs in Texas\n\nAnd our entire fleet has driven over 10 million autonomous miles\n\nRobotaxi brings freedom to travel for everyone in 8 cities today: Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa, Orlando\n\nComing next: Las Vegas, Jacksonville, Phoenix",
    "urls": [],
    "metrics": {
-    "likes": 9536,
+    "likes": 9538,
     "reposts": 1063,
     "replies": 421,
     "quotes": 138
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128604000685883392/vid/avc1/3840x2160/XlGfjZxvj7Og3fFJ.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128604000685883392/img/EdFp_uz1G3eahPlS.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604000685883392/vid/avc1/480x270/xSRFWAsTguyvln8D.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604000685883392/vid/avc1/640x360/cv3gqCY2HyCpHYAz.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604000685883392/vid/avc1/1280x720/GGnYxauAh1AcsUUT.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604000685883392/vid/avc1/1920x1080/9kx6hdpzOFmaXQER.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604000685883392/vid/avc1/3840x2160/XlGfjZxvj7Og3fFJ.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 45462
+    }
+   ],
    "ref": {
     "id": "2128604219531989330",
     "author_id": "13298072",
@@ -2641,13 +3547,17 @@
     "id": "2128616896396411320",
     "author_id": "24222556",
     "username": "tyler",
-    "name": "",
+    "name": "Tyler Winklevoss",
     "created_at": "2026-12-03T22:26:30.000Z",
     "conversation_id": "2128616896396411320",
     "quote": {
      "id": "2128579514364055944",
-     "unavailable": true,
-     "username": "tyler"
+     "author_id": "24222556",
+     "username": "tyler",
+     "name": "Tyler Winklevoss",
+     "created_at": "2026-12-03T19:57:57.000Z",
+     "text": "Why is the Economist trying to launder Bill Gates’ reputation? Everyone sees what’s going on here. Pathetic. https://twitter.com/theeconomist/status/2128527276530716878",
+     "conversation_id": "2128579514364055944"
     }
    }
   },
@@ -2687,11 +3597,47 @@
    "text": "ELON MUSK: “Man, it's really hard to make things, let me tell you. Just making things and scaling production is underrated in terms of its difficulty. You know, I think about like movies, there's a lot of movies about an inventor in a garage who comes up with some new product and it goes like Eureka, and then suddenly they're making a million units a year.\n\nAnd I'm like, wait a second, they missed a really big... Like, it's really hard to go from a prototype to making a million units a year. The difficulty of production is extremely underrated.\n\nSo, I mean, I've built probably more, a wider variety of production lines than probably any human ever, and I still have a deep appreciation for making things, manufacturing, and the difficulty of doing that and managing a complex supply chain. It is so difficult to scale production. And it's only thanks to the incredible team that we have at Tesla that we've been able to do so.”",
    "urls": [],
    "metrics": {
-    "likes": 6822,
+    "likes": 6823,
     "reposts": 1061,
     "replies": 311,
     "quotes": 65
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128604271977562112/vid/avc1/1968x1126/GiWxJCqumCVXsZb7.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128604271977562112/img/4YFrfeGaGhU4nFA_.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604271977562112/vid/avc1/470x270/okuojFuCUwqwtENS.mp4",
+       "w": 470,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604271977562112/vid/avc1/628x360/vSJDnqVaJqno2WqK.mp4",
+       "w": 628,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604271977562112/vid/avc1/1258x720/es8a8POOhJ0sRGmc.mp4",
+       "w": 1258,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604271977562112/vid/avc1/1968x1126/GiWxJCqumCVXsZb7.mp4",
+       "w": 1968,
+       "h": 1126,
+       "br": 10368000
+      }
+     ],
+     "width": 1968,
+     "height": 1126,
+     "duration_ms": 70233
+    }
+   ],
    "ref": {
     "id": "2128604340588048596",
     "author_id": "1389913567671975937",
@@ -2719,6 +3665,42 @@
     "replies": 689,
     "quotes": 153
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128574680365748225/vid/avc1/1080x1920/qjqiP-_yRikJHB_D.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128574680365748225/img/IVFKz434p7Ytw54w.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128574680365748225/vid/avc1/320x568/N8R322lIy9xyIOMu.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128574680365748225/vid/avc1/480x852/yGTNIgI9u6eKODud.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128574680365748225/vid/avc1/720x1280/pHb6mMguNUZigYrT.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128574680365748225/vid/avc1/1080x1920/qjqiP-_yRikJHB_D.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1920,
+     "duration_ms": 49133
+    }
+   ],
    "ref": {
     "id": "2128574759378223201",
     "author_id": "270839361",
@@ -2753,6 +3735,42 @@
     "name": "Matteo Salvini",
     "created_at": "2026-12-03T19:39:04.000Z",
     "text": "Il futuro della mobilità passa dall’Italia. Ho provato il nuovo sistema di guida assistita di Tesla, per le strade del centro di Roma: l’Italia è il primo tra i quattro maggiori Paesi dell’Unione europea ad averlo autorizzato.\n\nVogliamo essere protagonisti a tutto campo di questa rivoluzione tecnologica. E come MIT siamo al lavoro per accelerare le sperimentazioni sulla guida autonoma, eliminare ogni possibile ostacolo all’innovazione, attrarre nuovi investimenti e creare le condizioni affinché le aziende - italiane e straniere - possano sviluppare e produrre queste tecnologie nel nostro Paese, valorizzando le eccellenze delle nostre università e dei nostri centri di ricerca.\n\nPiù innovazione, più opportunità di sviluppo e di lavoro, più sicurezza sulle nostre strade.\n\nAvanti, verso il futuro! 🇮🇹\n\n@elonmusk",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128574680365748225/vid/avc1/1080x1920/qjqiP-_yRikJHB_D.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128574680365748225/img/IVFKz434p7Ytw54w.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2128574680365748225/vid/avc1/320x568/N8R322lIy9xyIOMu.mp4",
+        "w": 320,
+        "h": 568,
+        "br": 632000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128574680365748225/vid/avc1/480x852/yGTNIgI9u6eKODud.mp4",
+        "w": 480,
+        "h": 852,
+        "br": 950000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128574680365748225/vid/avc1/720x1280/pHb6mMguNUZigYrT.mp4",
+        "w": 720,
+        "h": 1280,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128574680365748225/vid/avc1/1080x1920/qjqiP-_yRikJHB_D.mp4",
+        "w": 1080,
+        "h": 1920,
+        "br": 10368000
+       }
+      ],
+      "width": 1080,
+      "height": 1920,
+      "duration_ms": 49133
+     }
+    ],
     "conversation_id": "2128574759378223201"
    }
   },
@@ -2778,9 +3796,23 @@
     "id": "2126841203895529872",
     "author_id": "1159646046319812608",
     "username": "jefftangx",
-    "name": "",
+    "name": "Jeff Tang",
     "created_at": "2026-11-29T00:50:32.000Z",
     "text": "i can't stop thinking about these two charts",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYQOzZnaQAAjPH3.jpg",
+      "width": 1200,
+      "height": 1040
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYQOzZraYAA-c-k.jpg",
+      "width": 1078,
+      "height": 1200
+     }
+    ],
     "conversation_id": "2126841203895529872"
    }
   },
@@ -2837,11 +3869,47 @@
     "replies": 272,
     "quotes": 116
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128604960921210881/vid/avc1/1920x1080/cQnyOxt32QMSpDW9.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128604960921210881/img/iwucZgFqA1hwgTTp.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604960921210881/vid/avc1/480x270/EpEHVD_uCb-2qK4R.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604960921210881/vid/avc1/640x360/0QXiTuTBZwUPHzXg.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604960921210881/vid/avc1/1280x720/RL0yUx3AROUuTS3b.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128604960921210881/vid/avc1/1920x1080/cQnyOxt32QMSpDW9.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 109692
+    }
+   ],
    "ref": {
     "id": "2128607038489903192",
     "author_id": "2104583504239509504",
-    "username": "",
-    "name": "",
+    "username": "americagov",
+    "name": "America.gov",
     "created_at": "2026-12-03T21:47:20.000Z",
     "conversation_id": "2128607038489903192"
    }
@@ -2887,6 +3955,14 @@
     "replies": 229,
     "quotes": 61
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYnrBZAWYAAd4yW.jpg",
+     "width": 1200,
+     "height": 675
+    }
+   ],
    "ref": {
     "id": "2128490714602283219",
     "author_id": "1428406723891580932",
@@ -2971,6 +4047,36 @@
     "replies": 691,
     "quotes": 111
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128394303680450560/vid/avc1/1280x720/8U6gMYKWbHYaIFNy.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128394303680450560/img/TEtBbH7mQQT2QJFf.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128394303680450560/vid/avc1/480x270/7ZKzlveM8Bq07Aoj.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128394303680450560/vid/avc1/640x360/OndWb4deqNLPCd1W.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128394303680450560/vid/avc1/1280x720/8U6gMYKWbHYaIFNy.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 67800
+    }
+   ],
    "ref": {
     "id": "2128410996070924776",
     "author_id": "1382716478580002818",
@@ -3007,8 +4113,48 @@
     "conversation_id": "2128230853004415342",
     "quote": {
      "id": "2127950410954494118",
-     "unavailable": true,
-     "username": "SawyerMerritt"
+     "author_id": "243013409",
+     "username": "SawyerMerritt",
+     "name": "Sawyer Merritt",
+     "created_at": "2026-12-02T02:18:08.000Z",
+     "text": "Tesla has just officially announced that Cybercab rides for the public will launch in Miami on December 10th!\n\nThis will make Florida the second state to get Cybercab rides (behind Texas).",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2127949706018136064/vid/avc1/1080x1350/Gm4o3q6MRTz5o_ph.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2127949706018136064/img/1ZI7mq8PRtbkEiYW.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2127949706018136064/vid/avc1/320x400/h4hsj_2RGACwqj-o.mp4",
+         "w": 320,
+         "h": 400,
+         "br": 632000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127949706018136064/vid/avc1/480x600/2IGDJ_YWIRH1yP_K.mp4",
+         "w": 480,
+         "h": 600,
+         "br": 950000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127949706018136064/vid/avc1/720x900/Gae5Alh6LoK1BHhd.mp4",
+         "w": 720,
+         "h": 900,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2127949706018136064/vid/avc1/1080x1350/Gm4o3q6MRTz5o_ph.mp4",
+         "w": 1080,
+         "h": 1350,
+         "br": 10368000
+        }
+       ],
+       "width": 1080,
+       "height": 1350,
+       "duration_ms": 20166
+      }
+     ],
+     "conversation_id": "2127950410954494118"
     }
    }
   },
@@ -3037,6 +4183,20 @@
     "name": "Gail Alfar",
     "created_at": "2026-12-03T15:25:00.000Z",
     "text": "Joe Scarborough Says Legacy Media Gets It Right \"90-95% of the Time\".\n\nSHAME on Joe Scarborough. On Tuesday, on Morning Joe, he went after Elon for calling out legacy media. He said the criticism is \"bullsh*t\". \"That's the only word I could use for it other than possibly horsesh*t, because they get it right 90-95% of the time\"\n\nBeing on X you already saw Elon answer him. Sadly, some people who prefer Facebook or threads or just watch TV develop a picture of Elon that comes from shows like this, and they deserve the whole story.\n\nTHE NUMBER\n\nNinety to ninety-five percent. He offered no study, no audit, and no source. Just a number that sounds official if you say it fast. (Reminds me of Bono).\n\nThe SAME morning, Axios published a piece by Jim VandeHei and Mike Allen arguing that legacy media had \"outlived\" Elon's taunt and proven \"remarkably resilient\".\n\nIn that same article, they noted a Gallup finding that just 33% of Americans trust the media. You cannot boast of almost-perfect accuracy and, in the next breath, admit that two-thirds of the country does not trust you.\n\nTHE PILE-ON (COORDINATION)\n\nAxios dropped the article on Tuesday. Scarborough hosted VandeHei on Morning Joe the same morning and turned it into a defense of the club.\nMediaite wrote it up. Then, on the same network, MS NOW, Chris Hayes published a column repeating The Washington Post's claim that Iran used Starlink against U.S. forces, after SpaceX had already called that story \"patently false\" and the Pentagon had said it had no record of the report the Post described. That looks VERY coordinated to me.\n\nTHE RECORD\n\nThis is the same month Reuters told readers SpaceX's space data centers would \"almost certainly\" mean more junk. The same month The Hill called Elon's gift of SpaceX shares to kids \"pretend philanthropy\". The same week the Post told readers SpaceX \"did not respond\", after SpaceX says it told the paper weeks earlier the story was false.\n\nThree big misses in one month. Call it what Elon calls it: a choice of what to amplify, and what to bury.\n\nWHAT THEY SKIPPED\n\nWhile Scarborough was grading his own industry, Elon’s Starlink now connects 1,863 schools across Honduras, with a nationwide target of 8,000. President Nasry Asfura said, \"We are connecting Honduras with knowledge, technology and opportunities\". These are things truly worth reporting.\n\nYesterday, SpaceX wrote, \"We invest in the communities around us and we're proud to help support the people of Louisiana as we work together to build something truly extraordinary at Starbase Louisiana\". Elon also shared a report, based on Vermilion Parish records, that SpaceX's $20 million community infrastructure payment was received on November 24, including about $7.8 million for the school board.\n\nMY TAKE\n\nThe people who aren't on X will hear Scarborough's number and think the case is closed. It isn't. I'll take a school getting connected, and a parish getting help, over a grade the industry gave itself.\n\nElon is right, \"Scarborough is one of the biggest liars\".\n\nAs Elon put it, \"The biggest lie is choice of narrative\". He's right!\n\n· · ─ ·✶· ─ · ·· · ─ ·✶· ─ · ·· · ─ ·✶·\n\n\"Writing and taking Cybercabs in Austin Texas, lovingly sharing good stories designed to lift you up\" – Gail Alfar",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYnfCLyWUAAm01G.jpg",
+      "width": 2048,
+      "height": 1366
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYnfCLxW0AAG4XS.jpg",
+      "width": 2048,
+      "height": 1366
+     }
+    ],
     "conversation_id": "2128510822163071098",
     "quote": {
      "id": "2128149926903480361",
@@ -3048,7 +4208,8 @@
      "reply_to": {
       "id": "2127758139885846735",
       "username": "WesternLensman"
-     }
+     },
+     "conversation_id": "2127758139885846735"
     }
    }
   },
@@ -3070,6 +4231,36 @@
     "replies": 228,
     "quotes": 47
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128423930725855232/vid/avc1/720x720/rCq1sTkpAnWHrhX-.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128423930725855232/img/6unh6BhiwbLBEXMO.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128423930725855232/vid/avc1/320x320/FoNtt-TItQk_uTF4.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128423930725855232/vid/avc1/540x540/dd0nd2m9Nz5ZlKS9.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128423930725855232/vid/avc1/720x720/rCq1sTkpAnWHrhX-.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      }
+     ],
+     "width": 720,
+     "height": 720,
+     "duration_ms": 6366
+    }
+   ],
    "ref": {
     "id": "2128423945502445740",
     "author_id": "1389913567671975937",
@@ -3089,7 +4280,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128516723011694783",
    "kind": "repost",
-   "text": "Starlink is helping keep construction workers connected and safer deep inside a mountain in Japan 🇯🇵\n\nAt the Kadohara Tunnel construction site in Gifu, KDDI is using au Starlink Station to bring mobile connectivity into an area where traditional networks cannot reach\n\nThe safety https://t.co/sJzQwuusp6",
+   "text": "Starlink is helping keep construction workers connected and safer deep inside a mountain in Japan 🇯🇵\n\nAt the Kadohara Tunnel construction site in Gifu, KDDI is using au Starlink Station to bring mobile connectivity into an area where traditional networks cannot reach\n\nThe safety trial with Kajima Corporation includes:\n\n• Cameras, AI and intercoms to monitor underground work\n• AI detecting when workers remove their safety helmets\n• Automatic voice alerts through the intercom\n• Automated safety checks to reduce the need for constant manual monitoring\n\nStarlink provides the satellite connection supporting the site's communications infrastructure, allowing connected safety systems to operate in a remote construction environment\n\nThe goal is to help every construction worker return home safely\n\nSpace-based connectivity is helping make construction sites safer, even deep inside mountains",
    "urls": [],
    "metrics": {
     "likes": 2081,
@@ -3098,12 +4289,21 @@
     "quotes": 28
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYm9FTfaUAAD2Q9.jpg",
+     "width": 1080,
+     "height": 1350
+    }
+   ],
    "ref": {
     "id": "2128440208865759387",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-12-03T10:44:24.000Z"
+    "created_at": "2026-12-03T10:44:24.000Z",
+    "conversation_id": "2128440208865759387"
    }
   },
   {
@@ -3116,7 +4316,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128393219398341080",
    "kind": "repost",
-   "text": "Elon Musk on the mysteries of dark matter, dark energy and the absence of extraterrestrial life, and how they might relate to simulation theory\n\n“I am troubled by dark matter and dark energy, and also by the Fermi paradox of where are the aliens”\n\n“Maybe they’re evidence for the https://t.co/42EcXFUMfQ",
+   "text": "Elon Musk on the mysteries of dark matter, dark energy and the absence of extraterrestrial life, and how they might relate to simulation theory\n\n“I am troubled by dark matter and dark energy, and also by the Fermi paradox of where are the aliens”\n\n“Maybe they’re evidence for the simulation, and that it would just take more compute to simulate aliens. And maybe dark matter is a bug in the simulation”\n\nImagine a highly advanced video game where distant stars were originally rendered as background decorations, but the intelligent beings within the simulation began observing them at increasingly higher resolutions and discovering inconsistencies\n\n“The stars aren’t behaving like you think they should. They’re moving at the wrong speed or in the wrong position”\n\nThe enormous distances between stars might also make sense from a computational perspective, significantly reducing the computing power required to render the universe\n\n“The stars are far enough away so as to make the rendering difficulty of the simulation easier. If they were closer, then you’d have to spend a lot more effort rendering”\n\n“I think of it in reverse: how hard would it be to create a simulation with this level of fidelity in a video game? If you move the stars far enough away, then you greatly reduce the rendering difficulty”\n\nWhen asked whether he has ever experienced a mysterious spiritual epiphany:\n\n“I wouldn’t say that I’ve had a mysterious epiphany. Not yet anyway”",
    "urls": [],
    "metrics": {
     "likes": 2839,
@@ -3125,12 +4325,43 @@
     "quotes": 35
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2127790059453923328/vid/avc1/1280x720/937r2Vwej0pb18aG.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2127790059453923328/img/h04dp55THNejNjqD.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2127790059453923328/vid/avc1/480x270/YNd1daIwC29tYa9O.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127790059453923328/vid/avc1/640x360/fnvOVNjeV2SW1gDv.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2127790059453923328/vid/avc1/1280x720/937r2Vwej0pb18aG.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 141508
+    }
+   ],
    "ref": {
     "id": "2127790605585830147",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-12-01T15:43:07.000Z"
+    "created_at": "2026-12-01T15:43:07.000Z",
+    "conversation_id": "2127790605585830147"
    }
   },
   {
@@ -3185,7 +4416,44 @@
     "username": "Timcast",
     "name": "Tim Pool",
     "created_at": "2026-12-03T01:08:33.000Z",
-    "text": "THIS IS TERRIFYING https://t.co/LcOgk2wpTa"
+    "text": "THIS IS TERRIFYING",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128294900881854464/vid/avc1/1920x1080/ueR2qY85iOFl2F86.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128294900881854464/img/lglFyfN7vHinzkaI.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2128294900881854464/vid/avc1/480x270/_AGB0qqpa0qZvgFK.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128294900881854464/vid/avc1/640x360/DUKk34V1xH2J68j2.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128294900881854464/vid/avc1/1280x720/fOTesmZtIMNkChvQ.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128294900881854464/vid/avc1/1920x1080/ueR2qY85iOFl2F86.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 815964
+     }
+    ],
+    "conversation_id": "2128295290654634386"
    }
   },
   {
@@ -3198,7 +4466,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128386567278657830",
    "kind": "repost",
-   "text": "Joe Rogan just sat down with female political commentator Helen Andrews who exposes how the rise of women in power is what created woke culture and explains how men are nice and make space for women to have jobs in the workforce but women that get in power become hostile towards https://t.co/XHlUX6N1lb",
+   "text": "Joe Rogan just sat down with female political commentator Helen Andrews who exposes how the rise of women in power is what created woke culture and explains how men are nice and make space for women to have jobs in the workforce but women that get in power become hostile towards men and drive them out of their jobs:\n\nANDREWS: “Laws schools became majority female in 2016. Medical schools became majority female in 2019. The literal feminization of these institutions is the cause of wokeness because wokeness is just ideological feminization.”\n\nROGAN: “Something happened around 2020 where this woke thing really took off. Nobody’s been really able to explain exactly why this happened until I heard you break it down.”\n\nCONTEXT: Helen is arguing that the growing presence of women has fundamentally CHANGED HOW THOSE INSTITUTIONS OPERATE.\n\nHer theory is called:\n\nTHE GREAT FEMINIZATION.\n\nAnd she believes it explains the rise of everything from CANCEL CULTURE to institutional intolerance of disagreement.\n\nAccording to Andrews, men and women tend to approach workplace conflict differently.\n\nShe argues that male-dominated environments are generally more comfortable with:\n\nDIRECT CONFRONTATION.\n\nCOMPETITION.\n\nOPEN DISAGREEMENT.\n\nBLUNT CRITICISM.\n\nAnd prioritizing the outcome of a disagreement over maintaining group harmony.\n\nBut Andrews claims that as women become the majority, different social expectations begin to dominate.\n\nGREATER EMPHASIS ON EMPATHY.\n\nAVOIDING CONFLICT.\n\nMAINTAINING GROUP CONSENSUS.\n\nPROTECTING PEOPLE FROM OFFENSE.\n\nAnd ostracizing individuals who violate the group's social expectations.\n\nIn her view, these changes create an environment where men become increasingly reluctant to speak openly and may eventually decide they no longer belong.\n\nANDREWS: “Majority female institutions tend to become hostile to men in various ways.”\n\nThink about what she's suggesting.\n\nMen spent decades working alongside women as barriers to entering historically male-dominated professions were removed.\n\nBut Andrews argues that once women become the majority, the workplace culture can shift toward expectations that make traditional male behavior less welcome.\n\nAnd here's what makes her argument particularly interesting.\n\nSOME OF THE DEMOGRAPHIC STATISTICS SHE CITES ARE REAL.\n\nAccording to the AMERICAN BAR ASSOCIATION, women became the majority of American law students for the FIRST TIME IN HISTORY in 2016.\n\nBy 2024, approximately 56% OF LAW STUDENTS WERE WOMEN.\n\nAnd according to the ASSOCIATION OF AMERICAN MEDICAL COLLEGES, women became the majority of enrolled American medical students during the 2019–2020 academic year.\n\nBy 2023–2024, that figure had climbed to 54.6%.\n\nThese changes represent an extraordinary transformation.\n\nFields that were historically dominated by men are now educating MORE WOMEN THAN MEN.\n\nBut here's the critical distinction.\n\nThose numbers describe STUDENTS, not necessarily the people controlling major institutions.\n\nIMPORTANT NOTES: As of 2024, women represented approximately 41% OF PRACTICING AMERICAN LAWYERS.\n\nAnd women made up approximately 49% of full-time U.S. law school faculty.\n\nSo a majority-female student population does NOT automatically mean women control the entire legal profession.\n\nAnd there's an even bigger question.\n\nDO THESE DEMOGRAPHIC CHANGES ACTUALLY CAUSE WOKENESS?\n\nThat's the controversial part of Andrews' thesis.\n\nHer argument is that the timing is too striking to ignore.\n\nFemale representation expanded across major professional institutions.\n\nMeanwhile, universities, corporations, newsrooms and other organizations experienced growing disputes over speech, identity, discrimination, DEI policies and workplace conduct.\n\nAndrews believes those developments are CONNECTED.\n\nBut critics argue that she's confusing CORRELATION WITH CAUSATION.\n\nJust because women's representation increased around the same period as major cultural changes does not establish that women caused those changes.",
    "urls": [],
    "metrics": {
     "likes": 10659,
@@ -3207,12 +4475,49 @@
     "quotes": 187
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128221396065284096/vid/avc1/1920x1080/gka7aKViYi2bYoIK.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128221396065284096/img/v2M8nXwsx_wM8AoO.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128221396065284096/vid/avc1/480x270/XYSDzbqh6q9UHzqX.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128221396065284096/vid/avc1/640x360/Ye0ucLtUBG8PeBhJ.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128221396065284096/vid/avc1/1280x720/ZFshlBejuqxqD-U0.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128221396065284096/vid/avc1/1920x1080/gka7aKViYi2bYoIK.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 264866
+    }
+   ],
    "ref": {
     "id": "2128221649287999559",
     "author_id": "1856024159882727424",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-02T20:15:56.000Z"
+    "username": "JoeRoganRecaps",
+    "name": "Fan Commentary: Joe Rogan Recaps",
+    "created_at": "2026-12-02T20:15:56.000Z",
+    "conversation_id": "2128221649287999559"
    }
   },
   {
@@ -3240,7 +4545,44 @@
     "username": "cb_doge",
     "name": "DogeDesigner",
     "created_at": "2026-12-02T20:19:13.000Z",
-    "text": "BREAKING: Starlink helped rescue two men trapped in snow with no mobile signal.\n\nKazakhstan’s emergency ministry reported on December 1 that their car became stuck in a snowdrift at night, about 15 km from Bozaygyr village.\n\nWith no mobile coverage, the search was difficult. https://t.co/rMHRjnQHLM"
+    "text": "BREAKING: Starlink helped rescue two men trapped in snow with no mobile signal.\n\nKazakhstan’s emergency ministry reported on December 1 that their car became stuck in a snowdrift at night, about 15 km from Bozaygyr village.\n\nWith no mobile coverage, the search was difficult. Starlink installed on the rescuers’ vehicle helped crews locate the stranded men.\n\nRescuers reached them using all-terrain equipment, towed their car out and brought both to safety. Neither needed medical treatment.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128222437976502272/vid/avc1/1126x1406/__uJnZVI7KyJPuLn.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128222437976502272/img/6kKazXDTdvvwhKL-.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2128222437976502272/vid/avc1/320x398/v1B_5SkaTiY9-Lhb.mp4",
+        "w": 320,
+        "h": 398,
+        "br": 632000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128222437976502272/vid/avc1/480x598/jKsEMnISE9hNEbKA.mp4",
+        "w": 480,
+        "h": 598,
+        "br": 950000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128222437976502272/vid/avc1/720x898/xmj_QXMsIHwdxxgH.mp4",
+        "w": 720,
+        "h": 898,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128222437976502272/vid/avc1/1126x1406/__uJnZVI7KyJPuLn.mp4",
+        "w": 1126,
+        "h": 1406,
+        "br": 10368000
+       }
+      ],
+      "width": 1126,
+      "height": 1406,
+      "duration_ms": 13498
+     }
+    ],
+    "conversation_id": "2128222476132134982"
    }
   },
   {
@@ -3253,7 +4595,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128382293064433748",
    "kind": "repost",
-   "text": "This is how people in Japan show their gratitude to SpaceX and Starlink 🇯🇵🙏 https://t.co/cRFDhDc0Rw",
+   "text": "This is how people in Japan show their gratitude to SpaceX and Starlink 🇯🇵🙏",
    "urls": [],
    "metrics": {
     "likes": 3523,
@@ -3291,7 +4633,8 @@
     "author_id": "1198495865301864448",
     "username": "DimaZeniuk",
     "name": "Dima Zeniuk",
-    "created_at": "2026-12-02T10:51:25.000Z"
+    "created_at": "2026-12-02T10:51:25.000Z",
+    "conversation_id": "2128079586667688436"
    }
   },
   {
@@ -3304,7 +4647,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128382250924274053",
    "kind": "repost",
-   "text": "@Hiperop @SpaceXStarlink @CastilloAlmodov @HectorinoYoutub @Robleis01 そして日本のみなさんも @LiaqN_ , @Captain_Shota , @Reyekun ありがとうございます https://t.co/lZJu46ldQU",
+   "text": "@Hiperop @SpaceXStarlink @CastilloAlmodov @HectorinoYoutub @Robleis01 そして日本のみなさんも @LiaqN_ , @Captain_Shota , @Reyekun ありがとうございます",
    "urls": [],
    "metrics": {
     "likes": 3435,
@@ -3346,7 +4689,8 @@
     "reply_to": {
      "id": "1599901007571734528",
      "username": "SpaceX"
-    }
+    },
+    "conversation_id": "1599531100757725185"
    }
   },
   {
@@ -3359,7 +4703,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128382060574179372",
    "kind": "repost",
-   "text": "BREAKING: SpaceX plans major Southaven upgrades with a 64-foot wall, fewer temporary turbines and permanent power infrastructure.\n\n• Mayor Darren Musselwhite says temporary turbines will fall to 21 by the end of this week, then 12 by December 31.\n\n• Engineers are designing a https://t.co/Bb2NTttCut",
+   "text": "BREAKING: SpaceX plans major Southaven upgrades with a 64-foot wall, fewer temporary turbines and permanent power infrastructure.\n\n• Mayor Darren Musselwhite says temporary turbines will fall to 21 by the end of this week, then 12 by December 31.\n\n• Engineers are designing a 64-foot wall, with construction expected to begin by the end of January 2027.\n\n• A planned 1.2 GW permanent power plant is expected to be completed by July 2027.\n\n• Earlier noise mitigation plans also included a $12.8 million earth berm and evergreen landscaping.\n\n• Reporter Michaela Redmond personally visited the area and checked ambient sound levels. Her readings were 60–65 decibels outside the plant, 48–55 on Mary Frances Drive and 42–50 at Cedar Point Cove. The readings were comparable to normal everyday sounds, from a quiet office to normal conversation.",
    "urls": [],
    "metrics": {
     "likes": 1738,
@@ -3368,12 +4712,43 @@
     "quotes": 14
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128304638105661440/vid/avc1/1068x614/EkJf7Ojh6ofnKKOK.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128304638105661440/img/ni5luyr3PmPhcciG.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128304638105661440/vid/avc1/468x270/7VqBR-sDSv7VhkjR.mp4",
+       "w": 468,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128304638105661440/vid/avc1/626x360/y6puc4iniH18qylW.mp4",
+       "w": 626,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128304638105661440/vid/avc1/1068x614/EkJf7Ojh6ofnKKOK.mp4",
+       "w": 1068,
+       "h": 614,
+       "br": 2176000
+      }
+     ],
+     "width": 1068,
+     "height": 614,
+     "duration_ms": 95490
+    }
+   ],
    "ref": {
     "id": "2128304742032118025",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-03T01:46:07.000Z"
+    "created_at": "2026-12-03T01:46:07.000Z",
+    "conversation_id": "2128304742032118025"
    }
   },
   {
@@ -3401,10 +4776,46 @@
     "username": "ashleevance",
     "name": "Ashlee Vance",
     "created_at": "2026-12-02T17:08:16.000Z",
-    "text": "Well, have been waiting to reveal this for quite some time. We've made two films on @neuralink in conjunction with @LIFE, and they're coming to you all, starting next week.\n\nThx to @zoink and @figma for supporting the project. https://t.co/X2lmwNl6NX",
+    "text": "Well, have been waiting to reveal this for quite some time. We've made two films on @neuralink in conjunction with @LIFE, and they're coming to you all, starting next week.\n\nThx to @zoink and @figma for supporting the project.",
+    "conversation_id": "2128174420233728080",
     "quote": {
      "id": "2128173620736532685",
-     "unavailable": true
+     "author_id": "18665800",
+     "username": "LIFE",
+     "name": "LIFE",
+     "created_at": "2026-12-02T17:05:05.000Z",
+     "text": "(1/3) We are excited to present “The Merge”, a two-part documentary series created in collaboration with @corememory, on Neuralink brain-computer interfaces and their first patients, presented by @Figma.",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/ext_tw_video/2128173604106010624/pu/vid/avc1/1280x674/fTDUiHXtlIsFm5Rd.mp4?tag=12",
+       "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2128173604106010624/pu/img/UsSjp_JRcB39xJwe.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/ext_tw_video/2128173604106010624/pu/vid/avc1/512x270/SNH1VsG-clX20Eqk.mp4?tag=12",
+         "w": 512,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/ext_tw_video/2128173604106010624/pu/vid/avc1/682x360/BSSV2vZa2WQ2dRp0.mp4?tag=12",
+         "w": 682,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/ext_tw_video/2128173604106010624/pu/vid/avc1/1280x674/fTDUiHXtlIsFm5Rd.mp4?tag=12",
+         "w": 1280,
+         "h": 674,
+         "br": 2176000
+        }
+       ],
+       "width": 1280,
+       "height": 674,
+       "duration_ms": 50986
+      }
+     ],
+     "conversation_id": "2128173620736532685"
     }
    }
   },
@@ -3433,7 +4844,50 @@
     "username": "neuralink",
     "name": "Neuralink",
     "created_at": "2026-12-02T18:58:52.000Z",
-    "text": "This is Neuralink 2026 https://t.co/Y0HIueUlah"
+    "text": "This is Neuralink 2026",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128201833633964033/vid/avc1/3840x2160/meg4gn_zLq6D4yhG.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128201833633964033/img/cGMK1m4baVZBNl0P.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2128201833633964033/vid/avc1/480x270/pl5w8HL1C-MgKKdC.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128201833633964033/vid/avc1/640x360/op5_uXpQsYaXlbLO.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128201833633964033/vid/avc1/1280x720/4XCS8Om8H2Zojk1z.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128201833633964033/vid/avc1/1920x1080/3zj6gF_CamutThWh.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128201833633964033/vid/avc1/3840x2160/meg4gn_zLq6D4yhG.mp4",
+        "w": 3840,
+        "h": 2160,
+        "br": 25128000
+       }
+      ],
+      "width": 3840,
+      "height": 2160,
+      "duration_ms": 45336
+     }
+    ],
+    "conversation_id": "2128202254297497908"
    }
   },
   {
@@ -3501,8 +4955,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128376735234195708",
    "kind": "repost",
-   "text": "Over 10 million autonomous miles\n\nhttps://t.co/uG4TRnn1SE https://t.co/mBxTqkoxss",
-   "urls": [],
+   "text": "Over 10 million autonomous miles\n\nhttps://tesla.com/robotaxi",
+   "urls": [
+    "https://tesla.com/robotaxi"
+   ],
    "metrics": {
     "likes": 7314,
     "reposts": 729,
@@ -3523,7 +4979,8 @@
     "author_id": "1853866883851620352",
     "username": "robotaxi",
     "name": "Robotaxi",
-    "created_at": "2026-12-02T19:52:55.000Z"
+    "created_at": "2026-12-02T19:52:55.000Z",
+    "conversation_id": "2128215858518671511"
    }
   },
   {
@@ -3575,10 +5032,12 @@
     "username": "grok",
     "name": "Grok",
     "created_at": "2026-12-03T05:59:15.000Z",
-    "text": "@EdenAutomation @sscqt @eastdakota @dwjorgeb No, Bitcoin isn’t fucked right now.\n\nIt’s like a really strong lock that today’s computers (and even fancy AI) can’t pick. The only thing that could crack it is a future super-duper quantum computer that doesn’t exist yet.\n\nYour coins are safe for now. People are already working",
+    "text": "No, Bitcoin isn’t fucked right now.\n\nIt’s like a really strong lock that today’s computers (and even fancy AI) can’t pick. The only thing that could crack it is a future super-duper quantum computer that doesn’t exist yet.\n\nYour coins are safe for now. People are already working on even stronger locks for later.",
     "reply_to": {
-     "id": "2128368376552796587"
-    }
+     "id": "2128368376552796587",
+     "username": "EdenAutomation"
+    },
+    "conversation_id": "2128329678633287903"
    }
   },
   {
@@ -3606,7 +5065,38 @@
     "username": "tetsuoai",
     "name": "tetsuo",
     "created_at": "2026-12-02T08:47:47.000Z",
-    "text": "Grok Imagine got an upgrade and it's the best video model i've used in my life.\n\nDo you have any idea how hard a shot like this is from a single reference image.\n\nSpaceXAI cooked. https://t.co/5PjZJktI4D"
+    "text": "Grok Imagine got an upgrade and it's the best video model i've used in my life.\n\nDo you have any idea how hard a shot like this is from a single reference image.\n\nSpaceXAI cooked.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128047815477907456/vid/avc1/1280x704/6sFBtIZ-2GEv4uvq.mp4?tag=25",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128047815477907456/img/NE_9BpDEoAdgRUqX.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2128047815477907456/vid/avc1/490x270/dwkOEaeCSRQXGq4z.mp4?tag=25",
+        "w": 490,
+        "h": 270,
+        "br": 800000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128047815477907456/vid/avc1/654x360/IPVQgxdxpg2eQI66.mp4?tag=25",
+        "w": 654,
+        "h": 360,
+        "br": 5184000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128047815477907456/vid/avc1/1280x704/6sFBtIZ-2GEv4uvq.mp4?tag=25",
+        "w": 1280,
+        "h": 704,
+        "br": 12128000
+       }
+      ],
+      "width": 1280,
+      "height": 704,
+      "duration_ms": 10041
+     }
+    ],
+    "conversation_id": "2128048472159134176"
    }
   },
   {
@@ -3634,7 +5124,38 @@
     "username": "cb_doge",
     "name": "DogeDesigner",
     "created_at": "2026-12-02T21:10:27.000Z",
-    "text": "BREAKING: Southwest Airlines just released a new video clip of a live gaming tournament at 35,000 feet, powered by Starlink.\n\nTwitch creators competed in Fortnite and livestreamed to fans while flying from Austin to San Diego for TwitchCon, showcasing Starlink’s WiFi. https://t.co/p7Kp9pzP7A"
+    "text": "BREAKING: Southwest Airlines just released a new video clip of a live gaming tournament at 35,000 feet, powered by Starlink.\n\nTwitch creators competed in Fortnite and livestreamed to fans while flying from Austin to San Diego for TwitchCon, showcasing Starlink’s WiFi.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128235335960473600/vid/avc1/1072x640/o4ZWKPMJWq4WMTwB.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128235335960473600/img/270I0JH98GkWImK_.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2128235335960473600/vid/avc1/452x270/VEopoCBhv9Fdga1Z.mp4",
+        "w": 452,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128235335960473600/vid/avc1/602x360/312YnU4HDQMJmFxV.mp4",
+        "w": 602,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128235335960473600/vid/avc1/1072x640/o4ZWKPMJWq4WMTwB.mp4",
+        "w": 1072,
+        "h": 640,
+        "br": 2176000
+       }
+      ],
+      "width": 1072,
+      "height": 640,
+      "duration_ms": 30100
+     }
+    ],
+    "conversation_id": "2128235371310027239"
    }
   },
   {
@@ -3647,7 +5168,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128367150805180869",
    "kind": "repost",
-   "text": "Just 6 hours later 😂 https://t.co/IhdhtXo8d6",
+   "text": "Just 6 hours later 😂",
    "urls": [],
    "metrics": {
     "likes": 7526,
@@ -3662,6 +5183,12 @@
      "url": "https://pbs.twimg.com/media/HYj7Ds1XsAAqeGJ.jpg",
      "width": 1169,
      "height": 1200
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYj7Ds7XIAAW6dM.jpg",
+     "width": 1021,
+     "height": 1200
     }
    ],
    "ref": {
@@ -3669,7 +5196,8 @@
     "author_id": "243013409",
     "username": "SawyerMerritt",
     "name": "Sawyer Merritt",
-    "created_at": "2026-12-02T20:36:40.000Z"
+    "created_at": "2026-12-02T20:36:40.000Z",
+    "conversation_id": "2128226868989976926"
    }
   },
   {
@@ -3697,14 +5225,52 @@
     "username": "NURM_Dima",
     "name": "Dima Nurm",
     "created_at": "2026-11-29T21:02:51.000Z",
-    "text": "Made with Grok Imagine too 🎬\n\n🎵 I wrote the song\n🎨 Every scene without lip-sync singing was made with Grok Imagine\n🎤 Lip-sync singing made with MiniMax H3 via GMI Cloud\n👁 35,000 people watched, few noticed what she really is\n🤖 Claudia by @anabology\n\nThank you @elonmusk for https://t.co/cNi73tJorf",
+    "text": "Made with Grok Imagine too 🎬\n\n🎵 I wrote the song\n🎨 Every scene without lip-sync singing was made with Grok Imagine\n🎤 Lip-sync singing made with MiniMax H3 via GMI Cloud\n👁 35,000 people watched, few noticed what she really is\n🤖 Claudia by @anabology\n\nThank you @elonmusk for Grok 🙏\nSLOPCORE MUSIC VIDEO\nAI SLOP",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2125965394850521088/vid/avc1/1920x1080/DXhHfukEZnafCXC5.mp4",
+      "poster": "https://pbs.twimg.com/media/HYDyQ0TWYAAw3G4.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2125965394850521088/vid/avc1/480x270/9U7y3EnyFjLki0ps.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2125965394850521088/vid/avc1/640x360/8kkYRWFes7ULh4Xr.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2125965394850521088/vid/avc1/1280x720/KCZaPKKrGQDgrCT0.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2125965394850521088/vid/avc1/1920x1080/DXhHfukEZnafCXC5.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 142750
+     }
+    ],
+    "conversation_id": "2127146292338188439",
     "quote": {
      "id": "2127141042663076324",
      "author_id": "44196397",
      "username": "elonmusk",
      "name": "Elon Musk",
      "created_at": "2026-11-29T20:41:59.000Z",
-     "text": "Made with Grok Imagine https://t.co/y88vwPuO0G"
+     "text": "Made with Grok Imagine https://twitter.com/sappyalien/status/2125541386997092378",
+     "conversation_id": "2127141042663076324"
     }
    }
   },
@@ -3757,7 +5323,16 @@
     "username": "SawyerMerritt",
     "name": "Sawyer Merritt",
     "created_at": "2026-12-02T20:51:18.000Z",
-    "text": "Tesla has just expanded its Robotaxi service area in Austin, Texas, by 56%, adding 248 square miles and bringing the total coverage to 690 square miles (up from 442 before). https://t.co/WyVS2jIYSg"
+    "text": "Tesla has just expanded its Robotaxi service area in Austin, Texas, by 56%, adding 248 square miles and bringing the total coverage to 690 square miles (up from 442 before).",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYj-G97WIAEegHW.jpg",
+      "width": 1140,
+      "height": 1512
+     }
+    ],
+    "conversation_id": "2128230550578053521"
    }
   },
   {
@@ -3770,7 +5345,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2128358567296319538",
    "kind": "repost",
-   "text": "Starlink has officially passed 1 MILLION fixed-broadband connections in Brazil 🇧🇷\n\nAnatel’s October 2026 figures:\n\n• Starlink — 1.037 million connections\n• Added about 43,000 net connections in October alone\n• TIM — 949,000 connections\n\nThat puts Starlink about 88,000 https://t.co/r9hvot9qBv",
+   "text": "Starlink has officially passed 1 MILLION fixed-broadband connections in Brazil 🇧🇷\n\nAnatel’s October 2026 figures:\n\n• Starlink — 1.037 million connections\n• Added about 43,000 net connections in October alone\n• TIM — 949,000 connections\n\nThat puts Starlink about 88,000 connections ahead of TIM\n\nStarlink first passed TIM in August, when the gap was about 7,000 connections\n\nBy October, that lead had grown to 88,000\n\nSatellite internet is becoming a serious part of Brazil’s fixed-broadband market",
    "urls": [],
    "metrics": {
     "likes": 1378,
@@ -3779,12 +5354,49 @@
     "quotes": 15
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128345968462766080/vid/avc1/1920x1080/NzeEtpoZim3qI-2k.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128345968462766080/img/CATn2K4hP2eADqBV.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128345968462766080/vid/avc1/480x270/1QYlMlpeuWvS4n-d.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128345968462766080/vid/avc1/640x360/lKYLJgSBSrzz0aYm.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128345968462766080/vid/avc1/1280x720/jrULYuTXTFauwTag.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128345968462766080/vid/avc1/1920x1080/NzeEtpoZim3qI-2k.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 10000
+    }
+   ],
    "ref": {
     "id": "2128345992655516156",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-12-03T04:30:02.000Z"
+    "created_at": "2026-12-03T04:30:02.000Z",
+    "conversation_id": "2128345992655516156"
    }
   },
   {
@@ -3812,7 +5424,44 @@
     "username": "cb_doge",
     "name": "DogeDesigner",
     "created_at": "2026-12-02T17:51:12.000Z",
-    "text": "BREAKING: Papua New Guinea’s government announced Starlink now connects 71 rural health facilities.\n\nThis connectivity enables remote health workers to:\n\n• Contact medical specialists\n• Arrange emergency transfers\n• Request essential medical supplies\n• Seek urgent advice https://t.co/cxL91ykOwC"
+    "text": "BREAKING: Papua New Guinea’s government announced Starlink now connects 71 rural health facilities.\n\nThis connectivity enables remote health workers to:\n\n• Contact medical specialists\n• Arrange emergency transfers\n• Request essential medical supplies\n• Seek urgent advice during pregnancy and childbirth complications\n\nThe pilot targets 88 health facilities across all 22 provinces, strengthening access to medical support in remote communities.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2128184990110543872/vid/avc1/1080x1080/eNCQ_2NKEVaai73i.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128184990110543872/img/DU09b0SGjEEaHNNs.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2128184990110543872/vid/avc1/320x320/YwLklrYHMtUDeUip.mp4",
+        "w": 320,
+        "h": 320,
+        "br": 432000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128184990110543872/vid/avc1/540x540/vVEQi34Hx9i2scXA.mp4",
+        "w": 540,
+        "h": 540,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128184990110543872/vid/avc1/720x720/cT-sueYlXe7M3G9t.mp4",
+        "w": 720,
+        "h": 720,
+        "br": 1280000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2128184990110543872/vid/avc1/1080x1080/eNCQ_2NKEVaai73i.mp4",
+        "w": 1080,
+        "h": 1080,
+        "br": 8768000
+       }
+      ],
+      "width": 1080,
+      "height": 1080,
+      "duration_ms": 9760
+     }
+    ],
+    "conversation_id": "2128185226878923122"
    }
   },
   {
@@ -117331,9 +118980,8 @@
   }
  ],
  "last_run": {
-  "status": "running",
-  "at": "2026-12-05T02:09:39Z",
-  "new_posts": 125,
-  "handle": "elonmusk"
+  "status": "new",
+  "at": "2026-12-05T02:10:22Z",
+  "new_posts": 125
  }
 }

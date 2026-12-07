@@ -1,18 +1,19 @@
 {
- "updated_at": "2026-12-05T15:03:44Z",
- "post_count": 3238,
+ "updated_at": "2026-12-07T02:28:10Z",
+ "post_count": 3368,
  "accounts": 14,
  "last_run": {
-  "status": "new",
-  "at": "2026-12-05T15:04:26Z",
-  "new_posts": 11
+  "status": "running",
+  "at": "2026-12-07T02:28:21Z",
+  "new_posts": 130,
+  "handle": "elonmusk"
  },
  "shards": [
   {
    "id": "2026-12",
    "file": "shards/2026-12.json",
-   "count": 262,
-   "newest_id": "2129229123621110202",
+   "count": 392,
+   "newest_id": "2129763075872211164",
    "oldest_id": "2127559775059915136"
   },
   {
@@ -88,5 +89,5 @@
    "oldest_id": "2128911910045417759"
   }
  ],
- "version": "532e3ae26a7fa8bbe4934f0a0f4016ad46ed6845f222caaf720bd8dacbb97778"
+ "version": "c68564c17db6fb9e030b3d65f304b9ac62fc90cec27eba7b28410efa6f211b0f"
 }

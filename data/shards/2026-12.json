@@ -15,18 +15,19 @@
    "text": "Purely as an achievement of gradient descent, FSD impresses me far more than the proving the Riemann Hypothesis. Mark my words. In a few years AI progress will be more about the sentience and intuition FSD demonstrates already today than anything else.",
    "urls": [],
    "metrics": {
-    "likes": 325,
-    "reposts": 52,
-    "replies": 22,
+    "likes": 358,
+    "reposts": 57,
+    "replies": 25,
     "quotes": 0
    },
    "partial": true,
    "ref": {
     "id": "2129725477942345874",
     "author_id": "981179219207213057",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-06T23:51:36.000Z"
+    "username": "p_ferragu",
+    "name": "Pierre Ferragu",
+    "created_at": "2026-12-06T23:51:36.000Z",
+    "conversation_id": "2129725477942345874"
    }
   },
   {
@@ -90,21 +91,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129759519068573928",
    "kind": "repost",
-   "text": "Starlink helped rescue three fishermen stranded for 10 days on a remote island ❤️\n\nThe men from Papua New Guinea had been stranded in the Torres Strait, surviving on coconuts and using mirrors to signal passing boats.\n\nA family sailing aboard Nawaks spotted their distress signals https://t.co/KHS2b0EwbW",
+   "text": "Starlink helped rescue three fishermen stranded for 10 days on a remote island ❤️\n\nThe men from Papua New Guinea had been stranded in the Torres Strait, surviving on coconuts and using mirrors to signal passing boats.\n\nA family sailing aboard Nawaks spotted their distress signals and came to help. There was no mobile signal. Their onboard Starlink connection enabled calls and emails with Australian authorities, helping coordinate permission to bring the men aboard and their safe transfer ashore.\n\nStarlink is a life-saving technology",
    "urls": [],
    "metrics": {
-    "likes": 1056,
-    "reposts": 193,
-    "replies": 94,
+    "likes": 1083,
+    "reposts": 196,
+    "replies": 95,
     "quotes": 14
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY2629xakAA7xc1.jpg",
+     "width": 2048,
+     "height": 2048
+    }
+   ],
    "ref": {
     "id": "2129563661694026052",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-06T13:08:36.000Z"
+    "created_at": "2026-12-06T13:08:36.000Z",
+    "conversation_id": "2129563661694026052"
    }
   },
   {
@@ -132,14 +142,88 @@
     "username": "KanekoaTheGreat",
     "name": "KanekoaTheGreat",
     "created_at": "2026-12-07T02:03:22.000Z",
-    "text": "Elon Musk explains how DOGE closed a loophole that let hundreds of billions in federal payments go out with no congressional code and no explanation:\n\n\"There are like, last we counted, 14 or 15 what I call magic money computers. They just issue money, kind of open loop. And the https://t.co/NoPjJ5qLb6 https://t.co/8D6RJtioJ8",
+    "text": "Elon Musk explains how DOGE closed a loophole that let hundreds of billions in federal payments go out with no congressional code and no explanation:\n\n\"There are like, last we counted, 14 or 15 what I call magic money computers. They just issue money, kind of open loop. And the biggest one is PAM.\"\n\n\"The congressional appropriation code was optional, and the comment code, the explanation field was optional. So there were just vast numbers of payments going through that had no congressional payment code associated with them.\"\n\n\"If it's a recurring payment, if they changed jobs, retired, died or whatever, the money would just keep flowing. It's like leaving the tap running.\"\n\n\"This happened to a friend of mine where he built some Section 8 housing, and they sold it, and the government kept sending him money. And he tried for a year to get the government to stop sending him money… They don't know how to turn it off.\"\n\n\"One of the things we did at DOGE was we made the congressional appropriation code and the comment field mandatory… You can have it be wrong, but it just can't be empty.\"\n\n\"I think that change alone, my guess is, saved 100 or $200 billion a year.\"\n\nFull interview w/ @Timcast:",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2129757778030002176/vid/avc1/1920x1080/xtPoNCTsNd5JMH12.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129757778030002176/img/Y_rUsv71x1MY194P.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2129757778030002176/vid/avc1/480x270/Mv1V8FVZxAYgn1at.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129757778030002176/vid/avc1/640x360/7RToW3VuvBhPUjrJ.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129757778030002176/vid/avc1/1280x720/x5obYeor1iZN-DfI.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129757778030002176/vid/avc1/1920x1080/xtPoNCTsNd5JMH12.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 128000
+     }
+    ],
+    "conversation_id": "2129758634855092569",
     "quote": {
      "id": "2129742690116149433",
      "author_id": "27000730",
      "username": "Timcast",
      "name": "Tim Pool",
      "created_at": "2026-12-07T01:00:00.000Z",
-     "text": "Elon Musk: \"We're In The Singularity\" — Billions Of Robots Are Coming\n\nI sat down with Elon Musk to discuss the AI singularity and how the world as we know it is about to change dramatically.\n\nBillions of robots are coming, human labor may become obsolete, and Elon predicts an https://t.co/8Rqg2ldcAJ"
+     "text": "Elon Musk: \"We're In The Singularity\" — Billions Of Robots Are Coming\n\nI sat down with Elon Musk to discuss the AI singularity and how the world as we know it is about to change dramatically.\n\nBillions of robots are coming, human labor may become obsolete, and Elon predicts an era of unprecedented abundance and \"Universal Epic Income\" within 5-10 years.\n\nWe also get into whether we're living in a simulation, Neuralink, population collapse, colonizing Mars, and the insane amount of government waste and fraud Elon says he uncovered during his time with DOGE.\n\n@elonmusk",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2129729024972779520/vid/avc1/1920x1080/_-SbDNkPva-dyfeV.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2129729024972779520/img/Ns0w3pQtKOfwr53w.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2129729024972779520/vid/avc1/480x270/GDkPNUhIz9R6yYbR.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2129729024972779520/vid/avc1/640x360/F1NJJ5zhdl7YQsdw.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2129729024972779520/vid/avc1/1280x720/d1Us9QHpgR-6lME-.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2129729024972779520/vid/avc1/1920x1080/_-SbDNkPva-dyfeV.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        }
+       ],
+       "width": 1920,
+       "height": 1080,
+       "duration_ms": 5641669
+      }
+     ],
+     "conversation_id": "2129742690116149433"
     }
    }
   },
@@ -153,21 +237,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129758568928707024",
    "kind": "repost",
-   "text": "I keep thinking about what Elon Musk posted today.\n\nHe said USAID was a slush fund for Bill Gates.\n\nThat is a hard charge, and I want the facts under it, not just the heat.\n\nThis morning, @elonmusk quoted research from Mike Benz.\n\n@MikeBenzCyber says USAID awarded https://t.co/zWLAa0lTW7",
+   "text": "I keep thinking about what Elon Musk posted today.\n\nHe said USAID was a slush fund for Bill Gates.\n\nThat is a hard charge, and I want the facts under it, not just the heat.\n\nThis morning, @elonmusk quoted research from Mike Benz.\n\n@MikeBenzCyber says USAID awarded $173,704,380,773.42, about $173.7 billion, in direct or pass-through grants to 621 different Gates Foundation grantees or partners.\n\nBenz is also clear about a distinction that matters.\n\nHe says USAID did not make direct grants to the Gates Foundation itself.\n\nIt poured that money into the Gates Foundation ecosystem.\n\nThat is still an enormous overlap, and it deserves a hard look.\n\nThe personnel ties are not a secret either.\n\nRajiv Shah spent years in leadership at the Gates Foundation, including as director of agricultural development.\n\nHe later served as administrator of USAID under President Obama, from 2010 to 2015. That is @rajshah.\n\nBenz also says there are 1,911,486 emails between USAID and the Gates Foundation.\n\nI have not counted those emails myself, and the public post did not give a date range.\n\nIf that number is even close, it is hard to argue these were distant institutions.\n\nThis blew up after @BillGates went on @TheEconomist and called Musk's claim that nobody died from the USAID cuts a \"horrendous lie.\"\n\nGates said there have been hundreds of thousands of deaths, and that DOGE put USAID into the wood chipper.\n\nMusk has said the opposite, that funding was shifted to the State Department and that the death claims are false.\n\nI am not going to pretend I can settle a death-toll fight from my chair.\n\nI can say this. When that much taxpayer money overlaps with one foundation's network, the public is owed a straight accounting.\n\nThen there is the media money.\n\n@BillAckman said today he was unaware of the Gates Foundation's funding for media organizations.\n\nHe asked @gatesfoundation to explain the philanthropic purpose of those donations, and why they are on mission.\n\nThe foundation's own public grant records show hundreds of millions of dollars to newsrooms and journalism groups, including NPR, BBC Media Action, and The Guardian.\n\nIf you take money from a foundation, and then cover that foundation's fights, people should be able to see the funding.\n\nI want aid that actually saves lives.\n\nI also want to know where the money went, who was in the room, and who paid the people telling the story.\n\nSunlight is not an attack on the poor.\n\nIt is how you find out whether the poor were ever the point.",
    "urls": [],
    "metrics": {
-    "likes": 673,
-    "reposts": 148,
+    "likes": 711,
+    "reposts": 157,
     "replies": 49,
     "quotes": 8
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY5ozQSbEAAHQm1.jpg",
+     "width": 1280,
+     "height": 720
+    }
+   ],
    "ref": {
     "id": "2129754958748856571",
     "author_id": "8031462",
     "username": "ALScyborg",
     "name": "Bradford G Smith (Brad)",
-    "created_at": "2026-12-07T01:48:45.000Z"
+    "created_at": "2026-12-07T01:48:45.000Z",
+    "conversation_id": "2129754958748856571"
    }
   },
   {
@@ -195,7 +288,44 @@
     "username": "Timcast",
     "name": "Tim Pool",
     "created_at": "2026-12-07T01:00:00.000Z",
-    "text": "Elon Musk: \"We're In The Singularity\" — Billions Of Robots Are Coming\n\nI sat down with Elon Musk to discuss the AI singularity and how the world as we know it is about to change dramatically.\n\nBillions of robots are coming, human labor may become obsolete, and Elon predicts an https://t.co/8Rqg2ldcAJ"
+    "text": "Elon Musk: \"We're In The Singularity\" — Billions Of Robots Are Coming\n\nI sat down with Elon Musk to discuss the AI singularity and how the world as we know it is about to change dramatically.\n\nBillions of robots are coming, human labor may become obsolete, and Elon predicts an era of unprecedented abundance and \"Universal Epic Income\" within 5-10 years.\n\nWe also get into whether we're living in a simulation, Neuralink, population collapse, colonizing Mars, and the insane amount of government waste and fraud Elon says he uncovered during his time with DOGE.\n\n@elonmusk",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2129729024972779520/vid/avc1/1920x1080/_-SbDNkPva-dyfeV.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129729024972779520/img/Ns0w3pQtKOfwr53w.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2129729024972779520/vid/avc1/480x270/GDkPNUhIz9R6yYbR.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129729024972779520/vid/avc1/640x360/F1NJJ5zhdl7YQsdw.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129729024972779520/vid/avc1/1280x720/d1Us9QHpgR-6lME-.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129729024972779520/vid/avc1/1920x1080/_-SbDNkPva-dyfeV.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 5641669
+     }
+    ],
+    "conversation_id": "2129742690116149433"
    }
   },
   {
@@ -278,10 +408,16 @@
     "username": "gailalfaratx",
     "name": "Gail Alfar",
     "created_at": "2026-12-07T00:55:17.000Z",
-    "text": "Gates Foundation —> Rajiv Shah\n\nRajiv Shah —> head of USAID\n\nUSAID —> $4 billion to Gavi\n\nGavi —> Gates sits on the board\n\nTaxpayer money —> USAID —> Gates projects\n\nElon “cut” USAID —> Gates called him a liar https://t.co/lRhyVpnVgh",
+    "text": "Gates Foundation —> Rajiv Shah\n\nRajiv Shah —> head of USAID\n\nUSAID —> $4 billion to Gavi\n\nGavi —> Gates sits on the board\n\nTaxpayer money —> USAID —> Gates projects\n\nElon “cut” USAID —> Gates called him a liar",
+    "conversation_id": "2129741502658355279",
     "quote": {
      "id": "2129474006092832830",
-     "unavailable": true
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-12-06T07:12:21.000Z",
+     "text": "USAID was a Bill Gates slush fund",
+     "conversation_id": "2129474006092832830"
     }
    }
   },
@@ -295,12 +431,12 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129750145516581283",
    "kind": "repost",
-   "text": "Falcon 9 launches NROL-132 to orbit from pad 4E in California https://t.co/wXptdgMhHv",
+   "text": "Falcon 9 launches NROL-132 to orbit from pad 4E in California",
    "urls": [],
    "metrics": {
-    "likes": 6588,
+    "likes": 6596,
     "reposts": 699,
-    "replies": 315,
+    "replies": 316,
     "quotes": 64
    },
    "partial": true,
@@ -310,6 +446,24 @@
      "url": "https://pbs.twimg.com/media/HY0ks0oaAAAqgzI.jpg",
      "width": 3500,
      "height": 2333
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY0ktYrb0AAJV_7.jpg",
+     "width": 2070,
+     "height": 3100
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY0kvCTbYAAlex8.jpg",
+     "width": 2479,
+     "height": 3718
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY0kvX9aQAAtuEd.jpg",
+     "width": 2730,
+     "height": 4096
     }
    ],
    "ref": {
@@ -317,7 +471,8 @@
     "author_id": "34743251",
     "username": "SpaceX",
     "name": "SpaceX",
-    "created_at": "2026-12-06T02:13:09.000Z"
+    "created_at": "2026-12-06T02:13:09.000Z",
+    "conversation_id": "2129398710664823259"
    }
   },
   {
@@ -330,21 +485,52 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129749609312563612",
    "kind": "repost",
-   "text": "This isnt some scifi movie, this is what AI can do now\nThe White Pill is real and it is here\n\nTIL about slopcore and I ain't mad\n\nGreat work by @anabology\ncc @elonmusk https://t.co/BuU2katVCu",
+   "text": "This isnt some scifi movie, this is what AI can do now\nThe White Pill is real and it is here\n\nTIL about slopcore and I ain't mad\n\nGreat work by @anabology\ncc @elonmusk",
    "urls": [],
    "metrics": {
-    "likes": 1396,
-    "reposts": 178,
-    "replies": 167,
+    "likes": 1403,
+    "reposts": 179,
+    "replies": 168,
     "quotes": 37
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129668450528202752/vid/avc1/1280x720/TnZhx-35M5IhkQiB.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129668450528202752/img/HwH32sc6Vj4FhSYJ.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129668450528202752/vid/avc1/480x270/LMilgEfW3Qjt-4oF.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129668450528202752/vid/avc1/640x360/oxcfRdjZvvzdGwj6.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129668450528202752/vid/avc1/1280x720/TnZhx-35M5IhkQiB.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 234846
+    }
+   ],
    "ref": {
     "id": "2129671505055191042",
     "author_id": "44067298",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-06T20:17:08.000Z"
+    "username": "michaelmalice",
+    "name": "Michael Malice",
+    "created_at": "2026-12-06T20:17:08.000Z",
+    "conversation_id": "2129671505055191042"
    }
   },
   {
@@ -369,10 +555,19 @@
    "ref": {
     "id": "2129737830654152896",
     "author_id": "177366676",
-    "username": "",
-    "name": "",
+    "username": "pathofexile",
+    "name": "Path of Exile",
     "created_at": "2026-12-07T00:40:42.000Z",
-    "text": "With Path of Exile 2 fully releasing in just a few days, there are still some questions you might have about the launch.\n\nIn this news post, we’ve gathered some information that might be useful to both new and existing players.\n\nhttps://t.co/BNnjWnIzvv https://t.co/RSWhgLujVY"
+    "text": "With Path of Exile 2 fully releasing in just a few days, there are still some questions you might have about the launch.\n\nIn this news post, we’ve gathered some information that might be useful to both new and existing players.\n\nhttps://pathofexile2.com/community/post/93",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY5ZPkEbcAAH1Bc.jpg",
+      "width": 800,
+      "height": 450
+     }
+    ],
+    "conversation_id": "2129737830654152896"
    }
   },
   {
@@ -409,10 +604,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129746785304264885",
    "kind": "repost",
-   "text": "No axis labels https://t.co/fys3SzOeXD",
+   "text": "No axis labels",
    "urls": [],
    "metrics": {
-    "likes": 650,
+    "likes": 657,
     "reposts": 62,
     "replies": 40,
     "quotes": 7
@@ -431,7 +626,8 @@
     "author_id": "1499522644483325952",
     "username": "SmokeAwayyy",
     "name": "Smoke-away",
-    "created_at": "2026-12-06T17:00:02.000Z"
+    "created_at": "2026-12-06T17:00:02.000Z",
+    "conversation_id": "2129621902452736178"
    }
   },
   {
@@ -444,21 +640,104 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129745383672979619",
    "kind": "repost",
-   "text": "The future of transportation is going to transform to what you get to do while the car drives.\n\nI literally don't do anything now…\n\nI get in, tell my Tesla where I'm going, and FSD takes me there.\n\nLiterally zero stress, no fighting traffic.\n\nI just sit back, enjoy the scene & https://t.co/sFjhNWwDkc",
+   "text": "The future of transportation is going to transform to what you get to do while the car drives.\n\nI literally don't do anything now…\n\nI get in, tell my Tesla where I'm going, and FSD takes me there.\n\nLiterally zero stress, no fighting traffic.\n\nI just sit back, enjoy the scene & convos and let it do all the work.\n\nPeople still talk about self driving tech like it's years away… it's already here.\n\nYou need to try Tesla FSD to understand it. Just take a couple rides on Tesla FSD and you'll get what I mean.\n\nIt’s an unbelievable time to be alive and witness this technology evolve and expand around the world.\n\nIt needs to be on every transportation vehicle, it’ll change and save so many lives…",
    "urls": [],
    "metrics": {
-    "likes": 899,
+    "likes": 904,
     "reposts": 111,
     "replies": 93,
     "quotes": 16
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129676066449223680/vid/avc1/2160x3840/v9C2T7OPmdfZAvDM.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129676066449223680/img/cpk3TuBFqP554nQt.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129676066449223680/vid/avc1/320x568/PYpbyiZGROEwE3c2.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129676066449223680/vid/avc1/480x852/IVmiRo2pjGP0qZiM.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129676066449223680/vid/avc1/720x1280/prVwVVYx31g9AjFw.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129676066449223680/vid/avc1/1080x1920/x5zfYwQby8G-DgKE.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129676066449223680/vid/avc1/2160x3840/v9C2T7OPmdfZAvDM.mp4",
+       "w": 2160,
+       "h": 3840,
+       "br": 25128000
+      }
+     ],
+     "width": 2160,
+     "height": 3840,
+     "duration_ms": 98631
+    },
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129676066482720768/vid/avc1/2160x3840/zkaPqzA-b3eO7qo-.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129676066482720768/img/ZQaXL27AcZwefHiE.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129676066482720768/vid/avc1/320x568/N2eVSypgVGIFxEdR.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129676066482720768/vid/avc1/480x852/B6IxEiwy6BDg6KjV.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129676066482720768/vid/avc1/720x1280/2EOKSNc9bQ-4NkKU.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129676066482720768/vid/avc1/1080x1920/8kJiAEXYpaeCyP5e.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129676066482720768/vid/avc1/2160x3840/zkaPqzA-b3eO7qo-.mp4",
+       "w": 2160,
+       "h": 3840,
+       "br": 25128000
+      }
+     ],
+     "width": 2160,
+     "height": 3840,
+     "duration_ms": 33728
+    }
+   ],
    "ref": {
     "id": "2129677685496697062",
     "author_id": "985243593538338816",
     "username": "Teslaconomics",
     "name": "Teslaconomics",
-    "created_at": "2026-12-06T20:41:42.000Z"
+    "created_at": "2026-12-06T20:41:42.000Z",
+    "conversation_id": "2129677685496697062"
    }
   },
   {
@@ -471,21 +750,58 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129745281625272615",
    "kind": "repost",
-   "text": "When Tesla FSD avoids one pothole, that could be a coincidence. But when it avoids seven of them in less than 100 meters, that's real capability.\n\nThis is FSD V15.0.2. It caught all seven potholes and avoided every single one. @aelluswamy @TeslaSI https://t.co/Z89FZXIzs7",
+   "text": "When Tesla FSD avoids one pothole, that could be a coincidence. But when it avoids seven of them in less than 100 meters, that's real capability.\n\nThis is FSD V15.0.2. It caught all seven potholes and avoided every single one. @aelluswamy @TeslaSI",
    "urls": [],
    "metrics": {
-    "likes": 973,
+    "likes": 979,
     "reposts": 104,
     "replies": 86,
     "quotes": 10
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129660174445019136/vid/avc1/1920x1080/4yvT1cmXHnSrlWhS.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129660174445019136/img/6O84ail7EyFegB3d.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129660174445019136/vid/avc1/480x270/lnnmzRY8ibqNospL.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129660174445019136/vid/avc1/640x360/qmGkIZCMOCMAMtKJ.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129660174445019136/vid/avc1/1280x720/HaeUwTnGeu2I2zQj.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129660174445019136/vid/avc1/1920x1080/4yvT1cmXHnSrlWhS.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 18088
+    }
+   ],
    "ref": {
     "id": "2129660679951192152",
     "author_id": "2603928967",
     "username": "01Ananto",
-    "name": "🅰️nanto Mohammad",
-    "created_at": "2026-12-06T19:34:07.000Z"
+    "name": "Ananto Mohammad",
+    "created_at": "2026-12-06T19:34:07.000Z",
+    "conversation_id": "2129660679951192152"
    }
   },
   {
@@ -522,11 +838,13 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129739750156185613",
    "kind": "repost",
-   "text": "Our $6.25 billion gift puts $250 to work for 25 million American children, reaching:\n\nNearly 3 in 4 children born from 2016–2024 🇺🇸\n\nNearly 90% of children living in poverty ❤️\n\nNearly 80% of all ZIP codes 📍\n\nOver 90% of children in rural communities and small towns 🌾\n\nFrom",
-   "urls": [],
+   "text": "Our $6.25 billion gift puts $250 to work for 25 million American children, reaching:\n\nNearly 3 in 4 children born from 2016–2024 🇺🇸\n\nNearly 90% of children living in poverty ❤️\n\nNearly 80% of all ZIP codes 📍\n\nOver 90% of children in rural communities and small towns 🌾\n\nFrom America’s poorest communities to the heart of the middle class, we’re expanding opportunity and ownership.\n\nEvery child deserves a financial head start and the opportunity to participate in the extraordinary power of American capitalism.\n\nStart early. Dream big. Let compounding do its magic.\n\nClaim your child’s account: https://investamerica.org/",
+   "urls": [
+    "https://investamerica.org/"
+   ],
    "metrics": {
-    "likes": 2595,
-    "reposts": 421,
+    "likes": 2605,
+    "reposts": 422,
     "replies": 162,
     "quotes": 32
    },
@@ -536,7 +854,8 @@
     "author_id": "58560480",
     "username": "MichaelDell",
     "name": "Michael Dell 🇺🇸",
-    "created_at": "2026-12-06T17:11:43.000Z"
+    "created_at": "2026-12-06T17:11:43.000Z",
+    "conversation_id": "2129624842093670795"
    }
   },
   {
@@ -549,11 +868,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129739652106215476",
    "kind": "repost",
-   "text": "Why does Lewis Hamilton have all these homes when there are starving children in the world? https://t.co/RPCauHoh7J https://t.co/FHbhyMpIxi",
+   "text": "Why does Lewis Hamilton have all these homes when there are starving children in the world?",
    "urls": [],
    "metrics": {
-    "likes": 6953,
-    "reposts": 842,
+    "likes": 6959,
+    "reposts": 843,
     "replies": 238,
     "quotes": 63
    },
@@ -569,12 +888,18 @@
    "ref": {
     "id": "2129594938127950315",
     "author_id": "1308211178",
-    "username": "",
-    "name": "",
+    "username": "Teslarati",
+    "name": "TESLARATI",
     "created_at": "2026-12-06T15:12:53.000Z",
+    "conversation_id": "2129594938127950315",
     "quote": {
      "id": "2129579393140052387",
-     "unavailable": true
+     "author_id": "1308211178",
+     "username": "Teslarati",
+     "name": "TESLARATI",
+     "created_at": "2026-12-06T14:11:07.000Z",
+     "text": "Lewis Hamilton has been added to the ever-growing list of celebrity numbskulls",
+     "conversation_id": "2129579393140052387"
     }
    }
   },
@@ -616,11 +941,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129734175406358710",
    "kind": "repost",
-   "text": "USAID:\n\nTaking from the poor\n\nTo give to the rich https://t.co/csBrZHMEUZ",
+   "text": "USAID:\n\nTaking from the poor\n\nTo give to the rich",
    "urls": [],
    "metrics": {
-    "likes": 3745,
-    "reposts": 795,
+    "likes": 3757,
+    "reposts": 797,
     "replies": 197,
     "quotes": 24
    },
@@ -631,9 +956,15 @@
     "username": "BasedMikeLee",
     "name": "Mike Lee",
     "created_at": "2026-12-06T23:05:53.000Z",
+    "conversation_id": "2129713971397554528",
     "quote": {
      "id": "2129348707510546494",
-     "unavailable": true
+     "author_id": "1599510806680535042",
+     "username": "MikeBenzCyber",
+     "name": "Mike Benz",
+     "created_at": "2026-12-05T22:54:27.000Z",
+     "text": "There are 1,911,486 emails between USAID and the Gates Foundation.",
+     "conversation_id": "2129348707510546494"
     }
    }
   },
@@ -662,7 +993,44 @@
     "username": "DataRepublican",
     "name": "DataRepublican (small r)",
     "created_at": "2026-12-06T18:16:07.000Z",
-    "text": "🚨🚨PROJECTION: Bill Gates says DOGE didn’t read the grants. Turns out, he didn’t.🚨\n\nImagine my surprise when I started researching the Gates Foundation and found out that Bill Gates’s go-to example of DOGE incompetence was condoms in Mozambique.\n\nGuess what? I am the source of https://t.co/azuUzjw8n5"
+    "text": "🚨🚨PROJECTION: Bill Gates says DOGE didn’t read the grants. Turns out, he didn’t.🚨\n\nImagine my surprise when I started researching the Gates Foundation and found out that Bill Gates’s go-to example of DOGE incompetence was condoms in Mozambique.\n\nGuess what? I am the source of the Mozambique grant story. In a couple of minutes, Gates got a bunch of basic facts wrong:\n\n•That DOGE was involved\n•That a mix-up happened at all at the White House\n•That the award was cancelled (it wasn’t)\n•That there wasn’t actually money going to reproductive health in the Gaza Strip, which @Oilfield_Rando found\n\nGates exhibits the exact same incompetence he alleges of DOGE. It’s all projection.\n\nPlease correct the record, @BillGates. And while at it, @NickKristof please retract your post on this claim.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2129641000608092160/vid/avc1/1920x1080/LDuGH_uarfik1XBB.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129641000608092160/img/gjhnPfZcOekHiJHi.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2129641000608092160/vid/avc1/480x270/su7p8IZzrroVWYni.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129641000608092160/vid/avc1/640x360/PNm_EVlAUcJxjIc8.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129641000608092160/vid/avc1/1280x720/RH_LLomGurcNEywt.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129641000608092160/vid/avc1/1920x1080/LDuGH_uarfik1XBB.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 162233
+     }
+    ],
+    "conversation_id": "2129641047630508397"
    }
   },
   {
@@ -699,12 +1067,12 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129732350837723600",
    "kind": "repost",
-   "text": "“Nvidia has been a good corporate citizen.”\n\nTodd Blanche, Attorney General https://t.co/Vwggk6b14k",
+   "text": "“Nvidia has been a good corporate citizen.”\n\nTodd Blanche, Attorney General",
    "urls": [],
    "metrics": {
-    "likes": 2237,
+    "likes": 2252,
     "reposts": 247,
-    "replies": 93,
+    "replies": 94,
     "quotes": 19
    },
    "partial": true,
@@ -743,7 +1111,8 @@
     "author_id": "340387261",
     "username": "GavinSBaker",
     "name": "Gavin Baker",
-    "created_at": "2026-12-06T23:56:23.000Z"
+    "created_at": "2026-12-06T23:56:23.000Z",
+    "conversation_id": "2129726677806899244"
    }
   },
   {
@@ -756,10 +1125,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129730487601996118",
    "kind": "repost",
-   "text": "I was one of the first to take @elonmusk’s side. And have done so for eight years. Elon made the decision 10 years ago when he put cameras in the Model 3 and no LiDAR.\n\nReading the comments here and see how uninformed most still are.\n\nAnd proves again that most have no clue about https://t.co/ET2GKmsfIh",
+   "text": "I was one of the first to take @elonmusk’s side. And have done so for eight years. Elon made the decision 10 years ago when he put cameras in the Model 3 and no LiDAR.\n\nReading the comments here and see how uninformed most still are.\n\nAnd proves again that most have no clue about AI’s capabilities. Even those who work inside the industry often turn out to be wrong.\n\nGet a ride in a Cybercab. You will see camera only is a better approach. Smoother. Safer. Cheaper.\n\n@Heaney555 is right.",
    "urls": [],
    "metrics": {
-    "likes": 1295,
+    "likes": 1301,
     "reposts": 141,
     "replies": 77,
     "quotes": 8
@@ -771,9 +1140,23 @@
     "username": "Scobleizer",
     "name": "Robert Scoble",
     "created_at": "2026-12-06T23:26:42.000Z",
+    "conversation_id": "2129719209156591937",
     "quote": {
      "id": "2129561234336882689",
-     "unavailable": true
+     "author_id": "166717858",
+     "username": "Heaney555",
+     "name": "David Heaney",
+     "created_at": "2026-12-06T12:58:58.000Z",
+     "text": "It should be obvious by now, to anyone paying attention, that Waymo was the Blackberry of robotaxis and Tesla Cybercab is the iPhone.\n\n(LiDAR is the physical keyboard almost everyone thought was necessary)",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY24p_LXEAEHVtA.jpg",
+       "width": 1229,
+       "height": 1387
+      }
+     ],
+     "conversation_id": "2129561234336882689"
     }
    }
   },
@@ -787,21 +1170,58 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129719145511965159",
    "kind": "repost",
-   "text": "Hugging Face CEO Clem Delangue on Nvidia acquiring his company amid investigations:\n\n@margbrennan: “Given the controversy, do you still trust Nvidia with your company?”\n\nDelangue: “Yeah, we do. I mean, for me, and I think a lot of people, this whole thing sounds kind of like a https://t.co/QZ2gwNnjeL",
+   "text": "Hugging Face CEO Clem Delangue on Nvidia acquiring his company amid investigations:\n\n@margbrennan: “Given the controversy, do you still trust Nvidia with your company?”\n\nDelangue: “Yeah, we do. I mean, for me, and I think a lot of people, this whole thing sounds kind of like a lot right now. It's almost like, you know, a smear campaign, character assassination…almost kind of like trial by headlines, not really based on facts.”",
    "urls": [],
    "metrics": {
-    "likes": 4801,
+    "likes": 4807,
     "reposts": 743,
-    "replies": 242,
-    "quotes": 63
+    "replies": 243,
+    "quotes": 64
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129622776537313280/vid/avc1/1920x1080/tyRF3v1m2hya8qCq.mp4?tag=16",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129622776537313280/img/vnInN6ANCfX9KETN.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129622776537313280/vid/avc1/480x270/EdKYGAMz028aPF7u.mp4?tag=16",
+       "w": 480,
+       "h": 270,
+       "br": 288000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129622776537313280/vid/avc1/640x360/0hMpSsfhFkM0Gmac.mp4?tag=16",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129622776537313280/vid/avc1/1280x720/Zz-50y_tdeys0QAH.mp4?tag=16",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129622776537313280/vid/avc1/1920x1080/tyRF3v1m2hya8qCq.mp4?tag=16",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 72605
+    }
+   ],
    "ref": {
     "id": "2129622815192105429",
     "author_id": "205392468",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-06T17:03:40.000Z"
+    "username": "FaceTheNation",
+    "name": "Face The Nation",
+    "created_at": "2026-12-06T17:03:40.000Z",
+    "conversation_id": "2129622815192105429"
    }
   },
   {
@@ -853,7 +1273,16 @@
     "username": "GavinSBaker",
     "name": "Gavin Baker",
     "created_at": "2026-12-06T22:51:17.000Z",
-    "text": "Training spend is going to accelerate given these loss curves even if the cost of the final pretraining run asymptotes to zero.\n\nThe expense is not in the final run, it’s in all of the experimentation and ablation to get there. Experiments drive AI progress and experiments are https://t.co/DQnOluzH5f"
+    "text": "Training spend is going to accelerate given these loss curves even if the cost of the final pretraining run asymptotes to zero.\n\nThe expense is not in the final run, it’s in all of the experimentation and ablation to get there. Experiments drive AI progress and experiments are compute intensive. RSI is going to amplify all of this by massively amplifying the number of experiments that labs can/should run.\n\nThe ROI on training is going up and spend is following.\n\nHence Elon seeing rental prices for large coherent GPU clusters increase rapidly.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY4-JtjbsAA49Qk.jpg",
+      "width": 1100,
+      "height": 619
+     }
+    ],
+    "conversation_id": "2129710296076026308"
    }
   },
   {
@@ -881,7 +1310,16 @@
     "username": "altcap",
     "name": "Brad Gerstner",
     "created_at": "2026-12-06T22:32:29.000Z",
-    "text": "Update: 3 MILLION kids 530A | Trump Accts claimed in last 7 days.  Huge bi-partisan momentum.  Every parent wants their kid’s shares of @SpaceX for Christmas. Download app or claim at https://t.co/SxTlwzYnBd. Every child a shareholder in America!  🇺🇸🤍🚀 https://t.co/J4PmvVKdd4"
+    "text": "Update: 3 MILLION kids 530A | Trump Accts claimed in last 7 days.  Huge bi-partisan momentum.  Every parent wants their kid’s shares of @SpaceX for Christmas. Download app or claim at https://trumpaccount.com. Every child a shareholder in America!  🇺🇸🤍🚀",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY474e7bcAABsKH.jpg",
+      "width": 960,
+      "height": 742
+     }
+    ],
+    "conversation_id": "2129705566436204876"
    }
   },
   {
@@ -918,13 +1356,13 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129705199120044360",
    "kind": "repost",
-   "text": "This is really fucked up and wrong. https://t.co/DtRtfXOM7f",
+   "text": "This is really fucked up and wrong.",
    "urls": [],
    "metrics": {
-    "likes": 19150,
-    "reposts": 2764,
+    "likes": 19183,
+    "reposts": 2769,
     "replies": 579,
-    "quotes": 83
+    "quotes": 84
    },
    "partial": true,
    "ref": {
@@ -933,9 +1371,23 @@
     "username": "chamath",
     "name": "Chamath Palihapitiya",
     "created_at": "2026-12-06T19:17:20.000Z",
+    "conversation_id": "2129656456303784393",
     "quote": {
      "id": "2129432431388410344",
-     "unavailable": true
+     "author_id": "1099579684981944320",
+     "username": "WallStreetApes",
+     "name": "Wall Street Apes",
+     "created_at": "2026-12-06T04:27:09.000Z",
+     "text": "WOW 🚨 The Gates Foundation pays to run an ENTIRE SECTION of The Guardian, directly involved in pushing USAID and targeting Elon Musk\n\nBill Gates has paid off The Guardian with OVER $17 MILLION DOLLARS\n\nThe Bill Gates funded section ran at least 21 stories since Jan 2025 framing the USAID cuts as deadly, and the grant was active the whole time. Here are the headlines they ran\n\n- Deaths predicted amid the chaos of Elon Musk's shutdown of USAid, Feb 4, 2025\n- Charities reeling from USAid freeze warn of 'life or death' effects, Jan 28, 2025\n- Obama and Bush call Trump's USAID closure a 'travesty' as report warns of 14 million extra deaths, Jul 1, 2025\n- Aid cuts could cause 22m avoidable deaths by 2030, study finds, Feb 3, 2026\n- Trump's aid cuts in east Africa led to unwanted abortion and babies being born with HIV, Sep 3, 2025\n\nEach story is badged \"Supported by theguardian. org,\" and the section's about page says that support \"comes to theguardian. org from the Gates Foundation.\"\n\nTHIS is how the media works. Is all paid for fake headlines\n\nA 2023 grant to the Guardian's charity arm pays for its Global Development section, so it can \"continue its positive influence on priority audiences on key foundation strategic topics.\" Those are the foundation's own words. The 44 month grant is still active through April 2027.\n\nHere are the payments:\n\n- $4,300,000 in August 2023 to theguardian. org \"to continue operating The Guardian Global Development vertical\"\n- $4,575,000 total to theguardian. org, the paper's charity arm, across 3 grants\n- $12,779,391 to Guardian News & Media across 5 grants\n\n$17,354,391 total to The Guardian across 8 grants\n\nIt’s one giant money laundering operation held together by paid for fake media",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY098LRaMAAn8S0.jpg",
+       "width": 2700,
+       "height": 1760
+      }
+     ],
+     "conversation_id": "2129432431388410344"
     }
    }
   },
@@ -964,7 +1416,38 @@
     "username": "ZhouTalks",
     "name": "周周聊搞钱",
     "created_at": "2026-12-06T16:20:36.000Z",
-    "text": "🚨突发！大反转！老黄危机解除！\n\n3天前，国会山还在喊着要把老黄送进监狱； 今天，美国司法部长直接在全美王牌节目里给英伟达发了“良民证”！ https://t.co/Ms2um8g2LS"
+    "text": "🚨突发！大反转！老黄危机解除！\n\n3天前，国会山还在喊着要把老黄送进监狱； 今天，美国司法部长直接在全美王牌节目里给英伟达发了“良民证”！\n\n前两天，舆论场简直要把老黄生吞活剥。先是传出被司法部传唤，接着老黄在听证会上实话实说了一句“我不否认存在走私”，伊丽莎白·沃伦这帮政客立刻扑上来喊着要公诉，恨不得把引领 AI 时代的天才当成罪犯按在地上摩擦。\n\n结果在 NBC 王牌节目《Meet the Press》上，主持人直球拷问司法部长托德·布兰奇：“看过听证会了，你觉得黄仁勋违法了吗？”\n\n布兰奇直接一盆冰水，把国会山浇了个透心凉：\n\n原来司法部查的根本不是英伟达，而是倒卖服务器的走私犯，所谓“传唤”只是请老黄协助查案！\n\n更离谱的是，遵守法规本是下游公司的义务，走私分子为了绕过审查，不仅伪造文件，甚至拿完全造假的照片去骗英伟达，假装自己绝对合规。\n\n听听这有多荒唐：老黄踏踏实实做产品、搞合规，被人拿假照片骗得团团转，自己才是冤大头；政客不抓骗子，反倒揪着受害者喊打喊杀！\n\n最后，布兰奇当着全美镜头一锤定音：“我们没有证据表明英伟达违反美国刑法。他们是一家负责任的良好企业公民，该配合的都做到了。”\n\n真是太解气了！华盛顿管不住黑产走私，就专挑科技天才演戏赚流量。好在司法部没跟着发疯，一巴掌拍碎了这场政治闹剧。\n\n想靠泼脏水把老黄拉下马？这回彻底踢到铁板了！",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2129611817014222848/vid/avc1/720x1280/u_wBsEDLFoFJNBtA.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129611817014222848/img/3nWC1n3JzVIsg0bf.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2129611817014222848/vid/avc1/320x568/llr-viCNY5ijI1YW.mp4",
+        "w": 320,
+        "h": 568,
+        "br": 632000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129611817014222848/vid/avc1/480x852/Mv1XL4W0fgEWnn5g.mp4",
+        "w": 480,
+        "h": 852,
+        "br": 950000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129611817014222848/vid/avc1/720x1280/u_wBsEDLFoFJNBtA.mp4",
+        "w": 720,
+        "h": 1280,
+        "br": 2176000
+       }
+      ],
+      "width": 720,
+      "height": 1280,
+      "duration_ms": 99466
+     }
+    ],
+    "conversation_id": "2129611976880148682"
    }
   },
   {
@@ -992,10 +1475,24 @@
     "username": "kane",
     "name": "Kane 謝凱堯",
     "created_at": "2026-12-06T07:33:56.000Z",
-    "text": "\"we're not going to pit racial groups against each other\"\n\nGreat! That would be awesome. Which group is the one not getting with the program? https://t.co/JZUa4bDZDp https://t.co/HbBIGhFXaQ",
+    "text": "\"we're not going to pit racial groups against each other\"\n\nGreat! That would be awesome. Which group is the one not getting with the program?",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY1uFxIbwAAnIYX.jpg",
+      "width": 1192,
+      "height": 832
+     }
+    ],
+    "conversation_id": "2129479438396178765",
     "quote": {
      "id": "2129402184819491249",
-     "unavailable": true
+     "author_id": "1084468387491790848",
+     "username": "Victorshi2020",
+     "name": "Victor Shi",
+     "created_at": "2026-12-06T02:26:57.000Z",
+     "text": "Alright so what we’re not going to do is pit racial groups against each other. The antidote to racism & hate is solidarity  through & through. The same people who want immigrants & minorities gone are the same people who want us fighting with each other. Don’t fall for it.",
+     "conversation_id": "2129402184819491249"
     }
    }
   },
@@ -1009,11 +1506,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129691517203685861",
    "kind": "repost",
-   "text": "Just a reminder:\n\nThis so-called philanthropist exchanged 542 emails with Jeffrey Epstein. https://t.co/9F7IGpCIBG",
+   "text": "Just a reminder:\n\nThis so-called philanthropist exchanged 542 emails with Jeffrey Epstein.",
    "urls": [],
    "metrics": {
-    "likes": 6714,
-    "reposts": 2092,
+    "likes": 6730,
+    "reposts": 2096,
     "replies": 373,
     "quotes": 99
    },
@@ -1031,7 +1528,8 @@
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-06T18:28:40.000Z"
+    "created_at": "2026-12-06T18:28:40.000Z",
+    "conversation_id": "2129644206499234187"
    }
   },
   {
@@ -1044,11 +1542,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129691432227127414",
    "kind": "repost",
-   "text": "Full duration six-engine static fire with Starship 43 https://t.co/fgsNfw4gMf",
+   "text": "Full duration six-engine static fire with Starship 43",
    "urls": [],
    "metrics": {
-    "likes": 14941,
-    "reposts": 1630,
+    "likes": 14952,
+    "reposts": 1631,
     "replies": 482,
     "quotes": 232
    },
@@ -1100,7 +1598,8 @@
     "author_id": "34743251",
     "username": "SpaceX",
     "name": "SpaceX",
-    "created_at": "2026-12-06T17:15:49.000Z"
+    "created_at": "2026-12-06T17:15:49.000Z",
+    "conversation_id": "2129625872361525345"
    }
   },
   {
@@ -1128,10 +1627,32 @@
     "username": "KatieMiller",
     "name": "Katie Miller",
     "created_at": "2026-12-06T20:11:23.000Z",
-    "text": "I can now control my kitchen appliances from Grok @Bot.\n\nWith one text, I can turn the oven on and it alerts me when it’s preheated.\n\nIn the mornings, I text the bot so the oven is ready when I come downstairs.\n\nI set a nightly routine so it preheats at the same time every https://t.co/j7az96dapB https://t.co/VnMlZ9ZRF0",
+    "text": "I can now control my kitchen appliances from Grok @Bot.\n\nWith one text, I can turn the oven on and it alerts me when it’s preheated.\n\nIn the mornings, I text the bot so the oven is ready when I come downstairs.\n\nI set a nightly routine so it preheats at the same time every night for dinner. With four kids and lots of chaos, it helps keep everything running on time.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY4boZeWcAAu3e9.jpg",
+      "width": 1320,
+      "height": 1382
+     }
+    ],
+    "conversation_id": "2129670058100265382",
     "quote": {
      "id": "2129577714159853586",
-     "unavailable": true
+     "author_id": "240504013",
+     "username": "KatieMiller",
+     "name": "Katie Miller",
+     "created_at": "2026-12-06T14:04:27.000Z",
+     "text": "Sunday breakfast: steak, cheddar frittata, fruit, avocado, lemon raspberry sourdough\n\nnothing quite like a loud house with little voices before 9am.",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY3Ho8kXYAAPuMv.jpg",
+       "width": 1796,
+       "height": 2048
+      }
+     ],
+     "conversation_id": "2129577714159853586"
     }
    }
   },
@@ -1145,24 +1666,68 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129659104264376583",
    "kind": "repost",
-   "text": "Bill Gates will go down as the biggest net negative in human history.\n\nAnd Steve Jobs saw it back in 1995.\n\n\"The only problem with Microsoft is they just have no taste.\"\n\nA lot of people read it as a designer's jab.\nTo me, it was a diagnosis of a civilization.\nTo understand it, https://t.co/RrXTKgFXEV https://t.co/kBW3g2aBRT",
+   "text": "Bill Gates will go down as the biggest net negative in human history.\n\nAnd Steve Jobs saw it back in 1995.\n\n\"The only problem with Microsoft is they just have no taste.\"\n\nA lot of people read it as a designer's jab.\nTo me, it was a diagnosis of a civilization.\nTo understand it, you have to go back to IBM.\n\nJobs wanted to kill IBM.\nNot because it was a competitor, but because IBM embodied bureaucracy: the grey, the conformist, the organization that crushes the individual.\nThe Mac was a declaration of war on that world.\n\nAnd who took over from IBM?\nBill Gates.\nHe launched on the IBM rocket with MS-DOS, then he became IBM.\nBureaucracy is the most evil thing there is.\nIt's almost always the same story.\nPeople with zero creativity, unable to build anything, who instead of accepting their place turn to regulatory capture.\nThose who can't create end up regulating those who do.\nAnd they make everyone's life miserable.\n\nBill Gates never had any taste, any relationship with beauty.\nTo me, he's a nerd who never got over middle school, and came out of it with a deep contempt for humanity.\nSomeone who can't feel beauty can't feel culture.\nAnd someone who can't feel culture can't feel Western civilization.\nAthens. Rome. The cathedrals. The Renaissance.\nYou don't protect what you can't feel.\n\nHis project, at its core, is a grey, managed, optimized world with no transcendence.\nTo me, it's a project to destroy Western civilization.\n\nThat's why what Elon is doing to him makes me optimistic.\nHis Tesla short has already cost him billions, and Elon says it could end up bankrupting him.\nIt won't fix everything.\nBut it'll be a great first domino.\nWe need to bring back beauty.\nTranscendence.\nCulture.\n\nA connection to something greater than ourselves.\n\nJobs started this fight.\nIt's on us to finish it.",
    "urls": [],
    "metrics": {
-    "likes": 11065,
-    "reposts": 2258,
+    "likes": 11081,
+    "reposts": 2261,
     "replies": 491,
     "quotes": 132
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129627613131837441/vid/avc1/960x720/ajAho9bG3VkIVJXL.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129627613131837441/img/BSvoFWUl2BgbPSIR.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129627613131837441/vid/avc1/360x270/dUBnmU1CVpV-89Sz.mp4",
+       "w": 360,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129627613131837441/vid/avc1/480x360/b64RMkoPvti2dJy0.mp4",
+       "w": 480,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129627613131837441/vid/avc1/960x720/ajAho9bG3VkIVJXL.mp4",
+       "w": 960,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 960,
+     "height": 720,
+     "duration_ms": 214134
+    }
+   ],
    "ref": {
     "id": "2129627645889437785",
     "author_id": "1874492187070615552",
     "username": "brivael",
     "name": "Brivael Le Pogam",
     "created_at": "2026-12-06T17:22:52.000Z",
+    "conversation_id": "2129627645889437785",
     "quote": {
      "id": "2129165205338788268",
-     "unavailable": true
+     "author_id": "1874492187070615552",
+     "username": "brivael",
+     "name": "Brivael Le Pogam",
+     "created_at": "2026-12-05T10:45:17.000Z",
+     "text": "I think Bill Gates is, in large part, the reason young people hate capitalism.\n\nNot because he's rich. Because he showed an entire generation the worst version of it and called it success.\n\nThere are two kinds of capitalism, and we keep confusing them. The first is value creation: you build something better, people choose it freely, and you get rich because you made their lives better. The second is crony capitalism: you get big, and then you use your size, your lawyers and your friends in government to make sure nobody can ever do to you what you did to others. Regulatory capture. Moats made of law instead of product.\n\nBill Gates is the textbook case of the second.\n\nGo back to the 90s. Apple shows the world the graphical interface. Microsoft licenses pieces of it in 1985, ships a Windows that looks more and more like a Mac, and wins the lawsuit on that license. Years later, the antitrust trial shows that Microsoft threatened to kill Office for Mac to pressure Apple over browsers. Then in 1997 Microsoft \"saves\" Apple with $150M, and part of the deal makes Internet Explorer the default browser on the Mac. Even the rescue was a leverage play.\n\nThen Netscape. A small company builds the browser that opens the web to everyone. Microsoft doesn't answer with a better product. It bundles Internet Explorer for free into Windows, which runs on roughly 90% of the world's PCs, and leans on PC makers so they can't push anything else. A US federal court ruled that Microsoft had illegally maintained its monopoly. By then Netscape had already been sold off.\n\nAnd here's the part everyone forgets. In 1995, Microsoft had one lobbyist in Washington. One. Once the Justice Department came knocking, that turned into dozens of lobbyists, millions a year, think tanks, front groups and political donations. The goal wasn't to build anything. It was to protect what they had already locked down.\n\nThat's the model: win once, then lock the door behind you.\n\nNow let me tell you about the other kind. Pure value creation. Elon Musk.\n\nOne simple example: patents. In 2014, Musk took down the wall of Tesla patents in the company lobby and published a post called \"All Our Patent Are Belong To You.\" Tesla would not sue anyone who used its technology in good faith. His reasoning was that a patent is basically a lottery ticket to a lawsuit. If your mission is to move the world to electric cars, you don't hoard the tech. You hand it out and win by moving faster.\n\nSame with government. SpaceX sells to the government, massively. But look at how it got in. In 2014, the Air Force was handing billions in national security launches to a Boeing-Lockheed monopoly with no competition. Musk didn't ask for a seat at the cartel's table. He sued to open the market, then won contracts by being dramatically cheaper. Today anyone who builds a better rocket can compete. One opened the door. The other locked it.\n\nThe clearest tell came in 2021. In the middle of a pandemic, Bill Gates was asked on Sky News whether lifting patent protections on Covid vaccines would help. His answer: \"No.\" His foundation also reportedly encouraged Oxford, which wanted to make its vaccine open, to sign an exclusive deal with AstraZeneca instead.\n\nOne man frees his patents to speed up the world. The other defends patents in the middle of a pandemic. That tells you everything.\n\nSo when a 20-year-old looks at capitalism and sees monopolies, lobbyists and billionaires lecturing them from Davos, they're not wrong about what they see. They're wrong about what it's called. That's not capitalism. That's cronyism dressed up as capitalism.\n\nThe world doesn't have a capitalism problem. It has a Bill Gates problem at every level: every incumbent that would rather lobby than build, every company that sues instead of shipping, every regulator captured by the people it's supposed to watch.\n\nWe need fewer Gates and more Musks. Fewer people who get rich by closing doors, more people who get rich by building things so good the doors stop mattering.\n\nStop treating Bill Gates as the moral voice of humanity. Look at the record. He deserves a red card, not a microphone. Back the builders.",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYxQaEPXwAAmOof.jpg",
+       "width": 1200,
+       "height": 900
+      }
+     ],
+     "conversation_id": "2129165205338788268"
     }
    }
   },
@@ -1176,10 +1741,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129659058160345591",
    "kind": "repost",
-   "text": "hall of fame post https://t.co/Ra0nTUpCks https://t.co/J99U5Jkcak",
+   "text": "hall of fame post",
    "urls": [],
    "metrics": {
-    "likes": 2862,
+    "likes": 2864,
     "reposts": 224,
     "replies": 110,
     "quotes": 19
@@ -1199,9 +1764,29 @@
     "username": "ArthurMacwaters",
     "name": "Arthur MacWaters",
     "created_at": "2026-12-06T18:38:26.000Z",
+    "conversation_id": "2129646665951010896",
     "quote": {
      "id": "2129635142289473966",
-     "unavailable": true
+     "author_id": "1317327383628705793",
+     "username": "ArthurMacwaters",
+     "name": "Arthur MacWaters",
+     "created_at": "2026-12-06T17:52:39.000Z",
+     "text": "call me jaded but i’m not really surprised by legacy media being rosy about Bill Gates and USAID given both donated **millions** to them. basic stuff there.\n\nbut, like, still kinda shocking that they totally overlook his Epstein relationship.\n\nwhat are we even doing here?",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY37ae6aYAAT3lQ.jpg",
+       "width": 687,
+       "height": 1200
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HY374F4aEAAtwFC.jpg",
+       "width": 1040,
+       "height": 2048
+      }
+     ],
+     "conversation_id": "2129635142289473966"
     }
    }
   },
@@ -1230,10 +1815,16 @@
     "username": "brivael",
     "name": "Brivael Le Pogam",
     "created_at": "2026-12-06T14:58:55.000Z",
-    "text": "Bill Gates is the greatest con man in human history, and his downfall will spark a renaissance across the entire West. https://t.co/PxOm1Q0rXv",
+    "text": "Bill Gates is the greatest con man in human history, and his downfall will spark a renaissance across the entire West.",
+    "conversation_id": "2129591422101909966",
     "quote": {
      "id": "2129582815436259561",
-     "unavailable": true
+     "author_id": "1818311005698678784",
+     "username": "XFreeze",
+     "name": "X Freeze",
+     "created_at": "2026-12-06T14:24:43.000Z",
+     "text": "Anyone care to explain how Bill Gates, a man with deep ties to Jeffrey Epstein, suddenly started caring about the welfare of children?\n\nRight when USAID couldn't even justify its own spending\n\nYou can’t make this up",
+     "conversation_id": "2129582815436259561"
     }
    }
   },
@@ -1274,21 +1865,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129656609173299392",
    "kind": "repost",
-   "text": "USAID was mostly tax fraud! It was important to stop it and maybe restart some aid without all the overhead, salaries and other bullshit. 80 to 90% of all aid and money spend for NGO's never reach people in need or danger!\nGates is a money driven mogul talking like he is Jesus https://t.co/C8Z1cEzjDy",
+   "text": "USAID was mostly tax fraud! It was important to stop it and maybe restart some aid without all the overhead, salaries and other bullshit. 80 to 90% of all aid and money spend for NGO's never reach people in need or danger!\nGates is a money driven mogul talking like he is Jesus and the left media loves him - but there is a reason why Warren Edward Buffett pulled all his money from him. Because his a bullshit actor like his daughter (who tanked a lot of money with her shady business).\nAfter CITIZEN VIGILANTE 2 it is time for Bill Williamson in RAMPAGE 4 to take care of the Epstein List. Goodbye Prinz Andrew, Bill Gates, Bill Clinton and the other child fuckers!",
    "urls": [],
    "metrics": {
-    "likes": 1715,
+    "likes": 1717,
     "reposts": 285,
     "replies": 109,
     "quotes": 15
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY4BS3WWYAAjkFJ.jpg",
+     "width": 868,
+     "height": 1306
+    }
+   ],
    "ref": {
     "id": "2129641382675370053",
     "author_id": "1996612581424062464",
     "username": "BollFILMS",
     "name": "uwe boll",
-    "created_at": "2026-12-06T18:17:27.000Z"
+    "created_at": "2026-12-06T18:17:27.000Z",
+    "conversation_id": "2129641382675370053"
    }
   },
   {
@@ -1316,7 +1916,16 @@
     "username": "WallStreetMav",
     "name": "Wall Street Mav",
     "created_at": "2026-12-06T18:10:57.000Z",
-    "text": "Bill Gates is clearly using his foundation to buy protection and favorable soft ball news media interviews.\n\nThey avoid asking him any uncomfortable questions because they want the donations to continue to fund their money losing “news” media business.\n\nThey should be required to https://t.co/bcE0HVscd8"
+    "text": "Bill Gates is clearly using his foundation to buy protection and favorable soft ball news media interviews.\n\nThey avoid asking him any uncomfortable questions because they want the donations to continue to fund their money losing “news” media business.\n\nThey should be required to disclose that they accepted his money when interviewing Bill Gates.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY3_6k_WUAAw2tQ.jpg",
+      "width": 1125,
+      "height": 850
+     }
+    ],
+    "conversation_id": "2129639747748266255"
    }
   },
   {
@@ -1341,13 +1950,27 @@
    "ref": {
     "id": "2129574797591867442",
     "author_id": "1855995202001092608",
-    "username": "",
-    "name": "",
+    "username": "Big_Picture_89",
+    "name": "The Big Picture",
     "created_at": "2026-12-06T13:52:51.000Z",
-    "text": "In ~30 days one single SpaceX data center will have more AI compute than the entire European Union COMBINED.\n\nThis is how far behind the EU is. A single SpaceX building has more compute than the entire continent.\n\nThey know this, and now Macron is calling for Europe to break up https://t.co/AZQ5IX1yxx https://t.co/udHrdPTBsR",
+    "text": "In ~30 days one single SpaceX data center will have more AI compute than the entire European Union COMBINED.\n\nThis is how far behind the EU is. A single SpaceX building has more compute than the entire continent.\n\nThey know this, and now Macron is calling for Europe to break up American AI companies via antitrust.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY3E_czXsAEngZ1.jpg",
+      "width": 2048,
+      "height": 1582
+     }
+    ],
+    "conversation_id": "2129574797591867442",
     "quote": {
      "id": "2129507934644396418",
-     "unavailable": true
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-12-06T09:27:10.000Z",
+     "text": "Colossus 2 will be ~double that number within ~30 days https://twitter.com/teslaownerssv/status/2129482666055434367",
+     "conversation_id": "2129507934644396418"
     }
    }
   },
@@ -1376,7 +1999,16 @@
     "username": "kevinnbass",
     "name": "Kevin Bass",
     "created_at": "2026-12-06T16:54:51.000Z",
-    "text": "From 1994 to 2024 -- over a full generation -- Bill Gates has spent half a billion dollars buying off Western journalism.\n\nThat is why Elon Musk is demonized and Bill Gates is treated as untouchable and above the law in the press.\n\nBill Gates purchased the journalists. https://t.co/2S1B1kJkXn https://t.co/OYZsnrZIUF",
+    "text": "From 1994 to 2024 -- over a full generation -- Bill Gates has spent half a billion dollars buying off Western journalism.\n\nThat is why Elon Musk is demonized and Bill Gates is treated as untouchable and above the law in the press.\n\nBill Gates purchased the journalists.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY3uV9AWoAAY_OD.jpg",
+      "width": 2013,
+      "height": 4096
+     }
+    ],
+    "conversation_id": "2129620598431322219",
     "quote": {
      "id": "2129024445419544921",
      "author_id": "44196397",
@@ -1402,21 +2034,58 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129619648366653596",
    "kind": "repost",
-   "text": "Elon Musk on the harsh reality of philanthropy and the illusion of goodness:\n\n“I agree with love of humanity, and I think we should try to do things that help our fellow human beings\n\nBut if you care about the reality of goodness rather than simply the perception of it, it's very",
+   "text": "Elon Musk on the harsh reality of philanthropy and the illusion of goodness:\n\n“I agree with love of humanity, and I think we should try to do things that help our fellow human beings\n\nBut if you care about the reality of goodness rather than simply the perception of it, it's very difficult to give away money well\n\nI have a large foundation, but I don't put my name on it. In fact, I said I don't want my name on anything\n\nThe biggest challenge I find with my foundation is trying to give money away in a way that is truly beneficial to people\n\nIt is very easy to give money away to get the appearance of goodness. It is very difficult to give money away for the reality of goodness”",
    "urls": [],
    "metrics": {
-    "likes": 4157,
+    "likes": 4160,
     "reposts": 760,
     "replies": 314,
     "quotes": 63
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/ext_tw_video/2002115441234452480/pu/vid/avc1/1080x1080/RnOnC9J7_YkMhYAo.mp4",
+     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2002115441234452480/pu/img/0684vkpdVXs-1MRX.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/ext_tw_video/2002115441234452480/pu/vid/avc1/320x320/vvJIEFxnnhvnY9qA.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/ext_tw_video/2002115441234452480/pu/vid/avc1/540x540/4eOB7YgfdQF0Z2QI.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/ext_tw_video/2002115441234452480/pu/vid/avc1/720x720/vK4ePLP3aBjmFcNw.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      },
+      {
+       "url": "https://video.twimg.com/ext_tw_video/2002115441234452480/pu/vid/avc1/1080x1080/RnOnC9J7_YkMhYAo.mp4",
+       "w": 1080,
+       "h": 1080,
+       "br": 8768000
+      }
+     ],
+     "width": 1080,
+     "height": 1080,
+     "duration_ms": 46254
+    }
+   ],
    "ref": {
     "id": "2129608157781766430",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-12-06T16:05:25.000Z"
+    "created_at": "2026-12-06T16:05:25.000Z",
+    "conversation_id": "2129608157781766430"
    }
   },
   {
@@ -1441,10 +2110,10 @@
    "ref": {
     "id": "2129594938127950315",
     "author_id": "1308211178",
-    "username": "",
-    "name": "",
+    "username": "Teslarati",
+    "name": "TESLARATI",
     "created_at": "2026-12-06T15:12:53.000Z",
-    "text": "Why does Lewis Hamilton have all these homes when there are starving children in the world? https://t.co/RPCauHoh7J https://t.co/FHbhyMpIxi",
+    "text": "Why does Lewis Hamilton have all these homes when there are starving children in the world?",
     "media": [
      {
       "type": "photo",
@@ -1453,9 +2122,15 @@
       "height": 1350
      }
     ],
+    "conversation_id": "2129594938127950315",
     "quote": {
      "id": "2129579393140052387",
-     "unavailable": true
+     "author_id": "1308211178",
+     "username": "Teslarati",
+     "name": "TESLARATI",
+     "created_at": "2026-12-06T14:11:07.000Z",
+     "text": "Lewis Hamilton has been added to the ever-growing list of celebrity numbskulls",
+     "conversation_id": "2129579393140052387"
     }
    }
   },
@@ -1469,21 +2144,58 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129619476031086791",
    "kind": "repost",
-   "text": "\"𝕏 is where CEOs, heads of state, and really the most influential people, people who are influences in real life, not online, influences, that is where they go. They don't go to Tiktok. Nobody announces anything important on Tiktok.\"\n\n一 Elon Musk https://t.co/sWHQ5Zxqae",
+   "text": "\"𝕏 is where CEOs, heads of state, and really the most influential people, people who are influences in real life, not online, influences, that is where they go. They don't go to Tiktok. Nobody announces anything important on Tiktok.\"\n\n一 Elon Musk",
    "urls": [],
    "metrics": {
-    "likes": 2891,
+    "likes": 2893,
     "reposts": 554,
     "replies": 233,
     "quotes": 49
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129559577129836544/vid/avc1/1080x1080/4AjH6iR7lVn5IHrW.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129559577129836544/img/OL9xslXVMbtRpOLd.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129559577129836544/vid/avc1/320x320/vVc8EUzz5Ey5qLJ1.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129559577129836544/vid/avc1/540x540/vlygRQBGGKxYbPpH.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129559577129836544/vid/avc1/720x720/9Tj9QM_olKRgkx5w.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129559577129836544/vid/avc1/1080x1080/4AjH6iR7lVn5IHrW.mp4",
+       "w": 1080,
+       "h": 1080,
+       "br": 8768000
+      }
+     ],
+     "width": 1080,
+     "height": 1080,
+     "duration_ms": 86981
+    }
+   ],
    "ref": {
     "id": "2129559614400397740",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-06T12:52:32.000Z"
+    "created_at": "2026-12-06T12:52:32.000Z",
+    "conversation_id": "2129559614400397740"
    }
   },
   {
@@ -1511,7 +2223,16 @@
     "username": "cb_doge",
     "name": "DogeDesigner",
     "created_at": "2026-12-06T16:22:13.000Z",
-    "text": "Here’s a chat between Elon Musk and Bill Gates.\n\nBill Gates, the man who constantly lectures the world about climate change, admits he holds a half-billion dollar short position against Tesla, the company doing more than anyone to accelerate the shift to electric vehicles. https://t.co/3zkhm9NRAO"
+    "text": "Here’s a chat between Elon Musk and Bill Gates.\n\nBill Gates, the man who constantly lectures the world about climate change, admits he holds a half-billion dollar short position against Tesla, the company doing more than anyone to accelerate the shift to electric vehicles.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY3nLIFasAAnBBy.jpg",
+      "width": 1125,
+      "height": 1125
+     }
+    ],
+    "conversation_id": "2129612385711460353"
    }
   },
   {
@@ -1524,13 +2245,15 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129618586188857504",
    "kind": "repost",
-   "text": "https://t.co/D6jiYnvajA",
-   "urls": [],
+   "text": "https://x.com/i/article/2129600843364339713",
+   "urls": [
+    "https://x.com/i/article/2129600843364339713"
+   ],
    "metrics": {
-    "likes": 7647,
+    "likes": 7651,
     "reposts": 1226,
-    "replies": 507,
-    "quotes": 570
+    "replies": 508,
+    "quotes": 571
    },
    "partial": true,
    "article_title": "The Two Frontiers of Intelligence",
@@ -1539,7 +2262,8 @@
     "author_id": "20571756",
     "username": "satyanadella",
     "name": "Satya Nadella",
-    "created_at": "2026-12-06T15:39:46.000Z"
+    "created_at": "2026-12-06T15:39:46.000Z",
+    "conversation_id": "2129601701812592963"
    }
   },
   {
@@ -1618,11 +2342,19 @@
    "text": "President Obama appointed Rajiv Shah to be USAID Administrator in 2009.\n\nHe ran agricultural development at the Gates Foundation, including its $1.5 billion Gavi pledge.\n\nUSAID gave $4 billion to Gavi.\n\nThe Gates Foundation holds a permanent seat on Gavi's board.",
    "urls": [],
    "metrics": {
-    "likes": 10422,
-    "reposts": 3603,
+    "likes": 10431,
+    "reposts": 3609,
     "replies": 271,
     "quotes": 92
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY22whdWgAAGPAA.jpg",
+     "width": 1320,
+     "height": 1569
+    }
+   ],
    "ref": {
     "id": "2129559149197574313",
     "author_id": "240504013",
@@ -1632,8 +2364,12 @@
     "conversation_id": "2129559149197574313",
     "quote": {
      "id": "2129474006092832830",
-     "unavailable": true,
-     "username": "elonmusk"
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-12-06T07:12:21.000Z",
+     "text": "USAID was a Bill Gates slush fund",
+     "conversation_id": "2129474006092832830"
     }
    }
   },
@@ -1650,7 +2386,7 @@
    "text": "Lewis Hamilton deadass gave an interview about how rich people have too much money while wearing a $400,000 watch and not talking about himself.",
    "urls": [],
    "metrics": {
-    "likes": 22297,
+    "likes": 22318,
     "reposts": 1086,
     "replies": 258,
     "quotes": 39
@@ -1658,8 +2394,8 @@
    "ref": {
     "id": "2129598042034590134",
     "author_id": "19217369",
-    "username": "",
-    "name": "",
+    "username": "neontaster",
+    "name": "Noam Blum",
     "created_at": "2026-12-06T15:25:13.000Z",
     "conversation_id": "2129598042034590134"
    }
@@ -1712,6 +2448,42 @@
     "name": "DogeDesigner",
     "created_at": "2026-12-06T13:55:33.000Z",
     "text": "ELON MUSK: Bill Gates is not strong in the sciences. He also called long-range electric trucks impossible while Pepsi was already using them.\n\n“You’d think he’d be really quite strong in the sciences. But actually, my direct conversations with him … he is not strong in the sciences. … He came to visit me at the Tesla Gigafactory in Austin and was telling me that it’s impossible to have a long-range semi truck. And I was like, ‘Well, but we literally have them. And you can drive them and Pepsi is literally using them right now. … You can send a trusted person to drive the truck and verify that it can do the things that we say it’s doing.’ … So you must think that perhaps we can’t achieve the energy density of the battery pack, or that the watt-hours per mile of the truck is too high. … Which one of those numbers do you think we have wrong? And what numbers do you think are correct? … Doesn’t it seem that it’s perhaps premature to conclude that a long-range semi cannot work if you do not know the energy density of the battery pack or the energy efficiency of the truck chassis?”",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2129575295342854145/vid/avc1/1822x1080/04hX_VR3lppv1rW2.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129575295342854145/img/fGYT_wz3zT5h6Nm0.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2129575295342854145/vid/avc1/454x270/2oLnwBHc5LZnsJmm.mp4",
+        "w": 454,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129575295342854145/vid/avc1/606x360/PyfDAgShvbgazBPD.mp4",
+        "w": 606,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129575295342854145/vid/avc1/1214x720/jV34LuMEC29O9Fpn.mp4",
+        "w": 1214,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2129575295342854145/vid/avc1/1822x1080/04hX_VR3lppv1rW2.mp4",
+        "w": 1822,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1822,
+      "height": 1080,
+      "duration_ms": 149000
+     }
+    ],
     "conversation_id": "2129575474842267711"
    }
   },
@@ -1740,11 +2512,23 @@
     "name": "Mike Benz",
     "created_at": "2026-12-06T11:15:47.000Z",
     "text": "In total, USAID awarded $173,704,380,773.42 ($170.70 Billion) in direct or pass-through grants to 621 different Gates Foundation grantees or partners.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY2g4cyXUAAuuhs.png",
+      "width": 2092,
+      "height": 1559
+     }
+    ],
     "conversation_id": "2129535270013882784",
     "quote": {
      "id": "2129348707510546494",
-     "unavailable": true,
-     "username": "MikeBenzCyber"
+     "author_id": "1599510806680535042",
+     "username": "MikeBenzCyber",
+     "name": "Mike Benz",
+     "created_at": "2026-12-05T22:54:27.000Z",
+     "text": "There are 1,911,486 emails between USAID and the Gates Foundation.",
+     "conversation_id": "2129348707510546494"
     }
    }
   },
@@ -1761,11 +2545,47 @@
    "text": "BREAKING: Tesla just overtook Volkswagen in Japan as November registrations surged nearly 280% year over year. 🇯🇵\n\n• Around 3,440 registrations in November.\n• 25,824 in January–November, up 155.7%",
    "urls": [],
    "metrics": {
-    "likes": 2675,
+    "likes": 2677,
     "reposts": 372,
     "replies": 160,
     "quotes": 35
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129568778816245760/vid/avc1/1080x1080/Vkvyu270Yj0iYDFT.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129568778816245760/img/xRlps0rIEjQDy0m0.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129568778816245760/vid/avc1/320x320/qpBGhNzty4DqOcf3.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129568778816245760/vid/avc1/540x540/QJKv1Dz7on5FrpQT.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129568778816245760/vid/avc1/720x720/jcJPx5KlSyM6qs2n.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129568778816245760/vid/avc1/1080x1080/Vkvyu270Yj0iYDFT.mp4",
+       "w": 1080,
+       "h": 1080,
+       "br": 8768000
+      }
+     ],
+     "width": 1080,
+     "height": 1080,
+     "duration_ms": 9171
+    }
+   ],
    "ref": {
     "id": "2129568800559472878",
     "author_id": "1389913567671975937",
@@ -1816,6 +2636,14 @@
     "replies": 113,
     "quotes": 13
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzDFjDaUAA8F_B.jpg",
+     "width": 1280,
+     "height": 720
+    }
+   ],
    "ref": {
     "id": "2129291227204083859",
     "author_id": "101584084",
@@ -1928,6 +2756,14 @@
     "replies": 86,
     "quotes": 14
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY2D5x3aIAA1O3m.jpg",
+     "width": 1086,
+     "height": 1448
+    }
+   ],
    "ref": {
     "id": "2129503301704237105",
     "author_id": "1016059981907386368",
@@ -1950,7 +2786,7 @@
    "text": "Colossus 2 will be ~double that number within ~30 days",
    "urls": [],
    "metrics": {
-    "likes": 12473,
+    "likes": 12477,
     "reposts": 1271,
     "replies": 1340,
     "quotes": 289
@@ -1962,6 +2798,14 @@
     "name": "Tesla Owners Silicon Valley",
     "created_at": "2026-12-06T07:46:46.000Z",
     "text": "Colossus 2 is the largest AI data center in the world.\n\n1,246 MW of IT power, ahead of Amazon's New Carlisle campus at 1,037 MW and OpenAI's Stargate Abilene at 824 MW.\n\nSource: Epoch AI\nhttps://epoch.ai/data/ai-data-centers/directory/colossus-2",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY1xM1dXAAA0L0f.jpg",
+      "width": 1080,
+      "height": 1350
+     }
+    ],
     "conversation_id": "2129482666055434367"
    }
   },
@@ -2157,22 +3001,26 @@
    "text": "This is wild.\n\nUSAID was basically a secret government front for the Gates Foundation.",
    "urls": [],
    "metrics": {
-    "likes": 43257,
-    "reposts": 10487,
+    "likes": 43264,
+    "reposts": 10489,
     "replies": 575,
     "quotes": 169
    },
    "ref": {
     "id": "2129362759905419473",
     "author_id": "875856268056969216",
-    "username": "",
-    "name": "",
+    "username": "DC_Draino",
+    "name": "DC_Draino",
     "created_at": "2026-12-05T23:50:18.000Z",
     "conversation_id": "2129362759905419473",
     "quote": {
      "id": "2129348707510546494",
-     "unavailable": true,
-     "username": "mikebenzcyber"
+     "author_id": "1599510806680535042",
+     "username": "MikeBenzCyber",
+     "name": "Mike Benz",
+     "created_at": "2026-12-05T22:54:27.000Z",
+     "text": "There are 1,911,486 emails between USAID and the Gates Foundation.",
+     "conversation_id": "2129348707510546494"
     }
    }
   },
@@ -2375,8 +3223,8 @@
    "ref": {
     "id": "2129199163896140189",
     "author_id": "1582466002113249282",
-    "username": "",
-    "name": "",
+    "username": "TheFP",
+    "name": "The Free Press",
     "created_at": "2026-12-05T13:00:13.000Z",
     "conversation_id": "2129199163896140189"
    }
@@ -2426,11 +3274,47 @@
    "text": "That funniest moment when Elon Musk had the funniest idea to test if SNL was actually live\n\n“Is Saturday Night Live really live, or is there a delay? Well, tonight… we’re gonna find out. And the way I’ll do it is by taking my… “🫢🤣",
    "urls": [],
    "metrics": {
-    "likes": 19122,
+    "likes": 19129,
     "reposts": 1522,
-    "replies": 781,
+    "replies": 782,
     "quotes": 215
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/1920x1080/2qSkND0ogqDy3Y8w.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/1964435872423485440/img/9RClUfxLo2YUHwDG.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/480x270/CWU4VD5N-rvL1XhF.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/640x360/odMONWYLfbxveKF8.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/1280x720/gp5rdqQukk_BRylZ.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/1920x1080/2qSkND0ogqDy3Y8w.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 341674
+    }
+   ],
    "ref": {
     "id": "2129472811316257190",
     "author_id": "1614879930885574656",
@@ -2465,6 +3349,42 @@
     "name": "SMX 🇺🇸",
     "created_at": "2026-12-06T07:07:36.000Z",
     "text": "That funniest moment when Elon Musk had the funniest idea to test if SNL was actually live\n\n“Is Saturday Night Live really live, or is there a delay? Well, tonight… we’re gonna find out. And the way I’ll do it is by taking my… “🫢🤣",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/1920x1080/2qSkND0ogqDy3Y8w.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/1964435872423485440/img/9RClUfxLo2YUHwDG.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/480x270/CWU4VD5N-rvL1XhF.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/640x360/odMONWYLfbxveKF8.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/1280x720/gp5rdqQukk_BRylZ.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/1920x1080/2qSkND0ogqDy3Y8w.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 341674
+     }
+    ],
     "conversation_id": "2129472811316257190"
    }
   },
@@ -2495,8 +3415,12 @@
     "conversation_id": "2129259402180133337",
     "quote": {
      "id": "2129139149169193426",
-     "unavailable": true,
-     "username": "lhfang"
+     "author_id": "7900962",
+     "username": "lhfang",
+     "name": "Lee Fang",
+     "created_at": "2026-12-05T09:01:45.000Z",
+     "text": "The largest “anti-racist” Asian American NGOs actively work to support racial discrimination against Asians in higher education and campaign to obscure the most brutal slayings of working class Asians as never racially motivated. It’s the most bizarre dynamic in U.S. idpol.",
+     "conversation_id": "2129139149169193426"
     }
    }
   },
@@ -2518,6 +3442,14 @@
     "replies": 67,
     "quotes": 17
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzPTvSXoAAC9UF.jpg",
+     "width": 4015,
+     "height": 1773
+    }
+   ],
    "ref": {
     "id": "2129305022584254663",
     "author_id": "1637507099558027267",
@@ -2549,9 +3481,17 @@
     "id": "2129222007611130201",
     "author_id": "855483824351924224",
     "username": "liz_churchill10",
-    "name": "",
+    "name": "Liz Churchill",
     "created_at": "2026-12-05T14:31:00.000Z",
     "text": "Bill Gates handed $166,216,526 to 59 media outlets…\n\nThey're not journalists…\nThey're on Bill Gates' payroll…\nThat’s NOT charity…\nTHIS is a PR department…",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYxzOHrXkAANT3G.jpg",
+      "width": 1536,
+      "height": 2048
+     }
+    ],
     "conversation_id": "2129222007611130201"
    }
   },
@@ -2606,8 +3546,12 @@
     "conversation_id": "2129371437043483081",
     "quote": {
      "id": "2129348707510546494",
-     "unavailable": true,
-     "username": "mikebenzcyber"
+     "author_id": "1599510806680535042",
+     "username": "MikeBenzCyber",
+     "name": "Mike Benz",
+     "created_at": "2026-12-05T22:54:27.000Z",
+     "text": "There are 1,911,486 emails between USAID and the Gates Foundation.",
+     "conversation_id": "2129348707510546494"
     }
    }
   },
@@ -2659,6 +3603,14 @@
     "name": "X Freeze",
     "created_at": "2026-12-06T07:00:44.000Z",
     "text": "𝕏 Money is now officially post-quantum ready, protecting users against the next generation of cybersecurity threats\n\nThe latest security upgrades include:\n\n• TLS 1.3 exclusively for browser connections, eliminating older TLS protocols\n\n• X25519MLKEM768 hybrid key exchange, combining conventional cryptography with quantum-resistant technology\n\n• P-384 certificates aligned with interim NSA cybersecurity guidance\n\n• Protection against “Harvest Now, Decrypt Later” attacks, where attackers collect encrypted data today to decrypt it in the future using quantum computers\n\nWhile building out its financial ecosystem, 𝕏 Money is already securing browser connections against the cybersecurity threats of tomorrow",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY1mqSAbwAEKHDX.jpg",
+      "width": 2000,
+      "height": 1125
+     }
+    ],
     "conversation_id": "2129471081077719250"
    }
   },
@@ -2712,8 +3664,12 @@
     "conversation_id": "2129260456002867559",
     "quote": {
      "id": "2047346892376351159",
-     "unavailable": true,
-     "username": "alecmacgillis"
+     "author_id": "436925910",
+     "username": "AlecMacGillis",
+     "name": "Alec MacGillis",
+     "created_at": "2026-04-23T16:08:31.000Z",
+     "text": "\"Sheryl Cowan, 57, was making $272,000 a year as a senior VP at a U.S.A.I.D.-funded nonprofit when she was let go at the end of March 2025. Last month she had an online interview for a $19-an-hour job managing a Penzeys Spices store in Falls Church, Va.\"\nhttps://www.nytimes.com/2026/04/21/us/politics/usaid-former-employees.html?smid=nytcore-android-share",
+     "conversation_id": "2047346892376351159"
     }
    }
   },
@@ -2858,8 +3814,12 @@
     "conversation_id": "2129410322263867709",
     "quote": {
      "id": "2129348707510546494",
-     "unavailable": true,
-     "username": "mikebenzcyber"
+     "author_id": "1599510806680535042",
+     "username": "MikeBenzCyber",
+     "name": "Mike Benz",
+     "created_at": "2026-12-05T22:54:27.000Z",
+     "text": "There are 1,911,486 emails between USAID and the Gates Foundation.",
+     "conversation_id": "2129348707510546494"
     }
    }
   },
@@ -2936,6 +3896,36 @@
     "replies": 47,
     "quotes": 10
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129435198848970752/vid/avc1/1280x720/BK7yaCXDimVG-VTL.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129435198848970752/img/sRxtcexUOKoFDPRZ.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129435198848970752/vid/avc1/480x270/IjN1QDXuHcZtiuZu.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129435198848970752/vid/avc1/640x360/93jYJ27BHSAFYCcc.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129435198848970752/vid/avc1/1280x720/BK7yaCXDimVG-VTL.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 63463
+    }
+   ],
    "ref": {
     "id": "2129435219099103598",
     "author_id": "1818311005698678784",
@@ -2958,11 +3948,19 @@
    "text": "I’m going to say what every single person knows is true about the murder of Jacky Liang…\n\nIf a group of White teenagers did this to a Black man, jumped him on the NYC subway and then stomped on his head until he was dead, the entire country would be shut down right now.\n\nIt would be the only story on social media. It would be posted on every girls’ instagram story. It would be covered nonstop on the mainstream news networks. There would be marches, and riots, and politicians demanding change and justice.\n\nBut, because it was Black teenagers who violently beat and murdered an Asian man (or a White man), it is largely ignored and tolerated. Not really national news. Not a big deal. No marches. No riots. No political outrage. No viral instagram stories.\n\nJust… an unfortunate event.\nWrong place, wrong time. Sad.\n\nIf the races in this exact case were reversed, it would literally be in the textbooks as an infamous lynching of American history. Something so violent, heinous and rare. But when the races are this way around, it’s just another week in an American city.\n\nThe reality is that Asian and White \"teens\" don’t do this. We all know the reality. The fact that we are all just supposed to accept this as part of living in America is absolutely insane.",
    "urls": [],
    "metrics": {
-    "likes": 41401,
+    "likes": 41402,
     "reposts": 7874,
     "replies": 1527,
     "quotes": 513
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYyMN-fWgAAu8be.jpg",
+     "width": 1195,
+     "height": 1200
+    }
+   ],
    "ref": {
     "id": "2129232273392160879",
     "author_id": "437179266",
@@ -3131,7 +4129,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129471354416374261",
    "kind": "repost",
-   "text": "Interracial violent crimes between Asians and Blacks 2017-2021:\n— 94.2% were Black-On-Asian\n— 5.8% were Asian-On-Black https://t.co/jNaKwvZbq8",
+   "text": "Interracial violent crimes between Asians and Blacks 2017-2021:\n— 94.2% were Black-On-Asian\n— 5.8% were Asian-On-Black",
    "urls": [],
    "metrics": {
     "likes": 3869,
@@ -3140,12 +4138,21 @@
     "quotes": 105
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYyHY2BW0AEPztt.jpg",
+     "width": 1236,
+     "height": 887
+    }
+   ],
    "ref": {
     "id": "2129225590461129047",
     "author_id": "1485689970593468416",
     "username": "TheRabbitHole",
     "name": "The Rabbit Hole",
-    "created_at": "2026-12-05T14:45:14.000Z"
+    "created_at": "2026-12-05T14:45:14.000Z",
+    "conversation_id": "2129225590461129047"
    }
   },
   {
@@ -3182,10 +4189,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129471106301980688",
    "kind": "repost",
-   "text": "Hey @nytimes, why did you omit race in your post about Jie Cai Liang? https://t.co/B5cr3wjY3w",
+   "text": "Hey @nytimes, why did you omit race in your post about Jie Cai Liang?",
    "urls": [],
    "metrics": {
-    "likes": 13297,
+    "likes": 13298,
     "reposts": 2103,
     "replies": 306,
     "quotes": 73
@@ -3197,6 +4204,12 @@
      "url": "https://pbs.twimg.com/media/HYzuVf1WQAE9H4M.jpg",
      "width": 1440,
      "height": 1094
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzuVgFXAAACf6e.jpg",
+     "width": 1440,
+     "height": 1710
     }
    ],
    "ref": {
@@ -3204,7 +4217,8 @@
     "author_id": "2835451658",
     "username": "MrAndyNgo",
     "name": "Andy Ngo",
-    "created_at": "2026-12-05T22:15:01.000Z"
+    "created_at": "2026-12-05T22:15:01.000Z",
+    "conversation_id": "2129338782310654169"
    }
   },
   {
@@ -3217,7 +4231,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129471042003542296",
    "kind": "repost",
-   "text": "ELON MUSK: \"In a Legacy news article you just have an opinion of the reporter, no counter argument & very often what's printed in the press is completely false\n\nBut on a realtime interactive platform 𝕏, people can see not just what somebody said but what are the counter https://t.co/FFrGMDAX2s",
+   "text": "ELON MUSK: \"In a Legacy news article you just have an opinion of the reporter, no counter argument & very often what's printed in the press is completely false\n\nBut on a realtime interactive platform 𝕏, people can see not just what somebody said but what are the counter arguments.\"",
    "urls": [],
    "metrics": {
     "likes": 2865,
@@ -3226,12 +4240,43 @@
     "quotes": 44
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129423264854507520/vid/avc1/886x482/sqUbOZnD3vzA9_vS.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129423264854507520/img/PpMfYqcXtQ3bLT_P.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129423264854507520/vid/avc1/496x270/kNhIlPRnJYDzEqge.mp4",
+       "w": 496,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129423264854507520/vid/avc1/660x360/qN_bZRYQ5EWneCF2.mp4",
+       "w": 660,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129423264854507520/vid/avc1/886x482/sqUbOZnD3vzA9_vS.mp4",
+       "w": 886,
+       "h": 482,
+       "br": 2176000
+      }
+     ],
+     "width": 886,
+     "height": 482,
+     "duration_ms": 24334
+    }
+   ],
    "ref": {
     "id": "2129423287352779148",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-06T03:50:49.000Z"
+    "created_at": "2026-12-06T03:50:49.000Z",
+    "conversation_id": "2129423287352779148"
    }
   },
   {
@@ -3259,7 +4304,8 @@
     "username": "tetsuoai",
     "name": "tetsuo",
     "created_at": "2026-12-06T04:14:34.000Z",
-    "text": "Good take from Asmongold.\n\nhttps://t.co/FUGAKsfmib"
+    "text": "Good take from Asmongold.\n\nhttps://www.youtube.com/watch?v=fxV_7Plp1f8",
+    "conversation_id": "2129429267469722069"
    }
   },
   {
@@ -3296,21 +4342,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129469527909945401",
    "kind": "repost",
-   "text": "WOW 🚨 The Gates Foundation pays to run an ENTIRE SECTION of The Guardian, directly involved in pushing USAID and targeting Elon Musk\n\nBill Gates has paid off The Guardian with OVER $17 MILLION DOLLARS\n\nThe Bill Gates funded section ran at least 21 stories since Jan 2025 framing https://t.co/7D8RWm9n9i",
+   "text": "WOW 🚨 The Gates Foundation pays to run an ENTIRE SECTION of The Guardian, directly involved in pushing USAID and targeting Elon Musk\n\nBill Gates has paid off The Guardian with OVER $17 MILLION DOLLARS\n\nThe Bill Gates funded section ran at least 21 stories since Jan 2025 framing the USAID cuts as deadly, and the grant was active the whole time. Here are the headlines they ran\n\n- Deaths predicted amid the chaos of Elon Musk's shutdown of USAid, Feb 4, 2025\n- Charities reeling from USAid freeze warn of 'life or death' effects, Jan 28, 2025\n- Obama and Bush call Trump's USAID closure a 'travesty' as report warns of 14 million extra deaths, Jul 1, 2025\n- Aid cuts could cause 22m avoidable deaths by 2030, study finds, Feb 3, 2026\n- Trump's aid cuts in east Africa led to unwanted abortion and babies being born with HIV, Sep 3, 2025\n\nEach story is badged \"Supported by theguardian. org,\" and the section's about page says that support \"comes to theguardian. org from the Gates Foundation.\"\n\nTHIS is how the media works. Is all paid for fake headlines\n\nA 2023 grant to the Guardian's charity arm pays for its Global Development section, so it can \"continue its positive influence on priority audiences on key foundation strategic topics.\" Those are the foundation's own words. The 44 month grant is still active through April 2027.\n\nHere are the payments:\n\n- $4,300,000 in August 2023 to theguardian. org \"to continue operating The Guardian Global Development vertical\"\n- $4,575,000 total to theguardian. org, the paper's charity arm, across 3 grants\n- $12,779,391 to Guardian News & Media across 5 grants\n\n$17,354,391 total to The Guardian across 8 grants\n\nIt’s one giant money laundering operation held together by paid for fake media",
    "urls": [],
    "metrics": {
-    "likes": 16930,
-    "reposts": 6025,
-    "replies": 588,
+    "likes": 16935,
+    "reposts": 6026,
+    "replies": 587,
     "quotes": 459
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY098LRaMAAn8S0.jpg",
+     "width": 2700,
+     "height": 1760
+    }
+   ],
    "ref": {
     "id": "2129432431388410344",
     "author_id": "1099579684981944320",
     "username": "WallStreetApes",
     "name": "Wall Street Apes",
-    "created_at": "2026-12-06T04:27:09.000Z"
+    "created_at": "2026-12-06T04:27:09.000Z",
+    "conversation_id": "2129432431388410344"
    }
   },
   {
@@ -3338,7 +4393,8 @@
     "username": "xenocosmography",
     "name": "Xenocosmography",
     "created_at": "2026-12-06T03:26:50.000Z",
-    "text": "Helen Andrews is a civilizational treasure. https://t.co/MicJbEZATC"
+    "text": "Helen Andrews is a civilizational treasure. https://www.youtube.com/watch?v=QE8RUq-qiZI",
+    "conversation_id": "2129417254580424929"
    }
   },
   {
@@ -3351,7 +4407,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129364726010503225",
    "kind": "repost",
-   "text": "Write a tweet as someone living in Mordor https://t.co/NlasFYTtzB",
+   "text": "Write a tweet as someone living in Mordor",
    "urls": [],
    "metrics": {
     "likes": 6529,
@@ -3371,9 +4427,10 @@
    "ref": {
     "id": "2128208618390466655",
     "author_id": "1831828094526922752",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-02T19:24:09.000Z"
+    "username": "LOTR_Daily_",
+    "name": "Lord of the Rings Daily",
+    "created_at": "2026-12-02T19:24:09.000Z",
+    "conversation_id": "2128208618390466655"
    }
   },
   {
@@ -3386,7 +4443,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129293730415026284",
    "kind": "repost",
-   "text": "The difference between these interviews is $400,000.\n\nElon Musk, who refuses to pay any media, gets tough & propaganda-filled questions.\n\nBill Gates funded The Economist $400k so he gets easy questions, PR cleanup, and a free platform to attack Elon. https://t.co/Ay4SSZKKn3",
+   "text": "The difference between these interviews is $400,000.\n\nElon Musk, who refuses to pay any media, gets tough & propaganda-filled questions.\n\nBill Gates funded The Economist $400k so he gets easy questions, PR cleanup, and a free platform to attack Elon.",
    "urls": [],
    "metrics": {
     "likes": 22285,
@@ -3395,12 +4452,21 @@
     "quotes": 179
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYwt0EEbcAAzBcU.jpg",
+     "width": 2048,
+     "height": 2048
+    }
+   ],
    "ref": {
     "id": "2129127302714024155",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-05T08:14:40.000Z"
+    "created_at": "2026-12-05T08:14:40.000Z",
+    "conversation_id": "2129127302714024155"
    }
   },
   {
@@ -3428,7 +4494,28 @@
     "username": "SpaceX",
     "name": "SpaceX",
     "created_at": "2026-12-05T15:58:16.000Z",
-    "text": "Super Heavy booster positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida https://t.co/Q5z7mCLYSp"
+    "text": "Super Heavy booster positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYyYBBoXMAE55x9.jpg",
+      "width": 3574,
+      "height": 2010
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYyYC_KXMAATQz0.jpg",
+      "width": 4096,
+      "height": 2304
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYyYEmcXQAEbjnJ.jpg",
+      "width": 4096,
+      "height": 2304
+     }
+    ],
+    "conversation_id": "2129243969599254697"
    }
   },
   {
@@ -3552,7 +4639,16 @@
     "username": "nima_owji",
     "name": "Nima Owji",
     "created_at": "2026-12-05T17:18:08.000Z",
-    "text": "WHAT FEATURES DID X AND XAI (SPACEXSI) ADD IN 2026?\n\nLET’S TAKE A LOOK! https://t.co/pinWZGLjuN"
+    "text": "WHAT FEATURES DID X AND XAI (SPACEXSI) ADD IN 2026?\n\nLET’S TAKE A LOOK!",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYyqRHZXsAAJz3M.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    ],
+    "conversation_id": "2129264067567341629"
    }
   },
   {
@@ -3577,10 +4673,19 @@
    "ref": {
     "id": "2129038604756496424",
     "author_id": "2570000082",
-    "username": "",
-    "name": "",
+    "username": "whyvert",
+    "name": "Whyvert",
     "created_at": "2026-12-05T02:22:13.000Z",
-    "text": "Helen Andrews appearance on Joe Rogan has brought attention to the Great Feminization.\n\nNow that the sex composition of institutions has changed, we should be allowed to appraise the effects of this, both negative and positive.\n\nA contribution solidly based on research is Cory https://t.co/tkyVPkPFn3"
+    "text": "Helen Andrews appearance on Joe Rogan has brought attention to the Great Feminization.\n\nNow that the sex composition of institutions has changed, we should be allowed to appraise the effects of this, both negative and positive.\n\nA contribution solidly based on research is Cory Clark, From Worriers to Warriors: The Cultural Rise of Women, Journal of Controversial Ideas, 2025.\n\nClark brings evidence of three changes:\n1. More priority to equity vs merit-based hierarchy;\n2. More priority to harm-avoidance vs free speech and truth-seeking;\n3. More ostracism such as cancel culture.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYvcVTha0AIYn8p.jpg",
+      "width": 1095,
+      "height": 802
+     }
+    ],
+    "conversation_id": "2129038604756496424"
    }
   },
   {
@@ -3593,7 +4698,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129238132570636417",
    "kind": "repost",
-   "text": "@SemiAnalysis_ @farzyness SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.\n\nPrices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.\n\nWe ourselves desperately want to rent AI/SI compute for",
+   "text": "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.\n\nPrices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.\n\nWe ourselves desperately want to rent AI/SI compute for Grok inference, so that we can focus all unrented Colossus 2 on training! Please reach out to us if you have any available right now.",
    "urls": [],
    "metrics": {
     "likes": 16298,
@@ -3611,7 +4716,8 @@
     "reply_to": {
      "id": "2128883383258239007",
      "username": "SemiAnalysis_"
-    }
+    },
+    "conversation_id": "2128883383258239007"
    }
   },
   {
@@ -3620,23 +4726,22 @@
    "username": "elonmusk",
    "name": "Elon Musk",
    "created_at": "2026-12-05T15:34:34.000Z",
-   "lang": null,
-   "conversation_id": null,
+   "lang": "en",
+   "conversation_id": "2128883383258239007",
    "url": "https://x.com/elonmusk/status/2129238004443009475",
    "reply_to": {
     "id": "2128883383258239007",
     "username": "SemiAnalysis_"
    },
    "kind": "reply",
-   "text": "@SemiAnalysis_ @farzyness SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.\n\nPrices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.\n\nWe ourselves desperately want to rent AI/SI compute for",
+   "text": "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.\n\nPrices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.\n\nWe ourselves desperately want to rent AI/SI compute for Grok inference, so that we can focus all unrented Colossus 2 on training! Please reach out to us if you have any available right now.",
    "urls": [],
    "metrics": {
     "likes": 16298,
     "reposts": 1202,
     "replies": 1059,
     "quotes": 419
-   },
-   "partial": true
+   }
   },
   {
    "id": "2129236091895165171",
@@ -3672,10 +4777,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129236082772615380",
    "kind": "repost",
-   "text": "\"This is only about Confederate statues\"\n\n9 years later: https://t.co/oO3IfIsOBt",
+   "text": "\"This is only about Confederate statues\"\n\n9 years later:",
    "urls": [],
    "metrics": {
-    "likes": 55099,
+    "likes": 55100,
     "reposts": 6254,
     "replies": 1879,
     "quotes": 624
@@ -3722,7 +4827,8 @@
     "author_id": "1552795969959636992",
     "username": "EndWokeness",
     "name": "End Wokeness",
-    "created_at": "2026-12-04T16:49:04.000Z"
+    "created_at": "2026-12-04T16:49:04.000Z",
+    "conversation_id": "2128894366525882778"
    }
   },
   {
@@ -3735,7 +4841,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129235897103298607",
    "kind": "repost",
-   "text": "Helen Andrews appearance on Joe Rogan has brought attention to the Great Feminization.\n\nNow that the sex composition of institutions has changed, we should be allowed to appraise the effects of this, both negative and positive.\n\nA contribution solidly based on research is Cory https://t.co/tkyVPkPFn3",
+   "text": "Helen Andrews appearance on Joe Rogan has brought attention to the Great Feminization.\n\nNow that the sex composition of institutions has changed, we should be allowed to appraise the effects of this, both negative and positive.\n\nA contribution solidly based on research is Cory Clark, From Worriers to Warriors: The Cultural Rise of Women, Journal of Controversial Ideas, 2025.\n\nClark brings evidence of three changes:\n1. More priority to equity vs merit-based hierarchy;\n2. More priority to harm-avoidance vs free speech and truth-seeking;\n3. More ostracism such as cancel culture.",
    "urls": [],
    "metrics": {
     "likes": 6506,
@@ -3744,12 +4850,21 @@
     "quotes": 85
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYvcVTha0AIYn8p.jpg",
+     "width": 1095,
+     "height": 802
+    }
+   ],
    "ref": {
     "id": "2129038604756496424",
     "author_id": "2570000082",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-05T02:22:13.000Z"
+    "username": "whyvert",
+    "name": "Whyvert",
+    "created_at": "2026-12-05T02:22:13.000Z",
+    "conversation_id": "2129038604756496424"
    }
   },
   {
@@ -3786,7 +4901,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129235520853057755",
    "kind": "repost",
-   "text": "I heard that Helen Andrews podcast with Joe Rogan is full of nonsense that has no bearing on reality https://t.co/SwZENLtEHT",
+   "text": "I heard that Helen Andrews podcast with Joe Rogan is full of nonsense that has no bearing on reality",
    "urls": [],
    "metrics": {
     "likes": 9692,
@@ -3801,9 +4916,45 @@
     "username": "christopherrufo",
     "name": "Christopher Rufo",
     "created_at": "2026-12-04T16:38:39.000Z",
+    "conversation_id": "2128891745673052500",
     "quote": {
      "id": "2128569216542630325",
-     "unavailable": true
+     "author_id": "272572385",
+     "username": "BrandiKruse",
+     "name": "Brandi Kruse",
+     "created_at": "2026-12-03T19:17:02.000Z",
+     "text": "INSANE. The King County judge hearing a challenge to Washington's I-638 has prohibited attorneys from misgendering during legal arguments or saying \"biological male.\"",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2128569012321955840/vid/avc1/1280x720/uZP2d4wFYcp_wogY.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2128569012321955840/img/nqm08kR-3HV6Hqsa.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2128569012321955840/vid/avc1/480x270/XwyBcaAzXPAPwYgj.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128569012321955840/vid/avc1/640x360/RpVNoGjWIZaK1WDv.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128569012321955840/vid/avc1/1280x720/uZP2d4wFYcp_wogY.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        }
+       ],
+       "width": 1280,
+       "height": 720,
+       "duration_ms": 59633
+      }
+     ],
+     "conversation_id": "2128569216542630325"
     }
    }
   },
@@ -3817,7 +4968,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129235467564614118",
    "kind": "repost",
-   "text": "Steve Jobs on Bill Gates: \"Bill is basically unimaginative and has never invented anything.\"\n\nElon Musk, asked where his wildest ideas come from: \"It's somewhat clichéd but it happens a lot in the shower.\" Long showers. New ideas every day.\n\nThose two quotes explain the last 40 https://t.co/ASxm7Rd9TT https://t.co/kBW3g2aBRT",
+   "text": "Steve Jobs on Bill Gates: \"Bill is basically unimaginative and has never invented anything.\"\n\nElon Musk, asked where his wildest ideas come from: \"It's somewhat clichéd but it happens a lot in the shower.\" Long showers. New ideas every day.\n\nThose two quotes explain the last 40 years of tech, and the next 10 of AI.\n\nThat's what a creator looks like. When a creator sees a problem, his first reflex is to imagine a solution nobody has tried. Reusable rockets. Electric cars people actually want. Satellites that bring internet to places governments forgot. His ideas are his weapon, and he has an endless supply of them.\n\nNow imagine someone who doesn't have that. When you can't imagine new solutions, every change is a threat. You can't out-invent the next kid with a better idea, so you only have one strategy left: freeze the picture. Keep the world exactly as it is on the day you're on top. Lock the standard. Lock the market. Lock the patents. Lock the global health agenda. And now, lock AI behind a federal desk.\n\nThat's the deep difference between the two men. Musk solves problems by creating. Gates \"solves\" them by controlling. One makes the pie bigger and doesn't care who gets a slice. The other can't make a bigger pie, so he spends his life making sure he keeps the one he has, and the power that comes with it.\n\nA creator wants the future to arrive faster, because he knows he'll have ideas for it. A man with no ideas wants the future to arrive slower, under supervision, through him.\n\nThat's why Bill Gates is afraid of open superintelligence. Not because it's dangerous for humanity. Because it's dangerous for a world where he decides.\n\nBet on the man with ideas in the shower. Not the man trying to freeze the picture.",
    "urls": [],
    "metrics": {
     "likes": 4213,
@@ -3826,15 +4977,65 @@
     "quotes": 66
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129203838120792064/vid/avc1/1920x1080/gd8zPoU9YJERh2Wa.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129203838120792064/img/Y1OL_9JJ6PqNwWN3.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129203838120792064/vid/avc1/480x270/ubOAURGF4wD0sXgV.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129203838120792064/vid/avc1/640x360/LLYuN3xzCz3er5KH.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129203838120792064/vid/avc1/1280x720/t7KLrWoJTMoKtfJq.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129203838120792064/vid/avc1/1920x1080/gd8zPoU9YJERh2Wa.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 36200
+    }
+   ],
    "ref": {
     "id": "2129203866818187325",
     "author_id": "1874492187070615552",
     "username": "brivael",
     "name": "Brivael Le Pogam",
     "created_at": "2026-12-05T13:18:55.000Z",
+    "conversation_id": "2129203866818187325",
     "quote": {
      "id": "2129165205338788268",
-     "unavailable": true
+     "author_id": "1874492187070615552",
+     "username": "brivael",
+     "name": "Brivael Le Pogam",
+     "created_at": "2026-12-05T10:45:17.000Z",
+     "text": "I think Bill Gates is, in large part, the reason young people hate capitalism.\n\nNot because he's rich. Because he showed an entire generation the worst version of it and called it success.\n\nThere are two kinds of capitalism, and we keep confusing them. The first is value creation: you build something better, people choose it freely, and you get rich because you made their lives better. The second is crony capitalism: you get big, and then you use your size, your lawyers and your friends in government to make sure nobody can ever do to you what you did to others. Regulatory capture. Moats made of law instead of product.\n\nBill Gates is the textbook case of the second.\n\nGo back to the 90s. Apple shows the world the graphical interface. Microsoft licenses pieces of it in 1985, ships a Windows that looks more and more like a Mac, and wins the lawsuit on that license. Years later, the antitrust trial shows that Microsoft threatened to kill Office for Mac to pressure Apple over browsers. Then in 1997 Microsoft \"saves\" Apple with $150M, and part of the deal makes Internet Explorer the default browser on the Mac. Even the rescue was a leverage play.\n\nThen Netscape. A small company builds the browser that opens the web to everyone. Microsoft doesn't answer with a better product. It bundles Internet Explorer for free into Windows, which runs on roughly 90% of the world's PCs, and leans on PC makers so they can't push anything else. A US federal court ruled that Microsoft had illegally maintained its monopoly. By then Netscape had already been sold off.\n\nAnd here's the part everyone forgets. In 1995, Microsoft had one lobbyist in Washington. One. Once the Justice Department came knocking, that turned into dozens of lobbyists, millions a year, think tanks, front groups and political donations. The goal wasn't to build anything. It was to protect what they had already locked down.\n\nThat's the model: win once, then lock the door behind you.\n\nNow let me tell you about the other kind. Pure value creation. Elon Musk.\n\nOne simple example: patents. In 2014, Musk took down the wall of Tesla patents in the company lobby and published a post called \"All Our Patent Are Belong To You.\" Tesla would not sue anyone who used its technology in good faith. His reasoning was that a patent is basically a lottery ticket to a lawsuit. If your mission is to move the world to electric cars, you don't hoard the tech. You hand it out and win by moving faster.\n\nSame with government. SpaceX sells to the government, massively. But look at how it got in. In 2014, the Air Force was handing billions in national security launches to a Boeing-Lockheed monopoly with no competition. Musk didn't ask for a seat at the cartel's table. He sued to open the market, then won contracts by being dramatically cheaper. Today anyone who builds a better rocket can compete. One opened the door. The other locked it.\n\nThe clearest tell came in 2021. In the middle of a pandemic, Bill Gates was asked on Sky News whether lifting patent protections on Covid vaccines would help. His answer: \"No.\" His foundation also reportedly encouraged Oxford, which wanted to make its vaccine open, to sign an exclusive deal with AstraZeneca instead.\n\nOne man frees his patents to speed up the world. The other defends patents in the middle of a pandemic. That tells you everything.\n\nSo when a 20-year-old looks at capitalism and sees monopolies, lobbyists and billionaires lecturing them from Davos, they're not wrong about what they see. They're wrong about what it's called. That's not capitalism. That's cronyism dressed up as capitalism.\n\nThe world doesn't have a capitalism problem. It has a Bill Gates problem at every level: every incumbent that would rather lobby than build, every company that sues instead of shipping, every regulator captured by the people it's supposed to watch.\n\nWe need fewer Gates and more Musks. Fewer people who get rich by closing doors, more people who get rich by building things so good the doors stop mattering.\n\nStop treating Bill Gates as the moral voice of humanity. Look at the record. He deserves a red card, not a microphone. Back the builders.",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYxQaEPXwAAmOof.jpg",
+       "width": 1200,
+       "height": 900
+      }
+     ],
+     "conversation_id": "2129165205338788268"
     }
    }
   },
@@ -3863,7 +5064,16 @@
     "username": "WallStreetApes",
     "name": "Wall Street Apes",
     "created_at": "2026-12-05T12:00:01.000Z",
-    "text": "I figured out why Bill Gates is targeting Elon Musk about USAID\n\n🚨 USAID sent over $9 BILLION to groups Bill Gates founded and funds\n\nGet this, I also found a former Bill Gates Foundation Director EVEN RAN USAID\n\nBill Gates said Elon Musk is \"killing the world's poorest https://t.co/TBsoDdNkcQ"
+    "text": "I figured out why Bill Gates is targeting Elon Musk about USAID\n\n🚨 USAID sent over $9 BILLION to groups Bill Gates founded and funds\n\nGet this, I also found a former Bill Gates Foundation Director EVEN RAN USAID\n\nBill Gates said Elon Musk is \"killing the world's poorest children\" by cutting USAID and this called Musk's claim that nobody died \"a horrendous lie.\" What Bill Gates doesn't mention is that USAID was pouring billions into his network.\n\nAgain, USAID sent over $9 BILLION DOLLARS to Bill Gates groups and a former Bill Gates Foundation director even ran USAID\n\nREAD THAT AGAIN\n\nHere is also the money sent to Bill Gates USAID programs and how he is tied to the programs:\n\n- $7.93B to Gavi, the vaccine alliance Bill Gates founded and has a permanent seat on the board. He still sits on the board\n\n- $5.16B of that Gavi money paid under Biden, including $4.0B in 2021 alone for COVAX\n\n- $957.4M to PATH, a global-health group backed by major Gates Foundation grants\n\n- $300M more to Gavi in December 2024, weeks before the aid freeze\n\n- $104.1M to AGRA, the African farming alliance Gates co-founded\n\n- $100M to CEPI, the pandemic-vaccine group Gates helped found\n\n- $72.5M to GAIN, a Gates-funded nutrition alliance\n\n- $58.4M to a joint farming alliance between AGRA and the Gates Foundation\n\n- $15.7M still paid to PATH after February 2025\n\nRaj Shah spent 7 years at the Gates Foundation, then ran USAID from 2009 to 2015\n\nUSAID was essentially Bill Gates personal money laundering machine shoveling BILLIONS into his organizations",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYwbMSBacAA3hd6.jpg",
+      "width": 2700,
+      "height": 1760
+     }
+    ],
+    "conversation_id": "2129184011629039986"
    }
   },
   {
@@ -3876,7 +5086,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129235083831771592",
    "kind": "repost",
-   "text": "Arizona residents want SpaceX in Arizona!\n\nWatch this resident stand up for his county's future.\n\nHe says SpaceX alone could provide 60% of Cochise County's income in 10 years, warning that if it is rejected, no other company will bring anything close to that economic https://t.co/TXvOSyhZYY",
+   "text": "Arizona residents want SpaceX in Arizona!\n\nWatch this resident stand up for his county's future.\n\nHe says SpaceX alone could provide 60% of Cochise County's income in 10 years, warning that if it is rejected, no other company will bring anything close to that economic development.",
    "urls": [],
    "metrics": {
     "likes": 2823,
@@ -3885,12 +5095,43 @@
     "quotes": 24
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129222227178729472/vid/avc1/720x720/0s4qtVvGGcie0w4r.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129222227178729472/img/QpotmNa2XEEUQMM8.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129222227178729472/vid/avc1/320x320/Ql0bio_dXp90oO-E.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129222227178729472/vid/avc1/540x540/Op2qfTfRJlyMAn0y.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129222227178729472/vid/avc1/720x720/0s4qtVvGGcie0w4r.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      }
+     ],
+     "width": 720,
+     "height": 720,
+     "duration_ms": 107015
+    }
+   ],
    "ref": {
     "id": "2129222332925481315",
     "author_id": "1389913567671975937",
     "username": "cb_doge",
     "name": "DogeDesigner",
-    "created_at": "2026-12-05T14:32:17.000Z"
+    "created_at": "2026-12-05T14:32:17.000Z",
+    "conversation_id": "2129222332925481315"
    }
   },
   {
@@ -3927,11 +5168,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2129233055596400762",
    "kind": "repost",
-   "text": "Either the ethnicity of the victim and the attacker(s) are legitimate news or they are not.\n\n@CNN please explain why you have an inconsistent approach in disclosing the ethnicity of victims and attackers depending on their skin color. https://t.co/GSqInTozLM",
+   "text": "Either the ethnicity of the victim and the attacker(s) are legitimate news or they are not.\n\n@CNN please explain why you have an inconsistent approach in disclosing the ethnicity of victims and attackers depending on their skin color.",
    "urls": [],
    "metrics": {
-    "likes": 88574,
-    "reposts": 12046,
+    "likes": 88584,
+    "reposts": 12047,
     "replies": 2505,
     "quotes": 515
    },
@@ -3942,9 +5183,29 @@
     "username": "BillAckman",
     "name": "Bill Ackman",
     "created_at": "2026-12-05T14:22:10.000Z",
+    "conversation_id": "2129219784432623783",
     "quote": {
      "id": "2129040618206757116",
-     "unavailable": true
+     "author_id": "1329883229189525505",
+     "username": "DschlopesIsBack",
+     "name": "Gain of Fauci",
+     "created_at": "2026-12-05T02:30:13.000Z",
+     "text": "Can you spot the difference by CNN?",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYvfKB1WoAE4CUm.jpg",
+       "width": 1284,
+       "height": 969
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYvfKB3WIAAVY0H.jpg",
+       "width": 1284,
+       "height": 1329
+      }
+     ],
+     "conversation_id": "2129040618206757116"
     }
    }
   },

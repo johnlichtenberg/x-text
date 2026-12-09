@@ -1,6 +1,6 @@
 {
  "id": "2026-12",
- "updated_at": "2026-12-09T01:40:51Z",
+ "updated_at": "2026-12-09T02:14:29Z",
  "posts": [
   {
    "id": "2130464631638393002",
@@ -746,6 +746,28 @@
    "reply_to": {
     "id": "2130018898951225385",
     "username": "paulg"
+   },
+   "conversation_id": "2130007762125869349"
+  },
+  {
+   "id": "2130018898951225385",
+   "username": "paulg",
+   "name": "Paul Graham",
+   "created_at": "2026-12-07T19:17:34.000Z",
+   "lang": "en",
+   "url": "https://x.com/paulg/status/2130018898951225385",
+   "kind": "reply",
+   "text": "@elonmusk @grok, what has Paul Graham retweeted that was false?",
+   "urls": [],
+   "metrics": {
+    "likes": 6435,
+    "reposts": 101,
+    "replies": 269,
+    "quotes": 34
+   },
+   "reply_to": {
+    "id": "2130018257704739131",
+    "username": "elonmusk"
    },
    "conversation_id": "2130007762125869349"
   },

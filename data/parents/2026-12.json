@@ -1,7 +1,2125 @@
 {
  "id": "2026-12",
- "updated_at": "2026-12-11T06:06:49Z",
+ "updated_at": "2026-12-15T03:25:04Z",
  "posts": [
+  {
+   "id": "2132615845629296960",
+   "username": "JessePeltan",
+   "name": "Jesse Peltan",
+   "created_at": "2026-12-14T23:16:54.000Z",
+   "lang": "en",
+   "url": "https://x.com/JessePeltan/status/2132615845629296960",
+   "kind": "reply",
+   "text": "@elonmusk It’s quite difficult to fit a combined cycle natural gas plant inside a car.",
+   "urls": [],
+   "metrics": {
+    "likes": 447,
+    "reposts": 9,
+    "replies": 17,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2132615448730509378",
+    "username": "elonmusk"
+   },
+   "conversation_id": "2132615448730509378"
+  },
+  {
+   "id": "2132549655653384592",
+   "username": "CJHandmer",
+   "name": "Casey Handmer",
+   "created_at": "2026-12-14T18:53:53.000Z",
+   "lang": "en",
+   "url": "https://x.com/CJHandmer/status/2132549655653384592",
+   "kind": "quote",
+   "text": "Relatively few papers are actually fraudulent.\n\nThe vast majority are merely irrelevant.",
+   "urls": [],
+   "metrics": {
+    "likes": 1515,
+    "reposts": 79,
+    "replies": 76,
+    "quotes": 7
+   },
+   "ref": {
+    "id": "2132515722815316160",
+    "author_id": "183749519",
+    "username": "paulg",
+    "name": "Paul Graham",
+    "created_at": "2026-12-14T16:39:03.000Z",
+    "text": "Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.",
+    "conversation_id": "2132515722815316160"
+   },
+   "conversation_id": "2132549655653384592"
+  },
+  {
+   "id": "2132516496203276361",
+   "username": "Mercurion5d",
+   "name": "Mercurio",
+   "created_at": "2026-12-14T16:42:07.000Z",
+   "lang": "en",
+   "url": "https://x.com/Mercurion5d/status/2132516496203276361",
+   "kind": "reply",
+   "text": "@elonmusk @eliebakouch We definitely need a better voice model Elon. Grok bot makes too many mistakes when using voice. 😒",
+   "urls": [],
+   "metrics": {
+    "likes": 340,
+    "reposts": 4,
+    "replies": 8,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2132511126512431471",
+    "username": "elonmusk"
+   },
+   "conversation_id": "2132386070713319618"
+  },
+  {
+   "id": "2132451888184377844",
+   "username": "cb_doge",
+   "name": "DogeDesigner",
+   "created_at": "2026-12-14T12:25:23.000Z",
+   "lang": "en",
+   "url": "https://x.com/cb_doge/status/2132451888184377844",
+   "kind": "post",
+   "text": "Tesla Cybertruck owner says built-in cameras helped her challenge an officer’s 86 mph speeding claim.\n\nCalifornia owner Beth Sandahl shared what happened:\n\n• An officer accused her of driving 86 mph in a 65 mph zone.\n• While he checked her license, she pulled up the truck’s dashcam footage showing 71 mph.\n• She showed him the recording and was not issued a ticket.\n\nTesla’s technology puts evidence in owners’ hands when they need it most.",
+   "urls": [],
+   "metrics": {
+    "likes": 4838,
+    "reposts": 526,
+    "replies": 173,
+    "quotes": 28
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZf9sCqWQAAmxfD.jpg",
+     "width": 921,
+     "height": 818
+    }
+   ],
+   "conversation_id": "2132451888184377844"
+  },
+  {
+   "id": "2132394349225021609",
+   "username": "DevinSoto",
+   "name": "Devin Soto",
+   "created_at": "2026-12-14T08:36:45.000Z",
+   "lang": "en",
+   "url": "https://x.com/DevinSoto/status/2132394349225021609",
+   "kind": "quote",
+   "text": "Grok 4.8 NLL (Negative Log Likelihood) curves.\nThe orange indicates the new C and C++ stack is going very well.\nIts better at predicting the next token",
+   "urls": [],
+   "metrics": {
+    "likes": 1268,
+    "reposts": 56,
+    "replies": 46,
+    "quotes": 3
+   },
+   "ref": {
+    "id": "2132363243188625855",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-12-14T06:33:09.000Z",
+    "text": "@ArthurMacwaters Except NLL curves",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZetEWdWEAAoy7p.jpg",
+      "width": 2048,
+      "height": 994
+     }
+    ],
+    "reply_to": {
+     "id": "2132361953289146652",
+     "username": "ArthurMacwaters"
+    },
+    "conversation_id": "2132361953289146652"
+   },
+   "conversation_id": "2132394349225021609"
+  },
+  {
+   "id": "2132386070713319618",
+   "username": "eliebakouch",
+   "name": "elie",
+   "created_at": "2026-12-14T08:03:51.000Z",
+   "lang": "en",
+   "url": "https://x.com/eliebakouch/status/2132386070713319618",
+   "kind": "quote",
+   "text": "1p8T beats 1p7T final loss ~50% into training and finishes at 0.398 NLL",
+   "urls": [],
+   "metrics": {
+    "likes": 926,
+    "reposts": 21,
+    "replies": 27,
+    "quotes": 4
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZfAaWtWcAATggz.jpg",
+     "width": 2746,
+     "height": 4096
+    }
+   ],
+   "ref": {
+    "id": "2132363243188625855",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-12-14T06:33:09.000Z",
+    "text": "@ArthurMacwaters Except NLL curves",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZetEWdWEAAoy7p.jpg",
+      "width": 2048,
+      "height": 994
+     }
+    ],
+    "reply_to": {
+     "id": "2132361953289146652",
+     "username": "ArthurMacwaters"
+    },
+    "conversation_id": "2132361953289146652"
+   },
+   "conversation_id": "2132386070713319618"
+  },
+  {
+   "id": "2132365175584092169",
+   "username": "ArthurMacwaters",
+   "name": "Arthur MacWaters",
+   "created_at": "2026-12-14T06:40:49.000Z",
+   "lang": "en",
+   "url": "https://x.com/ArthurMacwaters/status/2132365175584092169",
+   "kind": "reply",
+   "text": "@elonmusk training looks like it's going well!",
+   "urls": [],
+   "metrics": {
+    "likes": 703,
+    "reposts": 17,
+    "replies": 11,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2132363243188625855",
+    "username": "elonmusk"
+   },
+   "conversation_id": "2132361953289146652"
+  },
+  {
+   "id": "2132361953289146652",
+   "username": "ArthurMacwaters",
+   "name": "Arthur MacWaters",
+   "created_at": "2026-12-14T06:28:01.000Z",
+   "lang": "en",
+   "url": "https://x.com/ArthurMacwaters/status/2132361953289146652",
+   "kind": "quote",
+   "text": "every graph in the singularity",
+   "urls": [],
+   "metrics": {
+    "likes": 1193,
+    "reposts": 45,
+    "replies": 44,
+    "quotes": 5
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZer5SUawAAizVw.jpg",
+     "width": 1206,
+     "height": 1264
+    }
+   ],
+   "ref": {
+    "id": "2132360079894528453",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-12-14T06:20:35.000Z",
+    "text": "We are in the Singularity",
+    "conversation_id": "2132360079894528453",
+    "quote": {
+     "id": "2132170874426118260",
+     "unavailable": true,
+     "username": "peterdiamandis"
+    }
+   },
+   "conversation_id": "2132361953289146652"
+  },
+  {
+   "id": "2132341812966854850",
+   "username": "beffjezos",
+   "name": "Beff",
+   "created_at": "2026-12-14T05:07:59.000Z",
+   "lang": "en",
+   "url": "https://x.com/beffjezos/status/2132341812966854850",
+   "kind": "reply",
+   "text": "@elonmusk Universe is likely a black hole in some parent universe and the simulation runs on the particle physics near its event horizon using ~10¹²² bits (Bekenstein-Hawking entropy at the Hubble radius).\n\nBlack holes are like really big generative models with horizons as 2D latent spaces",
+   "urls": [],
+   "metrics": {
+    "likes": 1997,
+    "reposts": 98,
+    "replies": 97,
+    "quotes": 29
+   },
+   "reply_to": {
+    "id": "2132323382628884840",
+    "username": "elonmusk"
+   },
+   "conversation_id": "2132323382628884840"
+  },
+  {
+   "id": "2132313369847996587",
+   "username": "pathofexile",
+   "name": "Path of Exile",
+   "created_at": "2026-12-14T03:14:58.000Z",
+   "lang": "en",
+   "url": "https://x.com/pathofexile/status/2132313369847996587",
+   "kind": "post",
+   "text": "At 6AM our morning (14 December) here in New Zealand, we woke up to an incredible milestone - 958,000 players playing Path of Exile 2 concurrently across all platforms!\n\nThank you all for making this an unforgettable launch weekend!\n\n#PathofExile2 #PoE2 #PoE2FreeToPlay",
+   "urls": [],
+   "metrics": {
+    "likes": 18403,
+    "reposts": 1390,
+    "replies": 677,
+    "quotes": 249
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZd8dnba4AAop_n.jpg",
+     "width": 800,
+     "height": 450
+    }
+   ],
+   "conversation_id": "2132313369847996587"
+  },
+  {
+   "id": "2132306822312935467",
+   "username": "BLKMDL3",
+   "name": "Zack",
+   "created_at": "2026-12-14T02:48:57.000Z",
+   "lang": "en",
+   "url": "https://x.com/BLKMDL3/status/2132306822312935467",
+   "kind": "post",
+   "text": "FSD v15.1.1 ROCKS!! Send it wide.\n\nMuch more confident and improved, reality view is clearer, inputs are a lot smoother, better parking lot behavior etc. full review to come later tonight",
+   "urls": [],
+   "metrics": {
+    "likes": 2484,
+    "reposts": 101,
+    "replies": 54,
+    "quotes": 8
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZd5wHtakAEDtV3.jpg",
+     "width": 2048,
+     "height": 1536
+    }
+   ],
+   "conversation_id": "2132306822312935467"
+  },
+  {
+   "id": "2132286285083734517",
+   "username": "CJHandmer",
+   "name": "Casey Handmer",
+   "created_at": "2026-12-14T01:27:20.000Z",
+   "lang": "en",
+   "url": "https://x.com/CJHandmer/status/2132286285083734517",
+   "kind": "quote",
+   "text": "So if, hypothetically, you had transgressed the standards of utmost scientific integrity...\n\nYou will be found out.\n\nPerhaps the dominant strategy is to come clean. A WordPress or substack post on exactly what you did, when, why, with who, and how.\n\nBirds of a feather flock together.\n\nBetter to have a confession buried early and be part of digging out the rot, than the last set of people discovered and disgraced for all time.\n\nThis is why I turned my machine on myself first. Save others the bother of explaining how I'm dumber than a robot.",
+   "urls": [],
+   "metrics": {
+    "likes": 2041,
+    "reposts": 199,
+    "replies": 80,
+    "quotes": 22
+   },
+   "ref": {
+    "id": "2129832279635882406",
+    "author_id": "613926689",
+    "username": "CJHandmer",
+    "name": "Casey Handmer",
+    "created_at": "2026-12-07T06:56:00.000Z",
+    "text": "How to say this? Hmm...\n\nA lot of publicly-funded \"professionals\" have spent many decades creating an immutable record that they radically underestimated how hard comparing images would be in the course of their career, which dealt mainly with the creation of images that ostensibly contain valuable information.\n\nAnd, as a result, created many, many, many images ... improperly ... which can now be trivially discovered by anyone who goes so far as to type \"find dodgy images\" into their LLM of choice.\n\nWhat previously would have been regarded as needing a large team of people searching for a needle in a haystack... we can now find *all* the needles with zero people in an hour or two.\n\nIf you, or someone you know, might have dabbled with this sort of impropriety, you have about 48 hours to come clean. The evidence is rock solid, it is not a victimless crime, and in some cases may result in lengthy prison sentences.\n\nIn possibly related news, prestigious well-funded public science efforts have epistemic issues, even when you factor in that they have epistemic issues.\n\nI expect that 80% of the public health uplift we're going to get from AI will not even be the discovery of novel results, so much as the justified deletion of a ... large ... fraction of \"the literature\".",
+    "conversation_id": "2129832279635882406"
+   },
+   "conversation_id": "2132286285083734517"
+  },
+  {
+   "id": "2132279587413410103",
+   "username": "AdamLowisz",
+   "name": "Adam Lowisz X Meetup 🇺🇸🇵🇱🇪🇺🇬🇧🇺🇦",
+   "created_at": "2026-12-14T01:00:44.000Z",
+   "lang": "en",
+   "url": "https://x.com/AdamLowisz/status/2132279587413410103",
+   "kind": "reply",
+   "text": "@elonmusk The cost per mile for the Cybercab is so affordable that it doesn't make sense for many people to own a vehicle when it's much cheaper to just grab a Cybercab. These costs will come down even further in the Robovan when cities adopt it for public transportation.",
+   "urls": [],
+   "metrics": {
+    "likes": 315,
+    "reposts": 16,
+    "replies": 17,
+    "quotes": 1
+   },
+   "reply_to": {
+    "id": "2132279060260642980",
+    "username": "elonmusk"
+   },
+   "conversation_id": "2132279060260642980"
+  },
+  {
+   "id": "2132237742897832152",
+   "username": "Schwarzschild2c",
+   "name": "Black Pilled",
+   "created_at": "2026-12-13T22:14:27.000Z",
+   "lang": "en",
+   "url": "https://x.com/Schwarzschild2c/status/2132237742897832152",
+   "kind": "reply",
+   "text": "@Robotbeat People that say this do not have an accurate understanding of the last 100 years in physics.",
+   "urls": [],
+   "metrics": {
+    "likes": 330,
+    "reposts": 11,
+    "replies": 16,
+    "quotes": 1
+   },
+   "reply_to": {
+    "id": "2132201923163934775",
+    "username": "Robotbeat"
+   },
+   "conversation_id": "2132201923163934775"
+  },
+  {
+   "id": "2132231459003912701",
+   "username": "TRobinsonNewEra",
+   "name": "Tommy Robinson 🇬🇧",
+   "created_at": "2026-12-13T21:49:29.000Z",
+   "lang": "en",
+   "url": "https://x.com/TRobinsonNewEra/status/2132231459003912701",
+   "kind": "post",
+   "text": "Devastating images out of the Oxfordshire village Noke this morning as St Giles' Church, which has stood for 756 years, was destroyed by fire!",
+   "urls": [],
+   "metrics": {
+    "likes": 48178,
+    "reposts": 12797,
+    "replies": 4346,
+    "quotes": 1050
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2132231392184381440/vid/avc1/720x1008/DbJE2OLXeK66IBuB.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132231392184381440/img/n22oPAmTG05wcetz.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2132231392184381440/vid/avc1/320x448/21mP_IjN2IFfXuZl.mp4",
+       "w": 320,
+       "h": 448,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2132231392184381440/vid/avc1/480x672/9YgZ5DkM-d1zgYgZ.mp4",
+       "w": 480,
+       "h": 672,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2132231392184381440/vid/avc1/720x1008/DbJE2OLXeK66IBuB.mp4",
+       "w": 720,
+       "h": 1008,
+       "br": 2176000
+      }
+     ],
+     "width": 720,
+     "height": 1008,
+     "duration_ms": 55210
+    }
+   ],
+   "conversation_id": "2132231459003912701"
+  },
+  {
+   "id": "2132224190094958884",
+   "username": "Timcast",
+   "name": "Tim Pool",
+   "created_at": "2026-12-13T21:20:36.000Z",
+   "lang": "en",
+   "url": "https://x.com/Timcast/status/2132224190094958884",
+   "kind": "quote",
+   "text": "The story says the pickup was at fault\n\nThey just lie all the time\n\nFuck\n\nCybercab did nothing wrong",
+   "urls": [],
+   "metrics": {
+    "likes": 3168,
+    "reposts": 230,
+    "replies": 64,
+    "quotes": 5
+   },
+   "ref": {
+    "id": "2132194818126237747",
+    "unavailable": true,
+    "username": "nbc6"
+   },
+   "conversation_id": "2132224190094958884"
+  },
+  {
+   "id": "2132189652140413144",
+   "username": "PeterDiamandis",
+   "name": "Peter H. Diamandis, MD",
+   "created_at": "2026-12-13T19:03:21.000Z",
+   "lang": "en",
+   "url": "https://x.com/PeterDiamandis/status/2132189652140413144",
+   "kind": "post",
+   "text": "The airport curb will convert more people to robotaxis than any ad campaign. California regulators voted 5 to 0 to open airport pickups to more driverless programs. Nobody trusts a new technology in theory. They trust it at 11pm after a delayed flight.",
+   "urls": [],
+   "metrics": {
+    "likes": 3434,
+    "reposts": 208,
+    "replies": 104,
+    "quotes": 14
+   },
+   "conversation_id": "2132189652140413144"
+  },
+  {
+   "id": "2132139050031296658",
+   "username": "FutureJurvetson",
+   "name": "Steve Jurvetson",
+   "created_at": "2026-12-13T15:42:17.000Z",
+   "lang": "en",
+   "url": "https://x.com/FutureJurvetson/status/2132139050031296658",
+   "kind": "reply",
+   "text": "Every major advancement of Elon’s has been boldly claimed to be impossible by incumbents and the majority of investors:  EV inevitability, autonomy with just cameras, reusable rockets, orbital data centers.\n\nI remember debating the inevitable EV future back in 2012 (just before the first Model S shipped), and all of the other  VCs voted no.\n\nFor a sense of the mental contortions required, Peter Thiel argued that batteries can't improve because all elements of the periodic table had already been discovered... 😳 https://m.youtube.com/watch?v=KxqH_m192oY&t=7s",
+   "urls": [
+    "https://m.youtube.com/watch?v=KxqH_m192oY&t=7s"
+   ],
+   "metrics": {
+    "likes": 1255,
+    "reposts": 143,
+    "replies": 46,
+    "quotes": 10
+   },
+   "reply_to": {
+    "id": "2131984536808649158",
+    "username": "elonmusk"
+   },
+   "conversation_id": "2131942819476435301"
+  },
+  {
+   "id": "2132106244181672335",
+   "username": "BollFILMS",
+   "name": "uwe boll",
+   "created_at": "2026-12-13T13:31:55.000Z",
+   "lang": "en",
+   "url": "https://x.com/BollFILMS/status/2132106244181672335",
+   "kind": "post",
+   "text": "Gates is just so full of shit!  You see when he talks that he is not believing himself what he is saying!\n\nhttps://www.youtube.com/watch?v=17N1DfNdus0",
+   "urls": [
+    "https://www.youtube.com/watch?v=17N1DfNdus0"
+   ],
+   "metrics": {
+    "likes": 7655,
+    "reposts": 623,
+    "replies": 365,
+    "quotes": 29
+   },
+   "conversation_id": "2132106244181672335"
+  },
+  {
+   "id": "2131980151152164953",
+   "username": "xenocosmography",
+   "name": "Xenocosmography",
+   "created_at": "2026-12-13T05:10:52.000Z",
+   "lang": "en",
+   "url": "https://x.com/xenocosmography/status/2131980151152164953",
+   "kind": "quote",
+   "text": "They're calling it the most cuck-brained post ever.",
+   "urls": [],
+   "metrics": {
+    "likes": 3007,
+    "reposts": 68,
+    "replies": 52,
+    "quotes": 5
+   },
+   "ref": {
+    "id": "2131779058560106932",
+    "author_id": "183749519",
+    "username": "paulg",
+    "name": "Paul Graham",
+    "created_at": "2026-12-12T15:51:48.000Z",
+    "text": "I'm a bit suspicious of men who have nothing to say about problems affecting women, until the problem is rapes and assaults committed by men of other races. That one they're obsessed with. It's almost as if it's not really the women they care about.",
+    "conversation_id": "2131779058560106932"
+   },
+   "conversation_id": "2131980151152164953"
+  },
+  {
+   "id": "2131942819476435301",
+   "username": "JohnLeFevre",
+   "name": "John LeFevre",
+   "created_at": "2026-12-13T02:42:32.000Z",
+   "lang": "en",
+   "url": "https://x.com/JohnLeFevre/status/2131942819476435301",
+   "kind": "post",
+   "text": "Most people have no idea what is about to happen. And fast.\n\nCybercab will make owning a car look insane.\n\nNo car payment. No insurance. No gas. No parking. No maintenance.\n\nThe hour a day you spend driving becomes free time.\n\n~10x safer than a human driver.\n\nAnd if you do own a Tesla, it goes from a cost center that sits parked 90% of the time to a revenue center, whenever you decide.\n\nFor your kids, there's no more first car at 16. You set the top speed, lock the curfew and get pinged the second they break the rules.",
+   "urls": [],
+   "metrics": {
+    "likes": 9241,
+    "reposts": 620,
+    "replies": 2339,
+    "quotes": 305
+   },
+   "conversation_id": "2131942819476435301"
+  },
+  {
+   "id": "2131925470107357308",
+   "username": "vibecadding",
+   "name": "Cameron Buccellato",
+   "created_at": "2026-12-13T01:33:35.000Z",
+   "lang": "en",
+   "url": "https://x.com/vibecadding/status/2131925470107357308",
+   "kind": "post",
+   "text": "I believe there may be an advanced technological civilization at the star Gaia DR4 6840450861648293504. I found this two days ago.\n\nIt is an otherwise ordinary star, an early subgiant somewhat similar to our own sun (and older). Every archive agrees that it is dead quiet: no companion star, no flares, no starspots, no dust excess, and zero prior mentions in astronomy literature.\n\nI scanned 628,969 stars from ESA's Gaia DR4 spacecraft archive: on this star, out of 42 spectroscopic visits between 2014 and 2019, there are two captures 46.8 days apart on Nov 14 and Dec 31, 2016, which show sudden, razor-sharp spikes of narrowband light at 865.68 nm (in the star's rest frame), jumping 25% and 35% above the star's entire brightness at that wavelength. The wavelengths of these two emissions are nearly identical.\n\nThis wavelength is special, and this piece of evidence is one of the strongest items that leads me to believe this could be a technological civilization: 865.68 nm sits right inside the native band of high-power AlGaAs/GaAs diode lasers we already use on Earth for wireless laser power beaming, and lands dead-on the global single-junction photovoltaic conversion peak of Gallium Arsenide (GaAs). GaAs laser power-beaming efficiency peaks just below its 871.6 nm bandgap before dropping off a cliff — hitting its 70.4% theoretical single-junction max right on our star's 865.68 nm signal, right next to Earth's all-time lab world record (68.9% at 858 nm, Fraunhofer ISE): exactly what you'd expect an advanced spacefaring civilization to use for laser power transfer.\n\nThe calculated power that would have been needed for such a laser to appear the brightness it did observed on Earth is equivalent to a 20 MW laser through a 10m telescope (throwing a 15 AU spot over our solar system), or 200 kW through a 100 m aperture. These are both reasonable power / size levels for a well-engineered power transfer laser that an advanced spacefaring civilization would use. Perhaps the civilization is performing laser power transfer within their solar system, or perhaps they are using it for laser-sail propulsion within their solar system.\n\nBetween November 14 and December 31, 2016, Earth and Gaia moved around the sun, changing Gaia's relative velocity to the star by +8.05 km/s. When Gaia's pipeline removes Earth's +8.05 km/s orbital velocity and shifts both spectra into deep-space barycentric coordinates, these two physically separate detections snap onto the exact same wavelength within 0.0039 nanometers: locking the 865.68 nm light in the star's rest frame. Further, the two observations hit opposite Gaia telescopes and two completely different physical CCD rows separated by ~4,600 pixels across the focal plane (13.58 arcminutes, plus a 112-pixel local chip offset), at scan angles rotated by 33 degrees. Most importantly, they landed on different physical wavelength pixels on the sensor, shifted by 1.09 spectral bins.\n\nWhy this is almost certainly not cosmic rays: Across 67,450 bright stars, stray cosmic rays hit 92 stars twice or more, and the other 91 pairs scatter like blindfolded random darts (median gap 6.75 nm, #2 closest 0.054 nm) — while our star's two spikes locked within 0.0039 nm, 13.7× tighter than #2. To fake this by chance, two unrelated particles hitting opposite telescopes, ~4,600 pixels apart on different CCD rows, 47 days apart had to land on two different physical pixels shifted by the exact -1.09 bins needed to cancel Earth's +8.05 km/s orbital motion, while both mimicking Gaia's clean optical beam profile (1.10 and 1.27 pixels wide vs. Gaia's 1.27-pixel beam). Across 100,000 full-archive Monte Carlo trials using real Gaia cosmic rays, the odds of that wavelength-and-shape match anywhere in the dataset are just 0.38% (1 in 261) — or 0.23% (1 in 433) with matching brightness.\nEven worse for cosmic rays is when they hit. Cosmic rays are a steady, random drizzle across Gaia's entire five-year mission — they don't erupt in brief bursts. Across Gaia's 21 independent observing days (spanning 10 seasons from 2014–2019), two random hits should typically fall 1.5–2 years apart. Instead, both spikes fired inside a single six-week window in late 2016 — hitting 2 of 3 visits (67%) (with the middle Dec 20 visit even bumping to +1.9σ) — and 0 of 18 days across the other nine seasons. That clustering is 1 in 17.5 (5.7%) on its own, completely independent of wavelength or beam shape.\n\nI have ruled out every other naturally occurring explanation: there is truly no naturally occurring physical explanation for this data:  -No atomic or molecular line exists there. Across the entire periodic table, zero common elements emit within ±28 km/s of 865.68 nm. Every obscure trace-element coincidence (Ne I, N III, C III, Ba I, Cr I) requires bright companion lines inside Gaia's window that are completely absent (4σ to >300σ kills).  -Not a Doppler-shifted stellar flare or coronal mass ejection. A high-speed Ca II or hydrogen jet shifted onto 865.68 nm would have to produce an even brighter sister line at 853.6 nm — that spot is completely flat (ruled out at 12.3σ).  -Not Gaia's second telescope or a neighboring star. The two hits used opposite telescopes looking at conjugate skies 140° apart, with zero overlapping stars in either field.  -Not asteroids, comets, exoplanet aurora, or human spacecraft. Zero comets; nearest asteroids are 23rd magnitude; Earth was 55°–84° off-axis behind Gaia's sunshield; and an isotropic planetary aurora would require 2.6 billion times Jupiter's aurora (25× more energy than a close-in Jupiter even receives from its star).\n\nThe physics and engineering situation of this data is astounding: two razor-sharp light emissions on this star, 46.8 days apart, seen in two of 42 spectroscopic visits, with no other elevated part of the spectrum, falling on opposite telescopes and different physical wavelength pixels (due to Earth's orbital shift across the 46.8-day span), where the 865.68 nm rest wavelength lands dead-on the 70.4% theoretical efficiency peak of Gallium Arsenide laser power beaming — right next to the best we've ever built on Earth.\nGaia DR4 6840450861648293504 | TYC 5808-328-1 | RAVE J215812.8-135411 | ALLWISE J215812.80-135410.9 | TIC 425039719 | RA = 329.553383°, Dec = -13.903026° (Aquarius, ecliptic latitude -1.42°), d = 343.3 pc (1,119.7 ly), G = 11.005, G_RVS = 10.234.\nI used Gemini Neon in Antigravity as the primary tool to make these findings.\n\nSkydex Report:\nhttps://skydex.org/pr/975\n\nCall to Action (Active Assets, Dec 2026 - 2029)\n\nTier 0 - Immediate Archival Settlement (Now through Apr 2027, zero sky wait)\n\nESA Gaia DPAC CU6: Pull the 6 raw single-CCD spectra (RVS1/2/3) for the two 2016 hits (flagging Venus 30 arcmin off-axis on Hit 2). A cosmic ray hits 1 chip; real light illuminates all 3 sequentially. Also inspect the ~35-45 unpublished Gaia DR5 transits from 2020-2025 already on CNES/ESAC servers for repeat bursts.\nActive Survey Archives: Query newly operational 4MOST LRS (started Nov 27, 2026), SDSS-V (BOSS and APOGEE 1550 nm), WEAVE LRS, SPHEREx Level-2 single-pass frames, and 2025-2026 ESO/Keck/Gemini/Subaru headers.\nTier 1 - Immediate Daytime Radio Observations (Active right now, even near solar conjunction)\nZero Breakthrough Listen observations exist on this star today. Radio works through daylight with only narrow solar blackouts around Feb 16, 2027:\nMeerKAT (Breakthrough Listen BLUSE, South Africa): Prime 73-deg zenith pass, 0.58x Arecibo sensitivity in 1 hr; blacked out only Feb 7-25.\nGreen Bank Telescope (100m, US, 0.7-116 GHz): Reaches 0.83x Arecibo in 1 hr; blacked out Feb 2-Mar 2.\n\nVLA COSMIC (27 dishes, US, 1-50 GHz) and Parkes Murriyang (64m, Australia, 0.7-4.0 GHz UWL): Blacked out Feb 2-Mar 2; Allen Telescope Array (US) for daily 2027-2028 radio monitoring.\n\nTier 2 - Apex Polarimetry and 6-10m Optical/NIR (May 14 - Sep 30, 2027 airglow-free window, peaking Aug 20-21 opposition)\n\nIn Oct-Dec, Earth's orbit shifts 865.58 nm onto a bright O2 airglow line at 865.68 nm; May-Sep sits in a clean 3.1 A dark gap.\n\nSpectropolarimetry (70-99% laser linear polarization vs 0% airglow and starlight): LBT 2x8.4m PEPSI (0.5 s to 10 sigma; 77 sigma on a 15 s flash, 68 sigma in pure polarized Stokes Q), CFHT ESPaDOnS (5.1 s), VLT FORS2 PMOS.\n\n6-10m flash-catchers (0.6-6.7 s to 10 sigma): Gemini-S GHOST (Monthly Fast Turnaround), VLT UVES (overhead at Paranal), Keck HIRESr and KPF, Subaru HDS, Magellan MIKE, SALT HRS, WIYN NEID.\nCompanion 1064/1550 nm NIR scanners (10-44x deeper in 10 min): VLT CRIRES+, Keck NIRSPEC, Subaru IRD, ESO NIRPS, Gemini-N IGRINS-2.\n\nTier 3 - Multi-Season Monitoring and Nanosecond Optical SETI (2027-2029)\n\nBecause ~90-day bursts every ~2.5 yr require multi-season cadence, pair 1.5m CTIO SMARTS CHIRON (open queue, 96 visits May-Sep 2027) and 2.4m Lick APF (8.8 sigma on 15 s flashes) with PANOSETI/Dark100 and H.E.S.S./VERITAS for nanosecond optical pulses.\nTier 4 - Space Assets (Zero airglow, 10.6 um lasers, waste heat, Earth transits)\nJWST (exact 2027 windows May 14-Jul 4 and Oct 6-Nov 24): NIRSpec G140H hits 10 sigma in 3 s (Window 2 bypasses the Oct-Nov ground O2 trap); MIRI MRS searches 10.6 um CO2 lasers and tightens 150-400 K waste-heat limits 10x.\nHST STIS G750M (clears Sun Apr 7, 2027, with tungsten fringe flat), NASA Roman WFI (full ops Jan 1, 2027, rules out hidden background sources), SPHEREx repeat passes, and future ESA PLATO Step-and-Stare (20 ppm Earth / 1,260 ppm L1 sunshade transits).\n\nDo Not Target (Disqualified)\n\nHET/HPF (cannot reach Dec -13.9 deg), VLT ESPRESSO, HARPS, GALAH, 4MOST/WEAVE HRS (miss 865.6 nm), LCO NRES (retired), Roman CGI (star too faint), and PLATO core 2-yr fields (wrong ecliptic latitude).\nVerification Protocol Upon Re-Detection\nImmediately verify any live 865.58 nm repeat via sky-nod and a matched G-subgiant control star, trigger coordinated polarimetry (LBT PEPSI / CFHT ESPaDOnS), simultaneous radio (MeerKAT / GBT / VLA), and STScI Rapid DDT (JWST / HST), and archive raw frames for independent two-observatory confirmation.",
+   "urls": [
+    "https://skydex.org/pr/975"
+   ],
+   "metrics": {
+    "likes": 14156,
+    "reposts": 975,
+    "replies": 841,
+    "quotes": 650
+   },
+   "conversation_id": "2131925470107357308"
+  },
+  {
+   "id": "2131908891357134934",
+   "username": "TimSweeneyEpic",
+   "name": "Tim Sweeney",
+   "created_at": "2026-12-13T00:27:43.000Z",
+   "lang": "en",
+   "url": "https://x.com/TimSweeneyEpic/status/2131908891357134934",
+   "kind": "reply",
+   "text": "@fttechnews If this is news what’s in the opinion column?",
+   "urls": [],
+   "metrics": {
+    "likes": 1142,
+    "reposts": 26,
+    "replies": 24,
+    "quotes": 0
+   },
+   "media": [
+    {
+     "type": "animated_gif",
+     "url": "https://video.twimg.com/tweet_video/HZYP1IfXAAA9EB1.mp4",
+     "poster": "https://pbs.twimg.com/tweet_video_thumb/HZYP1IfXAAA9EB1.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/tweet_video/HZYP1IfXAAA9EB1.mp4",
+       "w": 640,
+       "h": 348,
+       "br": 0
+      }
+     ],
+     "width": 640,
+     "height": 348
+    }
+   ],
+   "reply_to": {
+    "id": "2131642037740970300",
+    "username": "fttechnews"
+   },
+   "conversation_id": "2131642037740970300"
+  },
+  {
+   "id": "2131888360113446950",
+   "username": "JessePeltan",
+   "name": "Jesse Peltan",
+   "created_at": "2026-12-12T23:06:08.000Z",
+   "lang": "en",
+   "url": "https://x.com/JessePeltan/status/2131888360113446950",
+   "kind": "quote",
+   "text": "Tesla will make millions of robotaxis every year, which will displace the oil consumption of *tens of millions* of cars *EVERY YEAR*\n\nTens of trillions of dollars of vested interests are fighting tooth and nail to keep you dependent on them.",
+   "urls": [],
+   "metrics": {
+    "likes": 1902,
+    "reposts": 145,
+    "replies": 64,
+    "quotes": 9
+   },
+   "ref": {
+    "id": "2131879836419514485",
+    "author_id": "1123808797556920325",
+    "username": "JessePeltan",
+    "name": "Jesse Peltan",
+    "created_at": "2026-12-12T22:32:16.000Z",
+    "text": "When you read stuff like this, remember that every robotaxi displaces the oil demand of ~10 cars\n\n…and the solvency of petrostates depends entirely on stopping electric vehicles.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZX1aGkWsAAcvOD.jpg",
+      "width": 1200,
+      "height": 1003
+     }
+    ],
+    "conversation_id": "2131879836419514485",
+    "quote": {
+     "id": "2131866193086800088",
+     "unavailable": true,
+     "username": "sawyermerritt"
+    }
+   },
+   "conversation_id": "2131888360113446950"
+  },
+  {
+   "id": "2131841817910079980",
+   "username": "cb_doge",
+   "name": "DogeDesigner",
+   "created_at": "2026-12-12T20:01:11.000Z",
+   "lang": "en",
+   "url": "https://x.com/cb_doge/status/2131841817910079980",
+   "kind": "post",
+   "text": "If Bill Gates is so devastated about USAID cuts, why hasn't he named a single person who died, or written a single check of his own to replace the money?",
+   "urls": [],
+   "metrics": {
+    "likes": 15211,
+    "reposts": 1563,
+    "replies": 413,
+    "quotes": 55
+   },
+   "conversation_id": "2131841817910079980"
+  },
+  {
+   "id": "2131830808537358694",
+   "username": "BullTheoryio",
+   "name": "Bull Theory",
+   "created_at": "2026-12-12T19:17:26.000Z",
+   "lang": "en",
+   "url": "https://x.com/BullTheoryio/status/2131830808537358694",
+   "kind": "post",
+   "text": "SOFTBANK IS GETTING DANGEROUSLY CLOSE TO LEHMAN BROTHERS LEVELS.\n\nThe cost of insuring SoftBank's debt against default just hit 585 bps, the highest since August 2009.\n\n• Stock down 61.6% from its June peak\n• Total debt up 68% in one year\n• $64.6 billion invested in OpenAI\n• A $10 billion loan backed by OpenAI shares was cut to $6 billion\n• $40 billion loan reportedly due in March 2027\n\nAnd OpenAI is now missing its own revenue targets by about 20%.\n\nLehman made one huge bet on housing with borrowed money. When housing fell, lenders pulled back and Lehman collapsed.\n\nSoftBank made one huge bet on AI with borrowed money. Now OpenAI is slowing down and lenders are already pulling back.",
+   "urls": [],
+   "metrics": {
+    "likes": 6979,
+    "reposts": 1406,
+    "replies": 314,
+    "quotes": 322
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZXIziubkAAyK0g.jpg",
+     "width": 1260,
+     "height": 1513
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZXIzitbQAALNNW.jpg",
+     "width": 1260,
+     "height": 1513
+    }
+   ],
+   "conversation_id": "2131830808537358694"
+  },
+  {
+   "id": "2131796960763887640",
+   "username": "helixbase",
+   "name": "helix",
+   "created_at": "2026-12-12T17:02:56.000Z",
+   "lang": "qme",
+   "url": "https://x.com/helixbase/status/2131796960763887640",
+   "kind": "reply",
+   "text": "@elonmusk",
+   "urls": [],
+   "metrics": {
+    "likes": 608,
+    "reposts": 49,
+    "replies": 15,
+    "quotes": 4
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZWqCdYX0AE_iSy.jpg",
+     "width": 398,
+     "height": 502
+    }
+   ],
+   "reply_to": {
+    "id": "2131796049769513259",
+    "username": "elonmusk"
+   },
+   "conversation_id": "2131796049769513259"
+  },
+  {
+   "id": "2131781715089911980",
+   "username": "karenforsterx",
+   "name": "Karen Forster",
+   "created_at": "2026-12-12T16:02:22.000Z",
+   "lang": "en",
+   "url": "https://x.com/karenforsterx/status/2131781715089911980",
+   "kind": "reply",
+   "text": "@paulg I’m a bit suspicious of men who have nothing to say about the rapes & assaults committed by men of other races because it doesn’t meet the multicultural society they envisioned. A narrative violation ignored for GDP growth & virtue signalling…",
+   "urls": [],
+   "metrics": {
+    "likes": 4449,
+    "reposts": 123,
+    "replies": 47,
+    "quotes": 2
+   },
+   "reply_to": {
+    "id": "2131779058560106932",
+    "username": "paulg"
+   },
+   "conversation_id": "2131779058560106932"
+  },
+  {
+   "id": "2131769873961484565",
+   "username": "1juanjromero",
+   "name": "JJ",
+   "created_at": "2026-12-12T15:15:18.000Z",
+   "lang": "en",
+   "url": "https://x.com/1juanjromero/status/2131769873961484565",
+   "kind": "reply",
+   "text": "@roccotrenches Munger is purely a rent-seeker. He cares less about what gets built than what he earns. Musk is a builder; to him, money is simply a tool.",
+   "urls": [],
+   "metrics": {
+    "likes": 5277,
+    "reposts": 94,
+    "replies": 41,
+    "quotes": 5
+   },
+   "reply_to": {
+    "id": "2131152487545463011",
+    "username": "roccotrenches"
+   },
+   "conversation_id": "2131152487545463011"
+  },
+  {
+   "id": "2131767880819904558",
+   "username": "XFreeze",
+   "name": "X Freeze",
+   "created_at": "2026-12-12T15:07:23.000Z",
+   "lang": "en",
+   "url": "https://x.com/XFreeze/status/2131767880819904558",
+   "kind": "post",
+   "text": "\"Tax the rich\" somehow only ever means Elon Musk\n\nNever George Soros, never Bill Gates, never Reid Hoffman, never Michael Bloomberg\n\nFund the right machine and your net worth magically turns invisible",
+   "urls": [],
+   "metrics": {
+    "likes": 14642,
+    "reposts": 1637,
+    "replies": 524,
+    "quotes": 86
+   },
+   "conversation_id": "2131767880819904558"
+  },
+  {
+   "id": "2131754765440921716",
+   "username": "xenocosmography",
+   "name": "Xenocosmography",
+   "created_at": "2026-12-12T14:15:16.000Z",
+   "lang": "en",
+   "url": "https://x.com/xenocosmography/status/2131754765440921716",
+   "kind": "quote",
+   "text": "Positive feedback at sufficient scale and intensity is indistinguishable from eschatology.",
+   "urls": [],
+   "metrics": {
+    "likes": 721,
+    "reposts": 67,
+    "replies": 29,
+    "quotes": 3
+   },
+   "ref": {
+    "id": "2131708726453117416",
+    "author_id": "1927646451741372416",
+    "username": "choblin29",
+    "name": "",
+    "created_at": "2026-12-12T11:12:20.000Z",
+    "text": "🚨MIND-BLOWING: Anthropic and Stanford researchers just modeled 12 trajectories of recursive self-improvement (RSI).\n\nEven in the ONLY scenario where we avoid a singularity, AI capability progress eventually stabilizes at 225× the 2025 rate. That's an entire YEAR’s worth of 2025-level AI progress every 39 HOURS. WTF.\n\nThe other 11 scenarios end in a mathematical singularity: 4 in 2027 (as early as JULY) and 7 in 2028.\n\nThe projections are based on Anthropic’s actual frontier capability data, including its internal models, and assume no deliberate intervention to slow AI progress.\n\nITS HAPPENING.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZVX6enXYAAnn86.jpg",
+      "width": 1212,
+      "height": 1524
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZVX7_YXAAAdPX1.jpg",
+      "width": 1254,
+      "height": 570
+     }
+    ],
+    "conversation_id": "2131708726453117416"
+   },
+   "conversation_id": "2131754765440921716"
+  },
+  {
+   "id": "2131694549655498950",
+   "username": "WallStreetMav",
+   "name": "Wall Street Mav",
+   "created_at": "2026-12-12T10:16:00.000Z",
+   "lang": "en",
+   "url": "https://x.com/WallStreetMav/status/2131694549655498950",
+   "kind": "post",
+   "text": "DEI was intentionally designed to take good jobs away from White men.\n\nWhen White men cannot find solid employment, their value as a potential husband declines, leading to delayed family formation and ultimately having fewer children.",
+   "urls": [],
+   "metrics": {
+    "likes": 14831,
+    "reposts": 2382,
+    "replies": 555,
+    "quotes": 122
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HJnDHZnWQAAlYC7.png",
+     "width": 679,
+     "height": 312
+    }
+   ],
+   "conversation_id": "2131694549655498950"
+  },
+  {
+   "id": "2131684280912740734",
+   "username": "peterrhague",
+   "name": "Peter Hague",
+   "created_at": "2026-12-12T09:35:12.000Z",
+   "lang": "en",
+   "url": "https://x.com/peterrhague/status/2131684280912740734",
+   "kind": "quote",
+   "text": "One thing to note is that Misahl Husain live in London. So she's not honestly reporting her personal experience - bumper stickers aren't really a thing in the UK. They do exist, but are fairly low-class coded and appear on cheaper vehicles. I have literally never seen a Tesla with any kind of bumper sticker here - excluding taxi licenses/professional brands.\n\nYou do get sticks inside cars - usually the logo/name of the garage that sold it, the odd \"baby on board\" or a disabled badge. People in the UK generally do not express their political opinions on cars.",
+   "urls": [],
+   "metrics": {
+    "likes": 1685,
+    "reposts": 93,
+    "replies": 61,
+    "quotes": 2
+   },
+   "ref": {
+    "id": "2131337771482558572",
+    "author_id": "1797715698799484928",
+    "username": "ArthurMuir1901",
+    "name": "",
+    "created_at": "2026-12-11T10:38:17.000Z",
+    "text": "He makes mince meat of this woke, ex BBC radio 4 presenter. What a bloke 😂",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2109029696562196480/vid/avc1/720x404/KVed3YPNBC2Sv3ra.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2109029696562196480/img/0Li3Yf1LcEih1q-v.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2109029696562196480/vid/avc1/480x270/yjhpaUCdQVdii3gB.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2109029696562196480/vid/avc1/720x404/KVed3YPNBC2Sv3ra.mp4",
+        "w": 720,
+        "h": 404,
+        "br": 832000
+       }
+      ],
+      "width": 720,
+      "height": 404,
+      "duration_ms": 180842
+     }
+    ],
+    "conversation_id": "2131337771482558572"
+   },
+   "conversation_id": "2131684280912740734"
+  },
+  {
+   "id": "2131677671323308142",
+   "username": "xenocosmography",
+   "name": "Xenocosmography",
+   "created_at": "2026-12-12T09:08:56.000Z",
+   "lang": "en",
+   "url": "https://x.com/xenocosmography/status/2131677671323308142",
+   "kind": "quote",
+   "text": "POTUS-47 is providential down to the exact chronology.",
+   "urls": [],
+   "metrics": {
+    "likes": 972,
+    "reposts": 55,
+    "replies": 40,
+    "quotes": 2
+   },
+   "ref": {
+    "id": "2131666173536440696",
+    "author_id": "1133510366422392833",
+    "username": "DrewPavlou",
+    "name": "",
+    "created_at": "2026-12-12T08:23:14.000Z",
+    "text": "It seems that we are within 2 years of the singularity",
+    "conversation_id": "2131666173536440696"
+   },
+   "conversation_id": "2131677671323308142"
+  },
+  {
+   "id": "2131619698995507318",
+   "username": "vlozw777",
+   "name": "天🇯🇵Heaven",
+   "created_at": "2026-12-12T05:18:34.000Z",
+   "lang": "en",
+   "url": "https://x.com/vlozw777/status/2131619698995507318",
+   "kind": "post",
+   "text": "- Bill Gates argues that cutting U.S. foreign aid will lead to more child deaths in Africa\n\n- Elon Musk responds that Gates’ personal wealth alone could cover the aid for more than 20 years\n\nCouldn’t agree more!",
+   "urls": [],
+   "metrics": {
+    "likes": 4077,
+    "reposts": 247,
+    "replies": 81,
+    "quotes": 13
+   },
+   "conversation_id": "2131619698995507318"
+  },
+  {
+   "id": "2131616828137103366",
+   "username": "OurOwnNation",
+   "name": "Our Own Nation",
+   "created_at": "2026-12-12T05:07:10.000Z",
+   "lang": "en",
+   "url": "https://x.com/OurOwnNation/status/2131616828137103366",
+   "kind": "post",
+   "text": "Post on TikTok of a normal woman describing her feelings after seeing videos of Black behavior and comments online",
+   "urls": [],
+   "metrics": {
+    "likes": 6453,
+    "reposts": 1097,
+    "replies": 645,
+    "quotes": 99
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2131616617331073024/vid/avc1/720x1270/U4WJ8gRBT9bzTBx3.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2131616617331073024/img/j3dgKY_gsBCXMgVR.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2131616617331073024/vid/avc1/320x564/aiQN6p4z-NAAFYfH.mp4",
+       "w": 320,
+       "h": 564,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131616617331073024/vid/avc1/480x846/SzEsZxZmyvd3Sx75.mp4",
+       "w": 480,
+       "h": 846,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131616617331073024/vid/avc1/720x1270/U4WJ8gRBT9bzTBx3.mp4",
+       "w": 720,
+       "h": 1270,
+       "br": 2176000
+      }
+     ],
+     "width": 720,
+     "height": 1270,
+     "duration_ms": 524214
+    }
+   ],
+   "conversation_id": "2131616828137103366"
+  },
+  {
+   "id": "2131604535181500878",
+   "username": "JimCameron",
+   "name": "James Cameron",
+   "created_at": "2026-12-12T04:18:19.000Z",
+   "lang": "en",
+   "url": "https://x.com/JimCameron/status/2131604535181500878",
+   "kind": "post",
+   "text": "It’s not easy to get as many things wrong in one article as The Wrap did in today's piece called “How Disney Lost James Cameron…”  In this fact-free screed the most egregious error is the statement that I have clashed with Steve Asbell and somehow that was a driving factor behind me partnering with Skydance for my non-Avatar projects.  Steve and I are pals from the old Fox days and we have had an excellent working relationship, which includes not only the Avatar films, but also our most recent creative collaboration on Painter, a new Fox film for Hulu directed by my longtime second unit director Garrett Warren.  Steve and I steered a major rewrite of the script on that film, and worked together closely to guarantee a successful shoot for my friend Garrett.  No one spoke with me for Taylor’s article, or I would have debunked any rumors that I have anything but the most respectful and collaborative relationship with Disney on the Avatar sequels, and that includes the continuation of that saga when the time is right.  My enthusiasm for my new deal with Skydance is accurately expressed in yesterday’s press release, and I’d like to make clear that it’s not necessary to have bad blood at one studio to pursue new opportunities with another.",
+   "urls": [],
+   "metrics": {
+    "likes": 16602,
+    "reposts": 1638,
+    "replies": 535,
+    "quotes": 251
+   },
+   "conversation_id": "2131604535181500878"
+  },
+  {
+   "id": "2131599284995067982",
+   "username": "CJHandmer",
+   "name": "Casey Handmer",
+   "created_at": "2026-12-12T03:57:27.000Z",
+   "lang": "en",
+   "url": "https://x.com/CJHandmer/status/2131599284995067982",
+   "kind": "quote",
+   "text": "This is essentially the primary school experience of a lot of my friends.",
+   "urls": [],
+   "metrics": {
+    "likes": 630,
+    "reposts": 34,
+    "replies": 19,
+    "quotes": 0
+   },
+   "ref": {
+    "id": "2109462164557688984",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-10-12T01:52:26.000Z",
+    "text": "@Hongji_Leee @ns123abc Some of the traces read like a person undergoing torture that is driving them mad!\n\nWe’re going to be a lot more careful with our RL in the future.",
+    "reply_to": {
+     "id": "2109456508333568397"
+    },
+    "conversation_id": "2109448545904586837"
+   },
+   "conversation_id": "2131599284995067982"
+  },
+  {
+   "id": "2131544905394598189",
+   "username": "EvaLovesDesign",
+   "name": "Elle Lookbook",
+   "created_at": "2026-12-12T00:21:22.000Z",
+   "lang": "en",
+   "url": "https://x.com/EvaLovesDesign/status/2131544905394598189",
+   "kind": "post",
+   "text": "We stand with you Elon ⚔️🖤",
+   "urls": [],
+   "metrics": {
+    "likes": 9359,
+    "reposts": 461,
+    "replies": 315,
+    "quotes": 43
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZTEy4TXwAA5dNK.jpg",
+     "width": 1035,
+     "height": 948
+    }
+   ],
+   "conversation_id": "2131544905394598189"
+  },
+  {
+   "id": "2131535522690687054",
+   "username": "max_west",
+   "name": "Max West",
+   "created_at": "2026-12-11T23:44:05.000Z",
+   "lang": "en",
+   "url": "https://x.com/max_west/status/2131535522690687054",
+   "kind": "post",
+   "text": "responding to this instagram users baseless claims",
+   "urls": [],
+   "metrics": {
+    "likes": 3417,
+    "reposts": 351,
+    "replies": 149,
+    "quotes": 29
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2131535464075018240/vid/avc1/1080x1920/vi30_DRiYIKvMMWj.mp4",
+     "poster": "https://pbs.twimg.com/media/HZS8NhBW8AAPkpJ.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2131535464075018240/vid/avc1/320x568/Ea-L2eUbpEgGBnfa.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131535464075018240/vid/avc1/480x852/_ySVJTVDFv0isly2.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131535464075018240/vid/avc1/720x1280/IjU8mz-SCVw5y3r8.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131535464075018240/vid/avc1/1080x1920/vi30_DRiYIKvMMWj.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1920,
+     "duration_ms": 165000
+    }
+   ],
+   "conversation_id": "2131535522690687054"
+  },
+  {
+   "id": "2131531977992073394",
+   "username": "xdNiBoR",
+   "name": "Robin",
+   "created_at": "2026-12-11T23:30:00.000Z",
+   "lang": "en",
+   "url": "https://x.com/xdNiBoR/status/2131531977992073394",
+   "kind": "quote",
+   "text": "Elon wasn't joking when he said they could reach 20GW by the end of next year...",
+   "urls": [],
+   "metrics": {
+    "likes": 1181,
+    "reposts": 56,
+    "replies": 32,
+    "quotes": 4
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZS2n3VXQAAWY6s.jpg",
+     "width": 1600,
+     "height": 900
+    }
+   ],
+   "ref": {
+    "id": "2131109706387112140",
+    "author_id": "926714904874188800",
+    "username": "xdNiBoR",
+    "name": "Robin",
+    "created_at": "2026-12-10T19:32:02.000Z",
+    "text": "SCOOP: SpaceX is very likely planning a new datacenter near Bishop, Kleberg County, TX.\n\nRecycled Resources LLC (a SpaceX-linked LLC) has filed for permits to use up to 129 temporary gas turbines. These total up to ~3.5 GW!\n\nKing Ranch granted Recycled Resources an option to lease their land on 28 Aug 2026. The location is very close to the Alazan Gas Plant.\n\nThe LLC shares its registered address and agent with FM 969 Holdings, the one used in Bastrop. The $20k TCEQ permit fee was paid by SpaceX directly too.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZM495pXMAAqIMe.jpg",
+      "width": 1600,
+      "height": 900
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZM4-O5WoAAjQCa.jpg",
+      "width": 1198,
+      "height": 260
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZM4-gEWcAAMqx0.jpg",
+      "width": 1200,
+      "height": 846
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZM4-zWWEAAKioO.jpg",
+      "width": 1200,
+      "height": 1135
+     }
+    ],
+    "conversation_id": "2131109706387112140"
+   },
+   "conversation_id": "2131531977992073394"
+  },
+  {
+   "id": "2131529932576874515",
+   "username": "StephenFleming",
+   "name": "Stephen Fleming",
+   "created_at": "2026-12-11T23:21:52.000Z",
+   "lang": "en",
+   "url": "https://x.com/StephenFleming/status/2131529932576874515",
+   "kind": "quote",
+   "text": "As I’ve posted here before: Elon was absolutely right on lidar/sensor-fusion, and I was absolutely wrong. Smart guy…",
+   "urls": [],
+   "metrics": {
+    "likes": 8259,
+    "reposts": 430,
+    "replies": 190,
+    "quotes": 27
+   },
+   "ref": {
+    "id": "2131517208438153349",
+    "author_id": "1874492187070615552",
+    "username": "brivael",
+    "name": "",
+    "created_at": "2026-12-11T22:31:18.000Z",
+    "text": "What fascinates me watching this is the story of lidar.\n\nFor years, Elon was almost alone defending a crazy idea: you can build a self-driving car with cameras only.\n\nThe whole industry laughed at him.\n\nWhat he understood very early is scaling laws.\n\nLidar is just one more modality to train your model on.\n\nCameras give you images, so video. Lidar gives you a 3D representation of the scene. That's two modalities.\n\nA lot of average engineers looked at that and thought: \"More information = easier. With 3D, the car knows more.\"\n\nWrong.\n\nTwo modalities make the model much harder to train. You have to fuse them, align them, and decide which one to trust when they disagree.\n\nEvery extra sensor also makes each car more expensive. That means fewer cars on the road and less data.\n\nCameras are cheap. Put them on millions of cars and you get the one thing scaling laws reward: massive amounts of data.\n\nThen there's the simplest argument of all.\n\nMost humans drive just fine without sonar.\n\nWe're not bats. We don't echolocate. Two eyes and a brain are enough.\n\nHe kept repeating this against the entire industry.\n\nMeanwhile, lidar cars ended up being:\n\nextremely expensive\nextremely ugly (have you seen a Waymo?)\nextremely dumb, because they cost far more to train and to scale\n\nOnce again, he was right.\n\nLook at Musk's track record on technology bets over the last 20 years: reusable rockets, EVs, batteries, vision-only autonomy.\n\nOn superintelligence, we should listen to him.\n\nNot to Bill Gates, the guy who kept meeting Epstein after his conviction.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2131126567476862977/vid/avc1/3840x2160/FNfE1XyqpujQqB8h.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131126567476862977/img/PL_A6GeRUutfTc4T.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2131126567476862977/vid/avc1/480x270/KIMtfbG-TRogWRAJ.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2131126567476862977/vid/avc1/640x360/MFy3Q1FzCMx276nb.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2131126567476862977/vid/avc1/1280x720/ZF38C1DtBrt6M9AA.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2131126567476862977/vid/avc1/1920x1080/8S4Y-idUL75gBR4l.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2131126567476862977/vid/avc1/3840x2160/FNfE1XyqpujQqB8h.mp4",
+        "w": 3840,
+        "h": 2160,
+        "br": 25128000
+       }
+      ],
+      "width": 3840,
+      "height": 2160,
+      "duration_ms": 239274
+     }
+    ],
+    "conversation_id": "2131517208438153349"
+   },
+   "conversation_id": "2131529932576874515"
+  },
+  {
+   "id": "2131519418760843341",
+   "username": "willchamberlain",
+   "name": "Will Chamberlain",
+   "created_at": "2026-12-11T22:40:05.000Z",
+   "lang": "en",
+   "url": "https://x.com/willchamberlain/status/2131519418760843341",
+   "kind": "quote",
+   "text": "No, we don’t. Self-driving is here, you are going to be able to take an unsupervised cybercab to your destination well before the first railroad tie will be laid",
+   "urls": [],
+   "metrics": {
+    "likes": 2984,
+    "reposts": 228,
+    "replies": 166,
+    "quotes": 29
+   },
+   "ref": {
+    "id": "2131406945114575243",
+    "author_id": "190378877",
+    "username": "the_real_jml",
+    "name": "",
+    "created_at": "2026-12-11T15:13:09.000Z",
+    "text": "I believe we need a passenger rail line between Charlotte-Wilmington.\nStops include- Monroe, Wadesboro, Rockingham, Laurinburg, Pembroke, Lumberton, Whiteville, Leland. #NCPOL",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZRHUepawAAUF3a.jpg",
+      "width": 1629,
+      "height": 1500
+     }
+    ],
+    "conversation_id": "2131406945114575243"
+   },
+   "conversation_id": "2131519418760843341"
+  },
+  {
+   "id": "2131514346174046298",
+   "username": "christopherrufo",
+   "name": "Christopher Rufo",
+   "created_at": "2026-12-11T22:19:56.000Z",
+   "lang": "en",
+   "url": "https://x.com/christopherrufo/status/2131514346174046298",
+   "kind": "quote",
+   "text": "\"If you want a picture of the future, imagine the HR department stamping on a human face—forever\"",
+   "urls": [],
+   "metrics": {
+    "likes": 9157,
+    "reposts": 738,
+    "replies": 283,
+    "quotes": 30
+   },
+   "ref": {
+    "id": "2131502178271711281",
+    "author_id": "89218664",
+    "username": "nithyavraman",
+    "name": "",
+    "created_at": "2026-12-11T21:31:35.000Z",
+    "text": "Today, I’m delighted to introduce the first seven senior appointees to my administration. They’re seven relentless, hardworking, visionary women who will help us make City services more reliable, build more homes, bring more Angelenos indoors and bring more people into the work of City Hall.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZSb4V2aoAA9BM6.jpg",
+      "width": 4000,
+      "height": 2672
+     }
+    ],
+    "conversation_id": "2131502178271711281"
+   },
+   "conversation_id": "2131514346174046298"
+  },
+  {
+   "id": "2131512097410269200",
+   "username": "JohnStossel",
+   "name": "John Stossel",
+   "created_at": "2026-12-11T22:11:00.000Z",
+   "lang": "en",
+   "url": "https://x.com/JohnStossel/status/2131512097410269200",
+   "kind": "post",
+   "text": "Kids today struggle to read.\n\nIf only we knew how to teach reading...\n\nBut we do! Says reading app designer @NeilsHoven. \"It's not rocket science.\"\n\nWhat's his secret?",
+   "urls": [],
+   "metrics": {
+    "likes": 4413,
+    "reposts": 929,
+    "replies": 327,
+    "quotes": 85
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/1991543437632450564/vid/avc1/1920x1080/xL9GS-3em00Ew7t8.mp4",
+     "poster": "https://pbs.twimg.com/media/G6NibaZXsAEC1w1.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/1991543437632450564/vid/avc1/480x270/TmTDNgwlsY8xr-_d.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1991543437632450564/vid/avc1/640x360/FoJ1zGUXQKDkFjyV.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1991543437632450564/vid/avc1/1280x720/OjeO4YKlEhL7bcFm.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1991543437632450564/vid/avc1/1920x1080/xL9GS-3em00Ew7t8.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 365765
+    }
+   ],
+   "conversation_id": "2131512097410269200"
+  },
+  {
+   "id": "2131510084643823845",
+   "username": "tedcruz",
+   "name": "Ted Cruz",
+   "created_at": "2026-12-11T22:03:00.000Z",
+   "lang": "en",
+   "url": "https://x.com/tedcruz/status/2131510084643823845",
+   "kind": "post",
+   "text": "The left loves to demonize Elon Musk, but in one year alone, he paid $11 billion in taxes.\n\nThat’s more in federal taxes than 15 states collect in total taxation.\n\nMore on Verdict: Tax the Rich Socialists Come for us All, plus Massive Welfare Fraud in Pennsylvania\n\nhttps://podcasts.apple.com/us/podcast/tax-the-rich-socialists-come-for-us-all-plus-massive/id1495601614?i=1000806929416",
+   "urls": [
+    "https://podcasts.apple.com/us/podcast/tax-the-rich-socialists-come-for-us-all-plus-massive/id1495601614?i=1000806929416"
+   ],
+   "metrics": {
+    "likes": 6162,
+    "reposts": 1093,
+    "replies": 968,
+    "quotes": 71
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2131495054564896768/vid/avc1/1920x1080/EGWiVm6OedM3rrki.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2131495054564896768/img/sZUhDYTxuE57qY6x.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2131495054564896768/vid/avc1/480x270/gMauC1u0Vv0JsfrJ.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131495054564896768/vid/avc1/640x360/surVe2YfPgfVtdnf.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131495054564896768/vid/avc1/1280x720/sy2T2oyglSp0xmBI.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131495054564896768/vid/avc1/1920x1080/EGWiVm6OedM3rrki.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 65541
+    }
+   ],
+   "conversation_id": "2131510084643823845"
+  },
+  {
+   "id": "2131509933128425801",
+   "username": "SpookdBlog",
+   "name": "Spookd Blog",
+   "created_at": "2026-12-11T22:02:24.000Z",
+   "lang": "en",
+   "url": "https://x.com/SpookdBlog/status/2131509933128425801",
+   "kind": "post",
+   "text": "Socialism at its best",
+   "urls": [],
+   "metrics": {
+    "likes": 32825,
+    "reposts": 6328,
+    "replies": 479,
+    "quotes": 339
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2130829107344670720/vid/avc1/1080x1920/h9X-GaHzw3hY2jnj.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2130829107344670720/img/cKiv1klAvuM0oJxK.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2130829107344670720/vid/avc1/320x568/PPRfnFTOPx4g4aFe.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2130829107344670720/vid/avc1/480x852/xz937I7S9vBQmNvM.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2130829107344670720/vid/avc1/720x1280/yliCs-ToPiO5ogPL.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2130829107344670720/vid/avc1/1080x1920/h9X-GaHzw3hY2jnj.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1920,
+     "duration_ms": 125959
+    }
+   ],
+   "conversation_id": "2131509933128425801"
+  },
+  {
+   "id": "2131507505469727154",
+   "username": "yishan",
+   "name": "Yishan",
+   "created_at": "2026-12-11T21:52:45.000Z",
+   "lang": "en",
+   "url": "https://x.com/yishan/status/2131507505469727154",
+   "kind": "quote",
+   "text": "My wife (screenwriter) noted this as well - Hollywood is no longer making heroic films. The last gasp of this was Marvel.\n\nShe also watched a lot of Chinese media, and they have TONS of heroic films/shows. The theory is that it’s a reflection of a society’s view of itself and its potential future.",
+   "urls": [],
+   "metrics": {
+    "likes": 2307,
+    "reposts": 154,
+    "replies": 161,
+    "quotes": 22
+   },
+   "ref": {
+    "id": "2131456482906427767",
+    "author_id": "1481060795375132672",
+    "username": "casperonchain",
+    "name": "",
+    "created_at": "2026-12-11T18:30:00.000Z",
+    "text": "Robert Pattinson says it’s almost impossible to find scripts for movies like Tom Cruise’s ‘The Last Samurai’ anymore\n\n“It’s so difficult when you’re trying to find movies now as an actor to find something which is like the movies which I grew up watching, where it’s like virile heroism”\n\n“I grew up watching and being like, ah, I want the hero to win in a really grand way. And it’s just almost impossible to find those scripts anymore and I think the audience doesn’t really respond to it the same way”\n\n“I still have the nostalgic desire to watch. I kind of wish that those movies were still in the cinema”\n\n“There’s a scene in it where Tom is fighting this entire army of samurai just armed with the American flag and I’m like, you can’t get any better. That’s just cinema”",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2131451756231974912/vid/avc1/1920x1080/uZCJRtf6e0R1qJVl.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131451756231974912/img/U2WHfU8DnvoCW_nE.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2131451756231974912/vid/avc1/480x270/c7oQdJsadBgk9MlV.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2131451756231974912/vid/avc1/640x360/gG3IsCvYmqEh64tQ.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2131451756231974912/vid/avc1/1280x720/pGusi2HEqG7Bhg5d.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2131451756231974912/vid/avc1/1920x1080/uZCJRtf6e0R1qJVl.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 39543
+     }
+    ],
+    "conversation_id": "2131456482906427767"
+   },
+   "conversation_id": "2131507505469727154"
+  },
+  {
+   "id": "2131493771745407002",
+   "username": "JohnCleese",
+   "name": "John Cleese",
+   "created_at": "2026-12-11T20:58:11.000Z",
+   "lang": "en",
+   "url": "https://x.com/JohnCleese/status/2131493771745407002",
+   "kind": "quote",
+   "text": "The BBC carefully selects what it wants us to know",
+   "urls": [],
+   "metrics": {
+    "likes": 17174,
+    "reposts": 2077,
+    "replies": 232,
+    "quotes": 29
+   },
+   "ref": {
+    "id": "2131462801961152773",
+    "author_id": "1586094313490059266",
+    "username": "NotFarLeftAtAll",
+    "name": "",
+    "created_at": "2026-12-11T18:55:07.000Z",
+    "text": "🚨Breaking:\n\nBBC admits EDITING out anti-migrant hecklers from Question Time broadcast BBCQT\n\nI don’t remember them editing out the hecklers when Farage or Yusuf were on ..",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2131115839034138624/vid/avc1/3840x2160/p6-fnBrAjlAcBXek.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131115839034138624/img/NEVL4KLRZP7y0uEb.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2131115839034138624/vid/avc1/480x270/qjYB9_rcAEDzpcqf.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2131115839034138624/vid/avc1/640x360/M1pzHDUD0BGjeeAV.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2131115839034138624/vid/avc1/1280x720/_vE8TmDWlGs9mbCc.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2131115839034138624/vid/avc1/1920x1080/AGTzyWV4-KVGAinb.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2131115839034138624/vid/avc1/3840x2160/p6-fnBrAjlAcBXek.mp4",
+        "w": 3840,
+        "h": 2160,
+        "br": 25128000
+       }
+      ],
+      "width": 3840,
+      "height": 2160,
+      "duration_ms": 54391
+     }
+    ],
+    "conversation_id": "2131462801961152773"
+   },
+   "conversation_id": "2131493771745407002"
+  },
+  {
+   "id": "2131489487482245391",
+   "username": "ray4tesla",
+   "name": "Ray",
+   "created_at": "2026-12-11T20:41:09.000Z",
+   "lang": "en",
+   "url": "https://x.com/ray4tesla/status/2131489487482245391",
+   "kind": "post",
+   "text": "Bill Gates claims there’s no feud with Elon Musk. But after watching this video, my takeaway is that he’s still the same hypocrite he’s always been, dating back to his $500 million short position against TSLA in 2021.",
+   "urls": [],
+   "metrics": {
+    "likes": 3707,
+    "reposts": 226,
+    "replies": 148,
+    "quotes": 11
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2131409449642582016/vid/avc1/1920x1080/BtZYWQv72Bzc94GM.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2131409449642582016/img/GPhagJHoBD5prerm.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2131409449642582016/vid/avc1/480x270/-_rtDCisg5idRrgY.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131409449642582016/vid/avc1/640x360/L_qxMeyKtPfPjJod.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131409449642582016/vid/avc1/1280x720/c-klzOoeP4TFO4oD.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131409449642582016/vid/avc1/1920x1080/BtZYWQv72Bzc94GM.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 225806
+    }
+   ],
+   "conversation_id": "2131489487482245391"
+  },
+  {
+   "id": "2131472830382354602",
+   "username": "PeterDiamandis",
+   "name": "Peter H. Diamandis, MD",
+   "created_at": "2026-12-11T19:34:58.000Z",
+   "lang": "en",
+   "url": "https://x.com/PeterDiamandis/status/2131472830382354602",
+   "kind": "post",
+   "text": "I joined @PayneMarketTalk  to break down what life in the singularity actually looks like. The AI revolution is only 3 years old, and it's accelerating faster than anyone predicted. My mentor Ray Kurzweil told my Abundance Summit audience that 2025 to 2035 would see as much progress as 1925 to today.",
+   "urls": [],
+   "metrics": {
+    "likes": 3331,
+    "reposts": 404,
+    "replies": 155,
+    "quotes": 49
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2131472106881798144/vid/avc1/1920x1080/nR2z34BUAvLVV58N.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2131472106881798144/img/aupP5pE6Bhl8-BIG.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2131472106881798144/vid/avc1/480x270/yOvr2igkfjRTLWLE.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131472106881798144/vid/avc1/640x360/N0mjFm_76j2BFltL.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131472106881798144/vid/avc1/1280x720/4tRaGSz6CXUJrWBI.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131472106881798144/vid/avc1/1920x1080/nR2z34BUAvLVV58N.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 367633
+    }
+   ],
+   "conversation_id": "2131472830382354602"
+  },
+  {
+   "id": "2131470246221578400",
+   "username": "TheCaptainEli",
+   "name": "Captain Eli",
+   "created_at": "2026-12-11T19:24:42.000Z",
+   "lang": "en",
+   "url": "https://x.com/TheCaptainEli/status/2131470246221578400",
+   "kind": "post",
+   "text": "He's a good man.\nI love him.\n\nAnyone who speaks badly of him is pure evil.",
+   "urls": [],
+   "metrics": {
+    "likes": 4148,
+    "reposts": 237,
+    "replies": 283,
+    "quotes": 17
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZSA4fOXwAADj1j.jpg",
+     "width": 1920,
+     "height": 1284
+    }
+   ],
+   "conversation_id": "2131470246221578400"
+  },
+  {
+   "id": "2131432874893013499",
+   "username": "EvaLovesDesign",
+   "name": "Elle Lookbook",
+   "created_at": "2026-12-11T16:56:12.000Z",
+   "lang": "en",
+   "url": "https://x.com/EvaLovesDesign/status/2131432874893013499",
+   "kind": "post",
+   "text": "America’s warrior ⚔️\nTruth",
+   "urls": [],
+   "metrics": {
+    "likes": 1982,
+    "reposts": 117,
+    "replies": 112,
+    "quotes": 13
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRe51jXYAAmjTz.jpg",
+     "width": 1284,
+     "height": 966
+    }
+   ],
+   "conversation_id": "2131432874893013499"
+  },
+  {
+   "id": "2131409601354408121",
+   "username": "cb_doge",
+   "name": "DogeDesigner",
+   "created_at": "2026-12-11T15:23:43.000Z",
+   "lang": "en",
+   "url": "https://x.com/cb_doge/status/2131409601354408121",
+   "kind": "post",
+   "text": "BREAKING: Bill Gates just went on CNBC claiming \"a lot more kids\" in Africa are going to die because Elon Musk cut USAID.\n\nBill Gates is lying.\n\n• He cannot cite a single name of someone who died. Not a single name!\n\n• If anyone had actually died as a result of DOGE, their names would be worldwide headline news.\n\n• Gates claims \"USAID never gives a dollar to the Gates Foundation,\" then admits seconds later that USAID partnered with him in the Global Fund.\n\n• Gates even admits his foundation has a group that provides resources to media organizations.\n\nBill Gates is mad because Elon took away his US taxpayer slush fund.",
+   "urls": [],
+   "metrics": {
+    "likes": 29408,
+    "reposts": 6343,
+    "replies": 2908,
+    "quotes": 515
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2131409449642582016/vid/avc1/1920x1080/BtZYWQv72Bzc94GM.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2131409449642582016/img/GPhagJHoBD5prerm.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2131409449642582016/vid/avc1/480x270/-_rtDCisg5idRrgY.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131409449642582016/vid/avc1/640x360/L_qxMeyKtPfPjJod.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131409449642582016/vid/avc1/1280x720/c-klzOoeP4TFO4oD.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131409449642582016/vid/avc1/1920x1080/BtZYWQv72Bzc94GM.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 225806
+    }
+   ],
+   "conversation_id": "2131409601354408121"
+  },
+  {
+   "id": "2131406912407449719",
+   "username": "_vltn",
+   "name": "Michelle Valentine",
+   "created_at": "2026-12-11T15:13:02.000Z",
+   "lang": "en",
+   "url": "https://x.com/_vltn/status/2131406912407449719",
+   "kind": "quote",
+   "text": "super babies",
+   "urls": [],
+   "metrics": {
+    "likes": 1372,
+    "reposts": 46,
+    "replies": 79,
+    "quotes": 5
+   },
+   "ref": {
+    "id": "2131402783832056235",
+    "author_id": "51590414",
+    "username": "NotTomBrown",
+    "name": "Tom Brown",
+    "created_at": "2026-12-11T14:56:37.000Z",
+    "text": "My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million American children around the country. Every child born in 2022-2026 will be receiving a gift share through their Trump Accounts.\n \nMy grandfather was a car salesman, and my dad was the youngest of five kids in a family that had little money for savings but saved what they could. This would have meant a lot to his family.\n \nWe believe all Americans should benefit from this technology, which has the potential to grow the economy, cure diseases, and open new doors for the next generation of builders.\n \nThese accounts give every child a real financial stake in America’s future from the day that they’re born.\n \nThank you to everyone who made this program possible, and to @MichaelDell, @altcap, @Gwynne_Shotwell, @elonmusk, and others who went first. This is just the start of our giving, and we hope more leaders will join in.",
+    "conversation_id": "2131402783832056235"
+   },
+   "conversation_id": "2131406912407449719"
+  },
+  {
+   "id": "2131402783832056235",
+   "username": "NotTomBrown",
+   "name": "Tom Brown",
+   "created_at": "2026-12-11T14:56:37.000Z",
+   "lang": "en",
+   "url": "https://x.com/NotTomBrown/status/2131402783832056235",
+   "kind": "post",
+   "text": "My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million American children around the country. Every child born in 2022-2026 will be receiving a gift share through their Trump Accounts.\n \nMy grandfather was a car salesman, and my dad was the youngest of five kids in a family that had little money for savings but saved what they could. This would have meant a lot to his family.\n \nWe believe all Americans should benefit from this technology, which has the potential to grow the economy, cure diseases, and open new doors for the next generation of builders.\n \nThese accounts give every child a real financial stake in America’s future from the day that they’re born.\n \nThank you to everyone who made this program possible, and to @MichaelDell, @altcap, @Gwynne_Shotwell, @elonmusk, and others who went first. This is just the start of our giving, and we hope more leaders will join in.",
+   "urls": [],
+   "metrics": {
+    "likes": 65233,
+    "reposts": 5836,
+    "replies": 4308,
+    "quotes": 1776
+   },
+   "conversation_id": "2131402783832056235"
+  },
+  {
+   "id": "2131402004576829905",
+   "username": "AtelierMissor_",
+   "name": "Atelier Missor",
+   "created_at": "2026-12-11T14:53:32.000Z",
+   "lang": "en",
+   "url": "https://x.com/AtelierMissor_/status/2131402004576829905",
+   "kind": "quote",
+   "text": "We spoke with the President about the urgency of building a Classical Futurist world.",
+   "urls": [],
+   "metrics": {
+    "likes": 18041,
+    "reposts": 1324,
+    "replies": 436,
+    "quotes": 263
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZRC0RqWQAAVK9P.jpg",
+     "width": 2048,
+     "height": 1366
+    }
+   ],
+   "ref": {
+    "id": "2130854555634327804",
+    "author_id": "926533381525069826",
+    "username": "markpaoletta",
+    "name": "",
+    "created_at": "2026-12-10T02:38:10.000Z",
+    "text": "GOAT: President Trump installs EPIC George Washington statue in Rose Garden!\n\nBonus: He also put up first Christmas tree ever in Rose Garden!",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZJQ7CNWgAAV9fs.jpg",
+      "width": 2010,
+      "height": 2048
+     }
+    ],
+    "conversation_id": "2130854555634327804"
+   },
+   "conversation_id": "2131402004576829905"
+  },
+  {
+   "id": "2131337800993972478",
+   "username": "cb_doge",
+   "name": "DogeDesigner",
+   "created_at": "2026-12-11T10:38:24.000Z",
+   "lang": "en",
+   "url": "https://x.com/cb_doge/status/2131337800993972478",
+   "kind": "post",
+   "text": "Trust me, this man is who they are afraid of.",
+   "urls": [],
+   "metrics": {
+    "likes": 3755,
+    "reposts": 365,
+    "replies": 245,
+    "quotes": 54
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2131337787890917376/vid/avc1/720x720/Dv_3UUKQoaIqYeGd.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2131337787890917376/img/LYW475noD5VB8F4n.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2131337787890917376/vid/avc1/320x320/HC4mMS2EP0AYab-U.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131337787890917376/vid/avc1/540x540/1TtcMkp8rJn400B7.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131337787890917376/vid/avc1/720x720/Dv_3UUKQoaIqYeGd.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      }
+     ],
+     "width": 720,
+     "height": 720,
+     "duration_ms": 3575
+    }
+   ],
+   "conversation_id": "2131337800993972478"
+  },
+  {
+   "id": "2131302820771168265",
+   "username": "pmddomingos",
+   "name": "Pedro Domingos",
+   "created_at": "2026-12-11T08:19:24.000Z",
+   "lang": "en",
+   "url": "https://x.com/pmddomingos/status/2131302820771168265",
+   "kind": "post",
+   "text": "With looped transformers, chain of thought is a crutch we no longer need.",
+   "urls": [],
+   "metrics": {
+    "likes": 635,
+    "reposts": 43,
+    "replies": 45,
+    "quotes": 9
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZOIyC1bgAAiUt_.jpg",
+     "width": 1332,
+     "height": 766
+    }
+   ],
+   "conversation_id": "2131302820771168265"
+  },
+  {
+   "id": "2131270820206948844",
+   "username": "wintonARK",
+   "name": "Brett Winton",
+   "created_at": "2026-12-11T06:12:15.000Z",
+   "lang": "en",
+   "url": "https://x.com/wintonARK/status/2131270820206948844",
+   "kind": "post",
+   "text": "for all the talk of open weight models and regulation, I suspect it's not regulation but economics that will cause them to become decreasingly important\n\nto stay within 6 months of the frontier an open weight model provider would need to spend ~$70+ billion in R&D in 2027.\n\nWhich is difficult to do if you don't have an attached business model (barring extraordinary levels of sovereign support.)",
+   "urls": [],
+   "metrics": {
+    "likes": 645,
+    "reposts": 39,
+    "replies": 60,
+    "quotes": 10
+   },
+   "conversation_id": "2131270820206948844"
+  },
+  {
+   "id": "2131237887685578914",
+   "username": "willdepue",
+   "name": "will depue",
+   "created_at": "2026-12-11T04:01:23.000Z",
+   "lang": "en",
+   "url": "https://x.com/willdepue/status/2131237887685578914",
+   "kind": "post",
+   "text": "remarkably good visual analogy for AI progress",
+   "urls": [],
+   "metrics": {
+    "likes": 7682,
+    "reposts": 433,
+    "replies": 222,
+    "quotes": 79
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZOthNdbkAAkODa.png",
+     "width": 549,
+     "height": 275
+    }
+   ],
+   "conversation_id": "2131237887685578914"
+  },
+  {
+   "id": "2131225077006168556",
+   "username": "Barket",
+   "name": "Dylan Barket",
+   "created_at": "2026-12-11T03:10:29.000Z",
+   "lang": "en",
+   "url": "https://x.com/Barket/status/2131225077006168556",
+   "kind": "post",
+   "text": "Cybercab held hostage by a cat",
+   "urls": [],
+   "metrics": {
+    "likes": 8984,
+    "reposts": 619,
+    "replies": 650,
+    "quotes": 256
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2131224990322204672/vid/avc1/1080x1920/G3AVExJFYazS1B00.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2131224990322204672/img/mz3Uf8M3hPGLiJsi.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2131224990322204672/vid/avc1/320x568/iE7Hl8RHaMfITBd6.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131224990322204672/vid/avc1/480x852/-psgA_E_kjkRY6le.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131224990322204672/vid/avc1/720x1280/tL4A5-CIf34shE0I.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131224990322204672/vid/avc1/1080x1920/G3AVExJFYazS1B00.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1920,
+     "duration_ms": 115123
+    }
+   ],
+   "conversation_id": "2131225077006168556"
+  },
   {
    "id": "2131163423207743534",
    "username": "AutismCapital",
@@ -28,6 +2146,32 @@
     "conversation_id": "2131059144086212894"
    },
    "conversation_id": "2131163423207743534"
+  },
+  {
+   "id": "2131163315544154282",
+   "username": "scaling01",
+   "name": "Lisan al Gaib",
+   "created_at": "2026-12-10T23:05:04.000Z",
+   "lang": "en",
+   "url": "https://x.com/scaling01/status/2131163315544154282",
+   "kind": "post",
+   "text": "Anthropic research says there is a >50% chance of ASI by the end of 2028",
+   "urls": [],
+   "metrics": {
+    "likes": 3772,
+    "reposts": 191,
+    "replies": 132,
+    "quotes": 48
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZNpGMCXoAABebR.png",
+     "width": 1168,
+     "height": 260
+    }
+   ],
+   "conversation_id": "2131163315544154282"
   },
   {
    "id": "2131130960188256349",
@@ -106,6 +2250,60 @@
     }
    ],
    "conversation_id": "2131096313421066594"
+  },
+  {
+   "id": "2131087233763692741",
+   "username": "lordlamba1",
+   "name": "lordlamba",
+   "created_at": "2026-12-10T18:02:44.000Z",
+   "lang": "en",
+   "url": "https://x.com/lordlamba1/status/2131087233763692741",
+   "kind": "post",
+   "text": "Elon musk this is witchcraft 😳",
+   "urls": [],
+   "metrics": {
+    "likes": 67960,
+    "reposts": 6437,
+    "replies": 1402,
+    "quotes": 580
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2131087016930500608/vid/avc1/1080x1920/nNb_SKiT83K3cBFG.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2131087016930500608/img/ofLK_PhKZwNc-_2T.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2131087016930500608/vid/avc1/320x568/8u7TBDSXTNMerMEd.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131087016930500608/vid/avc1/480x852/_73IC2ydv4NZY9lf.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131087016930500608/vid/avc1/720x1280/l4UdlDEVLJgnmX7m.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2131087016930500608/vid/avc1/1080x1920/nNb_SKiT83K3cBFG.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1920,
+     "duration_ms": 30435
+    }
+   ],
+   "conversation_id": "2131087233763692741"
   },
   {
    "id": "2131072228322402666",
@@ -200,6 +2398,24 @@
     "quotes": 1111
    },
    "conversation_id": "2131059144086212894"
+  },
+  {
+   "id": "2131051098526162957",
+   "username": "totristaokkj",
+   "name": "Walter Brooks",
+   "created_at": "2026-12-10T15:39:09.000Z",
+   "lang": "en",
+   "url": "https://x.com/totristaokkj/status/2131051098526162957",
+   "kind": "post",
+   "text": "THE $SPCX BULL CASE REQUIRES AN 80% ANNUAL GROWTH RATE FOR SIX YEARS STRAIGHT.\n\nTo go from ~$100B revenue in 2027 to $3.5T in 2033, SpaceX needs to compound at roughly 80% per year.\n\nNo company at this scale has ever done that. Not Amazon. Not Apple. Not Google.",
+   "urls": [],
+   "metrics": {
+    "likes": 1827,
+    "reposts": 93,
+    "replies": 181,
+    "quotes": 47
+   },
+   "conversation_id": "2131051098526162957"
   },
   {
    "id": "2131042614388334842",
@@ -480,6 +2696,50 @@
     "username": "wudijo"
    },
    "conversation_id": "2130301615462563848"
+  },
+  {
+   "id": "2130759354194518145",
+   "username": "midjourney",
+   "name": "Midjourney",
+   "created_at": "2026-12-09T20:19:52.000Z",
+   "lang": "en",
+   "url": "https://x.com/midjourney/status/2130759354194518145",
+   "kind": "post",
+   "text": "Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 comes with live-image previews (as you type), a 4K upscaler, a new edit model, beautiful typography, and \"thinking mode\" for longer, more complex prompts than you've ever seen from Midjourney. Enjoy!",
+   "urls": [],
+   "metrics": {
+    "likes": 8317,
+    "reposts": 643,
+    "replies": 457,
+    "quotes": 602
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZH5wmTa0AAeqsK.jpg",
+     "width": 4096,
+     "height": 2753
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZH5wmRbQAEv-y5.jpg",
+     "width": 3209,
+     "height": 3181
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZH5yPBaMAAYfNz.jpg",
+     "width": 4096,
+     "height": 2122
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZH51sWaQAA2XlH.jpg",
+     "width": 4096,
+     "height": 2113
+    }
+   ],
+   "conversation_id": "2130759354194518145"
   },
   {
    "id": "2130734444457972046",

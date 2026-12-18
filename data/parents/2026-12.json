@@ -1,7 +1,304 @@
 {
  "id": "2026-12",
- "updated_at": "2026-12-17T04:17:25Z",
+ "updated_at": "2026-12-18T12:10:06Z",
  "posts": [
+  {
+   "id": "2133691787747393778",
+   "username": "DavidSHolz",
+   "name": "David",
+   "created_at": "2026-12-17T22:32:18.000Z",
+   "lang": "en",
+   "url": "https://x.com/DavidSHolz/status/2133691787747393778",
+   "kind": "post",
+   "text": "starting a new cult called effective optimism",
+   "urls": [],
+   "metrics": {
+    "likes": 8330,
+    "reposts": 823,
+    "replies": 631,
+    "quotes": 149
+   },
+   "conversation_id": "2133691787747393778"
+  },
+  {
+   "id": "2133665154470683001",
+   "username": "eladgil",
+   "name": "Elad Gil",
+   "created_at": "2026-12-17T20:46:29.000Z",
+   "lang": "en",
+   "url": "https://x.com/eladgil/status/2133665154470683001",
+   "kind": "post",
+   "text": "So much is happening in AI. Some random musings, many probably wrong https://x.com/i/article/2133660391771426816",
+   "urls": [
+    "https://x.com/i/article/2133660391771426816"
+   ],
+   "metrics": {
+    "likes": 5409,
+    "reposts": 748,
+    "replies": 289,
+    "quotes": 266
+   },
+   "article_title": "AI 10X acceleration in 2027 ",
+   "conversation_id": "2133665154470683001"
+  },
+  {
+   "id": "2133656852638634030",
+   "username": "DarioAmodei",
+   "name": "Dario Amodei",
+   "created_at": "2026-12-17T20:13:29.000Z",
+   "lang": "en",
+   "url": "https://x.com/DarioAmodei/status/2133656852638634030",
+   "kind": "quote",
+   "text": "In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patterns in the vast amount of biological data that scientists have collected.\n\nAI has made this pattern-spotting far easier—in fact, it has now reached a point where it is good enough at spotting patterns that it can arrive at genuinely good ideas for scientific research. Our life sciences team has been working with Claude agents to dig through DNA and other data, and they’ve uncovered tens of thousands of new ideas for scientists to explore. We’re sharing some of the most well-supported (and potentially impactful) ones today as Claude Conjectures.\n\nAll of these ideas still need confirmation, usually by lab experiment. We’ve started testing a few of them in our own lab, but we want the scientific community to join us. So we’re providing up to $100 million in grants and Claude credits to support scientists to explore these conjectures independently.\n\nThe Claude Conjectures project is itself an experiment. We don’t know for sure if this is the right way to work with the scientific community, and we’re very open to feedback on how we could do it in ways that would, ultimately, lead to better science.\n\nIn my essay Machines of Loving Grace, I wrote about how some discoveries have had a disproportionate impact on scientific progress—for example, those that allow us to flexibly yet precisely intervene in biological systems, such as gene editing. Some of the conjectures we’re sharing today have the potential to be such techniques. One is a new family of RNA-guided enzymes that cut DNA (which our researchers have named FRIDGE)—after the Claude agents described it, our team experimentally validated it in just two weeks. We don’t yet know if this will be a useful tool, but this work shows that Claude can help us identify and characterize these systems quickly.\n\nBiology is, to me, the most obvious area where AI can have major benefits for humanity. It is already being applied to several stages of the research process (from helping write grant applications to operating lab machinery), but until now it has only made modest contributions to generating research ideas. These are early days, but we hope that reading Claude Conjectures will convince scientists that this has begun to change.",
+   "urls": [],
+   "metrics": {
+    "likes": 16358,
+    "reposts": 1784,
+    "replies": 929,
+    "quotes": 374
+   },
+   "ref": {
+    "id": "2133613460378243115",
+    "author_id": "1353836358901501952",
+    "username": "AnthropicAI",
+    "name": "",
+    "created_at": "2026-12-17T17:21:04.000Z",
+    "text": "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.\n\nWe’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.\n\nhttps://www.anthropic.com/conjectures",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/480x270/_NGeezVlztHsdm-o.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/640x360/w7cGsZtO2_p56vyN.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1280x720/pXkGl7r3cFkXILa5.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 19700
+     }
+    ],
+    "conversation_id": "2133613460378243115"
+   },
+   "conversation_id": "2133656852638634030"
+  },
+  {
+   "id": "2133655532741517561",
+   "username": "finkd",
+   "name": "Mark Zuckerberg",
+   "created_at": "2026-12-17T20:08:15.000Z",
+   "lang": "en",
+   "url": "https://x.com/finkd/status/2133655532741517561",
+   "kind": "post",
+   "text": "Welcome baby Leo! ❤️",
+   "urls": [],
+   "metrics": {
+    "likes": 181419,
+    "reposts": 7990,
+    "replies": 9330,
+    "quotes": 2354
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZxDJwQbgAAMoBn.jpg",
+     "width": 720,
+     "height": 720
+    }
+   ],
+   "conversation_id": "2133655532741517561"
+  },
+  {
+   "id": "2133653050560561249",
+   "username": "EmilyForlini",
+   "name": "Emily Forlini",
+   "created_at": "2026-12-17T19:58:23.000Z",
+   "lang": "en",
+   "url": "https://x.com/EmilyForlini/status/2133653050560561249",
+   "kind": "post",
+   "text": "It’s been nearly 5 months since OpenAI’s models hacked Hugging Face, and we’re still learning more  about what happened.\n\nThis week, the sworn statements of 3 former OpenAI staffers went public as part of a lawsuit. They contain some serious allegations against the company.\n\nAmong their many claims, one employee says OpenAI intentionally cut details of internal security missteps from the technical incident report.\n\nAll 3 make allegations against Mia Glaese, OpenAI's VP of Research.\n\nOne said an OpenAI research lead used the word “theater” to describe some of the company’s safety protocols.\n\nAnother said an additional, unnamed employee working on OpenAI’s Hugging Face investigation told him the work was largely “legal ass covering.”\n\nRead more here:\n\nhttps://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/",
+   "urls": [
+    "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/"
+   ],
+   "metrics": {
+    "likes": 1317,
+    "reposts": 240,
+    "replies": 97,
+    "quotes": 15
+   },
+   "conversation_id": "2133653050560561249"
+  },
+  {
+   "id": "2133644207969476870",
+   "username": "Not_the_Bee",
+   "name": "Not the Bee",
+   "created_at": "2026-12-17T19:23:15.000Z",
+   "lang": "en",
+   "url": "https://x.com/Not_the_Bee/status/2133644207969476870",
+   "kind": "post",
+   "text": "Two gay men who helped thousands of migrants get out of ICE detention have been charged with raping boys\nhttps://notthebee.com/article/two-gay-men-who-helped-thousands-of-migrants-get-out-of-ice-detention-have-been-charged-with-raping-boys",
+   "urls": [
+    "https://notthebee.com/article/two-gay-men-who-helped-thousands-of-migrants-get-out-of-ice-detention-have-been-charged-with-raping-boys"
+   ],
+   "metrics": {
+    "likes": 6061,
+    "reposts": 1076,
+    "replies": 294,
+    "quotes": 86
+   },
+   "conversation_id": "2133644207969476870"
+  },
+  {
+   "id": "2133623503815426529",
+   "username": "JohnCleese",
+   "name": "John Cleese",
+   "created_at": "2026-12-17T18:00:58.000Z",
+   "lang": "en",
+   "url": "https://x.com/JohnCleese/status/2133623503815426529",
+   "kind": "quote",
+   "text": "How many of them are going up in flames, compared with churches ?",
+   "urls": [],
+   "metrics": {
+    "likes": 14570,
+    "reposts": 1779,
+    "replies": 353,
+    "quotes": 37
+   },
+   "ref": {
+    "id": "2133609181429080518",
+    "author_id": "612473",
+    "username": "BBCNews",
+    "name": "BBC News (UK)",
+    "created_at": "2026-12-17T17:04:04.000Z",
+    "text": "Counter-terror police investigate email threats to mosques and Islamic schools https://bbc.in/4liptoP",
+    "conversation_id": "2133609181429080518"
+   },
+   "conversation_id": "2133623503815426529"
+  },
+  {
+   "id": "2133534548256563247",
+   "username": "tunguz",
+   "name": "Bojan Tunguz",
+   "created_at": "2026-12-17T12:07:30.000Z",
+   "lang": "en",
+   "url": "https://x.com/tunguz/status/2133534548256563247",
+   "kind": "quote",
+   "text": "*this year",
+   "urls": [],
+   "metrics": {
+    "likes": 384,
+    "reposts": 18,
+    "replies": 10,
+    "quotes": 3
+   },
+   "ref": {
+    "id": "2133458407097032878",
+    "author_id": "414333187",
+    "username": "thorstenball",
+    "name": "Thorsten Ball",
+    "created_at": "2026-12-17T07:04:56.000Z",
+    "text": "Next year \"I don't read the code\" will no longer be controversial.",
+    "conversation_id": "2133458407097032878"
+   },
+   "conversation_id": "2133534548256563247"
+  },
+  {
+   "id": "2133500924173930858",
+   "username": "jk_rowling",
+   "name": "J.K. Rowling",
+   "created_at": "2026-12-17T09:53:53.000Z",
+   "lang": "en",
+   "url": "https://x.com/jk_rowling/status/2133500924173930858",
+   "kind": "quote",
+   "text": "Orwellian insanity.",
+   "urls": [],
+   "metrics": {
+    "likes": 80221,
+    "reposts": 11715,
+    "replies": 1968,
+    "quotes": 285
+   },
+   "ref": {
+    "id": "2132800947768242282",
+    "author_id": "1838211812744888320",
+    "username": "thegnpe",
+    "name": "",
+    "created_at": "2026-12-15T11:32:26.000Z",
+    "text": "Bridget Phillipson says children could be criminalised for refusing to affirm a sibling’s trans identity\n\nSo not just parents..",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2132779983151984640/vid/avc1/1280x720/ejz7_K8HXR1HOra_.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132779983151984640/img/4RpCcfw1zRb3BDhj.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2132779983151984640/vid/avc1/480x270/Tm2OhBJ3p_LWf5Sw.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2132779983151984640/vid/avc1/640x360/FDVWgrVaIbs4JYuw.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2132779983151984640/vid/avc1/1280x720/ejz7_K8HXR1HOra_.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       }
+      ],
+      "width": 1280,
+      "height": 720,
+      "duration_ms": 25766
+     }
+    ],
+    "conversation_id": "2132800947768242282"
+   },
+   "conversation_id": "2133500924173930858"
+  },
+  {
+   "id": "2133458407097032878",
+   "username": "thorstenball",
+   "name": "Thorsten Ball",
+   "created_at": "2026-12-17T07:04:56.000Z",
+   "lang": "en",
+   "url": "https://x.com/thorstenball/status/2133458407097032878",
+   "kind": "post",
+   "text": "Next year \"I don't read the code\" will no longer be controversial.",
+   "urls": [],
+   "metrics": {
+    "likes": 2772,
+    "reposts": 102,
+    "replies": 152,
+    "quotes": 34
+   },
+   "conversation_id": "2133458407097032878"
+  },
   {
    "id": "2133330062212764070",
    "username": "rob2628",
@@ -70,6 +367,32 @@
     }
    ],
    "conversation_id": "2133306187449766074"
+  },
+  {
+   "id": "2133281187783381255",
+   "username": "BGatesIsaPyscho",
+   "name": "Concerned Citizen",
+   "created_at": "2026-12-16T19:20:44.000Z",
+   "lang": "en",
+   "url": "https://x.com/BGatesIsaPyscho/status/2133281187783381255",
+   "kind": "post",
+   "text": "Elon Musk talking about a Father who tried to save his little Girl from Pakistani Rapists and was arrested by UK Police for doing so\n\nRead that again - this actually happened",
+   "urls": [],
+   "metrics": {
+    "likes": 21758,
+    "reposts": 4233,
+    "replies": 181,
+    "quotes": 54
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZrv7uOWEAARVxz.jpg",
+     "width": 1263,
+     "height": 735
+    }
+   ],
+   "conversation_id": "2133281187783381255"
   },
   {
    "id": "2133246691868598752",

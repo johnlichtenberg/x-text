@@ -1,7 +1,42 @@
 {
  "id": "2026-12-p3",
- "updated_at": "2026-12-22T16:46:08Z",
+ "updated_at": "2026-12-22T18:11:21Z",
  "posts": [
+  {
+   "id": "2131099742168072679",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-10T18:52:27.000Z",
+   "lang": "en",
+   "conversation_id": "2131099742168072679",
+   "url": "https://x.com/elonmusk/status/2131099742168072679",
+   "kind": "repost",
+   "text": "Quit my job at Bloomberg two years ago to start @corememory. We got a small group of people together to try and build something like the OG Wired - a window into the future and subcultures and the people that will be making headlines tomorrow. Stories you won't find anywhere else done at a very high level.  Wonderful magazine style features, super smart podcasts and beautiful films.\n\nIs crazy to me that we've pulled this off. Stop by if you haven't already.",
+   "urls": [],
+   "metrics": {
+    "likes": 1689,
+    "reposts": 149,
+    "replies": 92,
+    "quotes": 7
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZMRNtra8AAXs7D.jpg",
+     "width": 1396,
+     "height": 1126
+    }
+   ],
+   "ref": {
+    "id": "2131067289600696571",
+    "author_id": "81961201",
+    "username": "ashleevance",
+    "name": "Ashlee Vance",
+    "created_at": "2026-12-10T16:43:29.000Z",
+    "conversation_id": "2131067289600696571"
+   }
+  },
   {
    "id": "2131097027958481193",
    "author_id": "44196397",
@@ -16813,44 +16848,6 @@
     "reposts": 3,
     "replies": 12,
     "quotes": 3
-   }
-  },
-  {
-   "id": "2129034596197204193",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-05T02:06:17.000Z",
-   "lang": "en",
-   "conversation_id": "2129034596197204193",
-   "url": "https://x.com/elonmusk/status/2129034596197204193",
-   "kind": "repost",
-   "text": "App download not required. Visit https://trumpaccount.com to claim your child’s account.",
-   "urls": [
-    "https://trumpaccount.com"
-   ],
-   "metrics": {
-    "likes": 433,
-    "reposts": 81,
-    "replies": 23,
-    "quotes": 2
-   },
-   "ref": {
-    "id": "2128888507024474202",
-    "author_id": "11417802",
-    "username": "jgebbia",
-    "name": "Joe Gebbia",
-    "created_at": "2026-12-04T16:25:47.000Z",
-    "conversation_id": "2128888507024474202",
-    "quote": {
-     "id": "2128570317757161866",
-     "author_id": "11417802",
-     "username": "jgebbia",
-     "name": "Joe Gebbia",
-     "created_at": "2026-12-03T19:21:25.000Z",
-     "text": "Hundreds of thousands of Trump Accounts are being claimed a day. Parents, set up your kid’s future here https://TrumpAccounts.gov 🇺🇸 https://twitter.com/altcap/status/2128485011921723453",
-     "conversation_id": "2128570317757161866"
-    }
    }
   }
  ]

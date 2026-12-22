@@ -1,7 +1,60 @@
 {
  "id": "2026-12-p2",
- "updated_at": "2026-12-22T16:46:08Z",
+ "updated_at": "2026-12-22T18:11:21Z",
  "posts": [
+  {
+   "id": "2133363037746966872",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-17T00:45:58.000Z",
+   "lang": "en",
+   "conversation_id": "2133363037746966872",
+   "url": "https://x.com/elonmusk/status/2133363037746966872",
+   "kind": "quote",
+   "text": "Interesting analysis.\n\nBut one should always assume failure is the default outcome, in order to avoid complacency and entitlement.",
+   "urls": [],
+   "metrics": {
+    "likes": 14583,
+    "reposts": 1564,
+    "replies": 1041,
+    "quotes": 171
+   },
+   "ref": {
+    "id": "2133197281566306491",
+    "author_id": "1533606715832389632",
+    "username": "DrivenByNikiG",
+    "name": "Niki Georgiev",
+    "created_at": "2026-12-16T13:47:19.000Z",
+    "text": "ARK ran 81 simulations of the AI race out to 2036, OpenAI vs Anthropic vs Google vs SpaceX. SpaceX wins 80 of them, usually taking the lead around 2033 or 2034.\n\nThe interesting part is how. For the first few years SpaceX mostly rents its compute to the labs, and even in 2028 most of its AI revenue comes from that. By 2036 it has 86% of the four labs' compute and only leases out 4% of it, down from 25% in 2031. It keeps almost all of it to train its own models, and orbital compute is a big reason it can build that much.\n\nIt's ARK's model with ARK's assumptions, and ARK is always bullish. Even in their own numbers OpenAI still earns the most in 2031. I still think the direction is right though, the company with the most compute is going to end up with the best models.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZqjnn5WkAE_3tU.jpg",
+      "width": 1600,
+      "height": 900
+     }
+    ],
+    "conversation_id": "2133197281566306491",
+    "quote": {
+     "id": "2132985020872835367",
+     "author_id": "760345658",
+     "username": "wintonARK",
+     "name": "Brett Winton",
+     "created_at": "2026-12-15T23:43:52.000Z",
+     "text": "Superintelligence and the Singularity\n\nWho captures a near-$60 trillion market for machine intelligence and on whose compute.\n\n(A competitive simulation of OpenAI, Anthropic, SpaceXSI and Google 2027 - 2036)\n\n1/25",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZnK5q2aQAELlMw.jpg",
+       "width": 3840,
+       "height": 2160
+      }
+     ],
+     "conversation_id": "2132985020872835367"
+    }
+   }
+  },
   {
    "id": "2133362111225147890",
    "author_id": "44196397",
@@ -16920,41 +16973,6 @@
     "reposts": 95,
     "replies": 168,
     "quotes": 13
-   }
-  },
-  {
-   "id": "2131099742168072679",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-10T18:52:27.000Z",
-   "lang": "en",
-   "conversation_id": "2131099742168072679",
-   "url": "https://x.com/elonmusk/status/2131099742168072679",
-   "kind": "repost",
-   "text": "Quit my job at Bloomberg two years ago to start @corememory. We got a small group of people together to try and build something like the OG Wired - a window into the future and subcultures and the people that will be making headlines tomorrow. Stories you won't find anywhere else done at a very high level.  Wonderful magazine style features, super smart podcasts and beautiful films.\n\nIs crazy to me that we've pulled this off. Stop by if you haven't already.",
-   "urls": [],
-   "metrics": {
-    "likes": 1689,
-    "reposts": 149,
-    "replies": 92,
-    "quotes": 7
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZMRNtra8AAXs7D.jpg",
-     "width": 1396,
-     "height": 1126
-    }
-   ],
-   "ref": {
-    "id": "2131067289600696571",
-    "author_id": "81961201",
-    "username": "ashleevance",
-    "name": "Ashlee Vance",
-    "created_at": "2026-12-10T16:43:29.000Z",
-    "conversation_id": "2131067289600696571"
    }
   }
  ]

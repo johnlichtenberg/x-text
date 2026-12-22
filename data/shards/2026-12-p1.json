@@ -12,28 +12,38 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135321240919236881",
    "kind": "repost",
-   "text": "I don’t think people fully appreciate what Starship + Starlink V3 means for $SPCX.\n\nFlight 14: 26 V3s = 26 Tbps\nFlight 15: 26 V3s = 26 Tbps\nFlight 16: 24 V3s = 24 Tbps\n\n76 Tbps of additional bandwidth capacity sent to orbit in just 3 flights.\n\nIt would take nearly 30 Falcon 9 https://t.co/ZgtA1gstQu https://t.co/q1Gn5IHmGw",
+   "text": "I don’t think people fully appreciate what Starship + Starlink V3 means for $SPCX.\n\nFlight 14: 26 V3s = 26 Tbps\nFlight 15: 26 V3s = 26 Tbps\nFlight 16: 24 V3s = 24 Tbps\n\n76 Tbps of additional bandwidth capacity sent to orbit in just 3 flights.\n\nIt would take nearly 30 Falcon 9 launches carrying V2 Minis to accomplish the same thing.\n\nAnd these are still TEST FLIGHTS.\n\nImagine what happens when Starship is fully reusable, carrying significantly larger payloads and launching multiple times a week.\n\nI don’t see how any other satellite internet provider competes with this long term.",
    "urls": [],
    "metrics": {
-    "likes": 2415,
+    "likes": 2419,
     "reposts": 278,
     "replies": 111,
     "quotes": 15
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaGD28zWsAADwvX.jpg",
+     "width": 1320,
+     "height": 711
+    }
+   ],
    "ref": {
     "id": "2135132685098197376",
     "author_id": "1343034993111609349",
-    "username": "",
-    "name": "",
+    "username": "Timboo",
+    "name": "Timbo",
     "created_at": "2026-12-21T21:57:55.000Z",
+    "conversation_id": "2135132685098197376",
     "quote": {
      "id": "2135128828116611551",
      "author_id": "44196397",
      "username": "elonmusk",
      "name": "Elon Musk",
      "created_at": "2026-12-21T21:42:36.000Z",
-     "text": "Starship now in orbit https://t.co/Vy5GAVEa3T"
+     "text": "Starship now in orbit https://twitter.com/spacex/status/2135128499014787518",
+     "conversation_id": "2135128828116611551"
     }
    }
   },
@@ -47,13 +57,13 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135320377706361119",
    "kind": "repost",
-   "text": "Hardly anyone has internalised this yet. A half filled Starship is about to have done $300 per kg to LEO 😱 https://t.co/6dPFzkLL4p",
+   "text": "Hardly anyone has internalised this yet. A half filled Starship is about to have done $300 per kg to LEO 😱",
    "urls": [],
    "metrics": {
-    "likes": 2734,
+    "likes": 2743,
     "reposts": 268,
     "replies": 79,
-    "quotes": 14
+    "quotes": 15
    },
    "partial": true,
    "ref": {
@@ -62,9 +72,45 @@
     "username": "PhilipJohnston",
     "name": "Philip Johnston",
     "created_at": "2026-12-22T04:18:17.000Z",
+    "conversation_id": "2135228407688692030",
     "quote": {
      "id": "2135141465168794028",
-     "unavailable": true
+     "author_id": "1976438779843051521",
+     "username": "LunarCitizens",
+     "name": "Lunar Citizen",
+     "created_at": "2026-12-21T22:32:48.000Z",
+     "text": "This is wild. Starship deployed 24 V3 satellites, putting roughly 48 tonnes of payload into LEO. Booster 23 was caught, so even if Ship 43 isn’t recovered tomorrow, this flight cost around $50 million, or $1.04 million per tonne.\n\nFor comparison, SpaceX’s internal cost for Falcon 9 is about $1.7 million per tonne, and Falcon 9 is already the world’s most competitive rocket.\n\nIf Ship 43 is caught tomorrow, the flight cost drops to around $15 million, or $312,500 per tonne, roughly one-fifth of Falcon 9’s cost.",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2135141436471304192/vid/avc1/596x1128/2vsqVvcb4qB6e2OB.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2135141436471304192/img/QwCM66HlVoR6GKTg.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2135141436471304192/vid/avc1/320x604/HMNfecWT_vC4IdNF.mp4",
+         "w": 320,
+         "h": 604,
+         "br": 632000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2135141436471304192/vid/avc1/480x908/bPrFrhynQvtXhZ0B.mp4",
+         "w": 480,
+         "h": 908,
+         "br": 950000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2135141436471304192/vid/avc1/596x1128/2vsqVvcb4qB6e2OB.mp4",
+         "w": 596,
+         "h": 1128,
+         "br": 2176000
+        }
+       ],
+       "width": 596,
+       "height": 1128,
+       "duration_ms": 9866
+      }
+     ],
+     "conversation_id": "2135141465168794028"
     }
    }
   },
@@ -106,10 +152,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135306560893047215",
    "kind": "repost",
-   "text": "FYSA: I told a friend always have @grok in your adversarial review team, because it doesn't have group think, and when doing critical review you want different models submitting to the \"judge\". Anyway he took it a step further due to @bot UX and has it in charge of all harnesses.",
+   "text": "FYSA: I told a friend always have @grok in your adversarial review team, because it doesn't have group think, and when doing critical review you want different models submitting to the \"judge\". Anyway he took it a step further due to @bot UX and has it in charge of all harnesses. Told me that Friday and I just made the change.\nI know have a capable bot to manage all my harnesses and workflows across all computers and one phone interface. All other agents/models are now plumbing for @bot to manage.\n\nSo far this has been awesome. Highly recommend.",
    "urls": [],
    "metrics": {
-    "likes": 634,
+    "likes": 636,
     "reposts": 82,
     "replies": 37,
     "quotes": 6
@@ -118,9 +164,10 @@
    "ref": {
     "id": "2135084374186144176",
     "author_id": "20930065",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-21T18:45:57.000Z"
+    "username": "bp22",
+    "name": "Bill Perkins (Guy)",
+    "created_at": "2026-12-21T18:45:57.000Z",
+    "conversation_id": "2135084374186144176"
    }
   },
   {
@@ -157,10 +204,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135305399838347668",
    "kind": "repost",
-   "text": "Glad that Elon is finally giving something back.\n\nHe only brought us the complete reinvention of safe electric cars, self-driving, 96% cheaper orbital payloads, the return of spaceflight to America with rockets that land themselves, brain implants for paralytics to control https://t.co/NXFHkICxHl",
+   "text": "Glad that Elon is finally giving something back.\n\nHe only brought us the complete reinvention of safe electric cars, self-driving, 96% cheaper orbital payloads, the return of spaceflight to America with rockets that land themselves, brain implants for paralytics to control computers with thought alone, untethered affordable internet access to the world…\n\nAbout time",
    "urls": [],
    "metrics": {
-    "likes": 2744,
+    "likes": 2756,
     "reposts": 244,
     "replies": 114,
     "quotes": 17
@@ -172,6 +219,7 @@
     "username": "eddylazzarin",
     "name": "Eddy Lazzarin ☀️",
     "created_at": "2026-12-21T19:00:57.000Z",
+    "conversation_id": "2135088149374312607",
     "quote": {
      "id": "2135049293719314807",
      "author_id": "44196397",
@@ -225,21 +273,58 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135258806812823955",
    "kind": "repost",
-   "text": "Tesla is not a luxury brand.\n\nSterling just paid extra money so that he could shit can his Mercedes S class before the lease was over.\nIt was a profitable calculation because he knew he had to buy his time back.\n\nWhat is your time worth? https://t.co/ogupKNizAN",
+   "text": "Tesla is not a luxury brand.\n\nSterling just paid extra money so that he could shit can his Mercedes S class before the lease was over.\nIt was a profitable calculation because he knew he had to buy his time back.\n\nWhat is your time worth?",
    "urls": [],
    "metrics": {
     "likes": 2387,
-    "reposts": 272,
+    "reposts": 273,
     "replies": 115,
     "quotes": 24
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2135018582170030080/vid/avc1/1112x2208/XWuzNvJkY9UxuhQr.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2135018582170030080/img/jCFFveSFJUjv6jh_.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2135018582170030080/vid/avc1/320x634/nfRwPEN8gphhJIDb.mp4",
+       "w": 320,
+       "h": 634,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135018582170030080/vid/avc1/480x952/UpY-eXI-44kIb3Rf.mp4",
+       "w": 480,
+       "h": 952,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135018582170030080/vid/avc1/720x1428/g8SIB-CaWt1JFy5L.mp4",
+       "w": 720,
+       "h": 1428,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135018582170030080/vid/avc1/1112x2208/XWuzNvJkY9UxuhQr.mp4",
+       "w": 1112,
+       "h": 2208,
+       "br": 10368000
+      }
+     ],
+     "width": 1112,
+     "height": 2208,
+     "duration_ms": 118276
+    }
+   ],
    "ref": {
     "id": "2135018959418380791",
     "author_id": "1832814184142397440",
     "username": "Cyber_Trailer",
     "name": "No Safe Words",
-    "created_at": "2026-12-21T14:26:01.000Z"
+    "created_at": "2026-12-21T14:26:01.000Z",
+    "conversation_id": "2135018959418380791"
    }
   },
   {
@@ -252,21 +337,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135257529169158499",
    "kind": "repost",
-   "text": "Christmas came early. My kids each got 2 shares of $SPCX in their Trump accounts.\n\nMerry Christmas @elonmusk and @SpaceX! ✝️🎄🎅\n\nThank you for the generosity! https://t.co/2OX7N2CBKH",
+   "text": "Christmas came early. My kids each got 2 shares of $SPCX in their Trump accounts.\n\nMerry Christmas @elonmusk and @SpaceX! ✝️🎄🎅\n\nThank you for the generosity!",
    "urls": [],
    "metrics": {
-    "likes": 1715,
+    "likes": 1717,
     "reposts": 185,
     "replies": 73,
     "quotes": 13
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaE_KNqWYAE9O3J.jpg",
+     "width": 1052,
+     "height": 2048
+    }
+   ],
    "ref": {
     "id": "2135057148627353797",
     "author_id": "294293982",
     "username": "Rothmus",
     "name": "Rothmus 🏴",
-    "created_at": "2026-12-21T16:57:46.000Z"
+    "created_at": "2026-12-21T16:57:46.000Z",
+    "conversation_id": "2135057148627353797"
    }
   },
   {
@@ -303,10 +397,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135256145409302701",
    "kind": "repost",
-   "text": "day in the life during the singularity\n\n> wake up\n> openai releases insane model\n> anthropic releases insane model\n> SpaceX catches v3 booster\n> rumors another millenium problem has been solved\n> scroll x dot com with my terminally online friends\n> go to bed\n> can’t sleep https://t.co/0oDG4TStFU",
+   "text": "day in the life during the singularity\n\n> wake up\n> openai releases insane model\n> anthropic releases insane model\n> SpaceX catches v3 booster\n> rumors another millenium problem has been solved\n> scroll x dot com with my terminally online friends\n> go to bed\n> can’t sleep\n> too excited",
    "urls": [],
    "metrics": {
-    "likes": 1650,
+    "likes": 1651,
     "reposts": 185,
     "replies": 89,
     "quotes": 10
@@ -318,9 +412,45 @@
     "username": "ArthurMacwaters",
     "name": "Arthur MacWaters",
     "created_at": "2026-12-22T06:05:11.000Z",
+    "conversation_id": "2135255307609673826",
     "quote": {
      "id": "2135244106674917538",
-     "unavailable": true
+     "author_id": "1317327383628705793",
+     "username": "ArthurMacwaters",
+     "name": "Arthur MacWaters",
+     "created_at": "2026-12-22T05:20:40.000Z",
+     "text": "“For all but a vanishingly brief instant near the dawn of history, the word 'ship' will mean 'spaceship.'\"\n- Arthur C Clarke\n\nMassive congratulations to the SpaceX team, this truly is the dawn of a spacefaring civilization\n\nMy mind is blown.  https://twitter.com/elonmusk/status/2135148038163190229",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2135244077662969856/vid/avc1/720x1280/Uv7B20KtKSYBSMMp.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2135244077662969856/img/mJbN28yDKZ5X9FVv.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2135244077662969856/vid/avc1/320x568/OehoyyVlsmDJ9pD2.mp4",
+         "w": 320,
+         "h": 568,
+         "br": 632000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2135244077662969856/vid/avc1/480x852/PHVco4LJGmyQ-oxq.mp4",
+         "w": 480,
+         "h": 852,
+         "br": 950000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2135244077662969856/vid/avc1/720x1280/Uv7B20KtKSYBSMMp.mp4",
+         "w": 720,
+         "h": 1280,
+         "br": 2176000
+        }
+       ],
+       "width": 720,
+       "height": 1280,
+       "duration_ms": 31291
+      }
+     ],
+     "conversation_id": "2135244106674917538"
     }
    }
   },
@@ -334,21 +464,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135255472685076918",
    "kind": "repost",
-   "text": "I just looked at some of the photos from my remote cameras I left near the pad, and WOW!\n\nLook at the pattern of the engines burning- compensating for one of the center engines that was out.\n\nIncredibly robust design https://t.co/NMkWzSabbY",
+   "text": "I just looked at some of the photos from my remote cameras I left near the pad, and WOW!\n\nLook at the pattern of the engines burning- compensating for one of the center engines that was out.\n\nIncredibly robust design",
    "urls": [],
    "metrics": {
-    "likes": 7634,
+    "likes": 7637,
     "reposts": 681,
-    "replies": 181,
-    "quotes": 37
+    "replies": 183,
+    "quotes": 38
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaGjy9LWoAAMjZp.jpg",
+     "width": 1320,
+     "height": 1854
+    }
+   ],
    "ref": {
     "id": "2135167805356114214",
     "author_id": "2492039959",
     "username": "AJamesMcCarthy",
     "name": "Andrew McCarthy",
-    "created_at": "2026-12-22T00:17:28.000Z"
+    "created_at": "2026-12-22T00:17:28.000Z",
+    "conversation_id": "2135167805356114214"
    }
   },
   {
@@ -361,7 +500,7 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135255206136811570",
    "kind": "repost",
-   "text": "SpaceX’s Dan Huot just shared an incredible animation showing how rocket reusability completely transformed the frequency of spaceflight\n\nIn Falcon’s early days, achieving double-digit launches in a single year was considered a remarkable achievement\n\nFast forward to 2025, and https://t.co/FTlpbcLtVF",
+   "text": "SpaceX’s Dan Huot just shared an incredible animation showing how rocket reusability completely transformed the frequency of spaceflight\n\nIn Falcon’s early days, achieving double-digit launches in a single year was considered a remarkable achievement\n\nFast forward to 2025, and SpaceX completed 165 Falcon launches in a single year, averaging one launch every 2.2 days\n\nImproved reliability has also dramatically reduced the impact of rocket launches on commercial aviation\n\n• Nearly 45% reduction in airspace closures for Falcon\n• Airspace reopening approximately 3 minutes after liftoff\n• All restricted airspace reopened within 11 minutes following Starship Flight 15’s liftoff\n\nSpaceX is now applying everything it learned from Falcon to Starship, with the ultimate goal of making spaceflight as routine as air travel",
    "urls": [],
    "metrics": {
     "likes": 1220,
@@ -370,12 +509,43 @@
     "quotes": 7
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2135119165426212864/vid/avc1/1280x720/BL9jdrkgzZmfGF2E.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2135119165426212864/img/1UDhA2RAIRajTxSr.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2135119165426212864/vid/avc1/480x270/g-Jcjkj7LBKzBt8Q.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135119165426212864/vid/avc1/640x360/Fj_XPnlDKfFbQ0VY.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135119165426212864/vid/avc1/1280x720/BL9jdrkgzZmfGF2E.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 76400
+    }
+   ],
    "ref": {
     "id": "2135119196006838322",
     "author_id": "1818311005698678784",
     "username": "XFreeze",
     "name": "X Freeze",
-    "created_at": "2026-12-21T21:04:19.000Z"
+    "created_at": "2026-12-21T21:04:19.000Z",
+    "conversation_id": "2135119196006838322"
    }
   },
   {
@@ -427,7 +597,16 @@
     "username": "AJamesMcCarthy",
     "name": "Andrew McCarthy",
     "created_at": "2026-12-22T04:25:44.000Z",
-    "text": "This was the riskiest shot of the day for me- 400mm focal length from right next to the launch pad didn't have much room for error.\n\nWow. Probably my clearest shot of the engines to date. https://t.co/tBMRLEhP15"
+    "text": "This was the riskiest shot of the day for me- 400mm focal length from right next to the launch pad didn't have much room for error.\n\nWow. Probably my clearest shot of the engines to date.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaHcToVXEAEWfSp.jpg",
+      "width": 3276,
+      "height": 4096
+     }
+    ],
+    "conversation_id": "2135230281749872827"
    }
   },
   {
@@ -455,7 +634,7 @@
     "username": "beffjezos",
     "name": "Beff",
     "created_at": "2026-12-22T04:39:30.000Z",
-    "text": "The last engineering marvel produced strictly by humans. https://t.co/KZXCjzNh27",
+    "text": "The last engineering marvel produced strictly by humans.",
     "media": [
      {
       "type": "video",
@@ -497,7 +676,8 @@
       "height": 2160,
       "duration_ms": 36850
      }
-    ]
+    ],
+    "conversation_id": "2135233745188000089"
    }
   },
   {
@@ -586,11 +766,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135246954464760119",
    "kind": "repost",
-   "text": "Young @SpaceX engineers making critical decisions in real time.\n\nGreat behind-the-scenes footage. https://t.co/RQYuCrigWM",
+   "text": "Young @SpaceX engineers making critical decisions in real time.\n\nGreat behind-the-scenes footage.",
    "urls": [],
    "metrics": {
-    "likes": 20251,
-    "reposts": 1034,
+    "likes": 20261,
+    "reposts": 1035,
     "replies": 299,
     "quotes": 182
    },
@@ -634,9 +814,10 @@
    "ref": {
     "id": "2134777018084368722",
     "author_id": "22999236",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-20T22:24:38.000Z"
+    "username": "techgreg",
+    "name": "Tech Greg",
+    "created_at": "2026-12-20T22:24:38.000Z",
+    "conversation_id": "2134777018084368722"
    }
   },
   {
@@ -673,21 +854,30 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135246848063689162",
    "kind": "repost",
-   "text": "Usually, I say no.\n\nWhen a product asks to use my data to \"improve the service,\" I almost always decline. Not out of paranoia. Out of clarity.\n\nWe live in a world where it has become very hard to trust entrepreneurs. Many of them are driven by one thing only: making more and more https://t.co/Dmn4IB4X6T",
+   "text": "Usually, I say no.\n\nWhen a product asks to use my data to \"improve the service,\" I almost always decline. Not out of paranoia. Out of clarity.\n\nWe live in a world where it has become very hard to trust entrepreneurs. Many of them are driven by one thing only: making more and more money. And your data is the fuel for that machine.\n\nToday, I said yes. To Grok Bot.\n\nAnd I think the reason applies to the whole era we're entering.\n\nWe judge AI on benchmarks, features, price. That's the wrong question.\n\nWhen you give your data to a model, you're not feeding a product. You're feeding a worldview.\n\nThese models are becoming the infrastructure of thought. They will answer the questions of billions of people. Decide what's true, what's acceptable, what can be said.\n\nSo the real question isn't \"which model is best?\"\n\nThe real question is: what is the ideological foundation of the founders? And what will they do with that power the day it becomes immense?\n\nMy answer is simple.\n\nI trust Elon Musk. I don't trust Sam Altman. I don't trust Dario Amodei.\n\nThat trust can obviously be broken at any moment. But look at what Musk has done over the past 20 years. It's remarkably clean.\n\nIn 2014, Tesla had a wall of patents in its lobby. He took it down and wrote \"All Our Patent Are Belong To You.\" Tesla would not sue anyone using its technology in good faith.\n\nHe could have used patents and regulators to lock out competitors. He didn't.\n\nHe could have made peace with the globalists and played the Davos game. He didn't.\n\nHe could have bought the biggest public square on earth and turned it into 1984. He did the opposite.\n\nHe could have stayed friendly with the Democrats and fed at the ESG trough. Instead, when Tesla was kicked out of the S&P 500 ESG index in 2022 while Exxon stayed in, he called ESG what it is: a scam.\n\nEvery time, the easy path was right there. Every time, he walked away from it.\n\nThat's not a guarantee. It's a track record.\n\nThe product, you use. The vision, you fund.\n\nChoose who gets your data the way you'd choose who gets your vote.",
    "urls": [],
    "metrics": {
-    "likes": 2254,
+    "likes": 2258,
     "reposts": 276,
     "replies": 157,
     "quotes": 41
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaEWgOCW0AElVtC.png",
+     "width": 363,
+     "height": 237
+    }
+   ],
    "ref": {
     "id": "2135013246985777411",
     "author_id": "1874492187070615552",
     "username": "brivael",
     "name": "Brivael Le Pogam",
-    "created_at": "2026-12-21T14:03:19.000Z"
+    "created_at": "2026-12-21T14:03:19.000Z",
+    "conversation_id": "2135013246985777411"
    }
   },
   {
@@ -724,24 +914,56 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135246762902433937",
    "kind": "repost",
-   "text": "Social Security runs dry by 2032.\n\nElon just gave millions of kids SpaceX stock through Trump accounts.\n\nOne is a ponzi doomed to fail, the other is not. https://t.co/ssqO5QDtz4 https://t.co/zuFLIkYFV1",
+   "text": "Social Security runs dry by 2032.\n\nElon just gave millions of kids SpaceX stock through Trump accounts.\n\nOne is a ponzi doomed to fail, the other is not.",
    "urls": [],
    "metrics": {
-    "likes": 1620,
+    "likes": 1623,
     "reposts": 174,
     "replies": 89,
     "quotes": 7
    },
    "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaGqMjrWQAAumc3.jpg",
+     "width": 1080,
+     "height": 1220
+    }
+   ],
    "ref": {
     "id": "2135178365162410037",
     "author_id": "294293982",
     "username": "Rothmus",
     "name": "Rothmus 🏴",
     "created_at": "2026-12-22T00:59:26.000Z",
+    "conversation_id": "2135178365162410037",
     "quote": {
      "id": "2135171999408193630",
-     "unavailable": true
+     "author_id": "294293982",
+     "username": "Rothmus",
+     "name": "Rothmus 🏴",
+     "created_at": "2026-12-22T00:34:08.000Z",
+     "text": "One private company to mog them all.",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2135169863672791041/vid/avc1/320x400/2wRfmF8LPZpQ0NAm.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2135169863672791041/img/2lJ1gzVs_gBybjtN.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2135169863672791041/vid/avc1/320x400/2wRfmF8LPZpQ0NAm.mp4",
+         "w": 320,
+         "h": 400,
+         "br": 632000
+        }
+       ],
+       "width": 320,
+       "height": 400,
+       "duration_ms": 29500
+      }
+     ],
+     "conversation_id": "2135171999408193630"
     }
    }
   },
@@ -755,10 +977,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135246554047135756",
    "kind": "repost",
-   "text": "Grok is this true https://t.co/J7pB0jFDlT",
+   "text": "Grok is this true",
    "urls": [],
    "metrics": {
-    "likes": 1441,
+    "likes": 1443,
     "reposts": 108,
     "replies": 159,
     "quotes": 10
@@ -770,9 +992,51 @@
     "username": "vladtenev",
     "name": "Vlad Tenev",
     "created_at": "2026-12-22T01:51:31.000Z",
+    "conversation_id": "2135191471078940818",
     "quote": {
      "id": "2135020642710044833",
-     "unavailable": true
+     "author_id": "1265037073",
+     "username": "RobinhoodApp",
+     "name": "Robinhood",
+     "created_at": "2026-12-21T14:32:42.000Z",
+     "text": "Grok, let’s make this official.\n\nThe Robinhood connector is now on Grok Bot. Set up an agent to research and trade in seconds.\n\nConnect here: https://rbnhd.co/GrokPlugin",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2135020260222705665/vid/avc1/1920x1080/ocA8zDfMAZWjVecC.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2135020260222705665/img/l6uT9vNC3nploAq6.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2135020260222705665/vid/avc1/480x270/SFpPQbq6ymSAhnN9.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2135020260222705665/vid/avc1/640x360/-mosHyf95DPiC0On.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2135020260222705665/vid/avc1/1280x720/VaNfRfk2rOYy9Vbn.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2135020260222705665/vid/avc1/1920x1080/ocA8zDfMAZWjVecC.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        }
+       ],
+       "width": 1920,
+       "height": 1080,
+       "duration_ms": 41157
+      }
+     ],
+     "conversation_id": "2135020642710044833"
     }
    }
   },
@@ -890,16 +1154,52 @@
    "text": "Asmongold was blown away watching another successful SpaceX Starship launch and V3 Super Heavy booster catch",
    "urls": [],
    "metrics": {
-    "likes": 5476,
+    "likes": 5481,
     "reposts": 355,
     "replies": 98,
     "quotes": 13
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2135125197837541377/vid/avc1/1550x886/SiZ2cqwY8T7Cc5wB.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2135125197837541377/img/2Bf6YBVzbwSXKjNA.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2135125197837541377/vid/avc1/472x270/MTcomG_DJqoKX3AN.mp4",
+       "w": 472,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135125197837541377/vid/avc1/628x360/e1JyhHoAH7Iy2kv3.mp4",
+       "w": 628,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135125197837541377/vid/avc1/1258x720/8H6yJ3WxoxMoJk7A.mp4",
+       "w": 1258,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135125197837541377/vid/avc1/1550x886/SiZ2cqwY8T7Cc5wB.mp4",
+       "w": 1550,
+       "h": 886,
+       "br": 10368000
+      }
+     ],
+     "width": 1550,
+     "height": 886,
+     "duration_ms": 156733
+    }
+   ],
    "ref": {
     "id": "2135125316960231857",
     "author_id": "1845953699757412357",
-    "username": "",
-    "name": "",
+    "username": "AutisticClip",
+    "name": "AutisticClips",
     "created_at": "2026-12-21T21:28:38.000Z",
     "conversation_id": "2135125316960231857"
    }
@@ -940,7 +1240,7 @@
    "text": "remember: everyone who sounded insane 5 years ago, talking about AIs replacing software engineers and breaking encryption and the Reimann Hypothesis, was 90% right\n\ntoday, they talk of rogue agents and curing disease and RSI and misalignment and the Singularity. pay attention!",
    "urls": [],
    "metrics": {
-    "likes": 7201,
+    "likes": 7203,
     "reposts": 530,
     "replies": 187,
     "quotes": 57
@@ -1053,11 +1353,19 @@
    "text": "Musk in 2023, with his son X holding his legs, staring at the launch tower after a meeting on how the mechazilla arms would someday catch a Starship booster.",
    "urls": [],
    "metrics": {
-    "likes": 6672,
+    "likes": 6676,
     "reposts": 441,
     "replies": 163,
     "quotes": 48
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaGieH4XEAA_vvS.jpg",
+     "width": 3024,
+     "height": 4032
+    }
+   ],
    "ref": {
     "id": "2135166956416237957",
     "author_id": "34719119",

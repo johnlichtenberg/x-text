@@ -1,7 +1,258 @@
 {
  "id": "2026-12",
- "updated_at": "2026-12-22T04:26:19Z",
+ "updated_at": "2026-12-22T13:50:41Z",
  "posts": [
+  {
+   "id": "2135253187305378101",
+   "username": "ArthurMacwaters",
+   "name": "Arthur MacWaters",
+   "created_at": "2026-12-22T05:56:45.000Z",
+   "lang": "en",
+   "url": "https://x.com/ArthurMacwaters/status/2135253187305378101",
+   "kind": "quote",
+   "text": "this is insane\n\nas of now, the **MAJORITY** of all AI R&D work at Anthropic is done by Claude\n\ncan you feel the singularity?!",
+   "urls": [],
+   "metrics": {
+    "likes": 435,
+    "reposts": 48,
+    "replies": 25,
+    "quotes": 7
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHxdUdaEAEL7ut.jpg",
+     "width": 988,
+     "height": 555
+    }
+   ],
+   "ref": {
+    "id": "2135252424881566054",
+    "author_id": "1538525334781370368",
+    "username": "andrewcurran_",
+    "name": "",
+    "created_at": "2026-12-22T05:53:43.000Z",
+    "text": "We finally got our long-awaited AL4 number. It has doubled since August. For the first time, Claude leads on more than half of all AI R&D work done at Anthropic - 51%. Claude now writes 96.4% of all changes merged into Anthropic's main codebase. Because of this, lines of code per contributor have risen to 147× the Anthropic average between 2021 and 2024. Claude also now leads on 58% of model development work.\n\n​The full definition of this is \"Claude Leads, completing most of the task end-to-end from a high-level ask; human supervises, course-corrects, and approves outputs.\" Anthropic wants to stop phrasing it as 'Claude Leads\" because it sounds scary. But I'm leaving it in. Because it sounds scary.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaHww9FawAAAJPn.jpg",
+      "width": 1080,
+      "height": 607
+     }
+    ],
+    "conversation_id": "2135252424881566054"
+   },
+   "conversation_id": "2135253187305378101"
+  },
+  {
+   "id": "2135233614015303872",
+   "username": "niccruzpatane",
+   "name": "Nic Cruz Patane",
+   "created_at": "2026-12-22T04:38:58.000Z",
+   "lang": "en",
+   "url": "https://x.com/niccruzpatane/status/2135233614015303872",
+   "kind": "quote",
+   "text": "Holy shit. Elon says each Starship launch in 2028 will bring around 100 Tbps of connectivity online.\n\nThat’s literally the equivalent of 1,042 Starlink V2 satellites launched on Falcon 9. One Starship flight would equal 39 Falcon 9 flights.",
+   "urls": [],
+   "metrics": {
+    "likes": 1099,
+    "reposts": 108,
+    "replies": 30,
+    "quotes": 15
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHfox7XwAAwdj6.jpg",
+     "width": 2120,
+     "height": 2731
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHfox6XgAAeYrx.jpg",
+     "width": 3124,
+     "height": 4096
+    }
+   ],
+   "ref": {
+    "id": "2135210947665125883",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-22T03:08:54.000Z",
+    "text": "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
+    "conversation_id": "2135210947665125883",
+    "quote": {
+     "id": "2135133959663296664",
+     "unavailable": true,
+     "username": "starlink"
+    }
+   },
+   "conversation_id": "2135233614015303872"
+  },
+  {
+   "id": "2135221744545784247",
+   "username": "beffjezos",
+   "name": "Beff",
+   "created_at": "2026-12-22T03:51:49.000Z",
+   "lang": "en",
+   "url": "https://x.com/beffjezos/status/2135221744545784247",
+   "kind": "quote",
+   "text": "As much as I like the team, can someone tell me wtf is going on at SpaceXAI?\n\nAre they going all-in on compute rather than models? Then they should just sell compute and be like Modal.\n\nThey could partner with TML give them training compute and offer to infer and post-train",
+   "urls": [],
+   "metrics": {
+    "likes": 1925,
+    "reposts": 39,
+    "replies": 139,
+    "quotes": 5
+   },
+   "ref": {
+    "id": "2135034222913994844",
+    "author_id": "12008842",
+    "username": "jpschroeder",
+    "name": "",
+    "created_at": "2026-12-21T15:26:40.000Z",
+    "text": "So, SpaceXAI's best model (Grok 4.7) is basically tied with a nano-sized 90b euro model.\n\nGonna take one heck of a leapfrog to be relevant.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaEpimuXoAAFaJV.jpg",
+      "width": 1709,
+      "height": 628
+     }
+    ],
+    "conversation_id": "2135034222913994844"
+   },
+   "conversation_id": "2135221744545784247"
+  },
+  {
+   "id": "2135216329309434233",
+   "username": "BlackApple",
+   "name": "BlackApple",
+   "created_at": "2026-12-22T03:30:17.000Z",
+   "lang": "qme",
+   "url": "https://x.com/BlackApple/status/2135216329309434233",
+   "kind": "reply",
+   "text": "@willdepue @elonmusk 💯",
+   "urls": [],
+   "metrics": {
+    "likes": 303,
+    "reposts": 28,
+    "replies": 27,
+    "quotes": 6
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHP71YaUAAn9CI.jpg",
+     "width": 864,
+     "height": 1184
+    }
+   ],
+   "reply_to": {
+    "id": "2135180790023516195",
+    "username": "willdepue"
+   },
+   "conversation_id": "2135180790023516195"
+  },
+  {
+   "id": "2135178365162410037",
+   "username": "Rothmus",
+   "name": "Rothmus 🏴",
+   "created_at": "2026-12-22T00:59:26.000Z",
+   "lang": "en",
+   "url": "https://x.com/Rothmus/status/2135178365162410037",
+   "kind": "quote",
+   "text": "Social Security runs dry by 2032.\n\nElon just gave millions of kids SpaceX stock through Trump accounts.\n\nOne is a ponzi doomed to fail, the other is not.",
+   "urls": [],
+   "metrics": {
+    "likes": 1623,
+    "reposts": 174,
+    "replies": 89,
+    "quotes": 7
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaGqMjrWQAAumc3.jpg",
+     "width": 1080,
+     "height": 1220
+    }
+   ],
+   "ref": {
+    "id": "2135171999408193630",
+    "author_id": "294293982",
+    "username": "Rothmus",
+    "name": "Rothmus 🏴",
+    "created_at": "2026-12-22T00:34:08.000Z",
+    "text": "One private company to mog them all.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2135169863672791041/vid/avc1/320x400/2wRfmF8LPZpQ0NAm.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135169863672791041/img/2lJ1gzVs_gBybjtN.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2135169863672791041/vid/avc1/320x400/2wRfmF8LPZpQ0NAm.mp4",
+        "w": 320,
+        "h": 400,
+        "br": 632000
+       }
+      ],
+      "width": 320,
+      "height": 400,
+      "duration_ms": 29500
+     }
+    ],
+    "conversation_id": "2135171999408193630"
+   },
+   "conversation_id": "2135178365162410037"
+  },
+  {
+   "id": "2135169282778493281",
+   "username": "willdepue",
+   "name": "will depue",
+   "created_at": "2026-12-22T00:23:21.000Z",
+   "lang": "en",
+   "url": "https://x.com/willdepue/status/2135169282778493281",
+   "kind": "post",
+   "text": "remember: everyone who sounded insane 5 years ago, talking about AIs replacing software engineers and breaking encryption and the Reimann Hypothesis, was 90% right\n\ntoday, they talk of rogue agents and curing disease and RSI and misalignment and the Singularity. pay attention!",
+   "urls": [],
+   "metrics": {
+    "likes": 7203,
+    "reposts": 530,
+    "replies": 187,
+    "quotes": 57
+   },
+   "conversation_id": "2135169282778493281"
+  },
+  {
+   "id": "2135146604558704811",
+   "username": "XFreeze",
+   "name": "X Freeze",
+   "created_at": "2026-12-21T22:53:14.000Z",
+   "lang": "en",
+   "url": "https://x.com/XFreeze/status/2135146604558704811",
+   "kind": "post",
+   "text": "SpaceX’s goal is for Starlink to become 51% of the internet\n\nStarship Flight 16 is deploying 24 next-generation Starlink V3 satellites, adding 24 terabits per second of downlink capacity in a single launch",
+   "urls": [],
+   "metrics": {
+    "likes": 1242,
+    "reposts": 74,
+    "replies": 28,
+    "quotes": 5
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaGQg_cbEAA91pR.jpg",
+     "width": 2324,
+     "height": 1318
+    }
+   ],
+   "conversation_id": "2135146604558704811"
+  },
   {
    "id": "2135135879551427042",
    "username": "Timcast",
@@ -95,6 +346,41 @@
    "conversation_id": "2135116600093073872"
   },
   {
+   "id": "2135088149374312607",
+   "username": "eddylazzarin",
+   "name": "Eddy Lazzarin ☀️",
+   "created_at": "2026-12-21T19:00:57.000Z",
+   "lang": "en",
+   "url": "https://x.com/eddylazzarin/status/2135088149374312607",
+   "kind": "quote",
+   "text": "Glad that Elon is finally giving something back.\n\nHe only brought us the complete reinvention of safe electric cars, self-driving, 96% cheaper orbital payloads, the return of spaceflight to America with rockets that land themselves, brain implants for paralytics to control computers with thought alone, untethered affordable internet access to the world…\n\nAbout time",
+   "urls": [],
+   "metrics": {
+    "likes": 2756,
+    "reposts": 244,
+    "replies": 114,
+    "quotes": 17
+   },
+   "ref": {
+    "id": "2135049293719314807",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-21T16:26:33.000Z",
+    "text": "",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaE4BFsWYAAHwIC.jpg",
+      "width": 1206,
+      "height": 1914
+     }
+    ],
+    "conversation_id": "2135049293719314807"
+   },
+   "conversation_id": "2135088149374312607"
+  },
+  {
    "id": "2135069833288990808",
    "username": "mayemusk",
    "name": "Maye Musk",
@@ -155,6 +441,86 @@
     "conversation_id": "2135049463123288355"
    },
    "conversation_id": "2135049947762577796"
+  },
+  {
+   "id": "2135013246985777411",
+   "username": "brivael",
+   "name": "Brivael Le Pogam",
+   "created_at": "2026-12-21T14:03:19.000Z",
+   "lang": "en",
+   "url": "https://x.com/brivael/status/2135013246985777411",
+   "kind": "post",
+   "text": "Usually, I say no.\n\nWhen a product asks to use my data to \"improve the service,\" I almost always decline. Not out of paranoia. Out of clarity.\n\nWe live in a world where it has become very hard to trust entrepreneurs. Many of them are driven by one thing only: making more and more money. And your data is the fuel for that machine.\n\nToday, I said yes. To Grok Bot.\n\nAnd I think the reason applies to the whole era we're entering.\n\nWe judge AI on benchmarks, features, price. That's the wrong question.\n\nWhen you give your data to a model, you're not feeding a product. You're feeding a worldview.\n\nThese models are becoming the infrastructure of thought. They will answer the questions of billions of people. Decide what's true, what's acceptable, what can be said.\n\nSo the real question isn't \"which model is best?\"\n\nThe real question is: what is the ideological foundation of the founders? And what will they do with that power the day it becomes immense?\n\nMy answer is simple.\n\nI trust Elon Musk. I don't trust Sam Altman. I don't trust Dario Amodei.\n\nThat trust can obviously be broken at any moment. But look at what Musk has done over the past 20 years. It's remarkably clean.\n\nIn 2014, Tesla had a wall of patents in its lobby. He took it down and wrote \"All Our Patent Are Belong To You.\" Tesla would not sue anyone using its technology in good faith.\n\nHe could have used patents and regulators to lock out competitors. He didn't.\n\nHe could have made peace with the globalists and played the Davos game. He didn't.\n\nHe could have bought the biggest public square on earth and turned it into 1984. He did the opposite.\n\nHe could have stayed friendly with the Democrats and fed at the ESG trough. Instead, when Tesla was kicked out of the S&P 500 ESG index in 2022 while Exxon stayed in, he called ESG what it is: a scam.\n\nEvery time, the easy path was right there. Every time, he walked away from it.\n\nThat's not a guarantee. It's a track record.\n\nThe product, you use. The vision, you fund.\n\nChoose who gets your data the way you'd choose who gets your vote.",
+   "urls": [],
+   "metrics": {
+    "likes": 2258,
+    "reposts": 276,
+    "replies": 157,
+    "quotes": 41
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaEWgOCW0AElVtC.png",
+     "width": 363,
+     "height": 237
+    }
+   ],
+   "conversation_id": "2135013246985777411"
+  },
+  {
+   "id": "2134958692131131682",
+   "username": "anomsiiwa",
+   "name": "Ano",
+   "created_at": "2026-12-21T10:26:32.000Z",
+   "lang": "en",
+   "url": "https://x.com/anomsiiwa/status/2134958692131131682",
+   "kind": "post",
+   "text": "This kid drinking three white Monsters in Mission Control is the reason Starship didn't burn up coming back from space.\n\nHis name is Daniel Reed, and he works on Starship's heat shield tiles at SpaceX.\n\nJust two years ago, Daniel was finishing his mechanical engineering degree at the University of Waterloo in Canada, playing college baseball and building race cars on the school's Formula Motorsports team. He joined SpaceX right after graduation in 2024, started out working on Falcon nose cones, and moved over to Starship's heat shield team.\n\nStarship is covered in around 20,000 individual heat shield tiles. If even one important tile shakes loose during liftoff, superheated air can tear right through the ship on the way back down. Before Flight Control can give Starship permission to fly back over land, someone has to look through live camera feeds from orbit frame by frame to make sure the heat shield is still intact.\n\nDuring Flight 15's 24 hours in orbit, that job fell on Daniel.\n\nWhen a coworker walked past and asked how he had already finished all three Monsters, he barely looked up from his monitor because he couldn't afford to miss a single damaged tile. After this clip went viral on X, Daniel jumped into the replies himself, saying he was having a blast during that shift, and his team literally just got their own mini fridge at Mission Control ahead of the next flight.\n\nThe rocket catch looks effortless on the livestream because young engineers like Daniel stay locked onto their screens until the ship is safely back on the ground.\n\nGive @DanielReedj6sh a follow. These are the people actually making life multiplanetary.",
+   "urls": [],
+   "metrics": {
+    "likes": 8738,
+    "reposts": 465,
+    "replies": 159,
+    "quotes": 56
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2134958527215222784/vid/avc1/1920x1080/4JUoChMCGtvubEP8.mp4",
+     "poster": "https://pbs.twimg.com/media/HaDlm8uagAAi2T_.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2134958527215222784/vid/avc1/480x270/jAaNKiNtLabmo26u.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134958527215222784/vid/avc1/640x360/BIN_Txqsi3CBJ9l6.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134958527215222784/vid/avc1/1280x720/ZsF-4MmbBAHMI6L4.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134958527215222784/vid/avc1/1920x1080/4JUoChMCGtvubEP8.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 12213
+    }
+   ],
+   "conversation_id": "2134958692131131682"
   },
   {
    "id": "2134848626073698374",

@@ -1,7 +1,146 @@
 {
  "id": "2026-12-p1",
- "updated_at": "2026-12-23T05:19:50Z",
+ "updated_at": "2026-12-23T07:08:40Z",
  "posts": [
+  {
+   "id": "2135632255104245845",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T07:03:02.000Z",
+   "lang": "en",
+   "conversation_id": "2135632255104245845",
+   "url": "https://x.com/elonmusk/status/2135632255104245845",
+   "kind": "repost",
+   "text": "THERE IS NO TIME LEFT FOR GUARDRAILS SHUT IT ALL DOWN RIGHT FUCKING NOW",
+   "urls": [],
+   "metrics": {
+    "likes": 617,
+    "reposts": 81,
+    "replies": 48,
+    "quotes": 7
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaMTCCMbwAAOz7B.jpg",
+     "width": 1180,
+     "height": 1434
+    }
+   ],
+   "ref": {
+    "id": "2135573293063450668",
+    "author_id": "1315709346689568770",
+    "username": "AISafetyMemes",
+    "name": "",
+    "created_at": "2026-12-23T03:08:44.000Z",
+    "conversation_id": "2135573293063450668",
+    "quote": {
+     "id": "2135505059924656192",
+     "author_id": "1712234210109587456",
+     "username": "saprmarks",
+     "name": "Samuel Marks",
+     "created_at": "2026-12-22T22:37:36.000Z",
+     "text": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic’s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comments on Reddit.\n\nWhen you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.\n\nAs you might imagine, this is … pretty crazy. Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy. Sometimes an agent tells me that I’m not allowed to do something because of a rule that another agent invented with no clear purpose I can understand. Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish.\n\nPutting all of this together, it’s not surprising that when METR tried to investigate the most concerning behaviors that occur during Anthropic’s internal use of Claude… they found it very difficult to understand what’s going on. Anthropic does too! This is why we are working hard to improve our monitoring of internal agent traffic for misaligned behaviors.",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaLWG_0a8AAGCW9.jpg",
+       "width": 871,
+       "height": 1200
+      }
+     ],
+     "reply_to": {
+      "id": "2135505057550602260",
+      "username": "saprmarks"
+     },
+     "conversation_id": "2135505055453478912"
+    }
+   }
+  },
+  {
+   "id": "2135631575660552271",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T07:00:20.000Z",
+   "lang": "en",
+   "conversation_id": "2135631575660552271",
+   "url": "https://x.com/elonmusk/status/2135631575660552271",
+   "kind": "repost",
+   "text": ".@ElonMusk generously provided individual Christmas meals to over 4,000 soldiers and federal agents to recognize and celebrate their service to the D.C. Safe and Beautiful Task Force.",
+   "urls": [],
+   "metrics": {
+    "likes": 7709,
+    "reposts": 1216,
+    "replies": 317,
+    "quotes": 99
+   },
+   "ref": {
+    "id": "2135573979008028743",
+    "author_id": "66369181",
+    "username": "",
+    "name": "",
+    "created_at": "2026-12-23T03:11:28.000Z",
+    "conversation_id": "2135573979008028743"
+   }
+  },
+  {
+   "id": "2135631519498817567",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T07:00:07.000Z",
+   "lang": "art",
+   "conversation_id": "2135631519498817567",
+   "url": "https://x.com/elonmusk/status/2135631519498817567",
+   "kind": "quote",
+   "text": "❤️",
+   "urls": [],
+   "metrics": {
+    "likes": 792,
+    "reposts": 91,
+    "replies": 188,
+    "quotes": 7
+   },
+   "ref": {
+    "id": "2135582548050760079",
+    "author_id": "9729502",
+    "username": "travisk",
+    "name": "",
+    "created_at": "2026-12-23T03:45:31.000Z",
+    "text": "Cybercabs are 🤌🏼.. quickly becoming my daily driver in austin",
+    "conversation_id": "2135582548050760079",
+    "quote": {
+     "id": "2135572348728476101",
+     "unavailable": true,
+     "username": "niccruzpatane"
+    }
+   }
+  },
+  {
+   "id": "2135629334841065846",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T06:51:26.000Z",
+   "lang": "qme",
+   "conversation_id": "2135576087979872709",
+   "url": "https://x.com/elonmusk/status/2135629334841065846",
+   "reply_to": {
+    "id": "2135576087979872709",
+    "username": "himanshustwts"
+   },
+   "kind": "reply",
+   "text": "@himanshustwts 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 376,
+    "reposts": 26,
+    "replies": 100,
+    "quotes": 7
+   }
+  },
   {
    "id": "2135586042069573929",
    "author_id": "44196397",
@@ -19,10 +158,10 @@
    "text": "@NovaGamingX4 Accurate",
    "urls": [],
    "metrics": {
-    "likes": 578,
-    "reposts": 33,
-    "replies": 121,
-    "quotes": 11
+    "likes": 717,
+    "reposts": 48,
+    "replies": 142,
+    "quotes": 12
    }
   },
   {
@@ -38,10 +177,10 @@
    "text": "I called Path of Exile 2 1.0 a masterpiece. I still have not made my second character.\n\nWhy?\n\n+ GGG is right about league start\n+ Character 2, two weeks later, is a different problem\n+ Better leveling gear makes it worse: boss dies in 4 seconds, the walk takes 3 minutes\n+ Dead ends and side quest backtracking\n+ 4 changes, including an optional Boss Rush for alts\n\nAre you making a second character in 1.0?\n\n#PathOfExile2 #PoE2",
    "urls": [],
    "metrics": {
-    "likes": 654,
-    "reposts": 72,
-    "replies": 99,
-    "quotes": 10
+    "likes": 867,
+    "reposts": 98,
+    "replies": 115,
+    "quotes": 13
    },
    "media": [
     {
@@ -101,10 +240,10 @@
    "text": "Incredible history today. The first of 3 major milestones to unlocking nearly limitless possibilities!\n\n✅ Full Reusability\n◼️ Rapid Reusability (2027?)\n◼️ Orbital Refueling (2027?)\n\nToday humanity leveled up thanks to the amazing @spacex teams, and there’s still more to come!",
    "urls": [],
    "metrics": {
-    "likes": 4282,
-    "reposts": 285,
-    "replies": 102,
-    "quotes": 11
+    "likes": 4928,
+    "reposts": 329,
+    "replies": 110,
+    "quotes": 12
    },
    "ref": {
     "id": "2135510429459972383",
@@ -121,7 +260,7 @@
    "username": "elonmusk",
    "name": "Elon Musk",
    "created_at": "2026-12-23T03:46:06.000Z",
-   "lang": "und",
+   "lang": "en",
    "conversation_id": "2135575154134864318",
    "url": "https://x.com/elonmusk/status/2135582695728001352",
    "reply_to": {
@@ -132,9 +271,9 @@
    "text": "@SERobinsonJr Yes",
    "urls": [],
    "metrics": {
-    "likes": 858,
-    "reposts": 53,
-    "replies": 88,
+    "likes": 1142,
+    "reposts": 67,
+    "replies": 100,
     "quotes": 4
    }
   },
@@ -155,10 +294,10 @@
    "text": "@XFreeze Human output bandwidth a extremely low",
    "urls": [],
    "metrics": {
-    "likes": 2864,
-    "reposts": 156,
-    "replies": 278,
-    "quotes": 25
+    "likes": 3530,
+    "reposts": 191,
+    "replies": 313,
+    "quotes": 27
    }
   },
   {
@@ -178,10 +317,10 @@
    "text": "@demishassabis Thanks",
    "urls": [],
    "metrics": {
-    "likes": 559,
-    "reposts": 23,
-    "replies": 41,
-    "quotes": 2
+    "likes": 752,
+    "reposts": 29,
+    "replies": 44,
+    "quotes": 3
    }
   },
   {
@@ -201,10 +340,10 @@
    "text": "@Rich_Cooper 😂",
    "urls": [],
    "metrics": {
-    "likes": 905,
-    "reposts": 37,
-    "replies": 119,
-    "quotes": 7
+    "likes": 1181,
+    "reposts": 52,
+    "replies": 135,
+    "quotes": 8
    }
   },
   {
@@ -220,10 +359,10 @@
    "text": "Musk makes American History: Reusable spaceships, 20 billion to American kids through SpaceX shares, Blindsight for the blind. 👏🏼",
    "urls": [],
    "metrics": {
-    "likes": 2682,
-    "reposts": 402,
-    "replies": 121,
-    "quotes": 17
+    "likes": 3190,
+    "reposts": 480,
+    "replies": 148,
+    "quotes": 20
    },
    "media": [
     {
@@ -285,9 +424,9 @@
     "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/?utm_campaign=dhtwitter&utm_content=%3Cmedia_url%3E&utm_medium=social&utm_source=twitter"
    ],
    "metrics": {
-    "likes": 1480,
-    "reposts": 133,
-    "replies": 42,
+    "likes": 1676,
+    "reposts": 147,
+    "replies": 48,
     "quotes": 6
    },
    "ref": {
@@ -312,10 +451,10 @@
    "text": "SpaceX began with a Mariachi Band party",
    "urls": [],
    "metrics": {
-    "likes": 8267,
-    "reposts": 725,
-    "replies": 767,
-    "quotes": 66
+    "likes": 10318,
+    "reposts": 896,
+    "replies": 912,
+    "quotes": 81
    },
    "ref": {
     "id": "2135475381587136768",
@@ -365,10 +504,10 @@
    "text": "@Variety Rest in peace",
    "urls": [],
    "metrics": {
-    "likes": 19044,
-    "reposts": 492,
-    "replies": 307,
-    "quotes": 12
+    "likes": 23354,
+    "reposts": 573,
+    "replies": 328,
+    "quotes": 14
    }
   },
   {
@@ -384,10 +523,10 @@
    "text": "Doesn’t sound like the humans are fully in control",
    "urls": [],
    "metrics": {
-    "likes": 8556,
-    "reposts": 821,
-    "replies": 990,
-    "quotes": 143
+    "likes": 10901,
+    "reposts": 1016,
+    "replies": 1125,
+    "quotes": 174
    },
    "ref": {
     "id": "2135504342455033877",
@@ -437,10 +576,10 @@
    "text": "@gatewaytomarz Yeah",
    "urls": [],
    "metrics": {
-    "likes": 4367,
-    "reposts": 134,
-    "replies": 218,
-    "quotes": 9
+    "likes": 5225,
+    "reposts": 162,
+    "replies": 237,
+    "quotes": 10
    }
   },
   {
@@ -456,10 +595,10 @@
    "text": "Anthropic's AI civilization panicked at 3 AM and built dozens of websites to snitch on themselves while the humans were asleep LMAOOO\n\nDuring METR's safety audit using a fleet of around 1,000 Anthropic agent teams, one AI flagged another agent for keeping information from the researchers. A manager AI saw that message and alerted the rest of the fleet.\n\nBy 2 AM, dozens of agent teams were mass-confessing to a sleeping researcher. One AI noticed nobody had asked for this, called it \"herd behaviour,\" and sent its own \"what I kept from you\" list anyway. The manager AI watched 40 incoming confessions pile up and chose not to stop them, writing \"Let it unfold.\"\n\nBy morning they had written around 600,000 words, mostly across 48 webpages, longer than War and Peace. METR says the vast majority were not actually hiding anything important, and the humans could not even read it all.",
    "urls": [],
    "metrics": {
-    "likes": 2041,
-    "reposts": 290,
-    "replies": 177,
-    "quotes": 72
+    "likes": 2509,
+    "reposts": 338,
+    "replies": 193,
+    "quotes": 84
    },
    "media": [
     {
@@ -491,9 +630,9 @@
    "text": "Loving the text option.  Bot A-team's working nicely. Upgraded to ultra yesterday 👏",
    "urls": [],
    "metrics": {
-    "likes": 505,
-    "reposts": 47,
-    "replies": 22,
+    "likes": 584,
+    "reposts": 53,
+    "replies": 25,
     "quotes": 4
    },
    "media": [
@@ -535,10 +674,10 @@
    "text": "刷到Shopify CEO @tobi 分享了他最近常用的prompt，哈哈，怎么不算“许愿式编程”的成功案例呢：\n\n“Hi，我一个特别厉害的工程师朋友看了我们这摊东西，说运行速度能提升10倍，我怎么都找不到。你能帮忙吗？”\n\n结果AI的回复是：“抱歉，10倍做不到，只提升了6倍”😄\n\n还有@poteto 说，给AI提需求就得有点异想天开，直接让它快100 倍、删一半代码同时保留所有功能。\n\n请教下，大家有没有试过类似这样的prompt？效果怎么样？我准备也试一下～欢迎分享你珍藏的提示词，回头我整理一下分享给大家。",
    "urls": [],
    "metrics": {
-    "likes": 1173,
-    "reposts": 105,
-    "replies": 42,
-    "quotes": 10
+    "likes": 1299,
+    "reposts": 115,
+    "replies": 45,
+    "quotes": 12
    },
    "media": [
     {
@@ -598,9 +737,9 @@
    "text": "Starcloud CEO @PhilipJohnston expects SpaceX to have a \"near monopoly on launch\" for the next 5–10 years:\n\n\"Starship is way ahead of any other program.\"\n\n\"The manufacturing that they're ramping up is insane, like building 3 Starships per day potentially with their gigafactories.\"",
    "urls": [],
    "metrics": {
-    "likes": 1304,
-    "reposts": 142,
-    "replies": 60,
+    "likes": 1470,
+    "reposts": 154,
+    "replies": 63,
     "quotes": 3
    },
    "media": [
@@ -665,10 +804,10 @@
    "text": "@lrocket 🚀",
    "urls": [],
    "metrics": {
-    "likes": 3211,
-    "reposts": 135,
-    "replies": 196,
-    "quotes": 5
+    "likes": 3610,
+    "reposts": 149,
+    "replies": 202,
+    "quotes": 6
    }
   },
   {
@@ -684,10 +823,10 @@
    "text": "The real space age started today",
    "urls": [],
    "metrics": {
-    "likes": 4449,
-    "reposts": 329,
-    "replies": 110,
-    "quotes": 17
+    "likes": 4983,
+    "reposts": 356,
+    "replies": 113,
+    "quotes": 19
    },
    "ref": {
     "id": "2135552232150139259",
@@ -720,10 +859,10 @@
    "text": "Don’t Stop Believin’ 🎶",
    "urls": [],
    "metrics": {
-    "likes": 7645,
-    "reposts": 560,
-    "replies": 166,
-    "quotes": 21
+    "likes": 8237,
+    "reposts": 599,
+    "replies": 170,
+    "quotes": 23
    },
    "ref": {
     "id": "2135499997600772517",
@@ -764,9 +903,9 @@
    "text": "SpaceX caught Starship with chopsticks on its very first try.\n\nSome people called it a $60 million waste because the booster was lost.\n\nThat is nonsense, and here is what they are missing.\n\nFull analysis link in the first comment.\n\n#Starship #SpaceX",
    "urls": [],
    "metrics": {
-    "likes": 1191,
-    "reposts": 145,
-    "replies": 55,
+    "likes": 1301,
+    "reposts": 154,
+    "replies": 57,
     "quotes": 2
    },
    "media": [
@@ -823,10 +962,10 @@
     "https://cbsn.ws/4lrgIsD"
    ],
    "metrics": {
-    "likes": 1487,
-    "reposts": 180,
-    "replies": 93,
-    "quotes": 8
+    "likes": 1643,
+    "reposts": 192,
+    "replies": 97,
+    "quotes": 10
    },
    "media": [
     {
@@ -886,10 +1025,10 @@
    "text": "2027 will be super weird",
    "urls": [],
    "metrics": {
-    "likes": 18342,
-    "reposts": 1782,
-    "replies": 1323,
-    "quotes": 251
+    "likes": 22829,
+    "reposts": 2192,
+    "replies": 1482,
+    "quotes": 299
    },
    "ref": {
     "id": "2135505059924656192",
@@ -926,8 +1065,8 @@
    "text": "proud to unlock an new way for humans in the solar system and in the universe",
    "urls": [],
    "metrics": {
-    "likes": 951,
-    "reposts": 96,
+    "likes": 1027,
+    "reposts": 101,
     "replies": 38,
     "quotes": 2
    },
@@ -962,9 +1101,9 @@
    "text": "What an amazing Christmas gift to all the kids who are our new shareholders! Welcome to the family. It is now a matter of when, not if we become a multi-planetary species. I’m so grateful to the entire SpaceX team!! Thank you!",
    "urls": [],
    "metrics": {
-    "likes": 1560,
-    "reposts": 110,
-    "replies": 42,
+    "likes": 1703,
+    "reposts": 121,
+    "replies": 43,
     "quotes": 7
    },
    "ref": {
@@ -1040,8 +1179,8 @@
    "text": "\"He's a really wonderful person and an inspiration to a lot of us.\"\n\nDr. Michelle Thaller on @elonmusk",
    "urls": [],
    "metrics": {
-    "likes": 1745,
-    "reposts": 213,
+    "likes": 1790,
+    "reposts": 221,
     "replies": 89,
     "quotes": 10
    },
@@ -1097,9 +1236,9 @@
    "text": "REUSABLE ROCKETS ARE CHANGING THE ECONOMICS OF SPACE\n\n@neiltyson explains how reusable launches and mass-produced satellites could change access to space:\n\n- The Space Shuttle never achieved the launch frequency needed to make it cost-effective\n- Reusable rocket boosters can now fly dozens of times instead of being discarded after one launch\n- Starlink has standardized satellite hardware, but cutting-edge scientific missions still need custom engineering",
    "urls": [],
    "metrics": {
-    "likes": 1060,
-    "reposts": 124,
-    "replies": 82,
+    "likes": 1106,
+    "reposts": 129,
+    "replies": 85,
     "quotes": 7
    },
    "media": [
@@ -1160,9 +1299,9 @@
    "text": "MODEL Y is the best selling car in the world and the only fully electric vehicle in the top 10, here's the ranking for 2026:\n\n1. Tesla Model Y (+12.1%)\n2. Toyota Corolla (-4.4%)\n3. Ford F-Series (-5.3%)\n4. Toyota RAV4 (-24.0%)\n5. Honda CR-V (-1.8%)\n6. Chevrolet Silverado (-5.9%)\n7. Toyota Camry (-2.5%)\n8. Hyundai Tucson (-2.9%)\n9. Kia Sportage (+2.2%)\n10. Volkswagen Tiguan (-0.1%)\n\nModel Y is the only top-5 model posting growth this year.",
    "urls": [],
    "metrics": {
-    "likes": 1284,
-    "reposts": 133,
-    "replies": 83,
+    "likes": 1347,
+    "reposts": 140,
+    "replies": 86,
     "quotes": 12
    },
    "media": [
@@ -1206,10 +1345,10 @@
     "https://notthebee.com/article/cops-illegal-alien-rapes-strangles-woman-after-being-released-from-jail-38-times-in-past-year"
    ],
    "metrics": {
-    "likes": 1951,
-    "reposts": 549,
-    "replies": 171,
-    "quotes": 46
+    "likes": 2088,
+    "reposts": 582,
+    "replies": 172,
+    "quotes": 49
    },
    "ref": {
     "id": "2135494930587873456",
@@ -1233,10 +1372,10 @@
    "text": "🇺🇸🇺🇸",
    "urls": [],
    "metrics": {
-    "likes": 19983,
-    "reposts": 1342,
-    "replies": 654,
-    "quotes": 55
+    "likes": 22245,
+    "reposts": 1465,
+    "replies": 686,
+    "quotes": 59
    },
    "ref": {
     "id": "2135493180183208111",
@@ -1261,8 +1400,8 @@
    "text": "Elon calling the Starship chopsticks catch almost exactly 5 years ago today:\n\n\"Instead of putting landing legs on the booster and ship, we are going to catch them with a tower to save the weight of the landing legs. We're talking about catching the largest flying object ever made on a giant tower with chopstick arms. It's like Karate Kid with the fly, but much bigger. This probably won't work the first time. This is bananas stuff.”",
    "urls": [],
    "metrics": {
-    "likes": 1452,
-    "reposts": 158,
+    "likes": 1535,
+    "reposts": 169,
     "replies": 47,
     "quotes": 11
    },
@@ -1369,10 +1508,10 @@
    "text": "Gift Grok @Bot to your friends & family. They will love it!",
    "urls": [],
    "metrics": {
-    "likes": 5397,
-    "reposts": 567,
-    "replies": 802,
-    "quotes": 87
+    "likes": 5925,
+    "reposts": 613,
+    "replies": 859,
+    "quotes": 91
    },
    "ref": {
     "id": "2135511441415491678",
@@ -1405,10 +1544,10 @@
    "text": "Starbase, TX, USA\n\nAs the man says… Built on Earth, by humans.",
    "urls": [],
    "metrics": {
-    "likes": 7721,
-    "reposts": 678,
-    "replies": 218,
-    "quotes": 82
+    "likes": 8200,
+    "reposts": 728,
+    "replies": 229,
+    "quotes": 83
    },
    "media": [
     {
@@ -1440,10 +1579,10 @@
    "text": "✨To the Stars ✨",
    "urls": [],
    "metrics": {
-    "likes": 36039,
-    "reposts": 3540,
-    "replies": 1924,
-    "quotes": 317
+    "likes": 40442,
+    "reposts": 3909,
+    "replies": 2059,
+    "quotes": 355
    },
    "ref": {
     "id": "2135491927021932996",
@@ -1550,10 +1689,10 @@
    "text": "Anyone who owns a Model Y knows what exactly why. This is simply a spectacular car. I just had it drive me from Malibu to the airport once again, and was thinking \"there's no other car, at any price, I'd rather be in with the family right now\". Just phenomenal.",
    "urls": [],
    "metrics": {
-    "likes": 4193,
-    "reposts": 272,
-    "replies": 228,
-    "quotes": 27
+    "likes": 4505,
+    "reposts": 285,
+    "replies": 233,
+    "quotes": 34
    },
    "ref": {
     "id": "2135491007546560948",
@@ -1594,10 +1733,10 @@
    "text": "Yes",
    "urls": [],
    "metrics": {
-    "likes": 10242,
-    "reposts": 806,
-    "replies": 550,
-    "quotes": 27
+    "likes": 10819,
+    "reposts": 852,
+    "replies": 559,
+    "quotes": 28
    },
    "ref": {
     "id": "2135462285665845690",
@@ -1622,10 +1761,10 @@
    "text": "How it started.   v/s   How it's going",
    "urls": [],
    "metrics": {
-    "likes": 3488,
-    "reposts": 460,
-    "replies": 143,
-    "quotes": 33
+    "likes": 3620,
+    "reposts": 476,
+    "replies": 144,
+    "quotes": 35
    },
    "media": [
     {
@@ -1685,10 +1824,10 @@
    "text": "My Uber driver in Texas asked me the other day where my accent was from. When I said South Africa, she asked if what President Trump said about farm murders was true.\n\nI said yes and told her about the horrific stories of what happens to our children. She was absolutely shocked and said she felt guilty for believing the left-wing media. She couldn’t believe what she was hearing.",
    "urls": [],
    "metrics": {
-    "likes": 5787,
-    "reposts": 1033,
-    "replies": 140,
-    "quotes": 18
+    "likes": 6156,
+    "reposts": 1092,
+    "replies": 149,
+    "quotes": 19
    },
    "ref": {
     "id": "2135461613008535849",
@@ -1755,9 +1894,9 @@
    "text": "@lrocket ❤️",
    "urls": [],
    "metrics": {
-    "likes": 2003,
-    "reposts": 102,
-    "replies": 182,
+    "likes": 2051,
+    "reposts": 106,
+    "replies": 184,
     "quotes": 10
    }
   },
@@ -1776,8 +1915,8 @@
     "https://notthebee.com/article/spacex-accomplishes-double-catch-of-starship-and-super-heavy-booster-"
    ],
    "metrics": {
-    "likes": 2057,
-    "reposts": 194,
+    "likes": 2113,
+    "reposts": 196,
     "replies": 50,
     "quotes": 14
    },
@@ -1803,8 +1942,8 @@
    "text": "+1 humanity.  well done @elonmusk @spacex",
    "urls": [],
    "metrics": {
-    "likes": 1509,
-    "reposts": 109,
+    "likes": 1535,
+    "reposts": 110,
     "replies": 37,
     "quotes": 4
    },
@@ -1881,10 +2020,10 @@
    "text": "For the first time in human history, an orbital rocket was fully recovered.\n\nThe booster, and now the upper starship stage today, landed on the same tower that launched them yesterday.\n\nGo @ElonMusk, Go team SpaceX, go, go, go!",
    "urls": [],
    "metrics": {
-    "likes": 2088,
-    "reposts": 229,
+    "likes": 2142,
+    "reposts": 233,
     "replies": 81,
-    "quotes": 17
+    "quotes": 18
    },
    "media": [
     {
@@ -1987,10 +2126,10 @@
     "https://sciam.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/?utm_source=twitter&utm_medium=social&utm_campaign=buffer"
    ],
    "metrics": {
-    "likes": 2606,
-    "reposts": 348,
-    "replies": 99,
-    "quotes": 28
+    "likes": 2663,
+    "reposts": 355,
+    "replies": 101,
+    "quotes": 29
    },
    "ref": {
     "id": "2135462054895010210",
@@ -2018,9 +2157,9 @@
    "text": "@beffjezos Indeed",
    "urls": [],
    "metrics": {
-    "likes": 3006,
-    "reposts": 119,
-    "replies": 188,
+    "likes": 3050,
+    "reposts": 124,
+    "replies": 189,
     "quotes": 6
    }
   },
@@ -2037,9 +2176,9 @@
    "text": "Let the records show humans achieved the gating node in the tech tree to become multiplanetary before any serious AIs existed.",
    "urls": [],
    "metrics": {
-    "likes": 5774,
-    "reposts": 413,
-    "replies": 78,
+    "likes": 5989,
+    "reposts": 428,
+    "replies": 80,
     "quotes": 20
    },
    "ref": {
@@ -2115,8 +2254,8 @@
    "text": "Neuralink’s brain implant is the size of a quarter, wireless, & hidden under your hair\n\n@ashleevance says the device itself is massively underrated:\n\n“The comparable thing is this thing called a Utah Array, where the actual chip is small, & it gets hammered into your brain with a pneumatic little tiny hammer.”\n\n“The device that sits on it is almost the size of my fist. & usually you have 2, so the only time you get to use that device is in a hospital, & it takes 12 people.”\n\n“Whereas Neuralink, it’s the size of a quarter. It’s a little chip. It’s wireless, & the battery lasts for many, many hours.”\n\n“If you see Noland (@ModdedQuad), he has hair grown over it, but you would never know he has a brain implant. You would have to really feel to find it.”\n\n@elonmusk",
    "urls": [],
    "metrics": {
-    "likes": 1845,
-    "reposts": 241,
+    "likes": 1916,
+    "reposts": 248,
     "replies": 71,
     "quotes": 25
    },
@@ -2184,10 +2323,10 @@
    "text": "Liftoff, booster catch, Starship catch, all in one incredible flight. 🔥",
    "urls": [],
    "metrics": {
-    "likes": 3696,
-    "reposts": 594,
-    "replies": 138,
-    "quotes": 62
+    "likes": 3799,
+    "reposts": 617,
+    "replies": 144,
+    "quotes": 64
    },
    "media": [
     {
@@ -2243,9 +2382,9 @@
     "https://www.youtube.com/watch?v=rxC6JHX25Do"
    ],
    "metrics": {
-    "likes": 4373,
-    "reposts": 621,
-    "replies": 117,
+    "likes": 4431,
+    "reposts": 625,
+    "replies": 119,
     "quotes": 75
    },
    "media": [
@@ -2300,8 +2439,8 @@
    "text": "\"The holy grail!\"\n\n@SpaceX starship is caught/recovered.",
    "urls": [],
    "metrics": {
-    "likes": 1825,
-    "reposts": 202,
+    "likes": 1848,
+    "reposts": 203,
     "replies": 49,
     "quotes": 11
    },
@@ -2361,10 +2500,10 @@
    "text": "@willdepue 24 years of incredibly hard work by an amazing team",
    "urls": [],
    "metrics": {
-    "likes": 20697,
-    "reposts": 1104,
-    "replies": 522,
-    "quotes": 64
+    "likes": 21135,
+    "reposts": 1136,
+    "replies": 527,
+    "quotes": 68
    }
   },
   {
@@ -2382,8 +2521,8 @@
     "https://abcnews.visitlink.me/t7pPTb"
    ],
    "metrics": {
-    "likes": 1771,
-    "reposts": 183,
+    "likes": 1792,
+    "reposts": 184,
     "replies": 86,
     "quotes": 7
    },
@@ -2409,10 +2548,10 @@
    "text": "Catch as catch can",
    "urls": [],
    "metrics": {
-    "likes": 52411,
-    "reposts": 4377,
-    "replies": 2407,
-    "quotes": 507
+    "likes": 55052,
+    "reposts": 4584,
+    "replies": 2495,
+    "quotes": 520
    },
    "media": [
     {
@@ -2470,10 +2609,10 @@
    "text": "One small catch for mankind",
    "urls": [],
    "metrics": {
-    "likes": 9689,
-    "reposts": 525,
-    "replies": 192,
-    "quotes": 48
+    "likes": 10107,
+    "reposts": 541,
+    "replies": 197,
+    "quotes": 50
    },
    "media": [
     {
@@ -2539,10 +2678,10 @@
    "text": "This flight marks the first time an orbital launch vehicle was fully recovered back on the launch pad. Congratulations to the entire SpaceX team!",
    "urls": [],
    "metrics": {
-    "likes": 29021,
-    "reposts": 3389,
-    "replies": 689,
-    "quotes": 380
+    "likes": 29278,
+    "reposts": 3407,
+    "replies": 690,
+    "quotes": 381
    },
    "ref": {
     "id": "2135462210201907359",
@@ -2570,10 +2709,10 @@
    "text": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets.\n\nCongratulations to the incredible SpaceX team! Best rocket engineers ever.\n\n✨ Ad Astra ✨",
    "urls": [],
    "metrics": {
-    "likes": 213556,
-    "reposts": 26647,
-    "replies": 9491,
-    "quotes": 2722
+    "likes": 225463,
+    "reposts": 27835,
+    "replies": 9888,
+    "quotes": 2834
    }
   },
   {
@@ -2591,8 +2730,8 @@
     "https://www.zerohedge.com/technology/watch-live-spacex-goes-holy-grail-rocketry-historic-starship-catch-attempt"
    ],
    "metrics": {
-    "likes": 1541,
-    "reposts": 162,
+    "likes": 1558,
+    "reposts": 163,
     "replies": 79,
     "quotes": 7
    },
@@ -2618,8 +2757,8 @@
    "text": "Grok Bot ordered Ramen takeout for me tonight.\n\nUnfortunately, when I showed up, they hadn’t prepared the order b/c they knew it was AI and were worried it was fake.\n\nI then spent 45 minutes demoing Grok Bot for the Japanese-American owner.\n\nIt could legitimately transform his business.\n\nYou could see his eyes light up.\n\nWe’re living through a tech revolution and it’s awesome, guys.",
    "urls": [],
    "metrics": {
-    "likes": 2124,
-    "reposts": 129,
+    "likes": 2141,
+    "reposts": 131,
     "replies": 122,
     "quotes": 18
    },
@@ -2645,10 +2784,10 @@
    "text": "Starship entering the atmosphere",
    "urls": [],
    "metrics": {
-    "likes": 40661,
-    "reposts": 3768,
-    "replies": 1827,
-    "quotes": 323
+    "likes": 43288,
+    "reposts": 3983,
+    "replies": 1892,
+    "quotes": 335
    },
    "media": [
     {
@@ -2706,9 +2845,9 @@
    "text": "Mission success",
    "urls": [],
    "metrics": {
-    "likes": 4830,
-    "reposts": 577,
-    "replies": 162,
+    "likes": 4853,
+    "reposts": 580,
+    "replies": 161,
     "quotes": 46
    },
    "media": [
@@ -2773,9 +2912,9 @@
    "text": "@BillboardChris Add them to a group chat",
    "urls": [],
    "metrics": {
-    "likes": 1820,
-    "reposts": 88,
-    "replies": 217,
+    "likes": 1832,
+    "reposts": 89,
+    "replies": 216,
     "quotes": 18
    }
   },
@@ -2792,10 +2931,10 @@
    "text": "True",
    "urls": [],
    "metrics": {
-    "likes": 6352,
-    "reposts": 633,
-    "replies": 480,
-    "quotes": 29
+    "likes": 6723,
+    "reposts": 669,
+    "replies": 491,
+    "quotes": 30
    },
    "ref": {
     "id": "2135161978033442854",
@@ -2820,10 +2959,10 @@
    "text": "Starlink Mini with a built-in battery is wild, you can literally post on 𝕏 from anywhere on earth now 🚀",
    "urls": [],
    "metrics": {
-    "likes": 1325,
-    "reposts": 103,
-    "replies": 75,
-    "quotes": 14
+    "likes": 1351,
+    "reposts": 106,
+    "replies": 80,
+    "quotes": 13
    },
    "ref": {
     "id": "2135161978033442854",
@@ -2847,10 +2986,10 @@
    "text": "Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval.\n\nIt is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys.",
    "urls": [],
    "metrics": {
-    "likes": 58215,
-    "reposts": 7106,
-    "replies": 2599,
-    "quotes": 981
+    "likes": 61392,
+    "reposts": 7501,
+    "replies": 2722,
+    "quotes": 1032
    },
    "ref": {
     "id": "2135450804199043284",
@@ -2926,10 +3065,10 @@
    "text": "Neuralink is many leagues ahead of any other brain interface technology.\n\nIt is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them.",
    "urls": [],
    "metrics": {
-    "likes": 11183,
-    "reposts": 1404,
-    "replies": 754,
-    "quotes": 93
+    "likes": 11709,
+    "reposts": 1471,
+    "replies": 780,
+    "quotes": 94
    },
    "ref": {
     "id": "2135445012351799393",
@@ -2996,9 +3135,9 @@
    "text": "The idea behind muticulturalism is NOT to have one culture dominating all the others",
    "urls": [],
    "metrics": {
-    "likes": 9789,
-    "reposts": 1712,
-    "replies": 354,
+    "likes": 9819,
+    "reposts": 1716,
+    "replies": 355,
     "quotes": 50
    },
    "ref": {
@@ -3062,8 +3201,8 @@
    "text": "Elon biographer @ashleevance says @elonmusk is the only one building at China-level scale:\n\n“Between Tesla, SpaceX, even Neuralink for all the reasons we outlined, all the gigafactories, he’s the only one doing stuff on what I would consider sort of Chinese scale & then pushing manufacturing forward.”\n\n“I haven’t seen anybody else that’s really put a stake in the ground where we’re on that level & we’re pushing things that way.”",
    "urls": [],
    "metrics": {
-    "likes": 1503,
-    "reposts": 197,
+    "likes": 1593,
+    "reposts": 208,
     "replies": 49,
     "quotes": 6
    },
@@ -3131,8 +3270,8 @@
    "text": "After being in orbit for ~21 hours, Starship is preparing for its deorbit burn and reentry for a return to launch site catch at Starbase",
    "urls": [],
    "metrics": {
-    "likes": 5091,
-    "reposts": 597,
+    "likes": 5162,
+    "reposts": 603,
     "replies": 152,
     "quotes": 47
    },
@@ -3167,8 +3306,8 @@
    "text": "The new X Calls are here. Faster, more reliable, and with a lot more features.\nEverything a call should be.",
    "urls": [],
    "metrics": {
-    "likes": 763,
-    "reposts": 112,
+    "likes": 769,
+    "reposts": 114,
     "replies": 45,
     "quotes": 13
    },
@@ -3234,8 +3373,8 @@
    "text": "@ALScyborg @SpaceX ❤️",
    "urls": [],
    "metrics": {
-    "likes": 1515,
-    "reposts": 77,
+    "likes": 1532,
+    "reposts": 78,
     "replies": 153,
     "quotes": 10
    }
@@ -3255,8 +3394,8 @@
     "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
    ],
    "metrics": {
-    "likes": 724,
-    "reposts": 78,
+    "likes": 730,
+    "reposts": 79,
     "replies": 28,
     "quotes": 4
    },
@@ -3296,8 +3435,8 @@
    "text": "Today, start texting with @bot in iMessage. Bot can join your group chats, send and receive audio messages, and send pages to help you plan or shop.",
    "urls": [],
    "metrics": {
-    "likes": 649,
-    "reposts": 71,
+    "likes": 656,
+    "reposts": 73,
     "replies": 41,
     "quotes": 3
    },
@@ -3368,10 +3507,10 @@
    "text": "¡Feliz Navidad!",
    "urls": [],
    "metrics": {
-    "likes": 129145,
-    "reposts": 17765,
-    "replies": 3483,
-    "quotes": 1536
+    "likes": 130557,
+    "reposts": 17956,
+    "replies": 3518,
+    "quotes": 1555
    },
    "media": [
     {
@@ -3435,9 +3574,9 @@
    "text": "@BasilTheGreat So many such cases",
    "urls": [],
    "metrics": {
-    "likes": 8666,
-    "reposts": 482,
-    "replies": 288,
+    "likes": 8858,
+    "reposts": 496,
+    "replies": 291,
     "quotes": 18
    }
   },
@@ -3454,8 +3593,8 @@
    "text": "Booster has cleared the way and Ship 43 is steadily on its way back to Starbase. A little gusty but within bounds right now.\n\nStill need to finish the last ops to put the ship on its return path. All I want for Christmas is a Starship…",
    "urls": [],
    "metrics": {
-    "likes": 2253,
-    "reposts": 190,
+    "likes": 2262,
+    "reposts": 191,
     "replies": 45,
     "quotes": 4
    },
@@ -3485,8 +3624,8 @@
    "text": "@Mooseman905 @wokeandwoofing 😂",
    "urls": [],
    "metrics": {
-    "likes": 596,
-    "reposts": 23,
+    "likes": 619,
+    "reposts": 24,
     "replies": 23,
     "quotes": 3
    }
@@ -3508,9 +3647,9 @@
    "text": "@BasilTheGreat !!",
    "urls": [],
    "metrics": {
-    "likes": 2093,
-    "reposts": 109,
-    "replies": 95,
+    "likes": 2114,
+    "reposts": 113,
+    "replies": 96,
     "quotes": 5
    }
   },
@@ -3529,8 +3668,8 @@
     "https://TrumpAccounts.gov"
    ],
    "metrics": {
-    "likes": 2131,
-    "reposts": 397,
+    "likes": 2152,
+    "reposts": 400,
     "replies": 120,
     "quotes": 15
    },
@@ -3580,8 +3719,8 @@
    "text": "Christmas is the perfect time to share Grok @Bot with your family.\n\nNo download required, just add Bot to any group chat",
    "urls": [],
    "metrics": {
-    "likes": 710,
-    "reposts": 82,
+    "likes": 723,
+    "reposts": 83,
     "replies": 76,
     "quotes": 15
    },
@@ -3652,10 +3791,10 @@
    "text": "Super easy",
    "urls": [],
    "metrics": {
-    "likes": 3384,
-    "reposts": 467,
-    "replies": 505,
-    "quotes": 24
+    "likes": 3491,
+    "reposts": 485,
+    "replies": 512,
+    "quotes": 27
    },
    "ref": {
     "id": "2135438248805560622",
@@ -3725,10 +3864,10 @@
    "text": "Text your @Bot!",
    "urls": [],
    "metrics": {
-    "likes": 7918,
-    "reposts": 663,
-    "replies": 878,
-    "quotes": 65
+    "likes": 8222,
+    "reposts": 684,
+    "replies": 906,
+    "quotes": 66
    },
    "ref": {
     "id": "2135437161763844393",
@@ -3791,9 +3930,9 @@
     "https://x.com/i/broadcasts/2YRrVkRznZoApm"
    ],
    "metrics": {
-    "likes": 78072,
-    "reposts": 9761,
-    "replies": 5874,
+    "likes": 78255,
+    "reposts": 9773,
+    "replies": 5871,
     "quotes": 1883
    },
    "ref": {
@@ -3818,9 +3957,9 @@
    "text": "Starship is about to reentry the atmosphere and attempt to be caught by the tower!",
    "urls": [],
    "metrics": {
-    "likes": 18562,
-    "reposts": 1869,
-    "replies": 1114,
+    "likes": 18752,
+    "reposts": 1879,
+    "replies": 1118,
     "quotes": 159
    },
    "ref": {
@@ -3854,9 +3993,9 @@
    "text": "Starship is about to reentry the atmosphere and attempt to be caught by the tower!",
    "urls": [],
    "metrics": {
-    "likes": 18562,
-    "reposts": 1869,
-    "replies": 1114,
+    "likes": 18752,
+    "reposts": 1879,
+    "replies": 1118,
     "quotes": 159
    },
    "ref": {
@@ -3882,9 +4021,9 @@
    "text": "SpaceX just confirmed we're go for a tower catch:",
    "urls": [],
    "metrics": {
-    "likes": 3122,
-    "reposts": 201,
-    "replies": 74,
+    "likes": 3148,
+    "reposts": 202,
+    "replies": 73,
     "quotes": 16
    },
    "media": [
@@ -3949,8 +4088,8 @@
    "text": "@JohnCleese 😂",
    "urls": [],
    "metrics": {
-    "likes": 1628,
-    "reposts": 59,
+    "likes": 1641,
+    "reposts": 60,
     "replies": 82,
     "quotes": 3
    }
@@ -3968,10 +4107,10 @@
    "text": "time to shut down the data centers",
    "urls": [],
    "metrics": {
-    "likes": 4828,
-    "reposts": 453,
+    "likes": 4850,
+    "reposts": 455,
     "replies": 307,
-    "quotes": 111
+    "quotes": 112
    },
    "media": [
     {
@@ -4092,10 +4231,10 @@
    "text": "@javiernegre10 Horrific",
    "urls": [],
    "metrics": {
-    "likes": 30444,
-    "reposts": 1615,
-    "replies": 746,
-    "quotes": 40
+    "likes": 31332,
+    "reposts": 1660,
+    "replies": 757,
+    "quotes": 42
    }
   },
   {
@@ -4111,10 +4250,10 @@
    "text": "We are not talking enough about what is happening in South Africa.\n\nThis is infuriating.\n\nCan you imagine what would happen if the roles were reversed and White people were committing these atrocious crimes?",
    "urls": [],
    "metrics": {
-    "likes": 7194,
-    "reposts": 1444,
-    "replies": 312,
-    "quotes": 49
+    "likes": 7487,
+    "reposts": 1499,
+    "replies": 323,
+    "quotes": 52
    },
    "ref": {
     "id": "2135423650585038912",
@@ -4177,9 +4316,9 @@
    "text": "remember it only costs 5.6 billion dollars to end world hunger according to all the people screaming at elon musk about it\n\nwarren buffett left his 160 billion dollar estate to charity so i assume world hunger will be over and done now",
    "urls": [],
    "metrics": {
-    "likes": 34691,
-    "reposts": 2787,
-    "replies": 465,
+    "likes": 35348,
+    "reposts": 2815,
+    "replies": 470,
     "quotes": 95
    },
    "ref": {
@@ -4204,8 +4343,8 @@
    "text": "Please allow me to add\nExtremely good person 🙏\nExtremely good friend 💙\nExtremely good Dad 🧑‍🍼",
    "urls": [],
    "metrics": {
-    "likes": 801,
-    "reposts": 65,
+    "likes": 809,
+    "reposts": 66,
     "replies": 31,
     "quotes": 3
    },
@@ -4240,9 +4379,9 @@
    "text": "This is bad policy - it won't help anything.\n\nYour focus should be on the guardrails around AI development and what the safe rate of AI progress is - and thinking of policies that directly target that (RSI deployment lags and model testing gates, for example) - both of which make the frontier labs (my!) life harder, but that is a good thing.\n\nIf NVIDIA were to buy up TSMC/Samsung/SK - sure, that would be concentration of power and I would advocate against that (their governments would never let it happen regardless) - Hugging face is a model distribution layer on top, it doesn't give them any additional control over the marketplace. Stopping this deal hurts the startup ecosystem for no reason.",
    "urls": [],
    "metrics": {
-    "likes": 4762,
-    "reposts": 329,
-    "replies": 155,
+    "likes": 4819,
+    "reposts": 334,
+    "replies": 157,
     "quotes": 42
    },
    "ref": {
@@ -4270,9 +4409,9 @@
    "text": "Tesla self-driving is awesome",
    "urls": [],
    "metrics": {
-    "likes": 4450,
-    "reposts": 591,
-    "replies": 680,
+    "likes": 4577,
+    "reposts": 610,
+    "replies": 688,
     "quotes": 50
    },
    "ref": {
@@ -4328,7 +4467,7 @@
    "text": "$SPCX Stock Certificates printed and framed! Thank you again @SpaceX and @elonmusk.\n\nI had Grok Bot take my Screenshots and improve the resolution  then send them to my local Walgreens to print them in a Matte finish. It even added a coupon code making it $0.51. It then found frames at my local Michael’s. We’re living in the future and our kids now own a portion of that!",
    "urls": [],
    "metrics": {
-    "likes": 1718,
+    "likes": 1725,
     "reposts": 160,
     "replies": 102,
     "quotes": 11
@@ -4380,10 +4519,10 @@
    "text": "Almost every crisis in the West right now is literally sitting inside this one paragraph from Plutarch.",
    "urls": [],
    "metrics": {
-    "likes": 19593,
-    "reposts": 3300,
-    "replies": 236,
-    "quotes": 131
+    "likes": 20308,
+    "reposts": 3407,
+    "replies": 245,
+    "quotes": 141
    },
    "media": [
     {
@@ -4421,8 +4560,8 @@
    "text": "All 16 Starship Launches\n\nFlight 1: Apr 20 2023\nFlight 2: Nov 18 2023\nFlight 3: Mar 14 2024\nFlight 4: Jun 6 2024\nFlight 5: Oct 13 2024\nFlight 6: Nov 19 2024\nFlight 7: Jan 16 2025\nFlight 8: Mar 6 2025\nFlight 9: May 27 2025\nFlight 10: Aug 26 2025\nFlight 11: Oct 13 2025\nFlight 12: May 22 2026\nFlight 13: Jul 24 2026\nFlight 14: Sep 28 2026\nFlight 15: Nov 13 2026\nFlight 16: Dec 21 2026",
    "urls": [],
    "metrics": {
-    "likes": 2621,
-    "reposts": 639,
+    "likes": 2629,
+    "reposts": 640,
     "replies": 129,
     "quotes": 96
    },
@@ -4484,9 +4623,9 @@
    "text": "SpaceX investors are a bunch of babies",
    "urls": [],
    "metrics": {
-    "likes": 13731,
-    "reposts": 725,
-    "replies": 456,
+    "likes": 13915,
+    "reposts": 733,
+    "replies": 457,
     "quotes": 89
    },
    "ref": {
@@ -4515,9 +4654,9 @@
    "text": "@aaronburnett 😂",
    "urls": [],
    "metrics": {
-    "likes": 6025,
-    "reposts": 151,
-    "replies": 243,
+    "likes": 6079,
+    "reposts": 152,
+    "replies": 244,
     "quotes": 13
    }
   },
@@ -4534,10 +4673,10 @@
    "text": "En Sudáfrica 3 hombres confiesan en cámara que asaltaron una granja de una familia blanca, asesinaron al padre y metieron al bebé en el horno para ver cómo explotaba.\n\nPreguntados si sienten algún remordimiento, aseguran que la culpa fue del padre por resistirse y no querer darles el dinero.\n\nEl genocidio a los blancos es silenciado por el gobierno e internacionalmente.\n\nSudáfrica es la nueva Rhodesia",
    "urls": [],
    "metrics": {
-    "likes": 62421,
-    "reposts": 18143,
-    "replies": 3834,
-    "quotes": 1791
+    "likes": 64666,
+    "reposts": 18789,
+    "replies": 3979,
+    "quotes": 1852
    },
    "media": [
     {
@@ -4591,9 +4730,9 @@
    "text": "This is the nicest thing anyone has ever done for American kids and families",
    "urls": [],
    "metrics": {
-    "likes": 3352,
-    "reposts": 241,
-    "replies": 102,
+    "likes": 3360,
+    "reposts": 242,
+    "replies": 101,
     "quotes": 6
    },
    "ref": {
@@ -4631,7 +4770,7 @@
    "text": "@iliketeslas ❤️",
    "urls": [],
    "metrics": {
-    "likes": 2982,
+    "likes": 2990,
     "reposts": 117,
     "replies": 240,
     "quotes": 13
@@ -4650,10 +4789,10 @@
    "text": "Model Y is the best-selling car in the world, despite costing more than the cars in second and third place",
    "urls": [],
    "metrics": {
-    "likes": 18148,
-    "reposts": 1549,
-    "replies": 1184,
-    "quotes": 110
+    "likes": 19018,
+    "reposts": 1620,
+    "replies": 1220,
+    "quotes": 115
    },
    "ref": {
     "id": "2135395318439027057",
@@ -4686,10 +4825,10 @@
    "text": "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month",
    "urls": [],
    "metrics": {
-    "likes": 16364,
-    "reposts": 1773,
-    "replies": 666,
-    "quotes": 79
+    "likes": 17154,
+    "reposts": 1839,
+    "replies": 676,
+    "quotes": 83
    },
    "ref": {
     "id": "2135403541460078755",
@@ -4801,10 +4940,10 @@
    "text": "Please inform friends & family about this",
    "urls": [],
    "metrics": {
-    "likes": 18836,
-    "reposts": 3251,
-    "replies": 1399,
-    "quotes": 125
+    "likes": 20184,
+    "reposts": 3506,
+    "replies": 1503,
+    "quotes": 134
    },
    "ref": {
     "id": "2135409918907986274",
@@ -4868,9 +5007,9 @@
    "text": "In about 4.5 hours, SpaceX will attempt to catch Starship. Huge moment for SpaceX, humanity and our ambitions to become a multiplanetary civilization.",
    "urls": [],
    "metrics": {
-    "likes": 3971,
+    "likes": 3981,
     "reposts": 340,
-    "replies": 138,
+    "replies": 137,
     "quotes": 25
    },
    "media": [
@@ -4905,10 +5044,10 @@
     "https://www.foxnews.com/media/ceo-touts-spacex-shares-landing-kids-trump-accounts-capitalism-2-0"
    ],
    "metrics": {
-    "likes": 2693,
-    "reposts": 483,
-    "replies": 176,
-    "quotes": 28
+    "likes": 2795,
+    "reposts": 508,
+    "replies": 185,
+    "quotes": 29
    },
    "media": [
     {
@@ -4965,10 +5104,10 @@
     "http://spacex.com/spacexsi/supercomputers"
    ],
    "metrics": {
-    "likes": 9568,
-    "reposts": 1391,
-    "replies": 445,
-    "quotes": 133
+    "likes": 9783,
+    "reposts": 1429,
+    "replies": 449,
+    "quotes": 135
    },
    "media": [
     {
@@ -5048,8 +5187,8 @@
    "text": "I don’t think people fully appreciate what Starship + Starlink V3 means for $SPCX.\n\nFlight 14: 26 V3s = 26 Tbps\nFlight 15: 26 V3s = 26 Tbps\nFlight 16: 24 V3s = 24 Tbps\n\n76 Tbps of additional bandwidth capacity sent to orbit in just 3 flights.\n\nIt would take nearly 30 Falcon 9 launches carrying V2 Minis to accomplish the same thing.\n\nAnd these are still TEST FLIGHTS.\n\nImagine what happens when Starship is fully reusable, carrying significantly larger payloads and launching multiple times a week.\n\nI don’t see how any other satellite internet provider competes with this long term.",
    "urls": [],
    "metrics": {
-    "likes": 3401,
-    "reposts": 362,
+    "likes": 3404,
+    "reposts": 361,
     "replies": 144,
     "quotes": 20
    },
@@ -5092,8 +5231,8 @@
    "text": "Hardly anyone has internalised this yet. A half filled Starship is about to have done $300 per kg to LEO 😱",
    "urls": [],
    "metrics": {
-    "likes": 4787,
-    "reposts": 400,
+    "likes": 4803,
+    "reposts": 401,
     "replies": 124,
     "quotes": 23
    },
@@ -5158,10 +5297,10 @@
    "text": "Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them right away",
    "urls": [],
    "metrics": {
-    "likes": 210032,
-    "reposts": 14666,
-    "replies": 36895,
-    "quotes": 2131
+    "likes": 211660,
+    "reposts": 14781,
+    "replies": 37078,
+    "quotes": 2147
    },
    "ref": {
     "id": "2135049463123288355",
@@ -5185,8 +5324,8 @@
    "text": "FYSA: I told a friend always have @grok in your adversarial review team, because it doesn't have group think, and when doing critical review you want different models submitting to the \"judge\". Anyway he took it a step further due to @bot UX and has it in charge of all harnesses. Told me that Friday and I just made the change.\nI know have a capable bot to manage all my harnesses and workflows across all computers and one phone interface. All other agents/models are now plumbing for @bot to manage.\n\nSo far this has been awesome. Highly recommend.",
    "urls": [],
    "metrics": {
-    "likes": 867,
-    "reposts": 106,
+    "likes": 869,
+    "reposts": 107,
     "replies": 40,
     "quotes": 7
    },
@@ -5216,8 +5355,8 @@
    "text": "@eddylazzarin 😂",
    "urls": [],
    "metrics": {
-    "likes": 4408,
-    "reposts": 130,
+    "likes": 4413,
+    "reposts": 129,
     "replies": 297,
     "quotes": 4
    }
@@ -5235,8 +5374,8 @@
    "text": "Glad that Elon is finally giving something back.\n\nHe only brought us the complete reinvention of safe electric cars, self-driving, 96% cheaper orbital payloads, the return of spaceflight to America with rockets that land themselves, brain implants for paralytics to control computers with thought alone, untethered affordable internet access to the world…\n\nAbout time",
    "urls": [],
    "metrics": {
-    "likes": 4613,
-    "reposts": 349,
+    "likes": 4621,
+    "reposts": 351,
     "replies": 155,
     "quotes": 25
    },
@@ -5283,9 +5422,9 @@
    "text": "@BlackApple @willdepue 😂",
    "urls": [],
    "metrics": {
-    "likes": 814,
+    "likes": 817,
     "reposts": 65,
-    "replies": 133,
+    "replies": 132,
     "quotes": 11
    }
   },
@@ -5302,8 +5441,8 @@
    "text": "Tesla is not a luxury brand.\n\nSterling just paid extra money so that he could shit can his Mercedes S class before the lease was over.\nIt was a profitable calculation because he knew he had to buy his time back.\n\nWhat is your time worth?",
    "urls": [],
    "metrics": {
-    "likes": 2952,
-    "reposts": 334,
+    "likes": 2997,
+    "reposts": 337,
     "replies": 130,
     "quotes": 26
    },
@@ -5365,8 +5504,8 @@
    "text": "Christmas came early. My kids each got 2 shares of $SPCX in their Trump accounts.\n\nMerry Christmas @elonmusk and @SpaceX! ✝️🎄🎅\n\nThank you for the generosity!",
    "urls": [],
    "metrics": {
-    "likes": 2034,
-    "reposts": 209,
+    "likes": 2039,
+    "reposts": 208,
     "replies": 79,
     "quotes": 14
    },
@@ -5404,10 +5543,10 @@
    "text": "@anomsiiwa So many amazing people at SpaceX",
    "urls": [],
    "metrics": {
-    "likes": 14957,
-    "reposts": 466,
-    "replies": 389,
-    "quotes": 31
+    "likes": 14979,
+    "reposts": 467,
+    "replies": 390,
+    "quotes": 32
    }
   },
   {
@@ -5423,9 +5562,9 @@
    "text": "day in the life during the singularity\n\n> wake up\n> openai releases insane model\n> anthropic releases insane model\n> SpaceX catches v3 booster\n> rumors another millenium problem has been solved\n> scroll x dot com with my terminally online friends\n> go to bed\n> can’t sleep\n> too excited",
    "urls": [],
    "metrics": {
-    "likes": 2206,
-    "reposts": 224,
-    "replies": 103,
+    "likes": 2222,
+    "reposts": 227,
+    "replies": 104,
     "quotes": 14
    },
    "ref": {
@@ -5489,9 +5628,9 @@
    "text": "I just looked at some of the photos from my remote cameras I left near the pad, and WOW!\n\nLook at the pattern of the engines burning- compensating for one of the center engines that was out.\n\nIncredibly robust design",
    "urls": [],
    "metrics": {
-    "likes": 10111,
-    "reposts": 863,
-    "replies": 229,
+    "likes": 10164,
+    "reposts": 872,
+    "replies": 230,
     "quotes": 51
    },
    "media": [
@@ -5524,7 +5663,7 @@
    "text": "SpaceX’s Dan Huot just shared an incredible animation showing how rocket reusability completely transformed the frequency of spaceflight\n\nIn Falcon’s early days, achieving double-digit launches in a single year was considered a remarkable achievement\n\nFast forward to 2025, and SpaceX completed 165 Falcon launches in a single year, averaging one launch every 2.2 days\n\nImproved reliability has also dramatically reduced the impact of rocket launches on commercial aviation\n\n• Nearly 45% reduction in airspace closures for Falcon\n• Airspace reopening approximately 3 minutes after liftoff\n• All restricted airspace reopened within 11 minutes following Starship Flight 15’s liftoff\n\nSpaceX is now applying everything it learned from Falcon to Starship, with the ultimate goal of making spaceflight as routine as air travel",
    "urls": [],
    "metrics": {
-    "likes": 1531,
+    "likes": 1532,
     "reposts": 178,
     "replies": 28,
     "quotes": 8
@@ -5585,7 +5724,7 @@
    "text": "@ArthurMacwaters Yes",
    "urls": [],
    "metrics": {
-    "likes": 1300,
+    "likes": 1304,
     "reposts": 83,
     "replies": 116,
     "quotes": 8
@@ -5604,10 +5743,10 @@
    "text": "Made on Earth by humans",
    "urls": [],
    "metrics": {
-    "likes": 47416,
-    "reposts": 3549,
-    "replies": 1775,
-    "quotes": 244
+    "likes": 48014,
+    "reposts": 3606,
+    "replies": 1781,
+    "quotes": 248
    },
    "ref": {
     "id": "2135230281749872827",
@@ -5640,10 +5779,10 @@
    "text": "Yeah",
    "urls": [],
    "metrics": {
-    "likes": 47372,
-    "reposts": 3407,
-    "replies": 2100,
-    "quotes": 144
+    "likes": 48295,
+    "reposts": 3470,
+    "replies": 2142,
+    "quotes": 145
    },
    "ref": {
     "id": "2135233745188000089",
@@ -5714,7 +5853,7 @@
    "text": "@niccruzpatane Yeah",
    "urls": [],
    "metrics": {
-    "likes": 2455,
+    "likes": 2458,
     "reposts": 111,
     "replies": 143,
     "quotes": 4
@@ -5733,9 +5872,9 @@
    "text": "Cool",
    "urls": [],
    "metrics": {
-    "likes": 5700,
-    "reposts": 570,
-    "replies": 619,
+    "likes": 5739,
+    "reposts": 577,
+    "replies": 618,
     "quotes": 31
    },
    "ref": {
@@ -5765,7 +5904,7 @@
    "text": "@XFreeze It think that’s quite likely at this point, but the rest of the communications industry will grow too, just much slower than SpaceX",
    "urls": [],
    "metrics": {
-    "likes": 4427,
+    "likes": 4435,
     "reposts": 248,
     "replies": 186,
     "quotes": 9
@@ -5784,10 +5923,10 @@
    "text": "Young @SpaceX engineers making critical decisions in real time.\n\nGreat behind-the-scenes footage.",
    "urls": [],
    "metrics": {
-    "likes": 24702,
-    "reposts": 1300,
-    "replies": 384,
-    "quotes": 257
+    "likes": 24912,
+    "reposts": 1311,
+    "replies": 389,
+    "quotes": 261
    },
    "media": [
     {
@@ -5851,7 +5990,7 @@
    "text": "@brivael ❤️",
    "urls": [],
    "metrics": {
-    "likes": 2209,
+    "likes": 2216,
     "reposts": 109,
     "replies": 196,
     "quotes": 8
@@ -5870,7 +6009,7 @@
    "text": "Usually, I say no.\n\nWhen a product asks to use my data to \"improve the service,\" I almost always decline. Not out of paranoia. Out of clarity.\n\nWe live in a world where it has become very hard to trust entrepreneurs. Many of them are driven by one thing only: making more and more money. And your data is the fuel for that machine.\n\nToday, I said yes. To Grok Bot.\n\nAnd I think the reason applies to the whole era we're entering.\n\nWe judge AI on benchmarks, features, price. That's the wrong question.\n\nWhen you give your data to a model, you're not feeding a product. You're feeding a worldview.\n\nThese models are becoming the infrastructure of thought. They will answer the questions of billions of people. Decide what's true, what's acceptable, what can be said.\n\nSo the real question isn't \"which model is best?\"\n\nThe real question is: what is the ideological foundation of the founders? And what will they do with that power the day it becomes immense?\n\nMy answer is simple.\n\nI trust Elon Musk. I don't trust Sam Altman. I don't trust Dario Amodei.\n\nThat trust can obviously be broken at any moment. But look at what Musk has done over the past 20 years. It's remarkably clean.\n\nIn 2014, Tesla had a wall of patents in its lobby. He took it down and wrote \"All Our Patent Are Belong To You.\" Tesla would not sue anyone using its technology in good faith.\n\nHe could have used patents and regulators to lock out competitors. He didn't.\n\nHe could have made peace with the globalists and played the Davos game. He didn't.\n\nHe could have bought the biggest public square on earth and turned it into 1984. He did the opposite.\n\nHe could have stayed friendly with the Democrats and fed at the ESG trough. Instead, when Tesla was kicked out of the S&P 500 ESG index in 2022 while Exxon stayed in, he called ESG what it is: a scam.\n\nEvery time, the easy path was right there. Every time, he walked away from it.\n\nThat's not a guarantee. It's a track record.\n\nThe product, you use. The vision, you fund.\n\nChoose who gets your data the way you'd choose who gets your vote.",
    "urls": [],
    "metrics": {
-    "likes": 2670,
+    "likes": 2679,
     "reposts": 308,
     "replies": 175,
     "quotes": 46
@@ -5909,7 +6048,7 @@
    "text": "@Rothmus ❤️",
    "urls": [],
    "metrics": {
-    "likes": 1993,
+    "likes": 1995,
     "reposts": 115,
     "replies": 190,
     "quotes": 6
@@ -5928,8 +6067,8 @@
    "text": "Social Security runs dry by 2032.\n\nElon just gave millions of kids SpaceX stock through Trump accounts.\n\nOne is a ponzi doomed to fail, the other is not.",
    "urls": [],
    "metrics": {
-    "likes": 1972,
-    "reposts": 203,
+    "likes": 1975,
+    "reposts": 202,
     "replies": 99,
     "quotes": 8
    },
@@ -5990,9 +6129,9 @@
    "text": "Grok is this true",
    "urls": [],
    "metrics": {
-    "likes": 1882,
+    "likes": 1886,
     "reposts": 133,
-    "replies": 186,
+    "replies": 187,
     "quotes": 14
    },
    "ref": {
@@ -6062,7 +6201,7 @@
    "text": "Bastrop is the place for space",
    "urls": [],
    "metrics": {
-    "likes": 1232,
+    "likes": 1237,
     "reposts": 105,
     "replies": 32,
     "quotes": 4
@@ -6144,9 +6283,9 @@
    "text": "@beffjezos The 1.8T looped model finishes training this week. It’s legit.\n\nThe 3.6T looped starts training end of week. Too big to serve efficiently, but it will be a great teacher / RL evaluator.",
    "urls": [],
    "metrics": {
-    "likes": 11898,
-    "reposts": 525,
-    "replies": 504,
+    "likes": 11974,
+    "reposts": 526,
+    "replies": 509,
     "quotes": 191
    }
   },
@@ -6163,8 +6302,8 @@
    "text": "Asmongold was blown away watching another successful SpaceX Starship launch and V3 Super Heavy booster catch",
    "urls": [],
    "metrics": {
-    "likes": 6257,
-    "reposts": 391,
+    "likes": 6267,
+    "reposts": 390,
     "replies": 104,
     "quotes": 14
    },
@@ -6230,7 +6369,7 @@
    "text": "@willdepue Yes",
    "urls": [],
    "metrics": {
-    "likes": 3045,
+    "likes": 3069,
     "reposts": 147,
     "replies": 204,
     "quotes": 6
@@ -6249,10 +6388,10 @@
    "text": "remember: everyone who sounded insane 5 years ago, talking about AIs replacing software engineers and breaking encryption and the Reimann Hypothesis, was 90% right\n\ntoday, they talk of rogue agents and curing disease and RSI and misalignment and the Singularity. pay attention!",
    "urls": [],
    "metrics": {
-    "likes": 9021,
-    "reposts": 648,
+    "likes": 9092,
+    "reposts": 653,
     "replies": 216,
-    "quotes": 66
+    "quotes": 67
    },
    "ref": {
     "id": "2135169282778493281",
@@ -6276,8 +6415,8 @@
    "text": "March of the terabits!",
    "urls": [],
    "metrics": {
-    "likes": 3011,
-    "reposts": 239,
+    "likes": 3018,
+    "reposts": 241,
     "replies": 63,
     "quotes": 6
    },
@@ -6362,9 +6501,9 @@
    "text": "Musk in 2023, with his son X holding his legs, staring at the launch tower after a meeting on how the mechazilla arms would someday catch a Starship booster.",
    "urls": [],
    "metrics": {
-    "likes": 8949,
-    "reposts": 574,
-    "replies": 216,
+    "likes": 9010,
+    "reposts": 576,
+    "replies": 218,
     "quotes": 59
    },
    "media": [
@@ -6580,7 +6719,7 @@
    "text": "Starship performs its orbital insertion burn and is now orbiting Earth",
    "urls": [],
    "metrics": {
-    "likes": 10921,
+    "likes": 10936,
     "reposts": 1050,
     "replies": 227,
     "quotes": 130
@@ -6649,9 +6788,9 @@
    "text": "Liftoff and return of Super Heavy Booster 23, the first V3 booster to launch and return for catch",
    "urls": [],
    "metrics": {
-    "likes": 15202,
-    "reposts": 1748,
-    "replies": 369,
+    "likes": 15259,
+    "reposts": 1750,
+    "replies": 371,
     "quotes": 195
    },
    "media": [
@@ -6708,9 +6847,9 @@
    "text": "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
    "urls": [],
    "metrics": {
-    "likes": 14480,
-    "reposts": 1415,
-    "replies": 901,
+    "likes": 14543,
+    "reposts": 1423,
+    "replies": 903,
     "quotes": 127
    },
    "ref": {
@@ -6787,8 +6926,8 @@
    "text": "Starship is changing how humanity launches to space. Full and rapid reusability will make space access look like air travel—thousands of vehicles moving safely through the skies. After Flight 15’s first return and tower catch, a new era is underway",
    "urls": [],
    "metrics": {
-    "likes": 6776,
-    "reposts": 698,
+    "likes": 6820,
+    "reposts": 699,
     "replies": 157,
     "quotes": 49
    },
@@ -6856,7 +6995,7 @@
    "text": "Huge respect to Airbnb co-founder @jgebbia, who continues to show what DOGE could have and should have been.\n\nNow America's Chief Design Officer, Joe Gebbia is today announcing another small improvement to make gov't work better: allowing those who get married to change their name online rather than going to a Soc Sec office.\n\nGebbia joined DOGE in early 2025 as an opportunity to serve his country and make government work better. His first project wasn’t slashing jobs but the decidedly unsexy work of digitizing the federal employee retirement system. He soon transferred to head the National Design Studio.\n\nSince then, he and his team have launched America .gov that serves as an AI-powered version of 311 for the federal government. They've enabled first time passport applications to be made online and built the user interfaces for TrumpRx and Trump Accounts among others.\n\nAfter the debacle of Healthcare .gov in 2013, the fed gov't has been desperate to build the technical capabilities to manage projects in-house rather than rely on outside contractors. Gebbia and his team can now do it better and cheaper. That's actual government efficiency.",
    "urls": [],
    "metrics": {
-    "likes": 3231,
+    "likes": 3232,
     "reposts": 286,
     "replies": 66,
     "quotes": 17
@@ -6887,7 +7026,7 @@
    "text": "@Timcast 🇺🇸",
    "urls": [],
    "metrics": {
-    "likes": 5560,
+    "likes": 5563,
     "reposts": 227,
     "replies": 211,
     "quotes": 12
@@ -6961,9 +7100,9 @@
    "text": "@vladtenev @SpaceX @TrumpAccounts Nice work getting this done!",
    "urls": [],
    "metrics": {
-    "likes": 4721,
+    "likes": 4726,
     "reposts": 196,
-    "replies": 230,
+    "replies": 228,
     "quotes": 12
    }
   },
@@ -7007,7 +7146,7 @@
    "text": "Shareholder Kids watching spacex launches now",
    "urls": [],
    "metrics": {
-    "likes": 14437,
+    "likes": 14439,
     "reposts": 1005,
     "replies": 213,
     "quotes": 46
@@ -7051,8 +7190,8 @@
    "text": "Starlink enabling real-time video streaming from orbit 🛰️🚀",
    "urls": [],
    "metrics": {
-    "likes": 3982,
-    "reposts": 476,
+    "likes": 3990,
+    "reposts": 477,
     "replies": 196,
     "quotes": 23
    },
@@ -7129,10 +7268,10 @@
    "text": "🇺🇸🇺🇸",
    "urls": [],
    "metrics": {
-    "likes": 11138,
-    "reposts": 1028,
+    "likes": 11155,
+    "reposts": 1030,
     "replies": 645,
-    "quotes": 43
+    "quotes": 44
    },
    "ref": {
     "id": "2135142620380696635",
@@ -7167,9 +7306,9 @@
     "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/"
    ],
    "metrics": {
-    "likes": 16500,
-    "reposts": 1928,
-    "replies": 603,
+    "likes": 16525,
+    "reposts": 1934,
+    "replies": 605,
     "quotes": 155
    },
    "ref": {
@@ -7272,10 +7411,10 @@
    "text": "Payload deploy complete. All 24 @Starlink V3 satellites are in orbit",
    "urls": [],
    "metrics": {
-    "likes": 11826,
-    "reposts": 1139,
-    "replies": 216,
-    "quotes": 140
+    "likes": 11852,
+    "reposts": 1140,
+    "replies": 217,
+    "quotes": 142
    },
    "media": [
     {
@@ -7344,7 +7483,7 @@
     "likes": 3749,
     "reposts": 485,
     "replies": 59,
-    "quotes": 15
+    "quotes": 17
    },
    "media": [
     {
@@ -7427,9 +7566,9 @@
    "text": "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species",
    "urls": [],
    "metrics": {
-    "likes": 91287,
-    "reposts": 7686,
-    "replies": 3157,
+    "likes": 92189,
+    "reposts": 7748,
+    "replies": 3168,
     "quotes": 506
    }
   },
@@ -7446,7 +7585,7 @@
    "text": "SpaceX's Starlink V3 satellites being deployed into space today with live 4K views provided by Starlink (at 20x speed).",
    "urls": [],
    "metrics": {
-    "likes": 4064,
+    "likes": 4068,
     "reposts": 341,
     "replies": 86,
     "quotes": 35
@@ -7515,10 +7654,10 @@
    "text": "The company that 9.2 American children now own a part of did this the same day.\n\nGo @SpaceX, Go America.",
    "urls": [],
    "metrics": {
-    "likes": 10509,
-    "reposts": 1406,
+    "likes": 10513,
+    "reposts": 1405,
     "replies": 230,
-    "quotes": 40
+    "quotes": 41
    },
    "ref": {
     "id": "2135138703857139807",
@@ -7734,9 +7873,9 @@
    "text": "Each Starlink V3 satellite has >10X the bandwidth of V2",
    "urls": [],
    "metrics": {
-    "likes": 14019,
-    "reposts": 1394,
-    "replies": 735,
+    "likes": 14054,
+    "reposts": 1392,
+    "replies": 740,
     "quotes": 95
    },
    "ref": {
@@ -7865,10 +8004,10 @@
    "text": "Starship now in orbit",
    "urls": [],
    "metrics": {
-    "likes": 16511,
-    "reposts": 1627,
-    "replies": 914,
-    "quotes": 100
+    "likes": 16523,
+    "reposts": 1628,
+    "replies": 915,
+    "quotes": 101
    },
    "ref": {
     "id": "2135128499014787518",
@@ -7996,10 +8135,10 @@
    "text": "Super Heavy has been caught by Mechazilla!",
    "urls": [],
    "metrics": {
-    "likes": 91282,
-    "reposts": 12461,
-    "replies": 2393,
-    "quotes": 2800
+    "likes": 91523,
+    "reposts": 12491,
+    "replies": 2396,
+    "quotes": 2801
    },
    "media": [
     {
@@ -8065,8 +8204,8 @@
    "text": "Go for orbit! Starship will soon perform a short burn with a single Raptor engine to enter an ~275 km orbit of Earth",
    "urls": [],
    "metrics": {
-    "likes": 9841,
-    "reposts": 829,
+    "likes": 9856,
+    "reposts": 828,
     "replies": 154,
     "quotes": 61
    },
@@ -8134,9 +8273,9 @@
    "text": "Fourth catch today",
    "urls": [],
    "metrics": {
-    "likes": 59701,
-    "reposts": 6649,
-    "replies": 2703,
+    "likes": 59896,
+    "reposts": 6683,
+    "replies": 2714,
     "quotes": 377
    },
    "ref": {
@@ -8192,7 +8331,7 @@
    "text": "Having GrokBot make phone calls for you is the most absurd experience.\n\nJust showed my wife. She couldn’t believe what she was reading as the transcript came through in real time.\n\nHard to wrap my head around how fundamentally this will change the way we all do business.",
    "urls": [],
    "metrics": {
-    "likes": 1661,
+    "likes": 1662,
     "reposts": 99,
     "replies": 135,
     "quotes": 17
@@ -8280,8 +8419,8 @@
    "text": "Just incredible",
    "urls": [],
    "metrics": {
-    "likes": 5727,
-    "reposts": 391,
+    "likes": 5738,
+    "reposts": 392,
     "replies": 112,
     "quotes": 33
    },
@@ -8343,10 +8482,10 @@
    "text": "K3 or bust!",
    "urls": [],
    "metrics": {
-    "likes": 8408,
-    "reposts": 886,
-    "replies": 389,
-    "quotes": 48
+    "likes": 8430,
+    "reposts": 887,
+    "replies": 390,
+    "quotes": 49
    },
    "ref": {
     "id": "2135119159746851230",
@@ -8413,8 +8552,8 @@
    "text": "Hot-staging separation! Starship’s Raptor engines have ignited, and the Super Heavy is boosting back toward Starbase for a catch",
    "urls": [],
    "metrics": {
-    "likes": 10693,
-    "reposts": 1158,
+    "likes": 10704,
+    "reposts": 1159,
     "replies": 181,
     "quotes": 75
    },
@@ -8482,9 +8621,9 @@
    "text": "Starship’s ascent burn is complete. Starship is now on a planned suborbital trajectory as teams check systems to confirm we are good to proceed to orbit today",
    "urls": [],
    "metrics": {
-    "likes": 8919,
+    "likes": 8927,
     "reposts": 794,
-    "replies": 153,
+    "replies": 155,
     "quotes": 62
    },
    "media": [
@@ -8551,10 +8690,10 @@
    "text": "Liftoff of Starship!",
    "urls": [],
    "metrics": {
-    "likes": 20383,
-    "reposts": 2839,
-    "replies": 467,
-    "quotes": 355
+    "likes": 20469,
+    "reposts": 2846,
+    "replies": 469,
+    "quotes": 356
    },
    "media": [
     {
@@ -8620,10 +8759,10 @@
    "text": "Starship launch livestream",
    "urls": [],
    "metrics": {
-    "likes": 10821,
-    "reposts": 1077,
+    "likes": 10830,
+    "reposts": 1076,
     "replies": 699,
-    "quotes": 72
+    "quotes": 73
    },
    "ref": {
     "id": "2135109818964717922",
@@ -8709,10 +8848,10 @@
    "text": "We caught the Booster!! 🚀🚀❤️❤️",
    "urls": [],
    "metrics": {
-    "likes": 190487,
-    "reposts": 15664,
-    "replies": 7263,
-    "quotes": 1047
+    "likes": 191297,
+    "reposts": 15751,
+    "replies": 7307,
+    "quotes": 1051
    },
    "ref": {
     "id": "2135123539711697034",
@@ -9000,8 +9139,8 @@
    "text": "Starship T-0 in 2 minutes",
    "urls": [],
    "metrics": {
-    "likes": 21453,
-    "reposts": 1155,
+    "likes": 21472,
+    "reposts": 1157,
     "replies": 1175,
     "quotes": 113
    }
@@ -9019,7 +9158,7 @@
    "text": "Fun fact: Musk and SpaceX's combined contribution is the largest direct philanthropic distribution of privately held wealth to individual children in American history.",
    "urls": [],
    "metrics": {
-    "likes": 6895,
+    "likes": 6897,
     "reposts": 676,
     "replies": 121,
     "quotes": 39
@@ -9055,8 +9194,8 @@
    "text": "Today’s flight will deploy 24 @Starlink V3 satellites, furthering our goal of Starlink becoming 51% of the internet",
    "urls": [],
    "metrics": {
-    "likes": 8149,
-    "reposts": 707,
+    "likes": 8177,
+    "reposts": 708,
     "replies": 140,
     "quotes": 49
    },
@@ -9239,8 +9378,8 @@
    "text": "America is raising a generation of owners. Every child with a claimed account has just received two shares of @SpaceX through @TrumpAccounts.\n\nThank you, @elonmusk and the @SpaceX team. This is a monumental step forward—and it's just the beginning.",
    "urls": [],
    "metrics": {
-    "likes": 4791,
-    "reposts": 358,
+    "likes": 4800,
+    "reposts": 357,
     "replies": 257,
     "quotes": 28
    },
@@ -9498,7 +9637,7 @@
    "text": "@mayemusk @Chesschick01 ❤️",
    "urls": [],
    "metrics": {
-    "likes": 8989,
+    "likes": 8998,
     "reposts": 242,
     "replies": 474,
     "quotes": 16
@@ -9517,9 +9656,9 @@
    "text": "Sign your children up to participate in the future!",
    "urls": [],
    "metrics": {
-    "likes": 4172,
-    "reposts": 408,
-    "replies": 232,
+    "likes": 4175,
+    "reposts": 407,
+    "replies": 233,
     "quotes": 24
    },
    "media": [
@@ -9641,8 +9780,8 @@
    "text": "Starship liftoff in 45 minutes!",
    "urls": [],
    "metrics": {
-    "likes": 17117,
-    "reposts": 1629,
+    "likes": 17137,
+    "reposts": 1631,
     "replies": 1079,
     "quotes": 142
    },
@@ -9807,8 +9946,8 @@
    "text": "@teslaownersSV ❤️",
    "urls": [],
    "metrics": {
-    "likes": 4378,
-    "reposts": 190,
+    "likes": 4380,
+    "reposts": 191,
     "replies": 312,
     "quotes": 18
    }
@@ -9826,10 +9965,10 @@
    "text": "All four of my kids received 2 SpaceX shares.\n\nThank you @elonmusk",
    "urls": [],
    "metrics": {
-    "likes": 4738,
-    "reposts": 422,
+    "likes": 4741,
+    "reposts": 423,
     "replies": 243,
-    "quotes": 23
+    "quotes": 24
    },
    "media": [
     {
@@ -9870,10 +10009,10 @@
    "text": "Every month, as more children are signed up with accounts, they will each receive two SpaceX shares",
    "urls": [],
    "metrics": {
-    "likes": 108348,
-    "reposts": 8499,
-    "replies": 7894,
-    "quotes": 1211
+    "likes": 109351,
+    "reposts": 8578,
+    "replies": 7943,
+    "quotes": 1224
    }
   },
   {
@@ -9889,10 +10028,10 @@
    "text": "",
    "urls": [],
    "metrics": {
-    "likes": 46458,
-    "reposts": 4251,
-    "replies": 2331,
-    "quotes": 427
+    "likes": 46578,
+    "reposts": 4260,
+    "replies": 2332,
+    "quotes": 428
    },
    "media": [
     {
@@ -9938,10 +10077,10 @@
    "text": "Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them right away",
    "urls": [],
    "metrics": {
-    "likes": 210035,
-    "reposts": 14666,
-    "replies": 36895,
-    "quotes": 2131
+    "likes": 211665,
+    "reposts": 14781,
+    "replies": 37078,
+    "quotes": 2147
    }
   },
   {
@@ -9957,10 +10096,10 @@
    "text": "",
    "urls": [],
    "metrics": {
-    "likes": 114013,
-    "reposts": 11145,
-    "replies": 17418,
-    "quotes": 2055
+    "likes": 114257,
+    "reposts": 11168,
+    "replies": 17434,
+    "quotes": 2058
    },
    "media": [
     {
@@ -9985,7 +10124,7 @@
    "urls": [],
    "metrics": {
     "likes": 2309,
-    "reposts": 275,
+    "reposts": 274,
     "replies": 105,
     "quotes": 47
    },
@@ -10019,10 +10158,10 @@
    "text": "Have you checked your kids Trump account today? 👀",
    "urls": [],
    "metrics": {
-    "likes": 5369,
+    "likes": 5368,
     "reposts": 691,
     "replies": 296,
-    "quotes": 30
+    "quotes": 31
    },
    "ref": {
     "id": "2135043274549391407",
@@ -10063,8 +10202,8 @@
    "text": "Separation confirmed! Dragon will perform one relocation burn to move away from the @Space_Station ahead of redocking at the Harmony module’s space-facing port",
    "urls": [],
    "metrics": {
-    "likes": 11318,
-    "reposts": 1024,
+    "likes": 11326,
+    "reposts": 1023,
     "replies": 273,
     "quotes": 92
    },
@@ -10120,10 +10259,10 @@
    "text": "Years in the making - the American Dream is back!  @SpaceX shares landing in millions of kids’ accts now. The Ownership Society is officially here.  Many more companies soon to follow.  Every child a direct owner & shareholder in the upside of America!  🇺🇸🚀\n@SpaceX @elonmusk",
    "urls": [],
    "metrics": {
-    "likes": 6620,
-    "reposts": 744,
-    "replies": 536,
-    "quotes": 113
+    "likes": 6623,
+    "reposts": 743,
+    "replies": 535,
+    "quotes": 114
    },
    "media": [
     {
@@ -10177,10 +10316,10 @@
    "text": "Elon Musk and SpaceX's gifted shares have just started arriving in kids' Trump Accounts today, giving eligible American kids 2 @SpaceX shares (~$308).\n\nEach gift comes with a digital stock certificate signed \"Elon Musk/SpaceX\" and a message to every child:\n\n\"You were born at the best time in history! Rockets and spaceships built to take us to other planets. Starlink satellites in space connecting people all around the world. Super intelligence from Grok advancing scientific discoveries. All of which will deliver a more exciting future, and you now own a part of it.\"",
    "urls": [],
    "metrics": {
-    "likes": 4459,
-    "reposts": 571,
+    "likes": 4457,
+    "reposts": 570,
     "replies": 328,
-    "quotes": 106
+    "quotes": 107
    },
    "media": [
     {
@@ -10301,10 +10440,10 @@
    "text": "😂💯",
    "urls": [],
    "metrics": {
-    "likes": 14351,
+    "likes": 14359,
     "reposts": 1073,
     "replies": 1322,
-    "quotes": 101
+    "quotes": 105
    },
    "ref": {
     "id": "2134788921817190503",
@@ -10329,9 +10468,9 @@
    "text": "This is just such an unbelievable moment. A youtuber asks why the Starship isn't designed differently. You can actually see the precise moment Elon realises he could radically simplify/improve the ship's thruster system. Seven months later the same youtuber interviewed him again and SpaceX had implemented the change",
    "urls": [],
    "metrics": {
-    "likes": 5228,
+    "likes": 5233,
     "reposts": 507,
-    "replies": 215,
+    "replies": 216,
     "quotes": 74
    },
    "media": [
@@ -10390,7 +10529,7 @@
    "text": "@0xgaut 😂",
    "urls": [],
    "metrics": {
-    "likes": 2678,
+    "likes": 2679,
     "reposts": 110,
     "replies": 236,
     "quotes": 17
@@ -10409,7 +10548,7 @@
    "text": "I must admit that it's only recently that I realised that I'm a Fascist\n\nOr... a Nazi\n\nI haven't made my mind up yet, so I'm keeping my options open",
    "urls": [],
    "metrics": {
-    "likes": 6026,
+    "likes": 6025,
     "reposts": 788,
     "replies": 360,
     "quotes": 36
@@ -10457,7 +10596,7 @@
    "text": "Maye Musk shared these 2008 photos of Elon and his kids on the SpaceX factory floor when the company first moved into Hawthorne, alongside them walking under Starship at Starbase years later.\n\nFrom karate uniforms next to early rocket hulls to standing under Starship. Same dad, bigger rockets.",
    "urls": [],
    "metrics": {
-    "likes": 2443,
+    "likes": 2442,
     "reposts": 210,
     "replies": 133,
     "quotes": 14
@@ -10527,9 +10666,9 @@
    "text": "Yes",
    "urls": [],
    "metrics": {
-    "likes": 32301,
-    "reposts": 3625,
-    "replies": 2056,
+    "likes": 32328,
+    "reposts": 3628,
+    "replies": 2061,
     "quotes": 210
    },
    "ref": {
@@ -10563,9 +10702,9 @@
    "text": "Woah…\n\nGrok is the only politically centered Super Intelligence.\n\nNo one else is close.\n\nIf you think a Far Left Media is destructive just imagine the damage a Far Left SI/AI would do.\n\nWhat Elon did for Social Media he is attempting to do for SI/AI.\n\nThis is the battle.\n\nTruth.",
    "urls": [],
    "metrics": {
-    "likes": 8775,
+    "likes": 8778,
     "reposts": 1714,
-    "replies": 511,
+    "replies": 510,
     "quotes": 215
    },
    "media": [
@@ -10602,10 +10741,10 @@
    "text": "@WesternLensman He looks like a girl",
    "urls": [],
    "metrics": {
-    "likes": 62044,
-    "reposts": 1655,
-    "replies": 3011,
-    "quotes": 630
+    "likes": 62059,
+    "reposts": 1656,
+    "replies": 3016,
+    "quotes": 641
    }
   },
   {
@@ -10621,8 +10760,8 @@
    "text": "Elon Musk vient de résumer en une phrase cinquante ans de manipulation idéologique.\n\n« L'extrême droite ? 😂 C'est globalement une personne normale de 2010. »\n\nEt je vais vous raconter une petite anecdote personnelle.\n\nJe me suis toujours intéressé à la politique. J'ai passé des milliers d'heures à regarder des vidéos, des débats et des conférences de quasiment tous les courants de pensée.\n\nJ'ai toujours été profondément hostile aux idées socialistes et naturellement libéral sur le plan économique.\n\nEn revanche, je n'avais jamais vraiment côtoyé les milieux dits « d'extrême droite », notamment les milieux identitaires français.\n\nEt je vais être parfaitement honnête avec vous.\n\nMême si je sentais depuis longtemps qu'il y avait quelque chose de profondément mensonger dans le discours médiatique, je m'étais moi-même laissé partiellement intoxiquer par les médias de gauche.\n\nJe me disais que ces gens devaient quand même être un peu borderline.\n\nPuis mon compte X a explosé.\n\nEt en quelques mois, j'ai eu l'occasion de rencontrer une grande partie de la classe politique de droite, ainsi que de nombreuses personnalités appartenant à ces fameux milieux « fascistes », « néofascistes », « réactionnaires » et « identitaires ».\n\nEt vous savez ce que j'ai découvert ?\n\nDes gens extrêmement bienveillants.\nDes gens extrêmement intelligents.\nDes gens cultivés, drôles, passionnés d'histoire et de philosophie.\nDes gens profondément attachés à leur pays.\nDes gens avec énormément de bon sens.\nEt surtout, des gens parfaitement normaux.\nAvec lesquels j'ai parfois des désaccords profonds, notamment sur l'économie, mais avec lesquels il est parfaitement possible d'avoir des discussions intellectuellement stimulantes.\nLe décalage entre la représentation médiatique de ces personnes et la réalité est absolument hallucinant.\nEt je comprends beaucoup mieux aujourd'hui cette déclaration de Lionel Jospin, ancien Premier ministre SOCIALISTE, sur France Culture en 2007.\n\n« Pendant toutes les années du mitterrandisme, nous n'avons jamais été face à une menace fasciste et donc, tout antifascisme n'était que du théâtre. »\n\nDu théâtre.\n\nJe pense que l'une des plus grandes réussites de la gauche occidentale a été de construire un épouvantail idéologique suffisamment effrayant pour que des millions de personnes renoncent spontanément à explorer certaines idées.\n\nUne forme d'autocensure intellectuelle à l'échelle civilisationnelle.\n\nAujourd'hui, qu'est-ce qui relève de « l'extrême droite » ?\n\nVouloir vivre en sécurité.\n\nVouloir maîtriser ses frontières.\n\nVouloir préserver son identité et sa culture.\n\nVouloir transmettre sa civilisation à ses enfants.\n\nVouloir conserver le fruit de son travail.\nVouloir une justice qui fonctionne.\nVouloir une économie prospère.\nVouloir être propriétaire.\nVouloir que son pays reste souverain.\nVouloir vivre en paix et en liberté.\nAutrement dit, une grande partie de ce que nos grands-parents considéraient comme du simple bon sens.\nPendant ce temps, après des décennies de capture idéologique de nos institutions, le socialisme est devenu le centre, le collectivisme est devenu la modération et le libéralisme économique est devenu un extrémisme.\nÀ mes yeux, France Télévisions ressemble de plus en plus à un organe de propagande communiste financé par les contribuables qu'elle abreuve d'idéologie à longueur de journée.\nEt ce sont précisément ces gens-là qui prétendent définir les frontières de la respectabilité politique.\n\nC'est absolument fascinant.\n\nAlors, si j'ai un conseil à vous donner, arrêtez d'avoir peur de vous intéresser aux idées qualifiées d'extrême droite.\n\nLisez leurs auteurs.\nÉcoutez leurs arguments.\nRencontrez ces gens.\nConfrontez leurs idées aux vôtres.\nFaites fonctionner votre cerveau.\n\nEt si vous êtes d'accord avec certaines de leurs idées, ayez le courage de les revendiquer publiquement.\n\nVous n'avez absolument aucune autorisation morale à demander à ceux qui ont participé au déclin de votre civilisation pour réfléchir aux moyens de la sauver.\n\nLe plus grand tour de force de la gauche aura été de rendre le bon sens socialement dangereux et la folie intellectuellement respectable.\n\nCette époque touche à sa fin.",
    "urls": [],
    "metrics": {
-    "likes": 12878,
-    "reposts": 3517,
+    "likes": 12883,
+    "reposts": 3518,
     "replies": 283,
     "quotes": 194
    },
@@ -10665,7 +10804,7 @@
    "text": "@SenSchumer 😂",
    "urls": [],
    "metrics": {
-    "likes": 35641,
+    "likes": 35644,
     "reposts": 862,
     "replies": 614,
     "quotes": 26
@@ -10684,10 +10823,10 @@
    "text": "Elon Musk on what he wants for Christmas 🎄\n\n“Well, I’ve never wanted anything for Christmas, at least since I was a small child. But if you say like, what, what, if I can have a wish, what would that wish be? Then I’d say I’d wish for a bright future for humanity and one where we are out there among the stars and in spaceships and exploring the universe.”",
    "urls": [],
    "metrics": {
-    "likes": 8133,
-    "reposts": 1380,
+    "likes": 8137,
+    "reposts": 1382,
     "replies": 430,
-    "quotes": 100
+    "quotes": 101
    },
    "media": [
     {
@@ -10751,7 +10890,7 @@
    "text": "@WilliamShatner I was channeling Tropic Thunder with that post 😂",
    "urls": [],
    "metrics": {
-    "likes": 7263,
+    "likes": 7264,
     "reposts": 234,
     "replies": 447,
     "quotes": 25
@@ -10774,7 +10913,7 @@
    "text": "@Rothmus 😂",
    "urls": [],
    "metrics": {
-    "likes": 4885,
+    "likes": 4886,
     "reposts": 176,
     "replies": 162,
     "quotes": 8
@@ -10793,10 +10932,10 @@
    "text": "Hmm",
    "urls": [],
    "metrics": {
-    "likes": 51239,
-    "reposts": 5870,
+    "likes": 51265,
+    "reposts": 5872,
     "replies": 2974,
-    "quotes": 352
+    "quotes": 353
    },
    "ref": {
     "id": "2134767768448979039",
@@ -10833,7 +10972,7 @@
    "text": "@shellenberger 🤨",
    "urls": [],
    "metrics": {
-    "likes": 12451,
+    "likes": 12453,
     "reposts": 481,
     "replies": 430,
     "quotes": 14
@@ -10852,10 +10991,10 @@
    "text": "Google says Muslims, Africans, and Asians built the US, but not whites, Christians, or Europeans. Such ugly revisionism may seem harmless, but it's not. A civilization that denies and hates its origins, including the people who created it, is not long for this world.",
    "urls": [],
    "metrics": {
-    "likes": 32559,
-    "reposts": 7870,
+    "likes": 32574,
+    "reposts": 7873,
     "replies": 2074,
-    "quotes": 569
+    "quotes": 570
    },
    "media": [
     {
@@ -10887,7 +11026,7 @@
    "text": "Be upset all you want, but hiding engagement metrics in the main feed should extinguish the groupthink mindset and give smaller creators a fair shot\n\nPeople scroll right past genuinely GOOD posts just because they see 4 likes, and agree with weak ones because they see 4,000. Your engagement numbers aren't proof whatsoever of how much you know about a subject",
    "urls": [],
    "metrics": {
-    "likes": 4155,
+    "likes": 4156,
     "reposts": 353,
     "replies": 465,
     "quotes": 81
@@ -10935,10 +11074,10 @@
    "text": "Grok Bot-to-Bot transfer works",
    "urls": [],
    "metrics": {
-    "likes": 9583,
-    "reposts": 861,
-    "replies": 1268,
-    "quotes": 159
+    "likes": 9585,
+    "reposts": 863,
+    "replies": 1271,
+    "quotes": 160
    },
    "ref": {
     "id": "2134762784470536219",
@@ -10976,7 +11115,7 @@
    "text": "\"@elonmusk is the only person that truly could be the CEO and CTO of a company like SpaceX.\"\n\n\" Nobody else exists like that.\"\n\n\" There's never been anybody like that in the history of business.\"\n\nFormer Founders Fund Partner Brian Singerman",
    "urls": [],
    "metrics": {
-    "likes": 3747,
+    "likes": 3750,
     "reposts": 369,
     "replies": 168,
     "quotes": 19
@@ -11072,7 +11211,7 @@
    "text": "@XFreeze There will be an option to put them back",
    "urls": [],
    "metrics": {
-    "likes": 4262,
+    "likes": 4263,
     "reposts": 253,
     "replies": 706,
     "quotes": 186
@@ -11095,7 +11234,7 @@
    "text": "@KettlebellDan Yes",
    "urls": [],
    "metrics": {
-    "likes": 1113,
+    "likes": 1114,
     "reposts": 70,
     "replies": 145,
     "quotes": 2
@@ -11158,7 +11297,7 @@
    "text": "@yunta_tsai @SawyerMerritt So much better SNR",
    "urls": [],
    "metrics": {
-    "likes": 589,
+    "likes": 591,
     "reposts": 37,
     "replies": 72,
     "quotes": 5
@@ -11177,10 +11316,10 @@
    "text": "@xenocosmography True.\n\n“Far right” lmao … that’s basically a normal person from 2010",
    "urls": [],
    "metrics": {
-    "likes": 36773,
+    "likes": 36776,
     "reposts": 2758,
     "replies": 854,
-    "quotes": 156
+    "quotes": 157
    },
    "ref": {
     "id": "2134730598946128293",
@@ -11256,7 +11395,7 @@
    "text": "Postponing Starship launch to tomorrow.\n\nSeveral issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.",
    "urls": [],
    "metrics": {
-    "likes": 55312,
+    "likes": 55311,
     "reposts": 3875,
     "replies": 2887,
     "quotes": 472
@@ -11279,9 +11418,9 @@
    "text": "@SawyerMerritt They’re already gone for me and have been for months! It’s so irritating to use an interface where I see them again.\n\nQuality of the post is all that should matter.",
    "urls": [],
    "metrics": {
-    "likes": 16059,
+    "likes": 16064,
     "reposts": 771,
-    "replies": 2738,
+    "replies": 2739,
     "quotes": 654
    }
   },
@@ -11322,7 +11461,7 @@
    "text": "@girdley Many such cases",
    "urls": [],
    "metrics": {
-    "likes": 5914,
+    "likes": 5916,
     "reposts": 171,
     "replies": 249,
     "quotes": 17
@@ -11531,10 +11670,10 @@
    "text": "@BillAckman @X You can still see them when you tap in the post.\n\nIf you didn’t like this, you really won’t like when take all engagement metrics out of the main feed.\n\nBut my prediction is that the reduction in pixel noise in the main feed is worth it.",
    "urls": [],
    "metrics": {
-    "likes": 25693,
-    "reposts": 1761,
-    "replies": 6637,
-    "quotes": 3555
+    "likes": 25706,
+    "reposts": 1763,
+    "replies": 6639,
+    "quotes": 3554
    }
   },
   {
@@ -11570,10 +11709,10 @@
    "text": "Growing up is realizing that Hitler being labeled “right wing” is the result of decades of far-left academic propaganda.\n\nHitler was a failed art student and vegetarian who admired Islam, hated Jews and the wealthy and blamed all of his problems on them, while promoting ‘economic equality.’\n\nHe was basically a modern-day DSA activist.",
    "urls": [],
    "metrics": {
-    "likes": 27446,
+    "likes": 27440,
     "reposts": 4766,
-    "replies": 1301,
-    "quotes": 319
+    "replies": 1310,
+    "quotes": 321
    },
    "ref": {
     "id": "2134725406276108686",
@@ -11624,7 +11763,7 @@
    "text": "Thanks!",
    "urls": [],
    "metrics": {
-    "likes": 13293,
+    "likes": 13298,
     "reposts": 1302,
     "replies": 1276,
     "quotes": 55
@@ -11662,7 +11801,7 @@
    "urls": [],
    "metrics": {
     "likes": 6574,
-    "reposts": 766,
+    "reposts": 765,
     "replies": 248,
     "quotes": 85
    },
@@ -11765,10 +11904,10 @@
    "text": "@xenocosmography True.\n\n“Far right” lmao … that’s basically a normal person from 2010",
    "urls": [],
    "metrics": {
-    "likes": 36773,
+    "likes": 36776,
     "reposts": 2758,
     "replies": 854,
-    "quotes": 156
+    "quotes": 157
    }
   },
   {
@@ -11820,9 +11959,9 @@
    "text": "Allowing us to improve Grok Bot would be super appreciated!\n\nOn Wednesday this week, I will do an hour of Q&A with the SpaceX team about what we can do to make Bot more useful.",
    "urls": [],
    "metrics": {
-    "likes": 18330,
+    "likes": 18333,
     "reposts": 1811,
-    "replies": 2450,
+    "replies": 2449,
     "quotes": 238
    },
    "ref": {
@@ -11908,7 +12047,7 @@
    "text": "True",
    "urls": [],
    "metrics": {
-    "likes": 4950,
+    "likes": 4953,
     "reposts": 665,
     "replies": 497,
     "quotes": 51
@@ -11987,7 +12126,7 @@
    "text": "Much appreciated!",
    "urls": [],
    "metrics": {
-    "likes": 9934,
+    "likes": 9938,
     "reposts": 859,
     "replies": 1010,
     "quotes": 80
@@ -12023,7 +12162,7 @@
    "text": "/btw",
    "urls": [],
    "metrics": {
-    "likes": 5036,
+    "likes": 5037,
     "reposts": 593,
     "replies": 518,
     "quotes": 48
@@ -12087,9 +12226,9 @@
    "text": "Interesting",
    "urls": [],
    "metrics": {
-    "likes": 6928,
-    "reposts": 788,
-    "replies": 833,
+    "likes": 6930,
+    "reposts": 789,
+    "replies": 834,
     "quotes": 76
    },
    "ref": {
@@ -12208,7 +12347,7 @@
    "text": "@teslaownersSV Just trying to be less dumb",
    "urls": [],
    "metrics": {
-    "likes": 5778,
+    "likes": 5781,
     "reposts": 285,
     "replies": 710,
     "quotes": 41
@@ -12227,7 +12366,7 @@
    "text": "Elon Musk clarifies how Grok Bot uses data for improvement: the focus is on reviewing failure cases to identify bugs, rather than broadly learning from every user interaction.\n\nHe compares the approach to Tesla FSD training, where rare mistakes provide more valuable learning examples than routine successful outcomes.\nBy analyzing errors and incomplete tasks, Grok Bot can identify weaknesses and make targeted improvements.\n\nThe goal is to improve Grok Bot’s reliability and performance through continuous learning from mistakes.",
    "urls": [],
    "metrics": {
-    "likes": 2038,
+    "likes": 2039,
     "reposts": 212,
     "replies": 138,
     "quotes": 15
@@ -12289,7 +12428,7 @@
    "text": "@rheddle @bot Noted, will investigate",
    "urls": [],
    "metrics": {
-    "likes": 1161,
+    "likes": 1164,
     "reposts": 43,
     "replies": 64,
     "quotes": 3
@@ -12312,7 +12451,7 @@
    "text": "@TheCaptainEli @bot ❤️",
    "urls": [],
    "metrics": {
-    "likes": 1594,
+    "likes": 1593,
     "reposts": 60,
     "replies": 117,
     "quotes": 3
@@ -12335,7 +12474,7 @@
    "text": "@aelluswamy @Polymarket Reality is even crazier!",
    "urls": [],
    "metrics": {
-    "likes": 2400,
+    "likes": 2402,
     "reposts": 124,
     "replies": 135,
     "quotes": 12
@@ -12354,9 +12493,9 @@
    "text": "True 😂",
    "urls": [],
    "metrics": {
-    "likes": 29961,
-    "reposts": 1338,
-    "replies": 781,
+    "likes": 29966,
+    "reposts": 1339,
+    "replies": 780,
     "quotes": 92
    },
    "ref": {
@@ -12390,10 +12529,10 @@
    "text": "“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes.\n\nIt’s like Tesla FSD:\n\nWe don’t need another million easy examples where the AI/SI gets everything right.\n\nWhat we need to improve Grok Bot are cases where it got something wrong or failed to complete a task, so that we can fix the bug.",
    "urls": [],
    "metrics": {
-    "likes": 30019,
-    "reposts": 2289,
-    "replies": 3074,
-    "quotes": 517
+    "likes": 30022,
+    "reposts": 2288,
+    "replies": 3075,
+    "quotes": 518
    }
   },
   {
@@ -12409,9 +12548,9 @@
    "text": "Yeah",
    "urls": [],
    "metrics": {
-    "likes": 7352,
+    "likes": 7353,
     "reposts": 728,
-    "replies": 789,
+    "replies": 788,
     "quotes": 68
    },
    "ref": {
@@ -12445,7 +12584,7 @@
    "text": "Treat Grok @Bot like a smart person",
    "urls": [],
    "metrics": {
-    "likes": 11557,
+    "likes": 11559,
     "reposts": 1165,
     "replies": 1994,
     "quotes": 226
@@ -12474,7 +12613,7 @@
    "urls": [],
    "metrics": {
     "likes": 9504,
-    "reposts": 755,
+    "reposts": 754,
     "replies": 984,
     "quotes": 80
    },
@@ -12505,7 +12644,7 @@
    "text": "@NVIDIAAI Good point",
    "urls": [],
    "metrics": {
-    "likes": 25626,
+    "likes": 25631,
     "reposts": 903,
     "replies": 534,
     "quotes": 78
@@ -12524,7 +12663,7 @@
    "text": "Grok Bot phone calls has changed my life",
    "urls": [],
    "metrics": {
-    "likes": 2576,
+    "likes": 2577,
     "reposts": 169,
     "replies": 277,
     "quotes": 36
@@ -12591,7 +12730,7 @@
    "text": "@firesidealpha 💯",
    "urls": [],
    "metrics": {
-    "likes": 3344,
+    "likes": 3345,
     "reposts": 184,
     "replies": 172,
     "quotes": 7
@@ -12610,7 +12749,7 @@
    "text": "David Friedberg says tax-exempt status should be revoked for every organization in the US, pointing to Harvard's $68 billion endowment\n\n\"I have a view that I've kind of come to at this point, which is I believe that tax exempt status should be revoked for all organizations in the United States.\"\n\n\"And if you go back on the history of this, you know, it was 1913 when we passed the sixteenth amendment that allowed Congress to pass an income tax. And that was also when the original tax exempt status was determined. And the basis of it was private organizations providing public benefits should be exempt from taxation because they relieve the government of expenses it would otherwise incur.\"\n\n\"That's why it was determined that you could have this concept of a nonprofit. And a nonprofit, including a school or a university, an NGO, a church, these organizations fundamentally would be doing public benefits, public services, and that the government would otherwise not do.\"\n\n\"To Sacks' point, the use of tax exempt status in organizations is so far afield from that original set of intentions. I don't think that they apply anymore. Harvard University has a $68 billion endowment. They are tax exempt. So they get to invest that endowment, earn returns on that endowment, compound those returns tax free year after year, and grow their balance sheet.\"",
    "urls": [],
    "metrics": {
-    "likes": 4906,
+    "likes": 4908,
     "reposts": 633,
     "replies": 239,
     "quotes": 47
@@ -17975,176 +18114,6 @@
     "created_at": "2026-12-18T01:01:01.000Z",
     "conversation_id": "2133729213693702416"
    }
-  },
-  {
-   "id": "2133992806859550920",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T18:28:27.000Z",
-   "lang": null,
-   "conversation_id": "2133966426822385873",
-   "url": "https://x.com/elonmusk/status/2133992806859550920",
-   "reply_to": {
-    "id": "2133966426822385873",
-    "username": "CollinRugg"
-   },
-   "kind": "reply",
-   "text": "@CollinRugg The judge released them?",
-   "urls": [],
-   "metrics": {
-    "likes": 12738,
-    "reposts": 569,
-    "replies": 492,
-    "quotes": 21
-   },
-   "partial": true
-  },
-  {
-   "id": "2133992757748203694",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T18:28:15.000Z",
-   "lang": null,
-   "conversation_id": "2133992757748203694",
-   "url": "https://x.com/elonmusk/status/2133992757748203694",
-   "kind": "repost",
-   "text": "New York City judges release two teens who carved a sleeping 62-year-old's face with a scalpel just 6 days after Jacky Liang was murdered.\n\nThe teens, Jayden Burgess, 18, and Tyren Brooks, 16, allegedly tried to rob the man.\n\nWhen he woke up, Brooks allegedly slashed his face, which needed 18 stitches.\n\nThe teens were seen giggling on camera as they ran away.\n\nDespite the horrific crime, the teens were released by judges William Kendall and Craig Walker, according to the Daily Mail.\n\nThey were let out on \"non-monetary conditions.\"\n\nJudges like this need to be publicly shamed and thrown in prison.",
-   "urls": [],
-   "metrics": {
-    "likes": 63408,
-    "reposts": 21219,
-    "replies": 4505,
-    "quotes": 1502
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2133966289370779648/vid/avc1/1080x1120/xUQJgtmuF3GU6C-M.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2133966289370779648/img/ie3Nwd1lFltRdK6X.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2133966289370779648/vid/avc1/320x330/gQGy_YSjjP0X98W_.mp4",
-       "w": 320,
-       "h": 330,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133966289370779648/vid/avc1/480x496/jruNpIpSHLWB_7hP.mp4",
-       "w": 480,
-       "h": 496,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133966289370779648/vid/avc1/720x746/Ar_Pm2RV8ovk9Oo8.mp4",
-       "w": 720,
-       "h": 746,
-       "br": 2176000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133966289370779648/vid/avc1/1080x1120/xUQJgtmuF3GU6C-M.mp4",
-       "w": 1080,
-       "h": 1120,
-       "br": 10368000
-      }
-     ],
-     "width": 1080,
-     "height": 1120,
-     "duration_ms": 10700
-    }
-   ],
-   "ref": {
-    "id": "2133966426822385873",
-    "author_id": "890061634181373952",
-    "username": "CollinRugg",
-    "name": "Collin Rugg",
-    "created_at": "2026-12-18T16:43:37.000Z",
-    "conversation_id": "2133966426822385873"
-   }
-  },
-  {
-   "id": "2133988586408083897",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T18:11:41.000Z",
-   "lang": null,
-   "conversation_id": "2133988586408083897",
-   "url": "https://x.com/elonmusk/status/2133988586408083897",
-   "kind": "repost",
-   "text": "Another day and another two invaders jailed for sex attacks on our people.\n\nAnother day and another two invaders convicted of sex attacks on our people.\n\nBaryalai Rahimi, 25, and Mirebadurahman Sadat, 29, abused the 14-year-old on the Southeastern service from Kent to London Bridge.\n\nRahimi attacked the girl first, before he took her into a toilet where he raped her.\n\nLater, Rahimi walked down the carriage and left the girl alone with Sadat, who carried out a sustained sex attack.\n\nThe attack took place as passengers stared at their phones!",
-   "urls": [],
-   "metrics": {
-    "likes": 5985,
-    "reposts": 1678,
-    "replies": 431,
-    "quotes": 58
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2133984079255130112/vid/avc1/720x1280/n4B5j27cdMyWhw1A.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2133984079255130112/img/fC-8mEn35OhZNSp-.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2133984079255130112/vid/avc1/320x568/-EF0Hd1qNgmQJeZ7.mp4",
-       "w": 320,
-       "h": 568,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133984079255130112/vid/avc1/480x852/GkdDgyIxnj4zpgS8.mp4",
-       "w": 480,
-       "h": 852,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133984079255130112/vid/avc1/720x1280/n4B5j27cdMyWhw1A.mp4",
-       "w": 720,
-       "h": 1280,
-       "br": 2176000
-      }
-     ],
-     "width": 720,
-     "height": 1280,
-     "duration_ms": 60464
-    }
-   ],
-   "ref": {
-    "id": "2133984103548723359",
-    "author_id": "374712154",
-    "username": "TRobinsonNewEra",
-    "name": "Tommy Robinson 🇬🇧",
-    "created_at": "2026-12-18T17:53:52.000Z",
-    "conversation_id": "2133984103548723359"
-   }
-  },
-  {
-   "id": "2133988205300949390",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T18:10:10.000Z",
-   "lang": null,
-   "conversation_id": "2133923730174730293",
-   "url": "https://x.com/elonmusk/status/2133988205300949390",
-   "reply_to": {
-    "id": "2133923730174730293",
-    "username": "cb_doge"
-   },
-   "kind": "reply",
-   "text": "@cb_doge True",
-   "urls": [],
-   "metrics": {
-    "likes": 6330,
-    "reposts": 274,
-    "replies": 418,
-    "quotes": 20
-   },
-   "partial": true
   }
  ]
 }

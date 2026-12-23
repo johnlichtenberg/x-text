@@ -1,7 +1,163 @@
 {
  "id": "2026-12-p4",
- "updated_at": "2026-12-23T05:19:50Z",
+ "updated_at": "2026-12-23T07:08:40Z",
  "posts": [
+  {
+   "id": "2129481968559825360",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:43:59.000Z",
+   "lang": "en",
+   "conversation_id": "2129481968559825360",
+   "url": "https://x.com/elonmusk/status/2129481968559825360",
+   "kind": "repost",
+   "text": "Bill Gates belongs in prison.",
+   "urls": [],
+   "metrics": {
+    "likes": 12752,
+    "reposts": 1365,
+    "replies": 500,
+    "quotes": 61
+   },
+   "ref": {
+    "id": "2129266662801060117",
+    "author_id": "1355721251180961792",
+    "username": "GuntherEagleman",
+    "name": "Gunther Eagleman™",
+    "created_at": "2026-12-05T17:28:26.000Z",
+    "conversation_id": "2129266662801060117"
+   }
+  },
+  {
+   "id": "2129481901467488282",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:43:43.000Z",
+   "lang": "en",
+   "conversation_id": "2129481901467488282",
+   "url": "https://x.com/elonmusk/status/2129481901467488282",
+   "kind": "quote",
+   "text": "True",
+   "urls": [],
+   "metrics": {
+    "likes": 74307,
+    "reposts": 11018,
+    "replies": 3057,
+    "quotes": 1875
+   },
+   "ref": {
+    "id": "2129182671544947039",
+    "author_id": "1587601034339561472",
+    "username": "tetsuoai",
+    "name": "tetsuo",
+    "created_at": "2026-12-05T11:54:41.000Z",
+    "text": "Bitcoin is EXTREMELY safe.\n\nBitcoin's keyspace is about 10^77.\nEvery miner on Earth combined does roughly 10^21 hashes a second. Aim all of it at one key and you wait 10^48 years. The universe is 10^10 years old.\n\nThe best known shortcut still costs 2^128 operations meaning it would take about 10 billion years. For one key.\n\n\"But quantum.\" The attack needs 1,200+ error-corrected qubits. The best machines have 100 and a signature upgrade is a trivial migration.\n\nCoins get stolen through leaked keys, bad randomness, and exchanges. Never through the math.",
+    "conversation_id": "2129182671544947039"
+   }
+  },
+  {
+   "id": "2129481507685417366",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:42:09.000Z",
+   "lang": "en",
+   "conversation_id": "2129481507685417366",
+   "url": "https://x.com/elonmusk/status/2129481507685417366",
+   "kind": "repost",
+   "text": "Bill Gates said that electric semi-trucks would never happen.\n\nElon Musk:",
+   "urls": [],
+   "metrics": {
+    "likes": 6466,
+    "reposts": 871,
+    "replies": 364,
+    "quotes": 54
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2089770892842926080/vid/avc1/2880x2160/9MRdgi7bOp9r8l9C.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2089770892842926080/img/wzQMIejaoYlspqHY.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2089770892842926080/vid/avc1/360x270/rbH-u4LU6ENKO0x5.mp4",
+       "w": 360,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2089770892842926080/vid/avc1/480x360/tTKYi10Ybwf1q123.mp4",
+       "w": 480,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2089770892842926080/vid/avc1/960x720/ui6Ct88ja2Rs_a4O.mp4",
+       "w": 960,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2089770892842926080/vid/avc1/1440x1080/FSwPWczjbmYbppkh.mp4",
+       "w": 1440,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2089770892842926080/vid/avc1/2880x2160/9MRdgi7bOp9r8l9C.mp4",
+       "w": 2880,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 2880,
+     "height": 2160,
+     "duration_ms": 24566
+    }
+   ],
+   "ref": {
+    "id": "2129156364157231283",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-12-05T10:10:09.000Z",
+    "conversation_id": "2129156364157231283"
+   }
+  },
+  {
+   "id": "2129480692505649402",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:38:55.000Z",
+   "lang": "en",
+   "conversation_id": "2129480692505649402",
+   "url": "https://x.com/elonmusk/status/2129480692505649402",
+   "kind": "repost",
+   "text": "If anyone needs U.S. taxpayer funding through USAID, it’s Bill Gates",
+   "urls": [],
+   "metrics": {
+    "likes": 4739,
+    "reposts": 699,
+    "replies": 130,
+    "quotes": 8
+   },
+   "ref": {
+    "id": "2129257293615395314",
+    "author_id": "1551266822460162051",
+    "username": "BasedMikeLee",
+    "name": "Mike Lee",
+    "created_at": "2026-12-05T16:51:13.000Z",
+    "conversation_id": "2129257293615395314",
+    "quote": {
+     "id": "2129235237691412976",
+     "unavailable": true,
+     "username": "elonmusk"
+    }
+   }
+  },
   {
    "id": "2129480640668266542",
    "author_id": "44196397",

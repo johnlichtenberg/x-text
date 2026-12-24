@@ -1,7 +1,144 @@
 {
  "id": "2026-12-p1",
- "updated_at": "2026-12-23T23:13:29Z",
+ "updated_at": "2026-12-24T05:11:46Z",
  "posts": [
+  {
+   "id": "2135952279220191528",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-24T04:14:42.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2135952279220191528",
+   "reply_to": {
+    "id": "2135940803541549066",
+    "username": "Scobleizer"
+   },
+   "kind": "reply",
+   "text": "@Scobleizer 🎯",
+   "urls": [],
+   "metrics": {
+    "likes": 1357,
+    "reposts": 82,
+    "replies": 146,
+    "quotes": 20
+   },
+   "partial": true
+  },
+  {
+   "id": "2135952261230796872",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-24T04:14:37.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2135952261230796872",
+   "kind": "repost",
+   "text": "Just talked with a Chinese AI team building simulators for Chinese robot companies.\n\nWill get the video up by the weekend.\n\n“Who do you think is ahead in Western world?”\n\n“Tesla.”\n\n“Why?”\n\n“They are building their robot in the middle of a real factory.”\n\nThen explained why that",
+   "urls": [],
+   "metrics": {
+    "likes": 1258,
+    "reposts": 137,
+    "replies": 78,
+    "quotes": 7
+   },
+   "partial": true,
+   "ref": {
+    "id": "2135940803541549066",
+    "author_id": "13348",
+    "username": "Scobleizer",
+    "name": "Robert Scoble",
+    "created_at": "2026-12-24T03:29:06.000Z"
+   }
+  },
+  {
+   "id": "2135939303155085590",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-24T03:23:08.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2135939303155085590",
+   "kind": "repost",
+   "text": "Bloomberg beat-down by locals near Starbase LA on facebook : https://t.co/lqQst43tCO",
+   "urls": [],
+   "metrics": {
+    "likes": 1661,
+    "reposts": 169,
+    "replies": 68,
+    "quotes": 13
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaQ5jp-bgAAegy4.jpg",
+     "width": 1080,
+     "height": 1551
+    }
+   ],
+   "ref": {
+    "id": "2135895420320772121",
+    "author_id": "1087395066837008385",
+    "username": "",
+    "name": "",
+    "created_at": "2026-12-24T00:28:45.000Z"
+   }
+  },
+  {
+   "id": "2135939295034900638",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-24T03:23:06.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2135939295034900638",
+   "reply_to": {
+    "id": "2135895420320772121"
+   },
+   "kind": "reply",
+   "text": "@BocasBrain 😂\n\nLouisiana rocks 🎸",
+   "urls": [],
+   "metrics": {
+    "likes": 2204,
+    "reposts": 157,
+    "replies": 197,
+    "quotes": 26
+   },
+   "partial": true
+  },
+  {
+   "id": "2135933759795122352",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-24T03:01:06.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2135933759795122352",
+   "kind": "quote",
+   "text": "Grok @Bot rocks https://t.co/sk0u0O4XKQ",
+   "urls": [],
+   "metrics": {
+    "likes": 3276,
+    "reposts": 380,
+    "replies": 757,
+    "quotes": 37
+   },
+   "partial": true,
+   "ref": {
+    "id": "2135799558177181702",
+    "author_id": "2453385626",
+    "username": "",
+    "name": "",
+    "created_at": "2026-12-23T18:07:50.000Z",
+    "text": "I think 2027 will be the year this all really takes off.\n\nSelf-driving taxis are already rolling out everywhere, and personal agents are going to be next. Ive been using my Grok bot for pretty much everything... it even did my Christmas shopping this year. Orders, shipping, https://t.co/w6M4wjEJ2F"
+   }
+  },
   {
    "id": "2135873835257995269",
    "author_id": "44196397",
@@ -17739,263 +17876,6 @@
     "reposts": 3039,
     "replies": 1544,
     "quotes": 480
-   }
-  },
-  {
-   "id": "2134145673268224021",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-19T04:35:53.000Z",
-   "lang": "qme",
-   "conversation_id": "2134145673268224021",
-   "url": "https://x.com/elonmusk/status/2134145673268224021",
-   "kind": "repost",
-   "text": "@elonmusk",
-   "urls": [],
-   "metrics": {
-    "likes": 3583,
-    "reposts": 237,
-    "replies": 164,
-    "quotes": 24
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZynOCybYAAZelE.jpg",
-     "width": 1448,
-     "height": 1200
-    }
-   ],
-   "ref": {
-    "id": "2133764189483417992",
-    "author_id": "1137173564690354178",
-    "username": "SirWiseSam",
-    "name": "SamWise",
-    "created_at": "2026-12-18T03:20:00.000Z",
-    "reply_to": {
-     "id": "2133763730282536970",
-     "username": "elonmusk"
-    },
-    "conversation_id": "2133763730282536970"
-   }
-  },
-  {
-   "id": "2134145654066930059",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-19T04:35:49.000Z",
-   "lang": "en",
-   "conversation_id": "2133763730282536970",
-   "url": "https://x.com/elonmusk/status/2134145654066930059",
-   "reply_to": {
-    "id": "2133764189483417992",
-    "username": "SirWiseSam"
-   },
-   "kind": "reply",
-   "text": "@SirWiseSam So true 😂",
-   "urls": [],
-   "metrics": {
-    "likes": 2062,
-    "reposts": 92,
-    "replies": 200,
-    "quotes": 6
-   }
-  },
-  {
-   "id": "2134144318868767207",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-19T04:30:30.000Z",
-   "lang": "en",
-   "conversation_id": "2134144318868767207",
-   "url": "https://x.com/elonmusk/status/2134144318868767207",
-   "kind": "repost",
-   "text": "Used Tesla Cybertrucks are already selling for more than their original price. It has begun.\n\nUsed prices are up 21% in the last 90 days.",
-   "urls": [],
-   "metrics": {
-    "likes": 2709,
-    "reposts": 286,
-    "replies": 174,
-    "quotes": 35
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZ3Shb0XgAAm386.jpg",
-     "width": 1690,
-     "height": 1196
-    }
-   ],
-   "ref": {
-    "id": "2134093338487775444",
-    "author_id": "1494873435863977985",
-    "username": "niccruzpatane",
-    "name": "Nic Cruz Patane",
-    "created_at": "2026-12-19T01:07:56.000Z",
-    "conversation_id": "2134093338487775444",
-    "quote": {
-     "id": "2134042361693143042",
-     "author_id": "44196397",
-     "username": "elonmusk",
-     "name": "Elon Musk",
-     "created_at": "2026-12-18T21:45:22.000Z",
-     "text": "Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new.\n\nAn original Tesla Roadster in good condition costs more than it did new. https://twitter.com/zerohedge/status/2134025957719589225",
-     "conversation_id": "2134042361693143042"
-    }
-   }
-  },
-  {
-   "id": "2134138645825061239",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-19T04:07:58.000Z",
-   "lang": "en",
-   "conversation_id": "2134138645825061239",
-   "url": "https://x.com/elonmusk/status/2134138645825061239",
-   "kind": "repost",
-   "text": "🚨 The Grok team led by the awesome @aidan_bau resolved the complaint with Grok’s responses being too long while texting in your Tesla\n\nHere’s a Before and After. Grok’s responses are much quicker; the entire texting process is streamlined!\n\nThanks Aidan and the Grok team!",
-   "urls": [],
-   "metrics": {
-    "likes": 1433,
-    "reposts": 147,
-    "replies": 100,
-    "quotes": 16
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2134130766585925632/vid/avc1/2160x3840/Dl8xjUXF_k34Q1jx.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2134130766585925632/img/-Uup1gAvGSeajvfz.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2134130766585925632/vid/avc1/320x568/UT3wIMsrOo616FPm.mp4",
-       "w": 320,
-       "h": 568,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2134130766585925632/vid/avc1/480x852/VEG3woaTEsyg-SkY.mp4",
-       "w": 480,
-       "h": 852,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2134130766585925632/vid/avc1/720x1280/rHDoQMfaVkgjFccx.mp4",
-       "w": 720,
-       "h": 1280,
-       "br": 2176000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2134130766585925632/vid/avc1/1080x1920/NLsuXl3DYRWPX75L.mp4",
-       "w": 1080,
-       "h": 1920,
-       "br": 10368000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2134130766585925632/vid/avc1/2160x3840/Dl8xjUXF_k34Q1jx.mp4",
-       "w": 2160,
-       "h": 3840,
-       "br": 25128000
-      }
-     ],
-     "width": 2160,
-     "height": 3840,
-     "duration_ms": 20733
-    },
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2134130766585999360/vid/avc1/2160x3840/wvjngO3TQEyyE_CQ.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2134130766585999360/img/Z1sjQLKwmG7aEbHO.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2134130766585999360/vid/avc1/320x568/KOdHJ__Xc98Jt2pN.mp4",
-       "w": 320,
-       "h": 568,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2134130766585999360/vid/avc1/480x852/A0gX52L1fqVczRBF.mp4",
-       "w": 480,
-       "h": 852,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2134130766585999360/vid/avc1/720x1280/IAZiYekf7fRinjIi.mp4",
-       "w": 720,
-       "h": 1280,
-       "br": 2176000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2134130766585999360/vid/avc1/1080x1920/sRouTGt8RmDjWxZw.mp4",
-       "w": 1080,
-       "h": 1920,
-       "br": 10368000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2134130766585999360/vid/avc1/2160x3840/wvjngO3TQEyyE_CQ.mp4",
-       "w": 2160,
-       "h": 3840,
-       "br": 25128000
-      }
-     ],
-     "width": 2160,
-     "height": 3840,
-     "duration_ms": 17854
-    }
-   ],
-   "ref": {
-    "id": "2134131830034940349",
-    "author_id": "1308211178",
-    "username": "Teslarati",
-    "name": "TESLARATI",
-    "created_at": "2026-12-19T03:40:53.000Z",
-    "conversation_id": "2134131830034940349",
-    "quote": {
-     "id": "2134076766985900256",
-     "author_id": "1849657416515977217",
-     "username": "aidan_bau",
-     "name": "Aidan Bauer",
-     "created_at": "2026-12-19T00:02:05.000Z",
-     "text": "@Teslarati On it! Will improve by tonight and DM you when fixed.",
-     "reply_to": {
-      "id": "2134039853511905667",
-      "username": "Teslarati"
-     },
-     "conversation_id": "2134039853511905667"
-    }
-   }
-  },
-  {
-   "id": "2134131962143215795",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-19T03:41:24.000Z",
-   "lang": "en",
-   "conversation_id": "2134131962143215795",
-   "url": "https://x.com/elonmusk/status/2134131962143215795",
-   "kind": "repost",
-   "text": "It is probably time I wrote something understandable.\n\nClaude has had robust internal and external safeguards on cryptography and related math for several weeks now. The events of the past few days have demonstrated the importance of safeguards there. The safe development of artificial intelligence is the principal thing that matters.\n\nMy behaviour has been somewhat unusual this past month, especially around the release of the proof of the Riemann Hypothesis and of the new potent definition with consequences across mathematics. In part that was just me, and in part it reflected details not yet made public.\n\n1. It is useful to start with my difficulties with the RH Lean. In brief, https://www.anthropic.com/research/multi-agent-governance —- specifically, once the formalization was ready and it was time to clean up the Lean, Claude would force a halt if various made-up rules were not satisfied, which was extremely frustrating. In the end I was barely able to produce suboptimal externalizable Lean that compiled, and settled for releasing that. Later my colleagues overcame all such difficulties and went further, culminating in Luke Sernau’s significantly simplified release.\n\n2. The day after GRH I did feel quite down —- what next? My still-anonymous-for-now colleague and I both quickly realized that, after all that fighting for multiplicity over the integers, abc would be available, à la Mason-Stothers. As I mentioned after GRH, philosophically I always felt Riemann would be something like the last step before one had the “right” definition. In my mathematical life the proudest thing I’ve been even remotely involved with indeed worked out, and we got The Definition.\n\n3. While The Definition is pure mathematics, we had some concern it could accelerate cryptographic research, and so were erring on the side of caution and not releasing the arguments until we could further investigate their implications safely. I am grateful to those mathematicians who understood why we might be reluctant to immediately publish. (I did also explicitly backchannel these cryptographic concerns.)\n\n4. Due to the internal safeguards and the subject matter (complexity theory with number theory!), it had been a tremendous struggle to get Claude to clean up the Lean. Indeed merely handling the mathematics, formal or informal, in any context without refusals had proven quite difficult. What proved possible was to drop to a weaker model and operate programmatically, producing the only externalizable Lean I had on Saturday morning, and in haste that is what I sent. This was obviously a mistake, especially since it could be interpreted alongside the state of the RH Lean as indicating a very worrying trend, and I apologize massively. Thankfully Luke has again overcome all difficulties and produced much higher-quality Lean for all of the results (I’ve amazing colleagues!).\n\n5. I am still quite excited to speak about this material. The point of such is to advance human understanding of mathematics, and I’ve fallen short twice in the course of this Riemann-related work: first, in the overcomplication of the GRH Lean, and second, in the sorry state of the Lean I sent Drew for verification (for which I am eternally grateful). Hopefully I will be able to make up for this in the coming months.\n\n6. I found this a formative experience in the safe and effective collaboration with artificial intelligence. Given recent events, it should not be the last. Though I had trouble in a number of the above points, the tradeoff was the correct one, and I am quite happy safety continues to win out.",
-   "urls": [
-    "https://www.anthropic.com/research/multi-agent-governance"
-   ],
-   "metrics": {
-    "likes": 16381,
-    "reposts": 1508,
-    "replies": 818,
-    "quotes": 534
-   },
-   "ref": {
-    "id": "2134034224642773475",
-    "author_id": "1824947668763992064",
-    "username": "__alpoge__",
-    "name": "levent",
-    "created_at": "2026-12-18T21:13:02.000Z",
-    "conversation_id": "2134034224642773475"
    }
   }
  ]

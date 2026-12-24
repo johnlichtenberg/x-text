@@ -36,10 +36,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135952261230796872",
    "kind": "repost",
-   "text": "Just talked with a Chinese AI team building simulators for Chinese robot companies.\n\nWill get the video up by the weekend.\n\n“Who do you think is ahead in Western world?”\n\n“Tesla.”\n\n“Why?”\n\n“They are building their robot in the middle of a real factory.”\n\nThen explained why that",
+   "text": "Just talked with a Chinese AI team building simulators for Chinese robot companies.\n\nWill get the video up by the weekend.\n\n“Who do you think is ahead in Western world?”\n\n“Tesla.”\n\n“Why?”\n\n“They are building their robot in the middle of a real factory.”\n\nThen explained why that is important.",
    "urls": [],
    "metrics": {
-    "likes": 1258,
+    "likes": 1265,
     "reposts": 137,
     "replies": 78,
     "quotes": 7
@@ -50,7 +50,8 @@
     "author_id": "13348",
     "username": "Scobleizer",
     "name": "Robert Scoble",
-    "created_at": "2026-12-24T03:29:06.000Z"
+    "created_at": "2026-12-24T03:29:06.000Z",
+    "conversation_id": "2135940803541549066"
    }
   },
   {
@@ -63,10 +64,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2135939303155085590",
    "kind": "repost",
-   "text": "Bloomberg beat-down by locals near Starbase LA on facebook : https://t.co/lqQst43tCO",
+   "text": "Bloomberg beat-down by locals near Starbase LA on facebook :",
    "urls": [],
    "metrics": {
-    "likes": 1661,
+    "likes": 1665,
     "reposts": 169,
     "replies": 68,
     "quotes": 13
@@ -78,14 +79,21 @@
      "url": "https://pbs.twimg.com/media/HaQ5jp-bgAAegy4.jpg",
      "width": 1080,
      "height": 1551
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaQ5kCWbcAAIZDO.jpg",
+     "width": 1045,
+     "height": 4096
     }
    ],
    "ref": {
     "id": "2135895420320772121",
     "author_id": "1087395066837008385",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-24T00:28:45.000Z"
+    "username": "BocasBrain",
+    "name": "SIGNAL : noise",
+    "created_at": "2026-12-24T00:28:45.000Z",
+    "conversation_id": "2135895420320772121"
    }
   },
   {
@@ -133,10 +141,41 @@
    "ref": {
     "id": "2135799558177181702",
     "author_id": "2453385626",
-    "username": "",
-    "name": "",
+    "username": "RaoulGMI",
+    "name": "Raoul Pal",
     "created_at": "2026-12-23T18:07:50.000Z",
-    "text": "I think 2027 will be the year this all really takes off.\n\nSelf-driving taxis are already rolling out everywhere, and personal agents are going to be next. Ive been using my Grok bot for pretty much everything... it even did my Christmas shopping this year. Orders, shipping, https://t.co/w6M4wjEJ2F"
+    "text": "I think 2027 will be the year this all really takes off.\n\nSelf-driving taxis are already rolling out everywhere, and personal agents are going to be next. Ive been using my Grok bot for pretty much everything... it even did my Christmas shopping this year. Orders, shipping, wrapping, the lot.\n\nI think by the end of next year that will be completely normal.\n\nIve said it for a long time... the demand for intelligence is infinite. Nobody is going to vote to be dumber than the next person, so people will take as much AI as they can possibly get.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/ext_tw_video/2135799492418895872/pu/vid/avc1/1280x720/XfYN3VtIPFkTQuI8.mp4?tag=12",
+      "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2135799492418895872/pu/img/9BL4QK2KIOXmKeJV.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/ext_tw_video/2135799492418895872/pu/vid/avc1/480x270/GremLi1afDo9iwjj.mp4?tag=12",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/ext_tw_video/2135799492418895872/pu/vid/avc1/640x360/4vZYvhQz7F0_Mf-k.mp4?tag=12",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/ext_tw_video/2135799492418895872/pu/vid/avc1/1280x720/XfYN3VtIPFkTQuI8.mp4?tag=12",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 49949
+     }
+    ],
+    "conversation_id": "2135799558177181702"
    }
   },
   {

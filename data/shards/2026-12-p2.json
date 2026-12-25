@@ -1,7 +1,171 @@
 {
  "id": "2026-12-p2",
- "updated_at": "2026-12-25T04:28:07Z",
+ "updated_at": "2026-12-25T14:36:23Z",
  "posts": [
+  {
+   "id": "2134798316399735013",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-20T23:49:15.000Z",
+   "lang": "en",
+   "conversation_id": "2134798316399735013",
+   "url": "https://x.com/elonmusk/status/2134798316399735013",
+   "kind": "repost",
+   "text": "@xenocosmography True.\n\n“Far right” lmao … that’s basically a normal person from 2010",
+   "urls": [],
+   "metrics": {
+    "likes": 36788,
+    "reposts": 2758,
+    "replies": 853,
+    "quotes": 158
+   },
+   "ref": {
+    "id": "2134730598946128293",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-12-20T19:20:10.000Z",
+    "reply_to": {
+     "id": "2134694017803915461",
+     "username": "xenocosmography"
+    },
+    "conversation_id": "2134694017803915461"
+   }
+  },
+  {
+   "id": "2134762953823904135",
+   "author_id": "34743251",
+   "username": "SpaceX",
+   "name": "SpaceX",
+   "created_at": "2026-12-20T21:28:44.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/SpaceX/status/2134762953823904135",
+   "kind": "post",
+   "text": "During propellant load for Flight 16, we experienced a significant leak in our ground side propellant system and flight controllers called an abort to the operation. We expect to complete repairs quickly and are targeting our next launch attempt tomorrow. Weather is significantly",
+   "urls": [],
+   "metrics": {
+    "likes": 18337,
+    "reposts": 1597,
+    "replies": 566,
+    "quotes": 306
+   },
+   "partial": true
+  },
+  {
+   "id": "2134762268575359192",
+   "author_id": "34743251",
+   "username": "SpaceX",
+   "name": "SpaceX",
+   "created_at": "2026-12-20T21:26:01.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/SpaceX/status/2134762268575359192",
+   "kind": "repost",
+   "text": "Postponing Starship launch to tomorrow.\n\nSeveral issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.",
+   "urls": [],
+   "metrics": {
+    "likes": 55220,
+    "reposts": 3859,
+    "replies": 2892,
+    "quotes": 471
+   },
+   "partial": true,
+   "ref": {
+    "id": "2134756778826990060",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-12-20T21:04:12.000Z",
+    "conversation_id": "2134756778826990060"
+   }
+  },
+  {
+   "id": "2134756778826990060",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-20T21:04:12.000Z",
+   "lang": "en",
+   "conversation_id": "2134756778826990060",
+   "url": "https://x.com/elonmusk/status/2134756778826990060",
+   "kind": "post",
+   "text": "Postponing Starship launch to tomorrow.\n\nSeveral issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.",
+   "urls": [],
+   "metrics": {
+    "likes": 55313,
+    "reposts": 3879,
+    "replies": 2888,
+    "quotes": 473
+   }
+  },
+  {
+   "id": "2134755858735091736",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-20T21:00:33.000Z",
+   "lang": "en",
+   "conversation_id": "2134754135199437108",
+   "url": "https://x.com/elonmusk/status/2134755858735091736",
+   "reply_to": {
+    "id": "2134754135199437108",
+    "username": "SawyerMerritt"
+   },
+   "kind": "reply",
+   "text": "@SawyerMerritt They’re already gone for me and have been for months! It’s so irritating to use an interface where I see them again.\n\nQuality of the post is all that should matter.",
+   "urls": [],
+   "metrics": {
+    "likes": 16064,
+    "reposts": 775,
+    "replies": 2732,
+    "quotes": 655
+   }
+  },
+  {
+   "id": "2134754168870969669",
+   "author_id": "34743251",
+   "username": "SpaceX",
+   "name": "SpaceX",
+   "created_at": "2026-12-20T20:53:50.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/SpaceX/status/2134754168870969669",
+   "kind": "post",
+   "text": "Standing down from today’s launch attempt due to a ground side issue",
+   "urls": [],
+   "metrics": {
+    "likes": 13087,
+    "reposts": 1036,
+    "replies": 532,
+    "quotes": 251
+   },
+   "partial": true
+  },
+  {
+   "id": "2134753812145705447",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-20T20:52:25.000Z",
+   "lang": "en",
+   "conversation_id": "2134656551785013279",
+   "url": "https://x.com/elonmusk/status/2134753812145705447",
+   "reply_to": {
+    "id": "2134656551785013279",
+    "username": "girdley"
+   },
+   "kind": "reply",
+   "text": "@girdley Many such cases",
+   "urls": [],
+   "metrics": {
+    "likes": 5918,
+    "reposts": 171,
+    "replies": 250,
+    "quotes": 17
+   }
+  },
   {
    "id": "2134751670328336630",
    "author_id": "34743251",
@@ -16686,416 +16850,6 @@
      ],
      "conversation_id": "2132411602976571520"
     }
-   }
-  },
-  {
-   "id": "2132615496201638383",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-14T23:15:31.000Z",
-   "lang": "en",
-   "conversation_id": "2132615496201638383",
-   "url": "https://x.com/elonmusk/status/2132615496201638383",
-   "kind": "repost",
-   "text": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel.\n\nA team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions.",
-   "urls": [],
-   "metrics": {
-    "likes": 2376,
-    "reposts": 182,
-    "replies": 212,
-    "quotes": 45
-   },
-   "ref": {
-    "id": "2132615010811851148",
-    "author_id": "15540222",
-    "username": "rauchg",
-    "name": "Guillermo Rauch",
-    "created_at": "2026-12-14T23:13:35.000Z",
-    "conversation_id": "2132615010811851148",
-    "quote": {
-     "id": "2132582066567123369",
-     "author_id": "2085838061347217408",
-     "username": "bot",
-     "name": "Grok Bot",
-     "created_at": "2026-12-14T21:02:40.000Z",
-     "text": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in.",
-     "media": [
-      {
-       "type": "video",
-       "url": "https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/1920x1080/XcYLBJhZf4SOnE3p.mp4",
-       "poster": "https://pbs.twimg.com/amplify_video_thumb/2132581378818486272/img/8462_46vS1zVVGrS.jpg",
-       "variants": [
-        {
-         "url": "https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/480x270/0LlFz1U8q18HN00y.mp4",
-         "w": 480,
-         "h": 270,
-         "br": 256000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/640x360/qlP8co5F7pyC4y5a.mp4",
-         "w": 640,
-         "h": 360,
-         "br": 832000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/1280x720/XF0KJ_1Yuzbohow9.mp4",
-         "w": 1280,
-         "h": 720,
-         "br": 2176000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/1920x1080/XcYLBJhZf4SOnE3p.mp4",
-         "w": 1920,
-         "h": 1080,
-         "br": 10368000
-        }
-       ],
-       "width": 1920,
-       "height": 1080,
-       "duration_ms": 23400
-      }
-     ],
-     "conversation_id": "2132582066567123369"
-    }
-   }
-  },
-  {
-   "id": "2132615448730509378",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-14T23:15:19.000Z",
-   "lang": "en",
-   "conversation_id": "2132615448730509378",
-   "url": "https://x.com/elonmusk/status/2132615448730509378",
-   "kind": "quote",
-   "text": "Almost no one has done the very basic calculations that clearly show a massive power efficiency win for electric vehicles, EVEN IF the whole grid is powered by hydrocarbons!\n\nThis is because large, stationary electricity generators have far higher thermal efficiency than combustion engine cars.",
-   "urls": [],
-   "metrics": {
-    "likes": 35004,
-    "reposts": 3264,
-    "replies": 3165,
-    "quotes": 380
-   },
-   "ref": {
-    "id": "2132540971069985038",
-    "author_id": "1123808797556920325",
-    "username": "JessePeltan",
-    "name": "Jesse Peltan",
-    "created_at": "2026-12-14T18:19:22.000Z",
-    "text": "1 joule of electricity replaces ~8 joules of gas\n\nYou could power every Cybercab entirely on diesel gens and *still* crater oil demand.\n\nObviously we won't, because solar is so much cheaper than diesel.",
-    "conversation_id": "2132540971069985038",
-    "quote": {
-     "id": "2132299135676289183",
-     "author_id": "1123808797556920325",
-     "username": "JessePeltan",
-     "name": "Jesse Peltan",
-     "created_at": "2026-12-14T02:18:24.000Z",
-     "text": "5 GW of solar can power 1 million Cybercabs, saving >2 billion gallons of fuel per year.\n\nsolar + EVs + autonomy will crater oil demand  https://twitter.com/JessePeltan/status/2132272625145573792",
-     "media": [
-      {
-       "type": "photo",
-       "url": "https://pbs.twimg.com/media/HZdxC-0XIAAAlZG.jpg",
-       "width": 3360,
-       "height": 1600
-      }
-     ],
-     "conversation_id": "2132299135676289183"
-    }
-   }
-  },
-  {
-   "id": "2132608947328573682",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-14T22:49:29.000Z",
-   "lang": "en",
-   "conversation_id": "2132608947328573682",
-   "url": "https://x.com/elonmusk/status/2132608947328573682",
-   "kind": "repost",
-   "text": "The Hunt begins here. The Lord of the Rings: The Hunt for Gollum - only in theaters December 17, 2027.",
-   "urls": [],
-   "metrics": {
-    "likes": 3385,
-    "reposts": 395,
-    "replies": 237,
-    "quotes": 52
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2132547862819176449/vid/avc1/1920x1080/WFFGNmAiUfaPYjmj.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132547862819176449/img/E1we9cacVvskMRz4.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2132547862819176449/vid/avc1/480x270/SEafhyDHooqszBMG.mp4",
-       "w": 480,
-       "h": 270,
-       "br": 256000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132547862819176449/vid/avc1/640x360/dKk5xphir17R9d9d.mp4",
-       "w": 640,
-       "h": 360,
-       "br": 832000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132547862819176449/vid/avc1/1280x720/hQ_vlO3bmiN482KN.mp4",
-       "w": 1280,
-       "h": 720,
-       "br": 2176000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132547862819176449/vid/avc1/1920x1080/WFFGNmAiUfaPYjmj.mp4",
-       "w": 1920,
-       "h": 1080,
-       "br": 10368000
-      }
-     ],
-     "width": 1920,
-     "height": 1080,
-     "duration_ms": 83375
-    }
-   ],
-   "ref": {
-    "id": "2132547934088786104",
-    "author_id": "2106001146925953025",
-    "username": "davidellison",
-    "name": "David Ellison",
-    "created_at": "2026-12-14T18:47:02.000Z",
-    "conversation_id": "2132547934088786104"
-   }
-  },
-  {
-   "id": "2132607433767895185",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-14T22:43:28.000Z",
-   "lang": "en",
-   "conversation_id": "2132607433767895185",
-   "url": "https://x.com/elonmusk/status/2132607433767895185",
-   "kind": "quote",
-   "text": "Many people are still under the false impression that China is increasing power mainly from coal, when it is actually overwhelmingly solar",
-   "urls": [],
-   "metrics": {
-    "likes": 30988,
-    "reposts": 2844,
-    "replies": 2669,
-    "quotes": 440
-   },
-   "ref": {
-    "id": "2132596163870109800",
-    "author_id": "1123808797556920325",
-    "username": "JessePeltan",
-    "name": "Jesse Peltan",
-    "created_at": "2026-12-14T21:58:41.000Z",
-    "text": "@PhiPho @tphuang New electricity is primarily solar.\n\nCoal is flat (down slightly).",
-    "reply_to": {
-     "id": "2132594997040168961",
-     "username": "PhiPho"
-    },
-    "conversation_id": "2132538955547459639",
-    "quote": {
-     "id": "2129767271602270647",
-     "author_id": "1123808797556920325",
-     "username": "JessePeltan",
-     "name": "Jesse Peltan",
-     "created_at": "2026-12-07T02:37:41.000Z",
-     "text": "China is rapidly electrifying transport, including heavy trucks.\n\nElectricity consumption is also growing rapidly, but coal is falling because solar (and wind) are growing even faster than consumption.\n\nThis is a good strategy and should be widely implemented.  https://twitter.com/AssaadRazzouk/status/2129624923136213301",
-     "media": [
-      {
-       "type": "photo",
-       "url": "https://pbs.twimg.com/media/HY5yeeVW0AAUr_I.jpg",
-       "width": 2308,
-       "height": 1302
-      }
-     ],
-     "conversation_id": "2129767271602270647"
-    }
-   }
-  },
-  {
-   "id": "2132605482304987227",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-14T22:35:43.000Z",
-   "lang": "en",
-   "conversation_id": "2132605482304987227",
-   "url": "https://x.com/elonmusk/status/2132605482304987227",
-   "kind": "repost",
-   "text": "@PhiPho @tphuang New electricity is primarily solar.\n\nCoal is flat (down slightly).",
-   "urls": [],
-   "metrics": {
-    "likes": 1730,
-    "reposts": 175,
-    "replies": 101,
-    "quotes": 28
-   },
-   "ref": {
-    "id": "2132596163870109800",
-    "author_id": "1123808797556920325",
-    "username": "JessePeltan",
-    "name": "Jesse Peltan",
-    "created_at": "2026-12-14T21:58:41.000Z",
-    "reply_to": {
-     "id": "2132594997040168961",
-     "username": "PhiPho"
-    },
-    "conversation_id": "2132538955547459639",
-    "quote": {
-     "id": "2129767271602270647",
-     "author_id": "1123808797556920325",
-     "username": "JessePeltan",
-     "name": "Jesse Peltan",
-     "created_at": "2026-12-07T02:37:41.000Z",
-     "text": "China is rapidly electrifying transport, including heavy trucks.\n\nElectricity consumption is also growing rapidly, but coal is falling because solar (and wind) are growing even faster than consumption.\n\nThis is a good strategy and should be widely implemented.  https://twitter.com/AssaadRazzouk/status/2129624923136213301",
-     "media": [
-      {
-       "type": "photo",
-       "url": "https://pbs.twimg.com/media/HY5yeeVW0AAUr_I.jpg",
-       "width": 2308,
-       "height": 1302
-      }
-     ],
-     "conversation_id": "2129767271602270647"
-    }
-   }
-  },
-  {
-   "id": "2132602904376680898",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-14T22:25:28.000Z",
-   "lang": "en",
-   "conversation_id": "2132602904376680898",
-   "url": "https://x.com/elonmusk/status/2132602904376680898",
-   "kind": "quote",
-   "text": "Next flight will aim to catch both booster & ship",
-   "urls": [],
-   "metrics": {
-    "likes": 36560,
-    "reposts": 3565,
-    "replies": 1802,
-    "quotes": 310
-   },
-   "ref": {
-    "id": "2132551060375933140",
-    "author_id": "34743251",
-    "username": "SpaceX",
-    "name": "SpaceX",
-    "created_at": "2026-12-14T18:59:28.000Z",
-    "text": "One month since the first Starship catch.\n\nFlight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval → https://spacex.com/launches/starship-flight-16",
-    "media": [
-     {
-      "type": "video",
-      "url": "https://video.twimg.com/amplify_video/2132545648889114624/vid/avc1/3840x2160/7jq7suPouL-0y2w5.mp4",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132545648889114624/img/oI-1sQFGQHklCQeW.jpg",
-      "variants": [
-       {
-        "url": "https://video.twimg.com/amplify_video/2132545648889114624/vid/avc1/480x270/Fy4bT8RUFLyuscuu.mp4",
-        "w": 480,
-        "h": 270,
-        "br": 256000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2132545648889114624/vid/avc1/640x360/Oew8qk0sldpBVXqL.mp4",
-        "w": 640,
-        "h": 360,
-        "br": 832000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2132545648889114624/vid/avc1/1280x720/w-Fdc0v-bKh0LJtB.mp4",
-        "w": 1280,
-        "h": 720,
-        "br": 2176000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2132545648889114624/vid/avc1/1920x1080/gzfzL_zYKwbUayyi.mp4",
-        "w": 1920,
-        "h": 1080,
-        "br": 10368000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2132545648889114624/vid/avc1/3840x2160/7jq7suPouL-0y2w5.mp4",
-        "w": 3840,
-        "h": 2160,
-        "br": 25128000
-       }
-      ],
-      "width": 3840,
-      "height": 2160,
-      "duration_ms": 80180
-     }
-    ],
-    "conversation_id": "2132551060375933140"
-   }
-  },
-  {
-   "id": "2132590520517964085",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-14T21:36:16.000Z",
-   "lang": "en",
-   "conversation_id": "2132590520517964085",
-   "url": "https://x.com/elonmusk/status/2132590520517964085",
-   "kind": "repost",
-   "text": "SpaceX just announced Starship Flight 16 is targeting launch as early as Sunday, December 20, pending regulatory approval.\n\nSpaceX will try to catch BOTH Super Heavy and Starship at the launch site. If it works, it would be the first full recovery of an orbital launch system in history.\n\n• Launch window opens 3: 00 PM CT and lasts 75 minutes\n• Backup attempts Dec 21 and 22, then Jan 4 if needed\n• Super Heavy returns and gets caught by the tower about 6.5 minutes after liftoff\n• Starship deploys 24 Starlink V3 satellites, each adding 1 Tbps of capacity\n• 3 of those satellites carry cameras to scan Starship's heatshield\n• Starship comes back for a tower catch at Starbase about 22.5 hours after launch\n• Fixes from Flight 15 include more propellant held in reserve for the boostback and landing burns\n• Heatshield upgrades include more tile retention and new curved tiles\n• Live webcast starts about 30 minutes before liftoff on SpaceX X account, with possible hours of live views from orbit via Starlink.",
-   "urls": [],
-   "metrics": {
-    "likes": 6127,
-    "reposts": 1095,
-    "replies": 290,
-    "quotes": 96
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2132552634133336064/vid/avc1/1278x1126/9OnfZyFxFOOalh0w.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132552634133336064/img/KHCZ5D48r8W09giM.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2132552634133336064/vid/avc1/306x270/ndcWruSHaOMP-Gaj.mp4",
-       "w": 306,
-       "h": 270,
-       "br": 256000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132552634133336064/vid/avc1/408x360/KeWSWyQuHlBW69kH.mp4",
-       "w": 408,
-       "h": 360,
-       "br": 832000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132552634133336064/vid/avc1/816x720/mrLYAK9qcu1Tptgt.mp4",
-       "w": 816,
-       "h": 720,
-       "br": 2176000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132552634133336064/vid/avc1/1278x1126/9OnfZyFxFOOalh0w.mp4",
-       "w": 1278,
-       "h": 1126,
-       "br": 10368000
-      }
-     ],
-     "width": 1278,
-     "height": 1126,
-     "duration_ms": 22662
-    }
-   ],
-   "ref": {
-    "id": "2132552713984512434",
-    "author_id": "1389913567671975937",
-    "username": "cb_doge",
-    "name": "DogeDesigner",
-    "created_at": "2026-12-14T19:06:02.000Z",
-    "conversation_id": "2132552713984512434"
    }
   }
  ]

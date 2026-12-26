@@ -1,7 +1,903 @@
 {
  "id": "2026-12-p2",
- "updated_at": "2026-12-25T14:36:23Z",
+ "updated_at": "2026-12-26T05:34:21Z",
  "posts": [
+  {
+   "id": "2134967452060753989",
+   "author_id": "34743251",
+   "username": "SpaceX",
+   "name": "SpaceX",
+   "created_at": "2026-12-21T11:01:21.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/SpaceX/status/2134967452060753989",
+   "kind": "post",
+   "text": "Crew has ingressed Dragon, the hatch is closed, and Dragon is ready for an on-time port relocation at the @Space_Station https://t.co/eGAxLXyvgB",
+   "urls": [],
+   "metrics": {
+    "likes": 4121,
+    "reposts": 270,
+    "replies": 105,
+    "quotes": 10
+   },
+   "partial": true
+  },
+  {
+   "id": "2134929341800907111",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T08:29:54.000Z",
+   "lang": "art",
+   "conversation_id": "2134929341800907111",
+   "url": "https://x.com/elonmusk/status/2134929341800907111",
+   "kind": "quote",
+   "text": "😂💯",
+   "urls": [],
+   "metrics": {
+    "likes": 14393,
+    "reposts": 1087,
+    "replies": 1320,
+    "quotes": 106
+   },
+   "ref": {
+    "id": "2134788921817190503",
+    "author_id": "1425124199128084480",
+    "username": "netcapgirl",
+    "name": "sophie",
+    "created_at": "2026-12-20T23:11:56.000Z",
+    "text": "instagram: just got married\n\nlinkedin: thrilled to announce we have sold more b2b saas\n\nX: the rank conjecture of birch and swinnerton-dyer for elliptic curves over q",
+    "conversation_id": "2134788921817190503"
+   }
+  },
+  {
+   "id": "2134928790505566562",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T08:27:43.000Z",
+   "lang": "en",
+   "conversation_id": "2134928790505566562",
+   "url": "https://x.com/elonmusk/status/2134928790505566562",
+   "kind": "repost",
+   "text": "This is just such an unbelievable moment. A youtuber asks why the Starship isn't designed differently. You can actually see the precise moment Elon realises he could radically simplify/improve the ship's thruster system. Seven months later the same youtuber interviewed him again and SpaceX had implemented the change",
+   "urls": [],
+   "metrics": {
+    "likes": 5257,
+    "reposts": 508,
+    "replies": 217,
+    "quotes": 75
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2134696975236780032/vid/avc1/1280x720/cFzAvUBWR5BjCegE.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2134696975236780032/img/UJd2z38JgLdk_u0o.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2134696975236780032/vid/avc1/480x270/7UmzZZ1jW-Z9G43S.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134696975236780032/vid/avc1/640x360/3LXlDvEZw-y1fNjB.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134696975236780032/vid/avc1/1280x720/cFzAvUBWR5BjCegE.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 25664
+    }
+   ],
+   "ref": {
+    "id": "2134696997474951560",
+    "author_id": "541125768",
+    "username": "edleonklinger",
+    "name": "Ed Leon Klinger",
+    "created_at": "2026-12-20T17:06:39.000Z",
+    "conversation_id": "2134696997474951560"
+   }
+  },
+  {
+   "id": "2134918540687749493",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T07:46:59.000Z",
+   "lang": "qme",
+   "conversation_id": "2134404391805571121",
+   "url": "https://x.com/elonmusk/status/2134918540687749493",
+   "reply_to": {
+    "id": "2134404391805571121",
+    "username": "0xgaut"
+   },
+   "kind": "reply",
+   "text": "@0xgaut 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 2682,
+    "reposts": 110,
+    "replies": 235,
+    "quotes": 17
+   }
+  },
+  {
+   "id": "2134917755090682248",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T07:43:52.000Z",
+   "lang": "en",
+   "conversation_id": "2134917755090682248",
+   "url": "https://x.com/elonmusk/status/2134917755090682248",
+   "kind": "repost",
+   "text": "I must admit that it's only recently that I realised that I'm a Fascist\n\nOr... a Nazi\n\nI haven't made my mind up yet, so I'm keeping my options open",
+   "urls": [],
+   "metrics": {
+    "likes": 6033,
+    "reposts": 786,
+    "replies": 362,
+    "quotes": 36
+   },
+   "ref": {
+    "id": "2134587647439831277",
+    "author_id": "10810102",
+    "username": "JohnCleese",
+    "name": "John Cleese",
+    "created_at": "2026-12-20T09:52:08.000Z",
+    "conversation_id": "2134587647439831277",
+    "quote": {
+     "id": "2134419104098394140",
+     "author_id": "1821231387233402880",
+     "username": "DanHo97682644",
+     "name": "Dan Houser",
+     "created_at": "2026-12-19T22:42:24.000Z",
+     "text": "@hmajd @JohnCleese Barbaric, incest loving pedo cult",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HZ763RVXgAAa7HO.jpg",
+       "width": 959,
+       "height": 1028
+      }
+     ],
+     "reply_to": {
+      "id": "2134379037820956847",
+      "username": "hmajd"
+     },
+     "conversation_id": "2134379037820956847"
+    }
+   }
+  },
+  {
+   "id": "2134916687317319855",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T07:39:37.000Z",
+   "lang": "en",
+   "conversation_id": "2134916687317319855",
+   "url": "https://x.com/elonmusk/status/2134916687317319855",
+   "kind": "repost",
+   "text": "Maye Musk shared these 2008 photos of Elon and his kids on the SpaceX factory floor when the company first moved into Hawthorne, alongside them walking under Starship at Starbase years later.\n\nFrom karate uniforms next to early rocket hulls to standing under Starship. Same dad, bigger rockets.",
+   "urls": [],
+   "metrics": {
+    "likes": 2441,
+    "reposts": 209,
+    "replies": 133,
+    "quotes": 14
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaBeldsbkAArPPB.jpg",
+     "width": 653,
+     "height": 867
+    }
+   ],
+   "ref": {
+    "id": "2134810224007782816",
+    "author_id": "1016059981907386368",
+    "username": "teslaownersSV",
+    "name": "Tesla Owners Silicon Valley",
+    "created_at": "2026-12-21T00:36:34.000Z",
+    "conversation_id": "2134810224007782816",
+    "quote": {
+     "id": "1680932616663363588",
+     "author_id": "14171401",
+     "username": "mayemusk",
+     "name": "Maye Musk",
+     "created_at": "2023-07-17T13:29:00.000Z",
+     "text": "As you loved the post with @elonmusk and X, here are (really bad) photos of him with his kids and @ToscaMusk in 2008, when @SpaceX moved into larger offices in Hawthorne.\nAnd a more recent photo at Starbase with his teens. #FamilyFirst 🥰🥰",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/F1PfTW3XoAAAVE3.jpg",
+       "width": 1103,
+       "height": 1465
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/F1PfTW0XsAMOFmo.jpg",
+       "width": 1200,
+       "height": 1600
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/F1PfTW5WwAQrr4J.jpg",
+       "width": 1200,
+       "height": 1289
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/F1PfTW1WIAEBTK2.jpg",
+       "width": 1780,
+       "height": 2048
+      }
+     ],
+     "conversation_id": "1680932616663363588"
+    }
+   }
+  },
+  {
+   "id": "2134916098726539762",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T07:37:17.000Z",
+   "lang": "qst",
+   "conversation_id": "2134916098726539762",
+   "url": "https://x.com/elonmusk/status/2134916098726539762",
+   "kind": "quote",
+   "text": "Yes",
+   "urls": [],
+   "metrics": {
+    "likes": 32400,
+    "reposts": 3646,
+    "replies": 2068,
+    "quotes": 213
+   },
+   "ref": {
+    "id": "2134728982755250670",
+    "author_id": "2327400218",
+    "username": "C_3C_3",
+    "name": "C3",
+    "created_at": "2026-12-20T19:13:45.000Z",
+    "text": "Woah…\n\nGrok is the only politically centered Super Intelligence.\n\nNo one else is close.\n\nIf you think a Far Left Media is destructive just imagine the damage a Far Left SI/AI would do.\n\nWhat Elon did for Social Media he is attempting to do for SI/AI.\n\nThis is the battle.\n\nTruth.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaAUsgeWwAAzYwQ.jpg",
+      "width": 1792,
+      "height": 1008
+     }
+    ],
+    "conversation_id": "2134728982755250670"
+   }
+  },
+  {
+   "id": "2134916048130355235",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T07:37:05.000Z",
+   "lang": "en",
+   "conversation_id": "2134916048130355235",
+   "url": "https://x.com/elonmusk/status/2134916048130355235",
+   "kind": "repost",
+   "text": "Woah…\n\nGrok is the only politically centered Super Intelligence.\n\nNo one else is close.\n\nIf you think a Far Left Media is destructive just imagine the damage a Far Left SI/AI would do.\n\nWhat Elon did for Social Media he is attempting to do for SI/AI.\n\nThis is the battle.\n\nTruth.",
+   "urls": [],
+   "metrics": {
+    "likes": 8792,
+    "reposts": 1719,
+    "replies": 511,
+    "quotes": 221
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaAUsgeWwAAzYwQ.jpg",
+     "width": 1792,
+     "height": 1008
+    }
+   ],
+   "ref": {
+    "id": "2134728982755250670",
+    "author_id": "2327400218",
+    "username": "C_3C_3",
+    "name": "C3",
+    "created_at": "2026-12-20T19:13:45.000Z",
+    "conversation_id": "2134728982755250670"
+   }
+  },
+  {
+   "id": "2134915905234583692",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T07:36:31.000Z",
+   "lang": "en",
+   "conversation_id": "2134846748317118604",
+   "url": "https://x.com/elonmusk/status/2134915905234583692",
+   "reply_to": {
+    "id": "2134846748317118604",
+    "username": "WesternLensman"
+   },
+   "kind": "reply",
+   "text": "@WesternLensman He looks like a girl",
+   "urls": [],
+   "metrics": {
+    "likes": 62156,
+    "reposts": 1667,
+    "replies": 3038,
+    "quotes": 705
+   }
+  },
+  {
+   "id": "2134913726117707825",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T07:27:51.000Z",
+   "lang": "fr",
+   "conversation_id": "2134913726117707825",
+   "url": "https://x.com/elonmusk/status/2134913726117707825",
+   "kind": "repost",
+   "text": "Elon Musk vient de résumer en une phrase cinquante ans de manipulation idéologique.\n\n« L'extrême droite ? 😂 C'est globalement une personne normale de 2010. »\n\nEt je vais vous raconter une petite anecdote personnelle.\n\nJe me suis toujours intéressé à la politique. J'ai passé des milliers d'heures à regarder des vidéos, des débats et des conférences de quasiment tous les courants de pensée.\n\nJ'ai toujours été profondément hostile aux idées socialistes et naturellement libéral sur le plan économique.\n\nEn revanche, je n'avais jamais vraiment côtoyé les milieux dits « d'extrême droite », notamment les milieux identitaires français.\n\nEt je vais être parfaitement honnête avec vous.\n\nMême si je sentais depuis longtemps qu'il y avait quelque chose de profondément mensonger dans le discours médiatique, je m'étais moi-même laissé partiellement intoxiquer par les médias de gauche.\n\nJe me disais que ces gens devaient quand même être un peu borderline.\n\nPuis mon compte X a explosé.\n\nEt en quelques mois, j'ai eu l'occasion de rencontrer une grande partie de la classe politique de droite, ainsi que de nombreuses personnalités appartenant à ces fameux milieux « fascistes », « néofascistes », « réactionnaires » et « identitaires ».\n\nEt vous savez ce que j'ai découvert ?\n\nDes gens extrêmement bienveillants.\nDes gens extrêmement intelligents.\nDes gens cultivés, drôles, passionnés d'histoire et de philosophie.\nDes gens profondément attachés à leur pays.\nDes gens avec énormément de bon sens.\nEt surtout, des gens parfaitement normaux.\nAvec lesquels j'ai parfois des désaccords profonds, notamment sur l'économie, mais avec lesquels il est parfaitement possible d'avoir des discussions intellectuellement stimulantes.\nLe décalage entre la représentation médiatique de ces personnes et la réalité est absolument hallucinant.\nEt je comprends beaucoup mieux aujourd'hui cette déclaration de Lionel Jospin, ancien Premier ministre SOCIALISTE, sur France Culture en 2007.\n\n« Pendant toutes les années du mitterrandisme, nous n'avons jamais été face à une menace fasciste et donc, tout antifascisme n'était que du théâtre. »\n\nDu théâtre.\n\nJe pense que l'une des plus grandes réussites de la gauche occidentale a été de construire un épouvantail idéologique suffisamment effrayant pour que des millions de personnes renoncent spontanément à explorer certaines idées.\n\nUne forme d'autocensure intellectuelle à l'échelle civilisationnelle.\n\nAujourd'hui, qu'est-ce qui relève de « l'extrême droite » ?\n\nVouloir vivre en sécurité.\n\nVouloir maîtriser ses frontières.\n\nVouloir préserver son identité et sa culture.\n\nVouloir transmettre sa civilisation à ses enfants.\n\nVouloir conserver le fruit de son travail.\nVouloir une justice qui fonctionne.\nVouloir une économie prospère.\nVouloir être propriétaire.\nVouloir que son pays reste souverain.\nVouloir vivre en paix et en liberté.\nAutrement dit, une grande partie de ce que nos grands-parents considéraient comme du simple bon sens.\nPendant ce temps, après des décennies de capture idéologique de nos institutions, le socialisme est devenu le centre, le collectivisme est devenu la modération et le libéralisme économique est devenu un extrémisme.\nÀ mes yeux, France Télévisions ressemble de plus en plus à un organe de propagande communiste financé par les contribuables qu'elle abreuve d'idéologie à longueur de journée.\nEt ce sont précisément ces gens-là qui prétendent définir les frontières de la respectabilité politique.\n\nC'est absolument fascinant.\n\nAlors, si j'ai un conseil à vous donner, arrêtez d'avoir peur de vous intéresser aux idées qualifiées d'extrême droite.\n\nLisez leurs auteurs.\nÉcoutez leurs arguments.\nRencontrez ces gens.\nConfrontez leurs idées aux vôtres.\nFaites fonctionner votre cerveau.\n\nEt si vous êtes d'accord avec certaines de leurs idées, ayez le courage de les revendiquer publiquement.\n\nVous n'avez absolument aucune autorisation morale à demander à ceux qui ont participé au déclin de votre civilisation pour réfléchir aux moyens de la sauver.\n\nLe plus grand tour de force de la gauche aura été de rendre le bon sens socialement dangereux et la folie intellectuellement respectable.\n\nCette époque touche à sa fin.",
+   "urls": [],
+   "metrics": {
+    "likes": 12897,
+    "reposts": 3520,
+    "replies": 284,
+    "quotes": 194
+   },
+   "ref": {
+    "id": "2134741172186652902",
+    "author_id": "1874492187070615552",
+    "username": "brivael",
+    "name": "Brivael Le Pogam",
+    "created_at": "2026-12-20T20:02:11.000Z",
+    "conversation_id": "2134741172186652902",
+    "quote": {
+     "id": "2134730598946128293",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-12-20T19:20:10.000Z",
+     "text": "@xenocosmography True.\n\n“Far right” lmao … that’s basically a normal person from 2010",
+     "reply_to": {
+      "id": "2134694017803915461",
+      "username": "xenocosmography"
+     },
+     "conversation_id": "2134694017803915461"
+    }
+   }
+  },
+  {
+   "id": "2134913459091554393",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T07:26:48.000Z",
+   "lang": "qme",
+   "conversation_id": "2134718248687915046",
+   "url": "https://x.com/elonmusk/status/2134913459091554393",
+   "reply_to": {
+    "id": "2134718248687915046",
+    "username": "SenSchumer"
+   },
+   "kind": "reply",
+   "text": "@SenSchumer 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 35644,
+    "reposts": 864,
+    "replies": 613,
+    "quotes": 26
+   }
+  },
+  {
+   "id": "2134913071118524906",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T07:25:15.000Z",
+   "lang": "en",
+   "conversation_id": "2134913071118524906",
+   "url": "https://x.com/elonmusk/status/2134913071118524906",
+   "kind": "repost",
+   "text": "Elon Musk on what he wants for Christmas 🎄\n\n“Well, I’ve never wanted anything for Christmas, at least since I was a small child. But if you say like, what, what, if I can have a wish, what would that wish be? Then I’d say I’d wish for a bright future for humanity and one where we are out there among the stars and in spaceships and exploring the universe.”",
+   "urls": [],
+   "metrics": {
+    "likes": 8150,
+    "reposts": 1378,
+    "replies": 431,
+    "quotes": 101
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2134879028532158464/vid/avc1/1920x1080/zbt6J6LQfhqSyIgm.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2134879028532158464/img/lwujkXf9gdiAQKfn.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2134879028532158464/vid/avc1/480x270/t8gZAHqk688OJwuA.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134879028532158464/vid/avc1/640x360/0BMWO_zN-vJ5UkVU.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134879028532158464/vid/avc1/1280x720/OI8jrmYgxLupV6m9.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134879028532158464/vid/avc1/1920x1080/zbt6J6LQfhqSyIgm.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 29582
+    }
+   ],
+   "ref": {
+    "id": "2134879331260194861",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-12-21T05:11:11.000Z",
+    "conversation_id": "2134879331260194861"
+   }
+  },
+  {
+   "id": "2134910617685303577",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T07:15:30.000Z",
+   "lang": "en",
+   "conversation_id": "2134831903618519190",
+   "url": "https://x.com/elonmusk/status/2134910617685303577",
+   "reply_to": {
+    "id": "2134831903618519190",
+    "username": "WilliamShatner"
+   },
+   "kind": "reply",
+   "text": "@WilliamShatner I was channeling Tropic Thunder with that post 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 7271,
+    "reposts": 237,
+    "replies": 447,
+    "quotes": 25
+   }
+  },
+  {
+   "id": "2134907661665829345",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T07:03:45.000Z",
+   "lang": "qme",
+   "conversation_id": "2134848626073698374",
+   "url": "https://x.com/elonmusk/status/2134907661665829345",
+   "reply_to": {
+    "id": "2134848626073698374",
+    "username": "Rothmus"
+   },
+   "kind": "reply",
+   "text": "@Rothmus 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 4894,
+    "reposts": 179,
+    "replies": 162,
+    "quotes": 8
+   }
+  },
+  {
+   "id": "2134907144914821386",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T07:01:42.000Z",
+   "lang": "qst",
+   "conversation_id": "2134907144914821386",
+   "url": "https://x.com/elonmusk/status/2134907144914821386",
+   "kind": "quote",
+   "text": "Hmm",
+   "urls": [],
+   "metrics": {
+    "likes": 51306,
+    "reposts": 5885,
+    "replies": 2973,
+    "quotes": 354
+   },
+   "ref": {
+    "id": "2134767768448979039",
+    "author_id": "1674861136498286605",
+    "username": "WesternLensman",
+    "name": "Western Lensman",
+    "created_at": "2026-12-20T21:47:52.000Z",
+    "text": "Nothing to see here. Looks totally organic.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaA3z6aXAAA7Gt0.jpg",
+      "width": 3827,
+      "height": 2160
+     }
+    ],
+    "conversation_id": "2134767768448979039"
+   }
+  },
+  {
+   "id": "2134820555056349218",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T01:17:38.000Z",
+   "lang": "qme",
+   "conversation_id": "2134776675896627246",
+   "url": "https://x.com/elonmusk/status/2134820555056349218",
+   "reply_to": {
+    "id": "2134776675896627246",
+    "username": "shellenberger"
+   },
+   "kind": "reply",
+   "text": "@shellenberger 🤨",
+   "urls": [],
+   "metrics": {
+    "likes": 12459,
+    "reposts": 480,
+    "replies": 428,
+    "quotes": 14
+   }
+  },
+  {
+   "id": "2134820525226492206",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T01:17:30.000Z",
+   "lang": "en",
+   "conversation_id": "2134820525226492206",
+   "url": "https://x.com/elonmusk/status/2134820525226492206",
+   "kind": "repost",
+   "text": "Google says Muslims, Africans, and Asians built the US, but not whites, Christians, or Europeans. Such ugly revisionism may seem harmless, but it's not. A civilization that denies and hates its origins, including the people who created it, is not long for this world.",
+   "urls": [],
+   "metrics": {
+    "likes": 32609,
+    "reposts": 7876,
+    "replies": 2075,
+    "quotes": 572
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaA_0pnbsAA8w-5.jpg",
+     "width": 1326,
+     "height": 1426
+    }
+   ],
+   "ref": {
+    "id": "2134776675896627246",
+    "author_id": "2474749586",
+    "username": "shellenberger",
+    "name": "Michael Shellenberger",
+    "created_at": "2026-12-20T22:23:16.000Z",
+    "conversation_id": "2134776675896627246"
+   }
+  },
+  {
+   "id": "2134820362072567938",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T01:16:52.000Z",
+   "lang": "en",
+   "conversation_id": "2134820362072567938",
+   "url": "https://x.com/elonmusk/status/2134820362072567938",
+   "kind": "repost",
+   "text": "Be upset all you want, but hiding engagement metrics in the main feed should extinguish the groupthink mindset and give smaller creators a fair shot\n\nPeople scroll right past genuinely GOOD posts just because they see 4 likes, and agree with weak ones because they see 4,000. Your engagement numbers aren't proof whatsoever of how much you know about a subject",
+   "urls": [],
+   "metrics": {
+    "likes": 4155,
+    "reposts": 353,
+    "replies": 465,
+    "quotes": 81
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaA9wt6XEAA5hGk.jpg",
+     "width": 1179,
+     "height": 477
+    }
+   ],
+   "ref": {
+    "id": "2134774134802731438",
+    "author_id": "1929551460611538944",
+    "username": "nahjuin",
+    "name": "nahjuin",
+    "created_at": "2026-12-20T22:13:10.000Z",
+    "conversation_id": "2134774134802731438",
+    "quote": {
+     "id": "2134748394442694681",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-12-20T20:30:53.000Z",
+     "text": "@BillAckman @X You can still see them when you tap in the post.\n\nIf you didn’t like this, you really won’t like when take all engagement metrics out of the main feed.\n\nBut my prediction is that the reduction in pixel noise in the main feed is worth it.",
+     "reply_to": {
+      "id": "2134729944316211526",
+      "username": "BillAckman"
+     },
+     "conversation_id": "2134729944316211526"
+    }
+   }
+  },
+  {
+   "id": "2134817823499456965",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T01:06:46.000Z",
+   "lang": "en",
+   "conversation_id": "2134817823499456965",
+   "url": "https://x.com/elonmusk/status/2134817823499456965",
+   "kind": "quote",
+   "text": "Grok Bot-to-Bot transfer works",
+   "urls": [],
+   "metrics": {
+    "likes": 9614,
+    "reposts": 874,
+    "replies": 1277,
+    "quotes": 161
+   },
+   "ref": {
+    "id": "2134762784470536219",
+    "author_id": "481812746",
+    "username": "mikepat711",
+    "name": "Mike P",
+    "created_at": "2026-12-20T21:28:04.000Z",
+    "text": "DUDE LOL. He fixed it. Dude shipped it minutes after my post. Holy shit.\n\nSpaceX has the most cracked AI team and I do not give a shit what anyone says. If they stay this locked in they will win by sheer brute force.\n\nAbsolutely legendary\n\nYou can now do grok bot voice call transfers on iOS.",
+    "conversation_id": "2134762784470536219",
+    "quote": {
+     "id": "2134760781564838134",
+     "author_id": "2007694495153041408",
+     "username": "parker__conrad",
+     "name": "Parker Conrad",
+     "created_at": "2026-12-20T21:20:06.000Z",
+     "text": "@mikepat711 Hey Mike, I just pressed the allow Bot-to-Bot transfer button. Could you try again?",
+     "reply_to": {
+      "id": "2134750353258078209",
+      "username": "mikepat711"
+     },
+     "conversation_id": "2134750353258078209"
+    }
+   }
+  },
+  {
+   "id": "2134804424338092430",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T00:13:32.000Z",
+   "lang": "en",
+   "conversation_id": "2134804424338092430",
+   "url": "https://x.com/elonmusk/status/2134804424338092430",
+   "kind": "repost",
+   "text": "\"@elonmusk is the only person that truly could be the CEO and CTO of a company like SpaceX.\"\n\n\" Nobody else exists like that.\"\n\n\" There's never been anybody like that in the history of business.\"\n\nFormer Founders Fund Partner Brian Singerman",
+   "urls": [],
+   "metrics": {
+    "likes": 3754,
+    "reposts": 369,
+    "replies": 168,
+    "quotes": 19
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2065433316988469249/vid/avc1/3840x2160/TwDqKo_YhTe2E8xL.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2065433316988469249/img/VBdnrHyhsvFdUicy.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2065433316988469249/vid/avc1/480x270/uIb1PT3JyJi-dN3w.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2065433316988469249/vid/avc1/640x360/EFqIi0K03nU6HLhi.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2065433316988469249/vid/avc1/1280x720/Dw2oBqTAoNUMvcMw.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2065433316988469249/vid/avc1/1920x1080/0OYPl88XSj3N6yhR.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2065433316988469249/vid/avc1/3840x2160/TwDqKo_YhTe2E8xL.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 37000
+    }
+   ],
+   "ref": {
+    "id": "2134448698146898062",
+    "author_id": "1415775797319774213",
+    "username": "sourceryy",
+    "name": "Sourcery with Molly O'Shea",
+    "created_at": "2026-12-20T00:40:00.000Z",
+    "conversation_id": "2134448698146898062"
+   }
+  },
+  {
+   "id": "2134804336731689404",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T00:13:11.000Z",
+   "lang": "qme",
+   "conversation_id": "2134448698146898062",
+   "url": "https://x.com/elonmusk/status/2134804336731689404",
+   "reply_to": {
+    "id": "2134448698146898062",
+    "username": "sourceryy"
+   },
+   "kind": "reply",
+   "text": "@sourceryy ❤️",
+   "urls": [],
+   "metrics": {
+    "likes": 2932,
+    "reposts": 155,
+    "replies": 313,
+    "quotes": 15
+   }
+  },
+  {
+   "id": "2134802608585941027",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T00:06:19.000Z",
+   "lang": "en",
+   "conversation_id": "2134761824453337269",
+   "url": "https://x.com/elonmusk/status/2134802608585941027",
+   "reply_to": {
+    "id": "2134761824453337269",
+    "username": "XFreeze"
+   },
+   "kind": "reply",
+   "text": "@XFreeze There will be an option to put them back",
+   "urls": [],
+   "metrics": {
+    "likes": 4264,
+    "reposts": 252,
+    "replies": 704,
+    "quotes": 186
+   }
+  },
+  {
+   "id": "2134802421327302756",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T00:05:34.000Z",
+   "lang": "en",
+   "conversation_id": "2134768089405518140",
+   "url": "https://x.com/elonmusk/status/2134802421327302756",
+   "reply_to": {
+    "id": "2134768089405518140",
+    "username": "KettlebellDan"
+   },
+   "kind": "reply",
+   "text": "@KettlebellDan Yes",
+   "urls": [],
+   "metrics": {
+    "likes": 1116,
+    "reposts": 69,
+    "replies": 145,
+    "quotes": 2
+   }
+  },
+  {
+   "id": "2134802408928854052",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T00:05:31.000Z",
+   "lang": "en",
+   "conversation_id": "2134802408928854052",
+   "url": "https://x.com/elonmusk/status/2134802408928854052",
+   "kind": "repost",
+   "text": "Tuftians would agree. Maximizing the data-pixel ratio means treating engagement metrics as secondary metadata\n\nThe primary purpose of the timeline is the substance of the posts themselves\n\nLet those shine",
+   "urls": [],
+   "metrics": {
+    "likes": 1210,
+    "reposts": 122,
+    "replies": 112,
+    "quotes": 14
+   },
+   "ref": {
+    "id": "2134768089405518140",
+    "author_id": "1578127809792409616",
+    "username": "KettlebellDan",
+    "name": "Dan",
+    "created_at": "2026-12-20T21:49:09.000Z",
+    "conversation_id": "2134768089405518140",
+    "quote": {
+     "id": "2134748394442694681",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-12-20T20:30:53.000Z",
+     "text": "@BillAckman @X You can still see them when you tap in the post.\n\nIf you didn’t like this, you really won’t like when take all engagement metrics out of the main feed.\n\nBut my prediction is that the reduction in pixel noise in the main feed is worth it.",
+     "reply_to": {
+      "id": "2134729944316211526",
+      "username": "BillAckman"
+     },
+     "conversation_id": "2134729944316211526"
+    }
+   }
+  },
+  {
+   "id": "2134802297251094638",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-21T00:05:05.000Z",
+   "lang": "en",
+   "conversation_id": "2134754135199437108",
+   "url": "https://x.com/elonmusk/status/2134802297251094638",
+   "reply_to": {
+    "id": "2134769896773017651",
+    "username": "yunta_tsai"
+   },
+   "kind": "reply",
+   "text": "@yunta_tsai @SawyerMerritt So much better SNR",
+   "urls": [],
+   "metrics": {
+    "likes": 593,
+    "reposts": 36,
+    "replies": 72,
+    "quotes": 5
+   }
+  },
   {
    "id": "2134798316399735013",
    "author_id": "44196397",
@@ -15811,1045 +16707,6 @@
     "created_at": "2026-12-15T10:27:17.000Z",
     "text": "EU countries have voted to approve Assisted Driving across the continent 🇪🇺",
     "conversation_id": "2132784551839637855"
-   }
-  },
-  {
-   "id": "2132868187859362198",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T15:59:37.000Z",
-   "lang": "en",
-   "conversation_id": "2132868187859362198",
-   "url": "https://x.com/elonmusk/status/2132868187859362198",
-   "kind": "repost",
-   "text": "Back in 2013, Elon Musk explained why solar power will eventually become humanity’s primary source of electricity, beating every other source of energy, including natural gas\n\n“I'm quite confident that the primary means of power generation will be solar. I mean, it's really indirect fusion, is what it is\n\nWe've got this giant fusion generator in the sky called the Sun, and we just need to tap a little bit of that energy for purposes of human civilization\n\nWhat most people know but don't realize they know is that the world is almost entirely solar-powered already\n\nIf the Sun wasn't there, we'd be a frozen ice ball at three degrees Kelvin. The Sun powers the entire system of precipitation. The whole ecosystem is solar-powered”\n\n“I'm confident that solar will beat everything, hands down, including natural gas”\n\n“It must, actually. If it doesn't, we're in deep trouble”\n\nElon also explained the economics behind solar power:\n\n“And the thing about solar power is that it doesn't have any feedstock or operational costs. So once it's installed, it's just there\n\nIt works for decades. It'll work for probably a century\n\nTherefore, the key thing to do is to get the cost of that initial installation low and then get the cost of the financing low\n\nThose are the two factors that drive the cost of solar\n\nWe've made huge progress in that direction, and that's why I'm confident we'll actually beat natural gas”",
-   "urls": [],
-   "metrics": {
-    "likes": 1475,
-    "reposts": 228,
-    "replies": 137,
-    "quotes": 28
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2132730207455088640/vid/avc1/1080x1080/p-ZWDHTEwPkdVFiV.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132730207455088640/img/rdCqrUcs6WjQJbkD.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2132730207455088640/vid/avc1/320x320/h-DRoJOrEOoT8SB9.mp4",
-       "w": 320,
-       "h": 320,
-       "br": 432000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132730207455088640/vid/avc1/540x540/K9efEBkRB2xo95dT.mp4",
-       "w": 540,
-       "h": 540,
-       "br": 832000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132730207455088640/vid/avc1/720x720/7UzDdJeHs8_U9zou.mp4",
-       "w": 720,
-       "h": 720,
-       "br": 1280000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132730207455088640/vid/avc1/1080x1080/p-ZWDHTEwPkdVFiV.mp4",
-       "w": 1080,
-       "h": 1080,
-       "br": 8768000
-      }
-     ],
-     "width": 1080,
-     "height": 1080,
-     "duration_ms": 90133
-    }
-   ],
-   "ref": {
-    "id": "2132730253886071184",
-    "author_id": "1818311005698678784",
-    "username": "XFreeze",
-    "name": "X Freeze",
-    "created_at": "2026-12-15T06:51:31.000Z",
-    "conversation_id": "2132730253886071184"
-   }
-  },
-  {
-   "id": "2132867849907769602",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T15:58:16.000Z",
-   "lang": "en",
-   "conversation_id": "2132649926555570249",
-   "url": "https://x.com/elonmusk/status/2132867849907769602",
-   "reply_to": {
-    "id": "2132821980294332666",
-    "username": "OutDr3am"
-   },
-   "kind": "reply",
-   "text": "@OutDr3am @tslaming Those factors, especially the electricity required for refining gasoline, swings the equation to favor electric vehicles even more!",
-   "urls": [],
-   "metrics": {
-    "likes": 580,
-    "reposts": 69,
-    "replies": 91,
-    "quotes": 7
-   }
-  },
-  {
-   "id": "2132867403466113027",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T15:56:30.000Z",
-   "lang": "en",
-   "conversation_id": "2132867403466113027",
-   "url": "https://x.com/elonmusk/status/2132867403466113027",
-   "kind": "repost",
-   "text": "Skeptics love to say a Tesla on a gas-heavy grid just burns fuel at the power plant.\n\nElon Musk says the basic math flips that, and it does: even on an all-gas grid, the average new gas car burns 2.9 times as much fuel energy as a Cybercab.\n\nHere's the math, in plain English 👇\n\n⛽ The basic math, step by step: 1,316 vs 460 Wh per mile\n\nThe only fair way to compare gas and electricity is by energy. The unit here is the watt-hour (Wh), and a gallon of gasoline packs about 33,700 of them, the same number the EPA uses for its MPGe ratings.\n\nThe gas car goes first. New 2024 vehicles that don't plug in, from hybrids to full-size pickups, averaged about 25.6 mpg, so each gallon's 33,700 Wh has to cover 25.6 miles.\n\nThat's 1,316 Wh of gasoline burned for every mile.\n\nNow it's the Cybercab's turn. Tesla's EPA filing rates the 2027 model at 176 MPGe, a number measured at the wall outlet, so charging losses are already baked in. Turned back into watt-hours, that's about 191.5 Wh per mile (33,700 ÷ 176).\n\nAbout 5% of electricity disappears between the plant and the plug, so the plant has to make about 201.6 Wh for each mile (191.5 ÷ 0.95).\n\nIn 2025, the average US gas plant burned about 7,781 Btu of fuel for every kilowatt-hour it sent out, while a kilowatt-hour holds only 3,412 Btu. That makes the plant about 43.9% efficient (3,412 ÷ 7,781).\n\nOne Cybercab mile ends up burning about 460 Wh of natural gas (201.6 ÷ 0.439).\n\nPut side by side, the gas car burns 2.9 times as much fuel energy on the very same mile (1,316 ÷ 460).\n\nTo match the Cybercab, a gas car would need about 73 mpg (33,700 ÷ 460).\n\nNewer combined-cycle plants stretch the gap to about 3.2x, and a frugal 35 mpg compact still burns about twice as much. Part of that 2.9x comes from the Cybercab itself. Its label lists 176 MPGe as the best rating of any vehicle, so bigger EVs would land lower.\n\nThe post Elon quoted puts the ratio at about 8 to 1. Ratios like that compare the electricity going into one car with the gasoline going into another, and on that basis the Cybercab lands around 7x. Once the power plant and the grid get counted, it settles at 2.9x, which is still a blowout.\n\n⚡️ How a power plant gets paid twice for the same gas\n\nElon's follow-up post gets at a big reason for that gap: waste heat.\n\nOnly 12% to 30% of the fuel energy in a gas car ever goes into moving it down the road. Most of the rest simply escapes as heat.\n\nBig combined-cycle gas plants put that kind of heat back to work. They burn gas in a turbine, then use its scorching exhaust to boil water and spin a second, steam turbine. That's the \"secondary extraction\" from his post, and it squeezes extra electricity out of fuel that's already been burned once.\n\nPhysics also caps how much work any engine can pull out of heat. That ceiling, called the Carnot limit, depends on how hot the fire is compared with its surroundings, which is why exhaust leaving a turbine still has plenty of work left in it. A giant plant with two turbines collects far more of that work than a car engine ever could.\n\nA car can't haul around a power plant's worth of hardware, since every pound and every inch under the hood counts. BMW has experimented with a small steam add-on for engines, but it never reached a production car.\n\nStaying put helps too. A car engine has to handle cold starts, idling at red lights, and flooring it onto the highway, so it spends much of its time away from its most efficient speed. A power plant can run for hours near its sweet spot, and with the grid and the car's battery in between, it never has to follow a single stoplight.\n\nOnce the electricity reaches the car, very little goes to waste. An EV turns about 87% to 91% of its battery energy into motion, partly because its motor works as a generator when the car slows down, sending energy back into the battery.\n\n🪨 Coal can't rescue the gas car either\n\nGas plants make most of America's fossil power, so the classic stress test is coal. Coal plants needed about 10,647 Btu for every kilowatt-hour in 2025, which leaves them only about 32% efficient, against roughly 44% for gas.\n\nOn an all-coal grid, that same Cybercab mile would eat about 630 Wh of coal (201.6 ÷ 0.32), and the average new gas car would still burn about twice as much.\n\nIn that coal-only case, a gas car would need about 54 mpg to tie, so only the most frugal hybrids keep up. Real grids look nothing like that: in 2025, gas made about 41% of US electricity and coal about 17%. If that mix powered everything, the plants would average about 40% efficiency, and the gas car would burn about 2.6 times as much fuel energy.\n\n🚖 Elon is right, and a car with no driver needs it most\n\nFrom newer gas plants all the way down to pure coal, the EV beats the average new gas car in every scenario here. That's why the skeptics' gotcha has it backward: moving the fire out from under the hood is a big part of the EV's edge.\n\nThat win matters most in a car that never clocks out. A robotaxi earns money by driving all day, so using about a third of the fuel energy on each mile adds up fast across a whole fleet.\n\nWith nobody on board to pump gas, a robotaxi needs refueling that runs itself, and electricity makes that far easier. An EV can be built to top up with no human involved, and Tesla is working on wireless charging pads that let a Cybercab charge just by parking over them.\n\nA driverless fleet lives on cheap miles and no hands at the pump, and that's why the robotaxi future runs on electricity.",
-   "urls": [],
-   "metrics": {
-    "likes": 1068,
-    "reposts": 137,
-    "replies": 78,
-    "quotes": 15
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZixd6paYAEHApI.jpg",
-     "width": 1170,
-     "height": 1274
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZixfXsa8AANftu.jpg",
-     "width": 857,
-     "height": 1200
-    }
-   ],
-   "ref": {
-    "id": "2132649926555570249",
-    "author_id": "358834522",
-    "username": "tslaming",
-    "name": "Ming",
-    "created_at": "2026-12-15T01:32:19.000Z",
-    "conversation_id": "2132649926555570249",
-    "quote": {
-     "id": "2132615448730509378",
-     "author_id": "44196397",
-     "username": "elonmusk",
-     "name": "Elon Musk",
-     "created_at": "2026-12-14T23:15:19.000Z",
-     "text": "Almost no one has done the very basic calculations that clearly show a massive power efficiency win for electric vehicles, EVEN IF the whole grid is powered by hydrocarbons!\n\nThis is because large, stationary electricity generators have far higher thermal efficiency than combustion engine cars.",
-     "conversation_id": "2132615448730509378"
-    }
-   }
-  },
-  {
-   "id": "2132862348041859243",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T15:36:25.000Z",
-   "lang": "en",
-   "conversation_id": "2132862348041859243",
-   "url": "https://x.com/elonmusk/status/2132862348041859243",
-   "kind": "repost",
-   "text": "This chart documents one of the most surprising things I know about history: average incomes in the United States — a country at the technological frontier for the last 150 years — have grown at a remarkably steady rate.\n\nI have plotted incomes on a logarithmic axis, on which a constant growth rate appears as a straight line. As you can see, US GDP per capita has rarely been far from it.\n\nThink about some of the changes during these 150 years:\n\n— In 1870, half of US workers were still employed in agriculture. Since then, the share has declined to less than 2%.\n— Thomas Edison had not yet invented his light bulb. The decades that followed saw the rise of electricity, the car industry, antibiotics, radio, television, air travel, computers, and the Internet.\n— Working hours declined from 3,100 to about 1,800 hours per worker each year.\n— The average years of schooling tripled, from 4 to 13 years.\n— Life expectancy doubled, from 40 to almost 80 years, and the median age rose from 20 to almost 39 years.\n— Social spending increased from less than 1% of GDP to about 20%.\n— The Civil War and slavery had ended just five years earlier. In the time since, there were two world wars, the Great Depression, and several pandemics.\n\nAnd through all of this, average incomes kept growing at a steady rate of about 1.7% per year.\n\nThings are different in countries that catch up economically. In 1960, the average income in South Korea was just one-twelfth of the US. Since then, it has grown by 5.4% per year on average. Catch-up growth is faster because a country that is behind can adopt technologies that already exist elsewhere. The US could not do this: at the frontier, it had to invent new technologies to grow.\n\nOlder US data suggested that the average growth rate was close to 2% per year. But the latest revision of the historical data indicates that the US was already richer in the past than previously thought, which implies slower growth since then. My chart is based on this latest data.\n\nA growth rate of 1.7% sounds small, but over 150 years it adds up: the average American is now 13 times richer than in 1870.\n\n[This is my latest Data Insight from @OurWorldInData]",
-   "urls": [],
-   "metrics": {
-    "likes": 4060,
-    "reposts": 553,
-    "replies": 314,
-    "quotes": 112
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZluzPhXwAA6dgm.jpg",
-     "width": 1350,
-     "height": 1400
-    }
-   ],
-   "ref": {
-    "id": "2132857853736087671",
-    "author_id": "610659001",
-    "username": "MaxCRoser",
-    "name": "Max Roser",
-    "created_at": "2026-12-15T15:18:33.000Z",
-    "conversation_id": "2132857853736087671"
-   }
-  },
-  {
-   "id": "2132862173076709765",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T15:35:43.000Z",
-   "lang": "en",
-   "conversation_id": "2132862173076709765",
-   "url": "https://x.com/elonmusk/status/2132862173076709765",
-   "kind": "repost",
-   "text": "BREAKING: Elon Musk was seated next to First Lady Melania Trump, President Donald Trump and Chinese President Xi Jinping at tonight’s G20 dinner at Mar-a-Lago.",
-   "urls": [],
-   "metrics": {
-    "likes": 14017,
-    "reposts": 2344,
-    "replies": 629,
-    "quotes": 126
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2132733180088111104/vid/avc1/720x1280/dQK-LivG2owewpzQ.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132733180088111104/img/QGgowQCCJGw7TfIv.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2132733180088111104/vid/avc1/320x568/wdJMpLYgzIfxs5Hy.mp4",
-       "w": 320,
-       "h": 568,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132733180088111104/vid/avc1/480x852/1llKpFuNFA7RpoqA.mp4",
-       "w": 480,
-       "h": 852,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132733180088111104/vid/avc1/720x1280/dQK-LivG2owewpzQ.mp4",
-       "w": 720,
-       "h": 1280,
-       "br": 2176000
-      }
-     ],
-     "width": 720,
-     "height": 1280,
-     "duration_ms": 14166
-    }
-   ],
-   "ref": {
-    "id": "2132742180116807824",
-    "author_id": "1389913567671975937",
-    "username": "cb_doge",
-    "name": "DogeDesigner",
-    "created_at": "2026-12-15T07:38:54.000Z",
-    "conversation_id": "2132742180116807824"
-   }
-  },
-  {
-   "id": "2132862090352247122",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T15:35:23.000Z",
-   "lang": "en",
-   "conversation_id": "2132862090352247122",
-   "url": "https://x.com/elonmusk/status/2132862090352247122",
-   "kind": "quote",
-   "text": "The simulation is especially fond of certain numbers 😂",
-   "urls": [],
-   "metrics": {
-    "likes": 15415,
-    "reposts": 1648,
-    "replies": 1973,
-    "quotes": 270
-   },
-   "ref": {
-    "id": "2132785291685437921",
-    "author_id": "3511430425",
-    "username": "fermatslibrary",
-    "name": "Fermat's Library",
-    "created_at": "2026-12-15T10:30:13.000Z",
-    "text": "One of the questions that puzzled Wolfgang Pauli throughout his life was why the fine-structure constant is almost exactly 1/137. In December 1958 he was hospitalized in Zurich and asked his visiting assistant: \"Did you see the room number?\" It was 137. Pauli died in that room on December 15, 1958.",
-    "media": [
-     {
-      "type": "photo",
-      "url": "https://pbs.twimg.com/media/HZks68QWsAAdF3Q.jpg",
-      "width": 1792,
-      "height": 1006
-     }
-    ],
-    "conversation_id": "2132785291685437921"
-   }
-  },
-  {
-   "id": "2132858537365893407",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T15:21:16.000Z",
-   "lang": "en",
-   "conversation_id": "2132858537365893407",
-   "url": "https://x.com/elonmusk/status/2132858537365893407",
-   "kind": "repost",
-   "text": "Mac mini is now being assembled in Houston!",
-   "urls": [],
-   "metrics": {
-    "likes": 50659,
-    "reposts": 2496,
-    "replies": 1158,
-    "quotes": 512
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZlCEyeXQAA0zxX.jpg",
-     "width": 3840,
-     "height": 2560,
-     "alt": "Aerial view of the Mac mini factory in Houston, Texas."
-    }
-   ],
-   "ref": {
-    "id": "2132809326272323693",
-    "author_id": "2067675948074582016",
-    "username": "johnternus",
-    "name": "John Ternus",
-    "created_at": "2026-12-15T12:05:43.000Z",
-    "conversation_id": "2132809326272323693"
-   }
-  },
-  {
-   "id": "2132858486782349534",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T15:21:04.000Z",
-   "lang": "en",
-   "conversation_id": "2132858486782349534",
-   "url": "https://x.com/elonmusk/status/2132858486782349534",
-   "kind": "repost",
-   "text": "A grooming gang victim tells her story on LBC\n\n\"The only man the Police arrested was my Dad\"\n\nThe Police literally arrested Dad's for trying to stop their daughters being raped\n\nI have no words",
-   "urls": [],
-   "metrics": {
-    "likes": 16868,
-    "reposts": 5340,
-    "replies": 322,
-    "quotes": 135
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2132780353681084416/vid/avc1/1920x1080/NGY7L8L9mrDbu_tI.mp4?tag=16",
-     "poster": "https://pbs.twimg.com/media/HZkohPDW0AAzKxG.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2132780353681084416/vid/avc1/480x270/D0UmlmhpRPGA0e2p.mp4?tag=16",
-       "w": 480,
-       "h": 270,
-       "br": 288000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132780353681084416/vid/avc1/640x360/9p-YFZvBp9kZgm2i.mp4?tag=16",
-       "w": 640,
-       "h": 360,
-       "br": 832000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132780353681084416/vid/avc1/1280x720/8PrKymHAFWhtLZ6I.mp4?tag=16",
-       "w": 1280,
-       "h": 720,
-       "br": 2176000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132780353681084416/vid/avc1/1920x1080/NGY7L8L9mrDbu_tI.mp4?tag=16",
-       "w": 1920,
-       "h": 1080,
-       "br": 10368000
-      }
-     ],
-     "width": 1920,
-     "height": 1080,
-     "duration_ms": 77930
-    }
-   ],
-   "ref": {
-    "id": "2132785520728002811",
-    "author_id": "1722014154322575360",
-    "username": "BasilTheGreat",
-    "name": "Basil the Great",
-    "created_at": "2026-12-15T10:31:08.000Z",
-    "conversation_id": "2132785520728002811"
-   }
-  },
-  {
-   "id": "2132729718835425443",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T06:49:23.000Z",
-   "lang": "en",
-   "conversation_id": "2132729718835425443",
-   "url": "https://x.com/elonmusk/status/2132729718835425443",
-   "kind": "quote",
-   "text": "Make and manage apps with Grok @Bot",
-   "urls": [],
-   "metrics": {
-    "likes": 11316,
-    "reposts": 1166,
-    "replies": 1637,
-    "quotes": 178
-   },
-   "ref": {
-    "id": "2132582066567123369",
-    "author_id": "2085838061347217408",
-    "username": "bot",
-    "name": "Grok Bot",
-    "created_at": "2026-12-14T21:02:40.000Z",
-    "text": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in.",
-    "media": [
-     {
-      "type": "video",
-      "url": "https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/1920x1080/XcYLBJhZf4SOnE3p.mp4",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132581378818486272/img/8462_46vS1zVVGrS.jpg",
-      "variants": [
-       {
-        "url": "https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/480x270/0LlFz1U8q18HN00y.mp4",
-        "w": 480,
-        "h": 270,
-        "br": 256000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/640x360/qlP8co5F7pyC4y5a.mp4",
-        "w": 640,
-        "h": 360,
-        "br": 832000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/1280x720/XF0KJ_1Yuzbohow9.mp4",
-        "w": 1280,
-        "h": 720,
-        "br": 2176000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2132581378818486272/vid/avc1/1920x1080/XcYLBJhZf4SOnE3p.mp4",
-        "w": 1920,
-        "h": 1080,
-        "br": 10368000
-       }
-      ],
-      "width": 1920,
-      "height": 1080,
-      "duration_ms": 23400
-     }
-    ],
-    "conversation_id": "2132582066567123369"
-   }
-  },
-  {
-   "id": "2132729236146577832",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T06:47:28.000Z",
-   "lang": "en",
-   "conversation_id": "2132729236146577832",
-   "url": "https://x.com/elonmusk/status/2132729236146577832",
-   "kind": "repost",
-   "text": "Remember when the left was saying that Elon Musk could solve world hunger with just six billion of his dollars? 😂\n\nWarren Buffet just left behind $160 billion. Haven’t seen a single person on the left outraged that Buffet didn’t put in his will to solve world hunger.\n\nThat money will end up funding all the left’s pet projects so they couldn’t care less about “feeding the hungry” with it.",
-   "urls": [],
-   "metrics": {
-    "likes": 25926,
-    "reposts": 4191,
-    "replies": 496,
-    "quotes": 114
-   },
-   "ref": {
-    "id": "2132680637324653020",
-    "author_id": "1394680198705123329",
-    "username": "mazemoore",
-    "name": "MAZE",
-    "created_at": "2026-12-15T03:34:21.000Z",
-    "conversation_id": "2132680637324653020"
-   }
-  },
-  {
-   "id": "2132723624620720302",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T06:25:10.000Z",
-   "lang": "en",
-   "conversation_id": "2132723624620720302",
-   "url": "https://x.com/elonmusk/status/2132723624620720302",
-   "kind": "repost",
-   "text": "Elon Musk at TED in 2013, when asked  \"most American electricity comes from burning fossil fuels, so how does plugging in an electric car help?\n\nElon said even with the exact same fuel, the electric car still wins.\n\n\"If you take, say, natural gas, which is the most prevalent hydrocarbon source fuel, if you burn that in a modern General Electric natural gas turbine, you'll get about 60% efficiency. If you put that same fuel in a combustion engine car, you get about 20% efficiency.\"\n\nThe reason is scale. A power plant doesn't have to fit under a hood. \"You can afford to have something that weighs a lot more, is voluminous, and you can take the waste heat and run a steam turbine to generate a secondary power source.\"\n\nHis conclusion: \"Even after you've taken transmission losses into account and everything, even using the same source fuel, you're at least twice as better off charging an electric car.\"",
-   "urls": [],
-   "metrics": {
-    "likes": 2303,
-    "reposts": 280,
-    "replies": 132,
-    "quotes": 26
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2132622710446739456/vid/avc1/1280x720/mjaLx78nsT6VrnmR.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132622710446739456/img/SvjdxoGeomU0lby3.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2132622710446739456/vid/avc1/480x270/siwXGlBaCGLXQWLv.mp4",
-       "w": 480,
-       "h": 270,
-       "br": 256000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132622710446739456/vid/avc1/640x360/MmHKsXBlwNJxG78p.mp4",
-       "w": 640,
-       "h": 360,
-       "br": 832000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132622710446739456/vid/avc1/1280x720/mjaLx78nsT6VrnmR.mp4",
-       "w": 1280,
-       "h": 720,
-       "br": 2176000
-      }
-     ],
-     "width": 1280,
-     "height": 720,
-     "duration_ms": 44332
-    }
-   ],
-   "ref": {
-    "id": "2132623610582077714",
-    "author_id": "1600295791",
-    "username": "Dogetothemoon",
-    "name": "Doge Tipping",
-    "created_at": "2026-12-14T23:47:45.000Z",
-    "conversation_id": "2132623610582077714",
-    "quote": {
-     "id": "2132615448730509378",
-     "author_id": "44196397",
-     "username": "elonmusk",
-     "name": "Elon Musk",
-     "created_at": "2026-12-14T23:15:19.000Z",
-     "text": "Almost no one has done the very basic calculations that clearly show a massive power efficiency win for electric vehicles, EVEN IF the whole grid is powered by hydrocarbons!\n\nThis is because large, stationary electricity generators have far higher thermal efficiency than combustion engine cars.",
-     "conversation_id": "2132615448730509378"
-    }
-   }
-  },
-  {
-   "id": "2132722149278326870",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T06:19:19.000Z",
-   "lang": "en",
-   "conversation_id": "2132722149278326870",
-   "url": "https://x.com/elonmusk/status/2132722149278326870",
-   "kind": "repost",
-   "text": "UNBELIEVABLE WHAT LOS ANGELES IS TURNING INTO.\n\nFour armed men kicked down the bedroom door at The Killers guitarist Dave Keuning's Brentwood home Friday night while his wife Emilie was inside with their baby girl, Odette. Knowing she couldn't fight off four gunmen, she tucked her daughter tight against her chest and jumped straight out of a second story window, taking the entire impact on her feet and ankles before rolling onto her back so the baby wouldn't take a single hit.\n\nEmilie confirmed she still can't walk from the fall, yet somehow miraculously, their little girl is completely unharmed. Meanwhile, the crew fled in a Dodge Charger and LAPD still hasn't made a single arrest.",
-   "urls": [],
-   "metrics": {
-    "likes": 41928,
-    "reposts": 6266,
-    "replies": 2667,
-    "quotes": 393
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZdistRWkAARnJU.jpg",
-     "width": 1752,
-     "height": 2264
-    }
-   ],
-   "ref": {
-    "id": "2132281479811985884",
-    "author_id": "1357557488531501057",
-    "username": "DesireeAmerica4",
-    "name": "Desiree",
-    "created_at": "2026-12-14T01:08:15.000Z",
-    "conversation_id": "2132281479811985884"
-   }
-  },
-  {
-   "id": "2132721820797161501",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T06:18:00.000Z",
-   "lang": "en",
-   "conversation_id": "2132704658200432788",
-   "url": "https://x.com/elonmusk/status/2132721820797161501",
-   "reply_to": {
-    "id": "2132704658200432788",
-    "username": "wholemars"
-   },
-   "kind": "reply",
-   "text": "@wholemars Widescale Cybercab rollout must be breaking his brain",
-   "urls": [],
-   "metrics": {
-    "likes": 6428,
-    "reposts": 319,
-    "replies": 357,
-    "quotes": 32
-   }
-  },
-  {
-   "id": "2132720282880131556",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T06:11:54.000Z",
-   "lang": "in",
-   "conversation_id": "2132534897655115897",
-   "url": "https://x.com/elonmusk/status/2132720282880131556",
-   "reply_to": {
-    "id": "2132534897655115897",
-    "username": "growing_daniel"
-   },
-   "kind": "reply",
-   "text": "@growing_daniel Banger",
-   "urls": [],
-   "metrics": {
-    "likes": 4888,
-    "reposts": 129,
-    "replies": 191,
-    "quotes": 9
-   }
-  },
-  {
-   "id": "2132720265662488823",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T06:11:50.000Z",
-   "lang": "en",
-   "conversation_id": "2132720265662488823",
-   "url": "https://x.com/elonmusk/status/2132720265662488823",
-   "kind": "repost",
-   "text": "From the before times",
-   "urls": [],
-   "metrics": {
-    "likes": 7534,
-    "reposts": 280,
-    "replies": 157,
-    "quotes": 11
-   },
-   "ref": {
-    "id": "2132534897655115897",
-    "author_id": "1457558434044203013",
-    "username": "growing_daniel",
-    "name": "Daniel",
-    "created_at": "2026-12-14T17:55:14.000Z",
-    "conversation_id": "2132534897655115897",
-    "quote": {
-     "id": "2132302304749731842",
-     "author_id": "1355945100216573952",
-     "username": "dogeofficialceo",
-     "name": "Sir Doge of the Coin ⚔️",
-     "created_at": "2026-12-14T02:31:00.000Z",
-     "text": "Throwback to when Elon Musk bought Twitter and, amid rumours of mass layoffs, two guys named “Rahul Ligma” and “Daniel Johnson” showed up outside Twitter HQ with cardboard boxes, convincing the legacy media they’d just been fired.\n\nOne of the greatest trolls of all time. 😂",
-     "media": [
-      {
-       "type": "video",
-       "url": "https://video.twimg.com/amplify_video/2132302195437756416/vid/avc1/1280x720/a6blWnu64dh0V8Hb.mp4",
-       "poster": "https://pbs.twimg.com/amplify_video_thumb/2132302195437756416/img/AXYjmQbpdm7QkFc5.jpg",
-       "variants": [
-        {
-         "url": "https://video.twimg.com/amplify_video/2132302195437756416/vid/avc1/480x270/s0Qa4YB3ckyoWLBZ.mp4",
-         "w": 480,
-         "h": 270,
-         "br": 256000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2132302195437756416/vid/avc1/640x360/XQ0Em7nGI1Rj1UB-.mp4",
-         "w": 640,
-         "h": 360,
-         "br": 832000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2132302195437756416/vid/avc1/1280x720/a6blWnu64dh0V8Hb.mp4",
-         "w": 1280,
-         "h": 720,
-         "br": 2176000
-        }
-       ],
-       "width": 1280,
-       "height": 720,
-       "duration_ms": 168158
-      }
-     ],
-     "conversation_id": "2132302304749731842"
-    }
-   }
-  },
-  {
-   "id": "2132716968897634747",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T05:58:44.000Z",
-   "lang": "en",
-   "conversation_id": "2132716968897634747",
-   "url": "https://x.com/elonmusk/status/2132716968897634747",
-   "kind": "quote",
-   "text": "True",
-   "urls": [],
-   "metrics": {
-    "likes": 8032,
-    "reposts": 902,
-    "replies": 958,
-    "quotes": 92
-   },
-   "ref": {
-    "id": "2132658056253034825",
-    "author_id": "1650509966388731904",
-    "username": "anabology",
-    "name": "anabology",
-    "created_at": "2026-12-15T02:04:38.000Z",
-    "text": "This is actually a singularity indicator\n\nAs agents do more work, what do most people do while the agents are working?\n\nOpen X",
-    "conversation_id": "2132658056253034825",
-    "quote": {
-     "id": "2128909705645101132",
-     "author_id": "64844802",
-     "username": "a16z",
-     "name": "a16z",
-     "created_at": "2026-12-04T17:50:01.000Z",
-     "text": "X is the only big social app Americans are spending way more time on this year\n\nTime spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
-     "media": [
-      {
-       "type": "photo",
-       "url": "https://pbs.twimg.com/media/HYtoGHUbUAAcy3n.jpg",
-       "width": 2000,
-       "height": 1377
-      }
-     ],
-     "conversation_id": "2128909705645101132"
-    }
-   }
-  },
-  {
-   "id": "2132715371727831079",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T05:52:23.000Z",
-   "lang": "und",
-   "conversation_id": "2132589864595886547",
-   "url": "https://x.com/elonmusk/status/2132715371727831079",
-   "reply_to": {
-    "id": "2132589864595886547",
-    "username": "peterjhasson"
-   },
-   "kind": "reply",
-   "text": "@peterjhasson Hmm",
-   "urls": [],
-   "metrics": {
-    "likes": 1625,
-    "reposts": 82,
-    "replies": 170,
-    "quotes": 9
-   }
-  },
-  {
-   "id": "2132715359912292726",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T05:52:20.000Z",
-   "lang": "en",
-   "conversation_id": "2132715359912292726",
-   "url": "https://x.com/elonmusk/status/2132715359912292726",
-   "kind": "repost",
-   "text": "🚨🚨🚨\n\"The anti-data-center movement is a Communist plot sounds like something you might hear from an AI executive or read on Donald Trump's Truth Social feed. But it turns out to be partly true.\"",
-   "urls": [],
-   "metrics": {
-    "likes": 4528,
-    "reposts": 719,
-    "replies": 122,
-    "quotes": 51
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZh7BLzXAAAGl90.jpg",
-     "width": 1962,
-     "height": 890
-    }
-   ],
-   "ref": {
-    "id": "2132589864595886547",
-    "author_id": "2935489123",
-    "username": "peterjhasson",
-    "name": "Peter J. Hasson",
-    "created_at": "2026-12-14T21:33:39.000Z",
-    "conversation_id": "2132589864595886547",
-    "quote": {
-     "id": "2132502133383544968",
-     "author_id": "35773039",
-     "username": "TheAtlantic",
-     "name": "The Atlantic",
-     "created_at": "2026-12-14T15:45:03.000Z",
-     "text": "A Marxist-Leninist organization has played a role in dozens of movements opposing data centers across the U.S.—and seems to be operating in the interests of Beijing, @MarcNovicoff writes: https://www.theatlantic.com/politics/2026/12/ai-far-left-communists-oppose-data-centers/689757/?taid=6b200eff4cbad50001c923d0&utm_campaign=the-atlantic&utm_content=edit-promo&utm_medium=social&utm_source=twitter",
-     "conversation_id": "2132502133383544968"
-    }
-   }
-  },
-  {
-   "id": "2132711515870711960",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T05:37:03.000Z",
-   "lang": "en",
-   "conversation_id": "2132711515870711960",
-   "url": "https://x.com/elonmusk/status/2132711515870711960",
-   "kind": "repost",
-   "text": "On the fence?\nTesla has Grok (and now Grok Bots)\nSiri can take a permanent nap.\nWe ain’t the same.\n\n🎥 makeupgirlericakate on TikTok",
-   "urls": [],
-   "metrics": {
-    "likes": 1332,
-    "reposts": 159,
-    "replies": 78,
-    "quotes": 18
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2132473199652950017/vid/avc1/930x1888/jMzW0HM6K6aUUolE.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2132473199652950017/img/2roP-o1iub3WuG0V.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2132473199652950017/vid/avc1/320x648/w0J0dMXFb2Rg_ncd.mp4",
-       "w": 320,
-       "h": 648,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132473199652950017/vid/avc1/480x974/v7vTr8AmkYSQxIRJ.mp4",
-       "w": 480,
-       "h": 974,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132473199652950017/vid/avc1/720x1460/f1tPEYDAmIRbdCRS.mp4",
-       "w": 720,
-       "h": 1460,
-       "br": 2176000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2132473199652950017/vid/avc1/930x1888/jMzW0HM6K6aUUolE.mp4",
-       "w": 930,
-       "h": 1888,
-       "br": 10368000
-      }
-     ],
-     "width": 930,
-     "height": 1888,
-     "duration_ms": 36540
-    }
-   ],
-   "ref": {
-    "id": "2132473278707233072",
-    "author_id": "1832814184142397440",
-    "username": "Cyber_Trailer",
-    "name": "No Safe Words",
-    "created_at": "2026-12-14T13:50:23.000Z",
-    "conversation_id": "2132473278707233072"
-   }
-  },
-  {
-   "id": "2132705710786167284",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T05:13:59.000Z",
-   "lang": "en",
-   "conversation_id": "2132313369847996587",
-   "url": "https://x.com/elonmusk/status/2132705710786167284",
-   "reply_to": {
-    "id": "2132704872483143994",
-    "username": "VTchuiev"
-   },
-   "kind": "reply",
-   "text": "@VTchuiev @pathofexile I mostly agree, except you can’t play with friends in SSF",
-   "urls": [],
-   "metrics": {
-    "likes": 439,
-    "reposts": 43,
-    "replies": 90,
-    "quotes": 5
-   }
-  },
-  {
-   "id": "2132705171834810864",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-15T05:11:51.000Z",
-   "lang": "en",
-   "conversation_id": "2132705171834810864",
-   "url": "https://x.com/elonmusk/status/2132705171834810864",
-   "kind": "repost",
-   "text": "Interesting experience today taking Cybercab in Austin.\n\nIt was 5:30pm and Cybercab was charging me $13 to get to my destination.  I opened the Uber app, and it was charging $42 for the same ride (due to surge pricing).  Cybercab was 1/3 the price of Uber.\n\nOne the way back Uber's price dropped to $16 (for the same ride but reverse).  I ended up taking the same Cybercab back and it charged $9-10.\n\nThe Cybercab is just a great experience. I kicked back and listened to music from my linked Spotify account.  Got off and felt refreshed.\n\nCybercab is such a great product.  Can't wait to see its rollout in 2027.  Lots of people are going to love it.",
-   "urls": [],
-   "metrics": {
-    "likes": 7822,
-    "reposts": 645,
-    "replies": 245,
-    "quotes": 56
-   },
-   "ref": {
-    "id": "2132641019774857467",
-    "author_id": "29893444",
-    "username": "davelee",
-    "name": "Dave Lee",
-    "created_at": "2026-12-15T00:56:56.000Z",
-    "conversation_id": "2132641019774857467"
-   }
-  },
-  {
-   "id": "2132618568198201713",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-14T23:27:43.000Z",
-   "lang": "en",
-   "conversation_id": "2132313369847996587",
-   "url": "https://x.com/elonmusk/status/2132618568198201713",
-   "reply_to": {
-    "id": "2132313369847996587",
-    "username": "pathofexile"
-   },
-   "kind": "quote",
-   "text": "@pathofexile Would be helpful to guide users more clearly to the right choice. “Standard” sounds like the obvious choice, but is incorrect.",
-   "urls": [],
-   "metrics": {
-    "likes": 1778,
-    "reposts": 109,
-    "replies": 240,
-    "quotes": 17
-   },
-   "ref": {
-    "id": "2132415499506188351",
-    "author_id": "1181271641793400833",
-    "username": "dublerix",
-    "name": "Faruk",
-    "created_at": "2026-12-14T10:00:48.000Z",
-    "text": "Path of Exile 2'de standart başladığımı farkettim (41 seviye kasmıştım)",
-    "media": [
-     {
-      "type": "animated_gif",
-      "url": "https://video.twimg.com/tweet_video/HZfclhcXwAAzQWk.mp4",
-      "poster": "https://pbs.twimg.com/tweet_video_thumb/HZfclhcXwAAzQWk.jpg",
-      "variants": [
-       {
-        "url": "https://video.twimg.com/tweet_video/HZfclhcXwAAzQWk.mp4",
-        "w": 334,
-        "h": 334,
-        "br": 0
-       }
-      ],
-      "width": 334,
-      "height": 334
-     }
-    ],
-    "conversation_id": "2132415499506188351"
-   }
-  },
-  {
-   "id": "2132618050448863713",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-14T23:25:40.000Z",
-   "lang": "en",
-   "conversation_id": "2132618050448863713",
-   "url": "https://x.com/elonmusk/status/2132618050448863713",
-   "kind": "repost",
-   "text": "Exactly!\n\nAutomotive engines have extremely constrained mass & volume compared to giant power plants.\n\nMoreover, cars cannot do secondary extraction of work by using the heat of the exhaust gas to drive a steam turbine, making it impossible to get anywhere near the Carnot limit.",
-   "urls": [],
-   "metrics": {
-    "likes": 6571,
-    "reposts": 447,
-    "replies": 515,
-    "quotes": 38
-   },
-   "ref": {
-    "id": "2132617939639546102",
-    "author_id": "44196397",
-    "username": "elonmusk",
-    "name": "Elon Musk",
-    "created_at": "2026-12-14T23:25:13.000Z",
-    "reply_to": {
-     "id": "2132615845629296960",
-     "username": "JessePeltan"
-    },
-    "conversation_id": "2132615448730509378"
-   }
-  },
-  {
-   "id": "2132617939639546102",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-14T23:25:13.000Z",
-   "lang": "en",
-   "conversation_id": "2132615448730509378",
-   "url": "https://x.com/elonmusk/status/2132617939639546102",
-   "reply_to": {
-    "id": "2132615845629296960",
-    "username": "JessePeltan"
-   },
-   "kind": "reply",
-   "text": "Exactly!\n\nAutomotive engines have extremely constrained mass & volume compared to giant power plants.\n\nMoreover, cars cannot do secondary extraction of work by using the heat of the exhaust gas to drive a steam turbine, making it impossible to get anywhere near the Carnot limit.",
-   "urls": [],
-   "metrics": {
-    "likes": 6571,
-    "reposts": 447,
-    "replies": 515,
-    "quotes": 38
-   }
-  },
-  {
-   "id": "2132615952642777309",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-14T23:17:19.000Z",
-   "lang": "en",
-   "conversation_id": "2132615952642777309",
-   "url": "https://x.com/elonmusk/status/2132615952642777309",
-   "kind": "repost",
-   "text": "Robotaxis need a daily charge with dependable, low capex, low opex infrastructure to deliver the lowest cost per mile.\n\nWe're building Robotaxi-only hubs that operate like a charging factory line with back-to-back sessions, while also maxing out charging at our cleaning and servicing facilities. Dedicated sites are key as we improve Robotaxi orchestration across our entire network.\n\nVertical integration from grid to charger to Robotaxi. Same talent, trusted tech, and utility & jurisdictional relationships that built the world's best EV charging network are building the backbone for Robotaxi.",
-   "urls": [],
-   "metrics": {
-    "likes": 5929,
-    "reposts": 517,
-    "replies": 231,
-    "quotes": 49
-   },
-   "ref": {
-    "id": "2132412419083231645",
-    "author_id": "946106088",
-    "username": "MdeZegher",
-    "name": "Max",
-    "created_at": "2026-12-14T09:48:33.000Z",
-    "conversation_id": "2132412419083231645",
-    "quote": {
-     "id": "2132411602976571520",
-     "author_id": "1346535293449428992",
-     "username": "TeslaCharging",
-     "name": "Tesla Charging",
-     "created_at": "2026-12-14T09:45:19.000Z",
-     "text": "New Private Supercharger: Austin, TX (24 stalls Robotaxi Only)",
-     "media": [
-      {
-       "type": "photo",
-       "url": "https://pbs.twimg.com/media/HZfY1AdWEAATwUG.jpg",
-       "width": 3023,
-       "height": 4031
-      }
-     ],
-     "conversation_id": "2132411602976571520"
-    }
    }
   }
  ]

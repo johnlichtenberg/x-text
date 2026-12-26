@@ -1,7 +1,29 @@
 {
  "id": "2026-12-p1",
- "updated_at": "2026-12-26T05:34:34Z",
+ "updated_at": "2026-12-26T08:36:04Z",
  "posts": [
+  {
+   "id": "2136701328810524687",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-26T05:51:09.000Z",
+   "lang": "en",
+   "conversation_id": "2136650024365031597",
+   "url": "https://x.com/elonmusk/status/2136701328810524687",
+   "reply_to": {
+    "id": "2136650024365031597"
+   },
+   "kind": "reply",
+   "text": "@jaredctate Not object oriented, just C",
+   "urls": [],
+   "metrics": {
+    "likes": 3524,
+    "reposts": 161,
+    "replies": 316,
+    "quotes": 68
+   }
+  },
   {
    "id": "2136686372417384622",
    "author_id": "44196397",
@@ -16990,84 +17012,6 @@
     "name": "Trump Accounts",
     "created_at": "2026-12-21T22:32:02.000Z",
     "conversation_id": "2135141269823197218"
-   }
-  },
-  {
-   "id": "2135148211815997891",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-21T22:59:37.000Z",
-   "lang": "en",
-   "conversation_id": "2135148211815997891",
-   "url": "https://x.com/elonmusk/status/2135148211815997891",
-   "kind": "repost",
-   "text": "We were maybe 2-3 decades late\n\nBut it's the ultimate science fiction dream that Starship is happening at the same time as AGI",
-   "urls": [],
-   "metrics": {
-    "likes": 2935,
-    "reposts": 177,
-    "replies": 70,
-    "quotes": 9
-   },
-   "ref": {
-    "id": "2135129951565394143",
-    "author_id": "143134601",
-    "username": "shaunmmaguire",
-    "name": "Shaun Maguire",
-    "created_at": "2026-12-21T21:47:03.000Z",
-    "conversation_id": "2135129951565394143",
-    "quote": {
-     "id": "2135128499014787518",
-     "author_id": "34743251",
-     "username": "SpaceX",
-     "name": "SpaceX",
-     "created_at": "2026-12-21T21:41:17.000Z",
-     "text": "Starship performs its orbital insertion burn and is now orbiting Earth",
-     "media": [
-      {
-       "type": "video",
-       "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/3840x2160/brN0CdEOnyL9ppUK.mp4",
-       "poster": "https://pbs.twimg.com/amplify_video_thumb/2135128424544903168/img/6qh306v0zu2tI4NN.jpg",
-       "variants": [
-        {
-         "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/480x270/yCAfkuJg_xqCRL3E.mp4",
-         "w": 480,
-         "h": 270,
-         "br": 256000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/640x360/YX7ADmogmuLgFtFf.mp4",
-         "w": 640,
-         "h": 360,
-         "br": 832000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/1280x720/36ZPG9pYDNQcL-gU.mp4",
-         "w": 1280,
-         "h": 720,
-         "br": 2176000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/1920x1080/yBdgV9C4vIP5dcOI.mp4",
-         "w": 1920,
-         "h": 1080,
-         "br": 10368000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/3840x2160/brN0CdEOnyL9ppUK.mp4",
-         "w": 3840,
-         "h": 2160,
-         "br": 25128000
-        }
-       ],
-       "width": 3840,
-       "height": 2160,
-       "duration_ms": 25470
-      }
-     ],
-     "conversation_id": "2135128499014787518"
-    }
    }
   }
  ]

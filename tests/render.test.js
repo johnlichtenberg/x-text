@@ -749,6 +749,31 @@ assertPreview(open([reply], [reply, parent, quotedArchiveCopy]), "filtered");
   ok(hiddenHtml.includes('aria-expanded="false"'), "variant media starts collapsed");
   assertNoX(hiddenHtml, "post with video variants");
 
+  // Full-screen photo viewer: the viewer URL asks the relay for the original size; inline photos keep the stored URL.
+  {
+    const RELAY = "https://x-text-relay.johnlichtenberg.workers.dev/m/pbs/";
+    eq(R.photoFullURL(RELAY + "media/abc.jpg"), RELAY + "media/abc.jpg?name=orig", "viewer asks the relay for name=orig");
+    eq(R.photoFullURL(RELAY + "media/abc.png"), RELAY + "media/abc.png?name=orig", "png photos get name=orig too");
+    eq(R.photoFullURL(RELAY + "media/abc.jpg?format=jpg&name=small"), RELAY + "media/abc.jpg?format=jpg&name=orig", "a smaller stored size is replaced by orig");
+    eq(R.photoFullURL(RELAY + "media/abc.jpg?name=orig"), RELAY + "media/abc.jpg?name=orig", "orig stays orig");
+    eq(R.photoFullURL("https://pbs.twimg.com/media/abc.jpg"), "https://pbs.twimg.com/media/abc.jpg", "a non-relay URL is not rewritten");
+    eq(R.photoFullURL(RELAY + "tweet_video_thumb/abc.jpg"), RELAY + "tweet_video_thumb/abc.jpg", "video posters are not rewritten");
+    eq(R.photoFullURL(""), "", "empty src stays empty");
+    const hidden = R.renderList([P({ id: "891", username: "elonmusk", name: "Elon Musk", text: "pic",
+      media: [{ type: "photo", url: "https://pbs.twimg.com/media/abc.jpg", width: 3000, height: 2000 }] })], [], following);
+    ok(hidden.includes("Show photo") && !hidden.includes("<img") && !hidden.includes("workers.dev"), "photos stay hidden until tapped; no image before the tap");
+    ok(!hidden.includes("lightbox"), "no viewer markup before a photo is opened");
+    const src = fs.readFileSync(path.join(__dirname, "..", "app.js"), "utf8");
+    const clickAt = src.indexOf('closest(".media img")');
+    ok(clickAt > 0 && src.slice(clickAt, clickAt + 200).includes("stopPropagation()"), "photo clicks stop propagation so cards behind do not react");
+    const escAt = src.indexOf('e.key === "Escape" || e.key === "Esc"');
+    ok(escAt > 0 && src.slice(escAt, escAt + 160).includes("closeLightbox()"), "Escape closes the viewer");
+    ok(src.includes("if (t === el) closeLightbox();"), "backdrop click closes the viewer");
+    const css = fs.readFileSync(path.join(__dirname, "..", "style.css"), "utf8");
+    ok(css.includes(".media img.photo { cursor: zoom-in; }"), "revealed photos show a zoom-in cursor");
+    ok(css.includes(".lightbox .lb-img {") && css.slice(css.indexOf(".lightbox .lb-img {")).split("}")[0].includes("object-fit: contain;"), "viewer image uses object-fit contain");
+  }
+
   function eachMedia(node, fn) {
     if (!node || typeof node !== "object") return;
     if (Array.isArray(node)) { node.forEach((item) => eachMedia(item, fn)); return; }

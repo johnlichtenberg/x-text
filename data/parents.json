@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T06:14:09Z",
+ "updated_at": "2026-12-26T08:36:17Z",
  "posts": [
   {
    "id": "2128961147940319704",
@@ -13674,6 +13674,36 @@
     "quotes": 872
    },
    "conversation_id": "2136576027996364870"
+  },
+  {
+   "id": "2136650024365031597",
+   "username": "jaredctate",
+   "name": "Jared Tate ©️",
+   "created_at": "2026-12-26T02:27:17.000Z",
+   "lang": "en",
+   "url": "https://x.com/jaredctate/status/2136650024365031597",
+   "kind": "quote",
+   "text": "My man. C++ for the win. These python academics been slowing us down this whole time.\n\nOnce you go hyper efficient object oriented logic you don’t go back.",
+   "urls": [],
+   "metrics": {
+    "likes": 782,
+    "reposts": 29,
+    "replies": 39,
+    "quotes": 3
+   },
+   "ref": {
+    "id": "2136508265571721228",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T17:03:59.000Z",
+    "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.\n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+    "reply_to": {
+     "id": "2136222634945790377"
+    },
+    "conversation_id": "2136222634945790377"
+   },
+   "conversation_id": "2136650024365031597"
   }
  ],
  "missing": [

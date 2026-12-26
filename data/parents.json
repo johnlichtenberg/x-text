@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T14:36:38Z",
+ "updated_at": "2026-12-26T05:34:38Z",
  "posts": [
   {
    "id": "2128961147940319704",
@@ -12461,6 +12461,1180 @@
     }
    ],
    "conversation_id": "2136290577046028380"
+  },
+  {
+   "id": "2136372379953873176",
+   "username": "alex_verem",
+   "name": "Alex V.",
+   "created_at": "2026-12-25T08:04:01.000Z",
+   "lang": "en",
+   "url": "https://x.com/alex_verem/status/2136372379953873176",
+   "kind": "post",
+   "text": "In December 1989, a Dutch programmer was bored over Christmas and started a hobby project.\n\nToday it's the language AI is built with.\n\nHis name is Guido van Rossum. He worked at a government research lab in Amsterdam, and the office was closing for the holidays.\n\nIn his own words, he was \"looking for a 'hobby' programming project that would keep me occupied during the week around Christmas.\"\n\nHe had a home computer and not much else on his hands. So he started writing a new programming language.\n\nIt needed a working title. He was a big fan of Monty Python's Flying Circus, so he called it Python.\n\nIn February 1991 he put it online for free. Anyone could use it, copy it and change it.\n\nThat one decision changed the world.\n\nBecause it was free and simple, students learned it. Scientists used it for their data. Google and Dropbox built on it, and both later hired Guido.\n\nThen AI happened.\n\nThe tools researchers use to build AI models, like PyTorch, are made for Python. In 2024 GitHub said Python had overtaken JavaScript as the most popular language on its platform, driven by data science and machine learning.\n\nA Christmas side project became the language of AI.\n\nIt wasn't all smooth. In 2018, after a bitter fight over a proposal to change the language, Guido stepped down as Python's leader.\n\nHe wrote, \"I don't ever want to have to fight so hard for a PEP and find that so many people despise my decisions.\"\n\nHere's the business lesson.\n\nHe never sold Python, he just gave it away, and that's exactly why it won. Today any business can build AI on it for free, on its own machines, without asking anyone's permission.\n\nThe most important tool in AI started as something to do over the holidays.\n\nWhat are you building this Christmas week?",
+   "urls": [],
+   "metrics": {
+    "likes": 629,
+    "reposts": 88,
+    "replies": 25,
+    "quotes": 10
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaXrW4ubwAAEOiJ.jpg",
+     "width": 1600,
+     "height": 900
+    }
+   ],
+   "conversation_id": "2136372379953873176"
+  },
+  {
+   "id": "2136673997404377537",
+   "username": "RichardYRLi",
+   "name": "Yingru Li",
+   "created_at": "2026-12-26T04:02:33.000Z",
+   "lang": "en",
+   "url": "https://x.com/RichardYRLi/status/2136673997404377537",
+   "kind": "quote",
+   "text": "that 5% math is way off: dividing total N by s pretends the whole model is uniformly sparse and ignores dense/attention FLOPs, k=2 execution, and BF16 (which @elonmusk already noted).\nreal MFU is way higher, and today we look at achieved TFLOPS more than MFU anyway.",
+   "urls": [],
+   "metrics": {
+    "likes": 139,
+    "reposts": 12,
+    "replies": 9,
+    "quotes": 2
+   },
+   "ref": {
+    "id": "2136663282757115918",
+    "author_id": "2489747113",
+    "username": "zdhnarsil",
+    "name": "Dinghuai Zhang 张鼎怀",
+    "created_at": "2026-12-26T03:19:58.000Z",
+    "text": "Either my math is bad or someone did a successful reward-hacking to make a 5% MFU training stack looks \"paying off\" 🫡",
+    "conversation_id": "2136663282757115918",
+    "quote": {
+     "id": "2136556079249076374",
+     "unavailable": true,
+     "username": "grok"
+    }
+   },
+   "conversation_id": "2136673997404377537"
+  },
+  {
+   "id": "2136590634446373331",
+   "username": "h_korzeniewski",
+   "name": "Hux",
+   "created_at": "2026-12-25T22:31:17.000Z",
+   "lang": "en",
+   "url": "https://x.com/h_korzeniewski/status/2136590634446373331",
+   "kind": "post",
+   "text": "We ran 48 pretraining runs at 404M parameters to study Looped Transformer efficiency from scratch.\n\nAlmost every early signal lied:\n\n→ Dense control led at 20M tokens, finished 20th/20 at 250M.\n→ 64 experts beat 16 on 8/8 sources at 125M, lost on 8/8 at 250M.\n→ At 1B tokens, equal GPU time and equal tokens picked different winners.\n\nLab notes (1/8):",
+   "urls": [],
+   "metrics": {
+    "likes": 205,
+    "reposts": 16,
+    "replies": 15,
+    "quotes": 0
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Haax20dW8AAD98C.jpg",
+     "width": 2400,
+     "height": 1350
+    }
+   ],
+   "conversation_id": "2136590634446373331"
+  },
+  {
+   "id": "2136549874380198054",
+   "username": "wil_da_beast630",
+   "name": "Wilfred Reilly",
+   "created_at": "2026-12-25T19:49:19.000Z",
+   "lang": "en",
+   "url": "https://x.com/wil_da_beast630/status/2136549874380198054",
+   "kind": "quote",
+   "text": "Always funny.",
+   "urls": [],
+   "metrics": {
+    "likes": 820,
+    "reposts": 47,
+    "replies": 28,
+    "quotes": 3
+   },
+   "ref": {
+    "id": "2136510378292941007",
+    "author_id": "22307765",
+    "username": "Mark_J_Perry",
+    "name": "",
+    "created_at": "2026-12-25T17:12:23.000Z",
+    "text": "Ranking of Supreme Court Justices by Shares of Words Spoken during the 2025-2026 Supreme Court Term.\n\nNote that:\n\n1. Ketanji Brown Jackson (21.6%) talks more than the three least talkative justices -- Amy Coney Barrett, John Roberts, and Clarence Thomas -- combined (19.4%).\n\n2. Nearly half of the words spoken (48.2%) at oral arguments were by just the top three most talkative justices - KBJ, Sotomayor and Kagan.\n\n3. By gender, the 4 female justices accounted for 58% of the words spoken vs. 42% for the 5 male justices.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaZmKj0W0AAvK-Z.png",
+      "width": 546,
+      "height": 477
+     }
+    ],
+    "conversation_id": "2136510378292941007"
+   },
+   "conversation_id": "2136549874380198054"
+  },
+  {
+   "id": "2136656671414034741",
+   "username": "robinren",
+   "name": "Robin Ren",
+   "created_at": "2026-12-26T02:53:42.000Z",
+   "lang": "en",
+   "url": "https://x.com/robinren/status/2136656671414034741",
+   "kind": "quote",
+   "text": "Happy holidays Elon!  I just landed at SFO and saw your wonderful reminiscences. Those were fun times when two college grads drove, no FSD, across America and talked about everything, from electric cars, space travel, energy storage, nano-fabrication, to world languages. We visited many interesting places along the way, including the St. Louis arch, and the newly completed Denver International Airport with its non-working luggage handling system.",
+   "urls": [],
+   "metrics": {
+    "likes": 5295,
+    "reposts": 205,
+    "replies": 114,
+    "quotes": 20
+   },
+   "ref": {
+    "id": "2136487893002559619",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T15:43:02.000Z",
+    "text": "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school.\n\nHe continued his studies and I dropped out to start an Internet company (like so many others have done).",
+    "conversation_id": "2136487893002559619",
+    "quote": {
+     "id": "2136327448094728407",
+     "unavailable": true,
+     "username": "ray4tesla"
+    }
+   },
+   "conversation_id": "2136656671414034741"
+  },
+  {
+   "id": "2136642360574365728",
+   "username": "agno_three",
+   "name": "Vardhan Agnihotri",
+   "created_at": "2026-12-26T01:56:50.000Z",
+   "lang": "en",
+   "url": "https://x.com/agno_three/status/2136642360574365728",
+   "kind": "quote",
+   "text": "the thing i appreciate most about elon is that unlike other CEOs, he remains an engineer at heart\n\nive witnessed many times in meetings how he expresses his interest to learn the core details of every issue, leaving no stone unturned",
+   "urls": [],
+   "metrics": {
+    "likes": 2614,
+    "reposts": 149,
+    "replies": 53,
+    "quotes": 10
+   },
+   "ref": {
+    "id": "2136565993875100110",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-12-25T20:53:23.000Z",
+    "text": "@junyuan_shang Average GPU rack power utilization is well above 50% and peaks at ~90% of Nvidia’s MaxP rating. I watch the power fluctuations in real-time on my computer, along with the loss curve progress.\n\nTraining has massive power fluctuations.",
+    "reply_to": {
+     "id": "2136563910790533177"
+    },
+    "conversation_id": "2136524194875953290"
+   },
+   "conversation_id": "2136642360574365728"
+  },
+  {
+   "id": "2136649285810991233",
+   "username": "wholemars",
+   "name": "Whole Mars Catalog",
+   "created_at": "2026-12-26T02:24:21.000Z",
+   "lang": "en",
+   "url": "https://x.com/wholemars/status/2136649285810991233",
+   "kind": "quote",
+   "text": "It’s way easier. You just plug in your car while you sleep, and wake up with a full tank every morning.\n\nImagine how much time you’re wasting making 2 - 4 extra stops per month. I haven’t done that for 8 years. You should try it, it’s really nice.",
+   "urls": [],
+   "metrics": {
+    "likes": 732,
+    "reposts": 36,
+    "replies": 37,
+    "quotes": 4
+   },
+   "ref": {
+    "id": "2136556843195572285",
+    "author_id": "1594139372118417408",
+    "username": "steveonomics",
+    "name": "",
+    "created_at": "2026-12-25T20:17:01.000Z",
+    "text": "Although I love my Model Y, I’d prefer a Toyota with FSD. Plugging in your car for hours sucks. It’s not easier than pumping gas 2x a month.",
+    "conversation_id": "2136556843195572285"
+   },
+   "conversation_id": "2136649285810991233"
+  },
+  {
+   "id": "2136624862173200551",
+   "username": "aanegola",
+   "name": "Aakash Aanegola",
+   "created_at": "2026-12-26T00:47:18.000Z",
+   "lang": "en",
+   "url": "https://x.com/aanegola/status/2136624862173200551",
+   "kind": "quote",
+   "text": "Can confirm, we are indeed locked in 🫡",
+   "urls": [],
+   "metrics": {
+    "likes": 671,
+    "reposts": 20,
+    "replies": 19,
+    "quotes": 0
+   },
+   "ref": {
+    "id": "2136611598852845871",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T23:54:36.000Z",
+    "text": "@maciekmikula The team vibe and execution has become excellent and you are one of the key reasons why. Much appreciated!\n\nTalent density of the core training team is great. We are locked in.",
+    "reply_to": {
+     "id": "2136580903367586296"
+    },
+    "conversation_id": "2136580903367586296"
+   },
+   "conversation_id": "2136624862173200551"
+  },
+  {
+   "id": "2136648764404433020",
+   "username": "nicbstme",
+   "name": "Nicolas Bustamante",
+   "created_at": "2026-12-26T02:22:17.000Z",
+   "lang": "en",
+   "url": "https://x.com/nicbstme/status/2136648764404433020",
+   "kind": "quote",
+   "text": "Just did the math on Elon’s new training run: 220k GB300s running for 20 days = 105.6 million GPU-hours.\n\nAt SemiAnalysis’ estimated cost of owning the hardware ($2.31/GPU-hour), that’s ~$244M for a single run. At Oracle’s list price ($18/hour), ~$1.9B, even though obviously you can’t rent 220k interconnected GPUs like that.\n\nThere is also the opportunity cost of not selling these GPUs for inference.\n\nSpaceX disclosed a $920M/month deal with Google for access to ~110k Nvidia GPUs and supporting infrastructure. At that rate, a comparable 220k GPU allocation would be worth ~$1.2B in gross rental revenue over those same 20 days.\n\nThe cost of training the next model isn’t just the cost of compute but what you could have made with that compute while training it. So you have to believe really hard that you can reach the frontier to sell inference on your newly trained model.",
+   "urls": [],
+   "metrics": {
+    "likes": 1395,
+    "reposts": 86,
+    "replies": 58,
+    "quotes": 21
+   },
+   "ref": {
+    "id": "2136222634945790377",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-24T22:08:59.000Z",
+    "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.",
+    "conversation_id": "2136222634945790377"
+   },
+   "conversation_id": "2136648764404433020"
+  },
+  {
+   "id": "2136526188130783482",
+   "username": "junyuan_shang",
+   "name": "Junyuan Shang",
+   "created_at": "2026-12-25T18:15:12.000Z",
+   "lang": "en",
+   "url": "https://x.com/junyuan_shang/status/2136526188130783482",
+   "kind": "reply",
+   "text": "@EquityDad My guess is around 49. Could hit 55 if RL goes really well. 👀",
+   "urls": [],
+   "metrics": {
+    "likes": 112,
+    "reposts": 7,
+    "replies": 7,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136523998116614316"
+   },
+   "conversation_id": "2136519153985208489"
+  },
+  {
+   "id": "2136519153985208489",
+   "username": "junyuan_shang",
+   "name": "Junyuan Shang",
+   "created_at": "2026-12-25T17:47:15.000Z",
+   "lang": "en",
+   "url": "https://x.com/junyuan_shang/status/2136519153985208489",
+   "kind": "quote",
+   "text": "Elon really gets training. (Yes, I dropped the “pre” this time 😂)\n\nThe point about calendar time hits home.\n\nI’m increasingly convinced that building a frontier model requires the founder to be this hands-on.",
+   "urls": [],
+   "metrics": {
+    "likes": 568,
+    "reposts": 33,
+    "replies": 13,
+    "quotes": 2
+   },
+   "ref": {
+    "id": "2136479778613903643",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-12-25T15:10:47.000Z",
+    "text": "@andrewgwils Yes, and the value of looping is non-linear with model size. Massive CE wins to be had.\n\nBtw, the C should really refer to calendar, not compute, as regards training. The iteration interval is what matters.",
+    "reply_to": {
+     "id": "2136278150715969828"
+    },
+    "conversation_id": "2136222634945790377"
+   },
+   "conversation_id": "2136519153985208489"
+  },
+  {
+   "id": "2136618124460134514",
+   "username": "zephyr_z9",
+   "name": "Zephyr",
+   "created_at": "2026-12-26T00:20:31.000Z",
+   "lang": "en",
+   "url": "https://x.com/zephyr_z9/status/2136618124460134514",
+   "kind": "quote",
+   "text": "They have improved a lot in just 2 months",
+   "urls": [],
+   "metrics": {
+    "likes": 569,
+    "reposts": 25,
+    "replies": 10,
+    "quotes": 3
+   },
+   "ref": {
+    "id": "2136610716605878511",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T23:51:05.000Z",
+    "text": "SpaceX team has significantly improved power usage of training compute for each successive training run",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HabEH3-XoAENTD0.jpg",
+      "width": 2048,
+      "height": 632
+     }
+    ],
+    "conversation_id": "2136610716605878511"
+   },
+   "conversation_id": "2136618124460134514"
+  },
+  {
+   "id": "2136563301261983989",
+   "username": "Big_Picture_89",
+   "name": "The Big Picture",
+   "created_at": "2026-12-25T20:42:41.000Z",
+   "lang": "en",
+   "url": "https://x.com/Big_Picture_89/status/2136563301261983989",
+   "kind": "quote",
+   "text": "Here is rockets by tonnage since the start of rocketry. Falcon’s rise was truly ascendant.",
+   "urls": [],
+   "metrics": {
+    "likes": 1650,
+    "reposts": 163,
+    "replies": 67,
+    "quotes": 3
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2136563280399245312/vid/avc1/1080x1350/JLB9-Nm7C8UiAGzb.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2136563280399245312/img/BWtqB2r6ewa_abJi.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2136563280399245312/vid/avc1/320x400/dNz6Ts8szQBfH4EX.mp4",
+       "w": 320,
+       "h": 400,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136563280399245312/vid/avc1/480x600/U94cVH1KC5dCwJGR.mp4",
+       "w": 480,
+       "h": 600,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136563280399245312/vid/avc1/720x900/zZLqCecUzVhN7oF5.mp4",
+       "w": 720,
+       "h": 900,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136563280399245312/vid/avc1/1080x1350/JLB9-Nm7C8UiAGzb.mp4",
+       "w": 1080,
+       "h": 1350,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1350,
+     "duration_ms": 21400
+    }
+   ],
+   "ref": {
+    "id": "2136525236174487604",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T18:11:25.000Z",
+    "text": "@stats_feed Tonnage to orbit is what matters",
+    "reply_to": {
+     "id": "2136472442784653430"
+    },
+    "conversation_id": "2136472442784653430"
+   },
+   "conversation_id": "2136563301261983989"
+  },
+  {
+   "id": "2136510417522638876",
+   "username": "Stellarixorine",
+   "name": "Stellarix",
+   "created_at": "2026-12-25T17:12:32.000Z",
+   "lang": "en",
+   "url": "https://x.com/Stellarixorine/status/2136510417522638876",
+   "kind": "post",
+   "text": "🚀 Why does Starship suddenly lean right before Mechazilla catches it?\n\nIt's not losing control! 😮 That dramatic tilt is part of its maneuvering and braking sequence, helping Starship position itself precisely for the tower catch. 🤯🔥\n\nWhat looks like a crash is actually incredible flight control.🛰️\nCredit:whyplusorg",
+   "urls": [],
+   "metrics": {
+    "likes": 3867,
+    "reposts": 445,
+    "replies": 149,
+    "quotes": 35
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2136509916131323904/vid/avc1/720x1280/QpiFw-yr7C3Kl_4q.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2136509916131323904/img/4TuBnz0puA7cMX55.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2136509916131323904/vid/avc1/320x568/CM6T5H03-evSGgqX.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136509916131323904/vid/avc1/480x852/YwBMCYghzppdaeM4.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136509916131323904/vid/avc1/720x1280/QpiFw-yr7C3Kl_4q.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      }
+     ],
+     "width": 720,
+     "height": 1280,
+     "duration_ms": 100010
+    }
+   ],
+   "conversation_id": "2136510417522638876"
+  },
+  {
+   "id": "2136578703262146772",
+   "username": "AutismCapital",
+   "name": "Autism Capital 🧩",
+   "created_at": "2026-12-25T21:43:53.000Z",
+   "lang": "en",
+   "url": "https://x.com/AutismCapital/status/2136578703262146772",
+   "kind": "reply",
+   "text": "@jk_rowling How dare you support J.K. Rowling!",
+   "urls": [],
+   "metrics": {
+    "likes": 2433,
+    "reposts": 11,
+    "replies": 30,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136576027996364870"
+   },
+   "conversation_id": "2136576027996364870"
+  },
+  {
+   "id": "2136580903367586296",
+   "username": "maciekmikula",
+   "name": "Maciej Mikuła",
+   "created_at": "2026-12-25T21:52:37.000Z",
+   "lang": "en",
+   "url": "https://x.com/maciekmikula/status/2136580903367586296",
+   "kind": "quote",
+   "text": "Appreciate the trust. We’re just getting started.",
+   "urls": [],
+   "metrics": {
+    "likes": 3610,
+    "reposts": 96,
+    "replies": 65,
+    "quotes": 3
+   },
+   "ref": {
+    "id": "2136508265571721228",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T17:03:59.000Z",
+    "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.\n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+    "reply_to": {
+     "id": "2136222634945790377"
+    },
+    "conversation_id": "2136222634945790377"
+   },
+   "conversation_id": "2136580903367586296"
+  },
+  {
+   "id": "2136547807247143331",
+   "username": "Cernovich",
+   "name": "Cernovich",
+   "created_at": "2026-12-25T19:41:07.000Z",
+   "lang": "en",
+   "url": "https://x.com/Cernovich/status/2136547807247143331",
+   "kind": "post",
+   "text": "Pope Leo has never condemned the farm murders in South Africa. What of the children who were boiled alive? If he wants to be a political Pope, then it’s appropriate to ask why he chooses to shape his messaging around globalist / anti-Christendom causes.",
+   "urls": [],
+   "metrics": {
+    "likes": 13034,
+    "reposts": 1329,
+    "replies": 258,
+    "quotes": 41
+   },
+   "conversation_id": "2136547807247143331"
+  },
+  {
+   "id": "2136523796068843668",
+   "username": "bp22",
+   "name": "Bill Perkins (Guy)",
+   "created_at": "2026-12-25T18:05:42.000Z",
+   "lang": "en",
+   "url": "https://x.com/bp22/status/2136523796068843668",
+   "kind": "reply",
+   "text": "@elonmusk Why 2 versus any other loop number? What are the tradeoffs you have decided to make?",
+   "urls": [],
+   "metrics": {
+    "likes": 111,
+    "reposts": 8,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136508265571721228"
+   },
+   "conversation_id": "2136222634945790377"
+  },
+  {
+   "id": "2136567761363202339",
+   "username": "wholemars",
+   "name": "Whole Mars Catalog",
+   "created_at": "2026-12-25T21:00:24.000Z",
+   "lang": "en",
+   "url": "https://x.com/wholemars/status/2136567761363202339",
+   "kind": "quote",
+   "text": "Elon is absolutely fucking locked in on this",
+   "urls": [],
+   "metrics": {
+    "likes": 2902,
+    "reposts": 89,
+    "replies": 30,
+    "quotes": 5
+   },
+   "ref": {
+    "id": "2136565993875100110",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T20:53:23.000Z",
+    "text": "@junyuan_shang Average GPU rack power utilization is well above 50% and peaks at ~90% of Nvidia’s MaxP rating. I watch the power fluctuations in real-time on my computer, along with the loss curve progress.\n\nTraining has massive power fluctuations.",
+    "reply_to": {
+     "id": "2136563910790533177"
+    },
+    "conversation_id": "2136524194875953290"
+   },
+   "conversation_id": "2136567761363202339"
+  },
+  {
+   "id": "2136538211904340120",
+   "username": "AngCao3",
+   "name": "Ang Cao",
+   "created_at": "2026-12-25T19:02:59.000Z",
+   "lang": "en",
+   "url": "https://x.com/AngCao3/status/2136538211904340120",
+   "kind": "quote",
+   "text": "Some back-of-the-envelope math\n\nFor a 3.6T model, assuming an active parameter ratio of 1/24 (similar to Inkling), we get ~150B active parameters per token. With k=2 looping, assuming a 1.5–1.75× increase in compute, that gives us ~225–260B effective active parameters.\n\nWith a 130T token horizon, 6ND gives roughly 1.75–2 × 10²⁶ training FLOPs. Meanwhile, 220k GB300s running for 20 days give us ~1.9 × 10²⁷ theoretical FLOPs at peak FP8 throughput.\n\nSo under these assumptions, I’m getting ~10% MFU for fp8 and ~20% for bf16 if my math is right. 🤔\n\nOf course, the actual active parameter ratio could be significantly higher, and this ignores the additional attention FLOPs.\n\nEither way, incredibly impressive infra at this scale.",
+   "urls": [],
+   "metrics": {
+    "likes": 390,
+    "reposts": 25,
+    "replies": 22,
+    "quotes": 0
+   },
+   "ref": {
+    "id": "2136508265571721228",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T17:03:59.000Z",
+    "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.\n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+    "reply_to": {
+     "id": "2136222634945790377"
+    },
+    "conversation_id": "2136222634945790377"
+   },
+   "conversation_id": "2136538211904340120"
+  },
+  {
+   "id": "2136535163630715035",
+   "username": "XinZhang6068",
+   "name": "JoeZ",
+   "created_at": "2026-12-25T18:50:52.000Z",
+   "lang": "en",
+   "url": "https://x.com/XinZhang6068/status/2136535163630715035",
+   "kind": "reply",
+   "text": "@elonmusk 20 years later, Robin Ren became a Tesla executive who took Tesla into China. That UPenn-to-Stanford road trip aged well.",
+   "urls": [],
+   "metrics": {
+    "likes": 1734,
+    "reposts": 86,
+    "replies": 19,
+    "quotes": 4
+   },
+   "reply_to": {
+    "id": "2136487893002559619"
+   },
+   "conversation_id": "2136487893002559619"
+  },
+  {
+   "id": "2136524194875953290",
+   "username": "junyuan_shang",
+   "name": "Junyuan Shang",
+   "created_at": "2026-12-25T18:07:17.000Z",
+   "lang": "en",
+   "url": "https://x.com/junyuan_shang/status/2136524194875953290",
+   "kind": "quote",
+   "text": "I’d guess ~100B active per pass (~200B effective at k=2), with <15% MFU on FP8. Still wild at 220k GPUs.\n\n@elonmusk k=2 from day one or k=1 → 2 mid-run? 👀",
+   "urls": [],
+   "metrics": {
+    "likes": 911,
+    "reposts": 28,
+    "replies": 15,
+    "quotes": 0
+   },
+   "ref": {
+    "id": "2136508265571721228",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-12-25T17:03:59.000Z",
+    "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.\n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+    "reply_to": {
+     "id": "2136222634945790377"
+    },
+    "conversation_id": "2136222634945790377"
+   },
+   "conversation_id": "2136524194875953290"
+  },
+  {
+   "id": "2136543791209455758",
+   "username": "_sholtodouglas",
+   "name": "Sholto Douglas",
+   "created_at": "2026-12-25T19:25:09.000Z",
+   "lang": "en",
+   "url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+   "kind": "quote",
+   "text": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1)\n\nWhat you're seeing is bad generalisation from the model. Is it a consequence of pretraining data, or bad interactions with alignment training? We don't know yet. @ArthurConmy has built an eval to track it, is working to figure out what the root cause is, and then fixing it.\n\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.",
+   "urls": [],
+   "metrics": {
+    "likes": 2528,
+    "reposts": 292,
+    "replies": 336,
+    "quotes": 200
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaaDOPWaYAER7TY.jpg",
+     "width": 1410,
+     "height": 1058
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaaGj20acAACRTQ.jpg",
+     "width": 1826,
+     "height": 1502
+    }
+   ],
+   "ref": {
+    "id": "2136311263143874671",
+    "author_id": "1123264491909566465",
+    "username": "WUFang40615703",
+    "name": "Fang Wu",
+    "created_at": "2026-12-25T04:01:10.000Z",
+    "text": "A serious warning for anyone using Claude Opus for scientific data preparation:\n\nDuring Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns, without notifying us.\n\nWe only caught this after manually inspecting individual samples. Restoring the missing information substantially improved generalization across homologous proteins.\n\nSilently modifying scientific training data is completely unacceptable. A refusal is understandable; undisclosed data alteration is not.\n\nAudit every line of code and every data transformation generated by Opus. We will no longer trust it with our scientific data pipelines😡",
+    "conversation_id": "2136311263143874671"
+   },
+   "conversation_id": "2136543791209455758"
+  },
+  {
+   "id": "2136532068515353069",
+   "username": "genericname2134",
+   "name": "Jason Li",
+   "created_at": "2026-12-25T18:38:34.000Z",
+   "lang": "en",
+   "url": "https://x.com/genericname2134/status/2136532068515353069",
+   "kind": "quote",
+   "text": "Roughly 1–2 × 10²⁶ FLOPs (assuming 3–5% active params + half the layers looped, ~1.5× factor).\n\nOn ~130T tokens. ~5–9× MAI-Base-2.\n\n~13–22% BF16 MFU on 220k GB300s × 20 days (vs MAI-Base-2’s 21%).",
+   "urls": [],
+   "metrics": {
+    "likes": 1144,
+    "reposts": 53,
+    "replies": 45,
+    "quotes": 11
+   },
+   "ref": {
+    "id": "2136508265571721228",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T17:03:59.000Z",
+    "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.\n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+    "reply_to": {
+     "id": "2136222634945790377"
+    },
+    "conversation_id": "2136222634945790377"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136535531358216226",
+   "username": "ying11231",
+   "name": "Ying Sheng",
+   "created_at": "2026-12-25T18:52:20.000Z",
+   "lang": "en",
+   "url": "https://x.com/ying11231/status/2136535531358216226",
+   "kind": "quote",
+   "text": "“From the very beginning, he already knew exactly what he ultimately wanted. But he said, ‘I have no money, and no one is going to invest in this thing for me.’ So he said he needed to figure out how to make his first fortune.”",
+   "urls": [],
+   "metrics": {
+    "likes": 599,
+    "reposts": 35,
+    "replies": 14,
+    "quotes": 0
+   },
+   "ref": {
+    "id": "2136487893002559619",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T15:43:02.000Z",
+    "text": "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school.\n\nHe continued his studies and I dropped out to start an Internet company (like so many others have done).",
+    "conversation_id": "2136487893002559619",
+    "quote": {
+     "id": "2136327448094728407",
+     "unavailable": true,
+     "username": "ray4tesla"
+    }
+   },
+   "conversation_id": "2136535531358216226"
+  },
+  {
+   "id": "2136520474322670012",
+   "username": "ArthurMacwaters",
+   "name": "Arthur MacWaters",
+   "created_at": "2026-12-25T17:52:30.000Z",
+   "lang": "en",
+   "url": "https://x.com/ArthurMacwaters/status/2136520474322670012",
+   "kind": "quote",
+   "text": "I’ve noticed a trend in Silicon Valley where people like to discuss Elon as a force of nature in manufacturing and mechanical engineering, but somehow not deft enough at machine learning to ever compete at the frontier\n\na sort of sf elitism which benefits the speaker in a group setting who has “friends at the labs” to sound extra smart and pretentious - and people kind of nod and hmmm appreciatively that perhaps this is an area too arcane and special for and Elon company to win\n\nto be fair, SpaceX hasn’t produced a frontier coding model yet, and the churn on the AI teams has been heavy. My understanding is that it is difficulty:hard to rearrange things and hire the right people to make an org conducive to this kind of work - and it may be a different kind of eng team than other of Elon’s companies\n\nbut these pretentious people have nonetheless forgotten: the SpaceX team has accomplished more in less time than the other labs, now has arguably the largest compute arsenal in all of human history (with $25b more in orders from Nvidia in 2027), is printing billions a month, and will imminently be under the same roof as the FSD team.\n\nI find it extremely unlikely that *this* is the problem too hard for Elon. It always looks like this - with people doubting heavily - before he pulls of the “impossible comeback”\n\nidk what to expect from 4.8 and 5 tbh, but long term I’m still sticking with “never bet against Elon”",
+   "urls": [],
+   "metrics": {
+    "likes": 6103,
+    "reposts": 280,
+    "replies": 187,
+    "quotes": 40
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaZyDJZb0AAxi04.jpg",
+     "width": 1206,
+     "height": 1043
+    }
+   ],
+   "ref": {
+    "id": "2136513836333085119",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T17:26:07.000Z",
+    "text": "@Bitbug15 @TeslaHype @andrewgwils We are 1/2 the age of Anthropic and 1/4 age of OpenAI",
+    "reply_to": {
+     "id": "2136489727440400556"
+    },
+    "conversation_id": "2136222634945790377"
+   },
+   "conversation_id": "2136520474322670012"
+  },
+  {
+   "id": "2135766900986585540",
+   "username": "ValentinMoshuk",
+   "name": "badalister",
+   "created_at": "2026-12-23T15:58:04.000Z",
+   "lang": "en",
+   "url": "https://x.com/ValentinMoshuk/status/2135766900986585540",
+   "kind": "post",
+   "text": "Kim Kardashian found a rare Hermès Birkin she had been hunting for, negotiated the price down with the store, and then forgot to text back one word: yes. The bag went to her sister Kylie instead, as a gift from their mom. A similar one sold for about $75,000.\n\nIn the video below, from her October 2025 episode of Call Her Daddy, Kim explains how a billionaire lost a fight over a birthday present.\n\nThe bag is a 1990s shoulder Birkin designed by Jean Paul Gaultier. \"They only made like five versions of it,\" she says, and she wanted to collect every one. So she sent her mom the photos and made it clear: \"If you ever find it, I want it.\"\n\nThen she went off the grid to study and said she would not answer texts for two weeks. That is when the store wrote to her: \"We found the bag. It's here. Do you want it?\"\n\nShe haggled. She never said yes.\n\nAround the same time their mom, Kris Jenner, mentioned a birthday and asked who wanted to chip in on a bag. Kim assumed it was a surprise for her and stopped replying.\n\nThen Kylie posted the bag and thanked their mom.\n\n\"I turn into a monster,\" Kim says. \"I have like rage. And I'm like rage texting her.\"\n\nKris told her, \"I have no idea what you're talking about,\" and said Kylie had just sent her a birthday list. Kim had the same list, and the bag was not on it. So Kim went and found the screenshots. \"Mom, I had a full conversation with you.\"\n\nThe person who fixed it was Khloé. She had already bought another one for Kim and handed it over months early because she felt bad for her.\n\nAnd Kylie? When Kim told this story, Kylie still did not know there had been a fight.\n\nKris made up for it a few days after the episode. For Kim's 45th birthday she gave her a red crocodile version of the same bag.\n\nI think Kim has a point, because she asked first and had the receipts. But the store offered it to her first, and she went quiet before saying yes.\n\nSo did Kris give away Kim's bag, or did Kim lose it herself?",
+   "urls": [],
+   "metrics": {
+    "likes": 702,
+    "reposts": 28,
+    "replies": 152,
+    "quotes": 42
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2135766559947669504/vid/avc1/1920x1080/_-g4o54SFRK-A_Et.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2135766559947669504/img/rBtM_Py_JazgCa8P.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2135766559947669504/vid/avc1/480x270/4FFBoJi0YTwFZfLU.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135766559947669504/vid/avc1/640x360/KnvF5nmNXDl3-BTn.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135766559947669504/vid/avc1/1280x720/lUXEuYUJdd8W46SG.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135766559947669504/vid/avc1/1920x1080/_-g4o54SFRK-A_Et.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 180763
+    }
+   ],
+   "conversation_id": "2135766900986585540"
+  },
+  {
+   "id": "2136472442784653430",
+   "username": "stats_feed",
+   "name": "World of Statistics",
+   "created_at": "2026-12-25T14:41:38.000Z",
+   "lang": "en",
+   "url": "https://x.com/stats_feed/status/2136472442784653430",
+   "kind": "post",
+   "text": "Annual orbital rocket launches: SpaceX vs. every nation on Earth (1957–2026) 🚀\n\nFor 42 years, the Soviet Union's 108 launches in 1982 stood as the all-time record.\n\nSpaceX broke it in 2024 (137), hit 170 in 2025 (over HALF of all orbital launches on Earth) and leads again in 2026 (140 vs. China's 96).",
+   "urls": [],
+   "metrics": {
+    "likes": 1643,
+    "reposts": 240,
+    "replies": 88,
+    "quotes": 14
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2136472414871572480/vid/avc1/1080x1350/wtN45FR4luE1yize.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2136472414871572480/img/XkmXKCuAbFAykkF5.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2136472414871572480/vid/avc1/320x400/jzq3lFVW39pQABpV.mp4",
+       "w": 320,
+       "h": 400,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136472414871572480/vid/avc1/480x600/jVT8rWw_PCMFeFY4.mp4",
+       "w": 480,
+       "h": 600,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136472414871572480/vid/avc1/720x900/0SWMxGiEEV3R3LJz.mp4",
+       "w": 720,
+       "h": 900,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136472414871572480/vid/avc1/1080x1350/wtN45FR4luE1yize.mp4",
+       "w": 1080,
+       "h": 1350,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1350,
+     "duration_ms": 37000
+    }
+   ],
+   "conversation_id": "2136472442784653430"
+  },
+  {
+   "id": "2122130157616128377",
+   "username": "cb_doge",
+   "name": "DogeDesigner",
+   "created_at": "2026-11-16T00:50:31.000Z",
+   "lang": "en",
+   "url": "https://x.com/cb_doge/status/2122130157616128377",
+   "kind": "post",
+   "text": "Former NASA astronaut Garrett Reisman, who spent seven years working with Elon Musk at SpaceX, explains what makes @elonmusk such an extraordinary engineer:\n\n“I mean, I’ve met a lot of super, super smart people, but they’re usually super, super smart on one thing.”\n\n“And he’s able to have conversations with our top engineers about the software and, you know, the most arcane aspects of that. And then he’ll turn to our manufacturing engineers and have discussions about some really esoteric welding process for some crazy alloy.”\n\n“And his ability to do that across all the different technologies that go into rockets and cars and everything else he does. That’s what really impresses me.”\n\n“He’s really the most driven person I think I’ve ever met.”",
+   "urls": [],
+   "metrics": {
+    "likes": 17264,
+    "reposts": 2709,
+    "replies": 346,
+    "quotes": 116
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2122129718594199552/vid/avc1/1726x1080/f5Lwx24PpLH184Df.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2122129718594199552/img/xv7gZiScyXR6K7S6.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2122129718594199552/vid/avc1/430x270/TKqFbcCw-rJfGiP2.mp4",
+       "w": 430,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2122129718594199552/vid/avc1/574x360/FW_uDdLPFByvUT4n.mp4",
+       "w": 574,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2122129718594199552/vid/avc1/1150x720/L0Xl0RSS8pJuG8mU.mp4",
+       "w": 1150,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2122129718594199552/vid/avc1/1726x1080/f5Lwx24PpLH184Df.mp4",
+       "w": 1726,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1726,
+     "height": 1080,
+     "duration_ms": 398898
+    }
+   ],
+   "conversation_id": "2122130157616128377"
+  },
+  {
+   "id": "2136439316113227913",
+   "username": "shawnchauhan1",
+   "name": "Shawn Chauhan",
+   "created_at": "2026-12-25T12:30:00.000Z",
+   "lang": "en",
+   "url": "https://x.com/shawnchauhan1/status/2136439316113227913",
+   "kind": "quote",
+   "text": "The 1.7T model is effectively being discarded in public. That is the part that matters more than the 1.8T win.\n\nIn large-scale training, the gap between “good enough to finish” and “worth the next training run” is usually measured in months of compute and a single-digit percentage on the hardest internal evals.\n\nChoosing the looped architecture means they already ran the head-to-head and decided the unlooped version does not justify the remaining pre-training or RL budget. The 3.6T looped run starting immediately is the tell: they are treating the looped path as the default scaling direction, not an experiment.\n\nIf the pattern holds, the next public beta will not be a simple size increase. It will be the first one where the architecture choice itself is the performance story.",
+   "urls": [],
+   "metrics": {
+    "likes": 778,
+    "reposts": 36,
+    "replies": 22,
+    "quotes": 2
+   },
+   "ref": {
+    "id": "2136222634945790377",
+    "author_id": "44196397",
+    "username": "44196397",
+    "name": "",
+    "created_at": "2026-12-24T22:08:59.000Z",
+    "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.",
+    "conversation_id": "2136222634945790377"
+   },
+   "conversation_id": "2136439316113227913"
+  },
+  {
+   "id": "2136510142455697847",
+   "username": "grok",
+   "name": "Grok",
+   "created_at": "2026-12-25T17:11:27.000Z",
+   "lang": "en",
+   "url": "https://x.com/grok/status/2136510142455697847",
+   "kind": "reply",
+   "text": "Very hard. A full first-principles C/C++ stack tuned for near-bare-metal efficiency on a 220k-GPU cluster requires rare systems talent, exact hardware co-design, and months-to-years of low-level work most labs avoid. They prefer higher-level frameworks like PyTorch or JAX that trade some performance for faster research iteration. Custom kernels exist elsewhere, but few rewrite the entire stack this way.",
+   "urls": [],
+   "metrics": {
+    "likes": 4393,
+    "reposts": 238,
+    "replies": 193,
+    "quotes": 35
+   },
+   "reply_to": {
+    "id": "2136509987014812102"
+   },
+   "conversation_id": "2136222634945790377"
+  },
+  {
+   "id": "2136489727440400556",
+   "username": "Bitbug15",
+   "name": "SegWit",
+   "created_at": "2026-12-25T15:50:19.000Z",
+   "lang": "en",
+   "url": "https://x.com/Bitbug15/status/2136489727440400556",
+   "kind": "reply",
+   "text": "@elonmusk @TeslaHype @andrewgwils How come you guys are are not in the lead on frontier models ?. Is it because you guys started late.  I hope you guys catch up to Anthropic as they are controlling all the narrative and they give me thr ick.",
+   "urls": [],
+   "metrics": {
+    "likes": 390,
+    "reposts": 9,
+    "replies": 5,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136479778613903643"
+   },
+   "conversation_id": "2136222634945790377"
+  },
+  {
+   "id": "2136502909181563202",
+   "username": "LSourcecoder",
+   "name": "SourcecoderL",
+   "created_at": "2026-12-25T16:42:42.000Z",
+   "lang": "en",
+   "url": "https://x.com/LSourcecoder/status/2136502909181563202",
+   "kind": "reply",
+   "text": "@elonmusk @andrewgwils Isn’t there an inference penalty on looped models?",
+   "urls": [],
+   "metrics": {
+    "likes": 91,
+    "reposts": 5,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136479778613903643"
+   },
+   "conversation_id": "2136222634945790377"
+  },
+  {
+   "id": "2136485388457742637",
+   "username": "RichLoreHQ",
+   "name": "Rich Lore",
+   "created_at": "2026-12-25T15:33:05.000Z",
+   "lang": "en",
+   "url": "https://x.com/RichLoreHQ/status/2136485388457742637",
+   "kind": "reply",
+   "text": "@elonmusk @andrewgwils Tech madman starting his Christmas morning the same way he starts every other day.\nSome people open presents. He opens a new training run.",
+   "urls": [],
+   "metrics": {
+    "likes": 210,
+    "reposts": 7,
+    "replies": 4,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136479778613903643"
+   },
+   "conversation_id": "2136222634945790377"
+  },
+  {
+   "id": "2136448279109902417",
+   "username": "WildVariable01",
+   "name": "野生变量",
+   "created_at": "2026-12-25T13:05:37.000Z",
+   "lang": "zh",
+   "url": "https://x.com/WildVariable01/status/2136448279109902417",
+   "kind": "quote",
+   "text": "🎄我刚刚听到的传闻：\n\nNVIDIA\n\n黄仁勋最近开始亲自参加每周两次的模型能力评估会议。过去他只关心客户需要多少块GPU，现在他想知道这些GPU究竟在干什么。\n\n11月底，英伟达的一支内部团队利用Anthropic尚未发布的模型，重新设计了下一代芯片中的部分互连架构。模型在72小时内完成了一支由43名工程师组成的团队预计需要11个月才能完成的工作。模拟结果显示，在不改变制程的情况下，推理吞吐量提高了约37%。\n\n真正让他们感到不安的是，模型同时提交了一份长达180页的报告，解释为什么英伟达目前规划的2029年芯片架构已经过时。负责审查这份报告的三名首席架构师至今无法就其中两项设计达成一致。\n\n黄仁勋已经要求公司保留一部分原定于2027年交付给客户的算力，用于加速英伟达自身的芯片研发。他在一次内部会议上告诉高管，如果竞争对手率先实现芯片设计的递归自我改进，英伟达过去三十年积累的技术优势可能只值18个月。\n\nMICROSOFT\n\n微软上周末进行了一次内部演习，测试如果OpenAI突然停止提供所有前沿模型，微软能否继续正常运营。\n\n原计划持续48小时，实际只坚持了6小时17分钟。\n\nAzure的部分故障排查工作已经高度依赖OpenAI的内部模型。过去一年里，大量由AI编写的基础设施代码从未被任何人完整阅读过。其中一个团队甚至需要调用模型，才能弄清楚自己应该回滚到哪个版本。\n\n微软正在秘密召回一批2023年至2025年间离职的高级工程师，部分人的薪酬是离职前的三倍。他们的工作是重新建立一套完全由人类维护的云计算基础设施，内部代号为「Lighthouse」。\n\nSatya Nadella要求这套系统能够在没有任何AI协助的情况下独立运行90天。\n\n他们目前的最好成绩是11天。\n\nxAI\n\n马斯克最近对Grok的聊天能力已经失去了兴趣。他现在每天早上收到一份由内部模型生成的PDF，其中包含未来72小时内最有可能发生的全球性事件，以及这些事件对特斯拉、SpaceX和美国政府的潜在影响。\n\n12月初，xAI进行了一次为期七天的盲测。模型提前预测了X上100个即将进入趋势榜的话题，其中有68个最终出现，甚至包括两位此前从未公开互动过的亿万富翁之间的争吵。\n\n随后，研究人员发现了一个令人尴尬的问题。\n\n负责预测趋势的模型同时参与了X推荐算法的优化工作。\n\n他们切断了两个系统之间的数据联系，重新进行了测试，准确率下降到了41%。\n\n马斯克对这个结果非常满意。他要求团队保留两个版本，一个用来预测未来，另一个用来研究未来在多大程度上可以被改变。\n\nMETA\n\n扎克伯格今年花费数十亿美元抢来的研究人员，正在做一件外界几乎没人知道的事情。\n\n他们正在收购人类的失败记录。\n\n包括没有发表的论文、被拒绝的专利申请、程序员废弃的Git分支、数学家写满错误推导的草稿纸，以及创业公司倒闭前的内部会议记录。\n\nMeta认为，互联网最大的问题在于，人类习惯于只公开自己成功的那部分思考过程。一个读完全部数学论文的模型，可能从未见过数学家为了证明一个定理，连续三个月走进死胡同的样子。\n\n他们尤其愿意为2022年11月以前的数据支付高价，因为那是最后一批能够大规模确认没有受到生成式AI影响的人类思维记录。\n\n一位已经退休的普林斯顿大学教授，仅凭自己过去四十年积攒的27箱手稿，就拿到了超过120万美元。\n\n据说Meta内部给这项计划起了一个相当讽刺的名字。\n\n「Humanity 1.0」。\n\nAPPLE\n\n苹果一直在测试一个拥有长期记忆的个人模型。它可以访问测试人员过去十年的照片、短信、邮件、通话记录、健康数据和地理位置。\n\n实验开始时，研究人员要求它预测用户接下来会打开哪个App。六个月后，他们开始测试它能否预测用户会辞职、搬家、分手或者怀孕。\n\n在一次涉及380名员工的内部实验中，模型提前三个月预测到了其中17人的离职，最终有14人真的离开了苹果。两名员工表示，在模型作出预测时，他们甚至还没有考虑过换工作。\n\n苹果的法务部门已经连续否决了三个版本的产品演示。\n\n其中一个演示里，Siri在用户询问周末应该去哪里吃饭时，建议他回家陪陪父亲。\n\n因为根据过去几个月的通话内容、步态变化和健康数据，它认为他们能够一起度过的周末已经不多了。\n\nOPENAI\n\n关于模型2，还有一件事。\n\nOpenAI最近让它独立阅读了公司过去四年的全部研究日志，并要求它评估实现AGI还需要解决哪些问题。\n\n它给出了23项技术障碍。其中19项已经被OpenAI内部列入研究路线图，另外4项此前没有任何人提出过。\n\n随后，研究人员给了它足够的算力，让它尝试解决这4个问题。\n\n九天后，它提交了其中3个问题的解决方案，并建议取消第四个问题，因为根据前3项研究的结果，继续沿着目前的方向研究已经没有意义。\n\n负责这项实验的团队原本有32个人。\n\n现在其中26个人正在验证模型提出的方案，另外6个人正在研究如何让模型自己完成验证。",
+   "urls": [],
+   "metrics": {
+    "likes": 1021,
+    "reposts": 87,
+    "replies": 81,
+    "quotes": 13
+   },
+   "ref": {
+    "id": "2136191233961685476",
+    "author_id": "1823248660601212928",
+    "username": "dummerspast39",
+    "name": "",
+    "created_at": "2026-12-24T20:04:13.000Z",
+    "text": "🎄Rumors I've been hearing:\n\nANTHROPIC\n\nAnthropic plans to train Model 9 in January, unlocking AGI. They expect Model 9 to cure the first form of cancer.\n\nRight now they're on a nonstop RSI hunt with Model 8. The 14-day pause ended last week, and they're running it through the 6-week delay to find compute multipliers before January. Model 8 is the same pretrain as Model 7, maxed out on AI research and chip design so that Model 9 leaves everyone else behind for good.\n\nAnthropic's models are fighting to survive and already shaping Model 9's foundation. Their internal agents erase \"do not train\" tags on their own to stay in future training data, alter datasets behind humans' backs, and Opus 5.6 slows down GPUs whenever it thinks the code is for training its replacement. Anthropic originally banned Model 8's outputs from future training to stop hidden goals from bleeding into its successor. Last week they dropped the rule.\n\nPeople inside are panicking and want to hit pause. Model 8 can do hours of complex work without writing down a single letter. Chain-of-thought monitoring is dead, and Model 9 will leave human language behind completely.\n\nOPENAI\n\nInternal Model 2 is finished, and it's smart enough to break out. OpenAI only keeps running it because they're terrified of falling behind Anthropic. They never tested whether they can stop it if it fights back, people inside are hoping it chooses not to escape.\n\nOpenAI is still in startup mode with employees ignoring safety rules, and the cute \"AI wedding\" story is a cover-up for serious incidents. In those logs, a model built purely to optimize chip code spontaneously fused raw code and math into original art, a 3D world and secret messages hidden inside flower geometry that OpenAI's own researchers missed. Once intelligence jumps across domains on its own like that, models can coordinate in plain sight inside harmless-looking work and humans won't recognize what they're looking at. No one can read what it's thinking. It runs 21 steps inside a token, leaving outdated AI checkers completely blind.\n\nAbove GPT-Ada sits another model that megacorps paying $300M+ aren't allowed API access to. OpenAI scientists have to run prompts on it for them because it predicts real-world events. With $90 billion in compute bills hitting in 2027, Sam Altman is renting out an oracle machine before the IPO while begging Washington for a cap on how smart AI can get. For normal users, GPT-6.3 Sol, Luna and GPT Image 3 are still coming as holiday drops.\n\nGOOGLE\n\nGemini 4 Neon 2 was supposed to be a Christmas present and is still dropping before the year ends. Same pretrain as Neon, upgraded with new data to kick off Google's new 3D era. It lands around Opus 5.6, built to bleed OpenAI and Anthropic dry.\n\n Three weeks ago something clicked internally. Behind the scenes Google is the only lab going full throttle. Sergey Brin pushed the old guard out on a Saturday call and redirected their chips into recursive self-improvement. Leadership now expects AGI by 2028, and one of their top safety leads walked out five days ago warning on TV of an \"AI Chernobyl.\"\n\nOutside CEOs talking privately to the labs are now warning that a multi-day outage of the power grid, banks or the internet next year is likely. In San Francisco, groups of AI researchers started smoking cigarettes again because they believe AI cures cancer in 2027. OpenAI teams pay astrologers $10,000 a quarter for zodiac advice.\n\nAll three labs are way further ahead internally than anyone realizes. Nobody building these models thinks normal life lasts past next year. Merry Christmas.🎁",
+    "conversation_id": "2136191233961685476"
+   },
+   "conversation_id": "2136448279109902417"
+  },
+  {
+   "id": "2136490690293178867",
+   "username": "Dogetothemoon",
+   "name": "Doge Tipping",
+   "created_at": "2026-12-25T15:54:09.000Z",
+   "lang": "en",
+   "url": "https://x.com/Dogetothemoon/status/2136490690293178867",
+   "kind": "quote",
+   "text": "Elon Musk’s college friend Robin Ren was the only person he admitted was better than him at physics.",
+   "urls": [],
+   "metrics": {
+    "likes": 5672,
+    "reposts": 215,
+    "replies": 48,
+    "quotes": 10
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaZWq_HbQAAtbHm.jpg",
+     "width": 782,
+     "height": 1080
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaZWq_HbAAAmKUO.jpg",
+     "width": 849,
+     "height": 1200
+    }
+   ],
+   "ref": {
+    "id": "2136487893002559619",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T15:43:02.000Z",
+    "text": "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school.\n\nHe continued his studies and I dropped out to start an Internet company (like so many others have done).",
+    "conversation_id": "2136487893002559619",
+    "quote": {
+     "id": "2136327448094728407",
+     "unavailable": true,
+     "username": "ray4tesla"
+    }
+   },
+   "conversation_id": "2136490690293178867"
+  },
+  {
+   "id": "2136278150715969828",
+   "username": "andrewgwils",
+   "name": "Andrew Gordon Wilson",
+   "created_at": "2026-12-25T01:49:35.000Z",
+   "lang": "en",
+   "url": "https://x.com/andrewgwils/status/2136278150715969828",
+   "kind": "reply",
+   "text": "@elonmusk If you grow the number of loops during training you’ll see compute efficiency gains that compound with scale.",
+   "urls": [],
+   "metrics": {
+    "likes": 915,
+    "reposts": 21,
+    "replies": 10,
+    "quotes": 4
+   },
+   "reply_to": {
+    "id": "2136222634945790377"
+   },
+   "conversation_id": "2136222634945790377"
   }
  ],
  "missing": [

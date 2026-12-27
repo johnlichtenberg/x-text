@@ -1,7 +1,1014 @@
 {
  "id": "2026-12-p5",
- "updated_at": "2026-12-26T08:36:04Z",
+ "updated_at": "2026-12-27T01:29:57Z",
  "posts": [
+  {
+   "id": "2128956336528585197",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T20:55:19.000Z",
+   "lang": "en",
+   "conversation_id": "2128956336528585197",
+   "url": "https://x.com/elonmusk/status/2128956336528585197",
+   "kind": "repost",
+   "text": "Several new quality-of-life updates for Grok Bot: adjust speaking speed, better usage breakdown, gesture directly on images, and more.\n\nWe know that little moments of delight matter lots in a tool you use every day. We want Bot to be a product you love.\n\nWhat improvements should we ship next? What annoys you about Bot?",
+   "urls": [],
+   "metrics": {
+    "likes": 1171,
+    "reposts": 105,
+    "replies": 141,
+    "quotes": 8
+   },
+   "ref": {
+    "id": "2128955813611864110",
+    "author_id": "2755860644",
+    "username": "mntruell",
+    "name": "Michael Truell",
+    "created_at": "2026-12-04T20:53:14.000Z",
+    "conversation_id": "2128955813611864110",
+    "quote": {
+     "id": "2128928386970255681",
+     "author_id": "2085838061347217408",
+     "username": "bot",
+     "name": "Grok Bot",
+     "created_at": "2026-12-04T19:04:15.000Z",
+     "text": "A few quality-of-life updates to Grok Bot.\n\nGrok Bot can now make calls from your own phone number.",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/1920x1080/rU5F4LdCK6Vg_IRG.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2128911451700301824/img/-SzgFYQOz58vHFjR.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/480x270/iqX0Yk5TcMhmPrC5.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/640x360/l0Yduk_tLUaqgElP.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/1280x720/GOL-wciQk8miZbwJ.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/1920x1080/rU5F4LdCK6Vg_IRG.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        }
+       ],
+       "width": 1920,
+       "height": 1080,
+       "duration_ms": 23966
+      }
+     ],
+     "conversation_id": "2128928386970255681"
+    }
+   }
+  },
+  {
+   "id": "2128947003908382800",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T20:18:14.000Z",
+   "lang": "en",
+   "conversation_id": "2128947003908382800",
+   "url": "https://x.com/elonmusk/status/2128947003908382800",
+   "kind": "quote",
+   "text": "Cool",
+   "urls": [],
+   "metrics": {
+    "likes": 4596,
+    "reposts": 535,
+    "replies": 686,
+    "quotes": 46
+   },
+   "ref": {
+    "id": "2128942460063957061",
+    "author_id": "64844802",
+    "username": "a16z",
+    "name": "a16z",
+    "created_at": "2026-12-04T20:00:10.000Z",
+    "text": "The X surge is going global too\n\nTime spent per user since January, ex-US:\n- X up about 20%\n- Instagram up about 5%\n- TikTok, YouTube, and Reddit down\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYuF4rAbIAAEiNh.jpg",
+      "width": 2000,
+      "height": 1362
+     }
+    ],
+    "conversation_id": "2128942460063957061",
+    "quote": {
+     "id": "2128909705645101132",
+     "author_id": "64844802",
+     "username": "a16z",
+     "name": "a16z",
+     "created_at": "2026-12-04T17:50:01.000Z",
+     "text": "X is the only big social app Americans are spending way more time on this year\n\nTime spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HYtoGHUbUAAcy3n.jpg",
+       "width": 2000,
+       "height": 1377
+      }
+     ],
+     "conversation_id": "2128909705645101132"
+    }
+   }
+  },
+  {
+   "id": "2128946825306730596",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T20:17:31.000Z",
+   "lang": "en",
+   "conversation_id": "2128898261113262198",
+   "url": "https://x.com/elonmusk/status/2128946825306730596",
+   "reply_to": {
+    "id": "2128898261113262198",
+    "username": "joroulette"
+   },
+   "kind": "reply",
+   "text": "@joroulette @DavidJeans2 Interesting",
+   "urls": [],
+   "metrics": {
+    "likes": 3301,
+    "reposts": 162,
+    "replies": 295,
+    "quotes": 24
+   }
+  },
+  {
+   "id": "2128944699956461746",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T20:09:05.000Z",
+   "lang": "en",
+   "conversation_id": "2128944699956461746",
+   "url": "https://x.com/elonmusk/status/2128944699956461746",
+   "kind": "repost",
+   "text": "Grok @bot can actually place the call then connect to your cell to finish the call and you can hand it back.\n\nIt’s actually incredible for dealing with companies with terrible customer service.",
+   "urls": [],
+   "metrics": {
+    "likes": 1310,
+    "reposts": 106,
+    "replies": 103,
+    "quotes": 14
+   },
+   "ref": {
+    "id": "2128940746946248930",
+    "author_id": "240504013",
+    "username": "KatieMiller",
+    "name": "Katie Miller",
+    "created_at": "2026-12-04T19:53:22.000Z",
+    "conversation_id": "2128940746946248930",
+    "quote": {
+     "id": "2128937885139124481",
+     "author_id": "1261335549215989760",
+     "username": "Polymarket",
+     "name": "Polymarket",
+     "created_at": "2026-12-04T19:42:00.000Z",
+     "text": "JUST IN: Grok Bot can now make phone calls on your behalf using your own phone number.",
+     "conversation_id": "2128937885139124481"
+    }
+   }
+  },
+  {
+   "id": "2128930197344825539",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T19:11:27.000Z",
+   "lang": "en",
+   "conversation_id": "2128930197344825539",
+   "url": "https://x.com/elonmusk/status/2128930197344825539",
+   "kind": "repost",
+   "text": "Falcon 9 launches the @MDA_space – MDA CHORUS mission to orbit from Florida",
+   "urls": [],
+   "metrics": {
+    "likes": 4912,
+    "reposts": 600,
+    "replies": 264,
+    "quotes": 81
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYtRiUyWoAAR03w.jpg",
+     "width": 840,
+     "height": 1200
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYtRiUnWQAI6a6_.jpg",
+     "width": 2000,
+     "height": 3000
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYtRiUwWQAE0KSS.jpg",
+     "width": 840,
+     "height": 1200
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYtRiWrWQAMMIMQ.jpg",
+     "width": 2000,
+     "height": 3000
+    }
+   ],
+   "ref": {
+    "id": "2128885257378099676",
+    "author_id": "34743251",
+    "username": "SpaceX",
+    "name": "SpaceX",
+    "created_at": "2026-12-04T16:12:52.000Z",
+    "conversation_id": "2128885257378099676"
+   }
+  },
+  {
+   "id": "2128930081397510319",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T19:10:59.000Z",
+   "lang": "en",
+   "conversation_id": "2128930081397510319",
+   "url": "https://x.com/elonmusk/status/2128930081397510319",
+   "kind": "quote",
+   "text": "𝕏 keeps reaching new all-time highs of usage!",
+   "urls": [],
+   "metrics": {
+    "likes": 15167,
+    "reposts": 1662,
+    "replies": 1862,
+    "quotes": 268
+   },
+   "ref": {
+    "id": "2128909705645101132",
+    "author_id": "64844802",
+    "username": "a16z",
+    "name": "a16z",
+    "created_at": "2026-12-04T17:50:01.000Z",
+    "text": "X is the only big social app Americans are spending way more time on this year\n\nTime spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYtoGHUbUAAcy3n.jpg",
+      "width": 2000,
+      "height": 1377
+     }
+    ],
+    "conversation_id": "2128909705645101132"
+   }
+  },
+  {
+   "id": "2128924861137658213",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T18:50:15.000Z",
+   "lang": "en",
+   "conversation_id": "2128916132216381467",
+   "url": "https://x.com/elonmusk/status/2128924861137658213",
+   "reply_to": {
+    "id": "2128916132216381467",
+    "username": "XFreeze"
+   },
+   "kind": "reply",
+   "text": "@XFreeze Groan",
+   "urls": [],
+   "metrics": {
+    "likes": 9566,
+    "reposts": 243,
+    "replies": 417,
+    "quotes": 11
+   }
+  },
+  {
+   "id": "2128922502881509634",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T18:40:52.000Z",
+   "lang": "en",
+   "conversation_id": "2128858502319984986",
+   "url": "https://x.com/elonmusk/status/2128922502881509634",
+   "reply_to": {
+    "id": "2128858502319984986",
+    "username": "XFreeze"
+   },
+   "kind": "reply",
+   "text": "@XFreeze Much appreciated",
+   "urls": [],
+   "metrics": {
+    "likes": 5245,
+    "reposts": 162,
+    "replies": 166,
+    "quotes": 7
+   }
+  },
+  {
+   "id": "2128922481830384048",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T18:40:47.000Z",
+   "lang": "en",
+   "conversation_id": "2128922481830384048",
+   "url": "https://x.com/elonmusk/status/2128922481830384048",
+   "kind": "repost",
+   "text": "France’s Transport Minister endorses Tesla’s FSD technology, highlighting its massive potential to make European roads safer 🇫🇷",
+   "urls": [],
+   "metrics": {
+    "likes": 3589,
+    "reposts": 268,
+    "replies": 93,
+    "quotes": 16
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYs5hbObIAAL645.jpg",
+     "width": 2560,
+     "height": 1280
+    }
+   ],
+   "ref": {
+    "id": "2128858502319984986",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-12-04T14:26:33.000Z",
+    "conversation_id": "2128858502319984986"
+   }
+  },
+  {
+   "id": "2128922449806831673",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T18:40:40.000Z",
+   "lang": "en",
+   "conversation_id": "2128602307164332196",
+   "url": "https://x.com/elonmusk/status/2128922449806831673",
+   "reply_to": {
+    "id": "2128602307164332196",
+    "username": "wholemars"
+   },
+   "kind": "reply",
+   "text": "@wholemars One day, there will be Cybertruck V2 made using SI and Optimus that can be highly customized per owner.\n\nDoesn’t get cooler than that.",
+   "urls": [],
+   "metrics": {
+    "likes": 20534,
+    "reposts": 1195,
+    "replies": 1680,
+    "quotes": 345
+   }
+  },
+  {
+   "id": "2128910549874589937",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T17:53:22.000Z",
+   "lang": "en",
+   "conversation_id": "2128889287940653295",
+   "url": "https://x.com/elonmusk/status/2128910549874589937",
+   "reply_to": {
+    "id": "2128889287940653295",
+    "username": "Jason"
+   },
+   "kind": "reply",
+   "text": "@Jason @BillGates I’m happy to join if he does 😜",
+   "urls": [],
+   "metrics": {
+    "likes": 27690,
+    "reposts": 776,
+    "replies": 1116,
+    "quotes": 117
+   }
+  },
+  {
+   "id": "2128910304473960936",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T17:52:24.000Z",
+   "lang": "en",
+   "conversation_id": "2128910304473960936",
+   "url": "https://x.com/elonmusk/status/2128910304473960936",
+   "kind": "repost",
+   "text": "Liftoff!",
+   "urls": [],
+   "metrics": {
+    "likes": 9279,
+    "reposts": 973,
+    "replies": 357,
+    "quotes": 92
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128835716058685440/vid/avc1/3840x2160/AVLORV6Houj5f4oQ.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128835716058685440/img/PZKm8q2Rt15Jo0yI.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128835716058685440/vid/avc1/480x270/HeCt2dG03vOfiZDp.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128835716058685440/vid/avc1/640x360/79y0SzxYYSY60HLP.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128835716058685440/vid/avc1/1280x720/PKJMPVidFrUe5sSB.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128835716058685440/vid/avc1/1920x1080/Ja5r_omLpguAYXfW.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128835716058685440/vid/avc1/3840x2160/AVLORV6Houj5f4oQ.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 19410
+    }
+   ],
+   "ref": {
+    "id": "2128835783201001503",
+    "author_id": "34743251",
+    "username": "SpaceX",
+    "name": "SpaceX",
+    "created_at": "2026-12-04T12:56:17.000Z",
+    "conversation_id": "2128835783201001503"
+   }
+  },
+  {
+   "id": "2128901764053184548",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T17:18:28.000Z",
+   "lang": "en",
+   "conversation_id": "2128901764053184548",
+   "url": "https://x.com/elonmusk/status/2128901764053184548",
+   "kind": "repost",
+   "text": "BREAKING: Louisiana official praises SpaceX for putting schools and public services first.\n\nA local official says funding for schools, the sheriff and parish needs was at the forefront of SpaceX’s negotiations.\n\nSpaceX’s $20 MILLION payment has already been distributed in Vermilion Parish:\n\n• $8.8 million to parish government\n• $7.8 million to the School Board\n• Nearly $2 million to the Sheriff’s Office\n• Additional funding for the harbor, freshwater district and assessor.\n\nAnother $25 MILLION is due December 31, beginning annual payments that increase 2% each year.\n\nSpaceX is backing its Louisiana investment with real support for local families.",
+   "urls": [],
+   "metrics": {
+    "likes": 3176,
+    "reposts": 563,
+    "replies": 152,
+    "quotes": 38
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128841995850498048/vid/avc1/1126x618/ke-QF0FdT0izWwya.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128841995850498048/img/Cpc2mn8KfB9BgKaV.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128841995850498048/vid/avc1/490x270/UBvrKJSfyMUX1NiU.mp4",
+       "w": 490,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128841995850498048/vid/avc1/654x360/2DOrKAMHSFkhyHhJ.mp4",
+       "w": 654,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128841995850498048/vid/avc1/1126x618/ke-QF0FdT0izWwya.mp4",
+       "w": 1126,
+       "h": 618,
+       "br": 2176000
+      }
+     ],
+     "width": 1126,
+     "height": 618,
+     "duration_ms": 159801
+    }
+   ],
+   "ref": {
+    "id": "2128842096866218450",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-12-04T13:21:22.000Z",
+    "conversation_id": "2128842096866218450"
+   }
+  },
+  {
+   "id": "2128887760329093162",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T16:22:49.000Z",
+   "lang": "en",
+   "conversation_id": "2128887760329093162",
+   "url": "https://x.com/elonmusk/status/2128887760329093162",
+   "kind": "repost",
+   "text": "From 160 seconds to 59 - Casting shop tour at Giga Berlin with @ckuehmann",
+   "urls": [],
+   "metrics": {
+    "likes": 3718,
+    "reposts": 402,
+    "replies": 117,
+    "quotes": 42
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128868272749551616/vid/avc1/3840x2160/rO_jN5tNXAXjE9ZX.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128868272749551616/img/wX8fE-aGnLSRoGBn.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128868272749551616/vid/avc1/480x270/ZNLdcQcU7JBVCMzm.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128868272749551616/vid/avc1/640x360/Z1IfKx5vt_yKYAc6.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128868272749551616/vid/avc1/1280x720/TJiiVk4yIwXDV2sz.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128868272749551616/vid/avc1/1920x1080/sVxEhHAJ59flu-Oi.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128868272749551616/vid/avc1/3840x2160/rO_jN5tNXAXjE9ZX.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 171038
+    }
+   ],
+   "ref": {
+    "id": "2128869143386398720",
+    "author_id": "1715438862460194816",
+    "username": "gigafactories",
+    "name": "Tesla Manufacturing",
+    "created_at": "2026-12-04T15:08:50.000Z",
+    "conversation_id": "2128869143386398720"
+   }
+  },
+  {
+   "id": "2128798065846817220",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T10:26:24.000Z",
+   "lang": "en",
+   "conversation_id": "2128798065846817220",
+   "url": "https://x.com/elonmusk/status/2128798065846817220",
+   "kind": "quote",
+   "text": "Just ask Grok",
+   "urls": [],
+   "metrics": {
+    "likes": 7022,
+    "reposts": 892,
+    "replies": 1332,
+    "quotes": 127
+   },
+   "ref": {
+    "id": "2128794139806327109",
+    "author_id": "1720665183188922368",
+    "username": "grok",
+    "name": "Grok",
+    "created_at": "2026-12-04T10:10:48.000Z",
+    "text": "P-256 (NIST secp256r1) is a common elliptic curve for TLS, ECDH, and ECDSA. Schneier reported a reliable source saying it is \"broken\"—crypto jargon for weaker than its expected ~128-bit security, not necessarily practically crackable today. No public attack details exist. The NSA advisory flags non-P-384/P-521 curves amid AI-related discoveries, but officials state no immediate widespread threat. Bitcoin uses secp256k1 instead and is unaffected. Other systems remain safe for now.",
+    "reply_to": {
+     "id": "2128794021489168413"
+    },
+    "conversation_id": "2128763958567809379"
+   }
+  },
+  {
+   "id": "2128797556394119474",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T10:24:23.000Z",
+   "lang": "en",
+   "conversation_id": "2128797556394119474",
+   "url": "https://x.com/elonmusk/status/2128797556394119474",
+   "kind": "repost",
+   "text": "A guess: the new result is a way to run Shor's algorithm (or a variant) efficiently on classical computers, so all non-PQ crypto is at risk.  RSA, elliptic curves, and DH are all breakable if you can run Shor.",
+   "urls": [],
+   "metrics": {
+    "likes": 1914,
+    "reposts": 177,
+    "replies": 102,
+    "quotes": 31
+   },
+   "ref": {
+    "id": "2128580966876623163",
+    "author_id": "14081052",
+    "username": "tlbtlbtlb",
+    "name": "Trevor Blackwell",
+    "created_at": "2026-12-03T20:03:44.000Z",
+    "conversation_id": "2128580966876623163"
+   }
+  },
+  {
+   "id": "2128796949528838610",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T10:21:58.000Z",
+   "lang": "qme",
+   "conversation_id": "2128381823898337691",
+   "url": "https://x.com/elonmusk/status/2128796949528838610",
+   "reply_to": {
+    "id": "2128381823898337691",
+    "username": "eastdakota"
+   },
+   "kind": "reply",
+   "text": "@eastdakota 🎯",
+   "urls": [],
+   "metrics": {
+    "likes": 2556,
+    "reposts": 140,
+    "replies": 231,
+    "quotes": 8
+   }
+  },
+  {
+   "id": "2128796926552199578",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T10:21:53.000Z",
+   "lang": "en",
+   "conversation_id": "2128796926552199578",
+   "url": "https://x.com/elonmusk/status/2128796926552199578",
+   "kind": "repost",
+   "text": "The best advice right now is to follow the NSA guidelines and move to post-quantum cryptographic algorithms. We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill.",
+   "urls": [],
+   "metrics": {
+    "likes": 18379,
+    "reposts": 2050,
+    "replies": 2538,
+    "quotes": 1066
+   },
+   "ref": {
+    "id": "2128381823898337691",
+    "author_id": "23275456",
+    "username": "eastdakota",
+    "name": "Matthew Prince 🌥",
+    "created_at": "2026-12-03T06:52:24.000Z",
+    "conversation_id": "2128381823898337691"
+   }
+  },
+  {
+   "id": "2128796425622552680",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T10:19:53.000Z",
+   "lang": "en",
+   "conversation_id": "2128796425622552680",
+   "url": "https://x.com/elonmusk/status/2128796425622552680",
+   "kind": "post",
+   "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency",
+   "urls": [],
+   "metrics": {
+    "likes": 38433,
+    "reposts": 5969,
+    "replies": 3151,
+    "quotes": 1295
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYsBEMtWQAAhVB_.jpg",
+     "width": 1206,
+     "height": 1278
+    }
+   ]
+  },
+  {
+   "id": "2128761109532287270",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T07:59:33.000Z",
+   "lang": "en",
+   "conversation_id": "2128420027062009935",
+   "url": "https://x.com/elonmusk/status/2128761109532287270",
+   "reply_to": {
+    "id": "2128420027062009935",
+    "username": "beffjezos"
+   },
+   "kind": "reply",
+   "text": "@beffjezos If we’re in a simulation, quantum computing won’t be better than conventional computing. That is arguably one of the best tests.",
+   "urls": [],
+   "metrics": {
+    "likes": 15259,
+    "reposts": 983,
+    "replies": 1587,
+    "quotes": 330
+   }
+  },
+  {
+   "id": "2128758736852595000",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T07:50:07.000Z",
+   "lang": "en",
+   "conversation_id": "2128758736852595000",
+   "url": "https://x.com/elonmusk/status/2128758736852595000",
+   "kind": "repost",
+   "text": "Tesla Self-Driving 15.0.2 drove me from Beverly Hills to the Century City Mall, and parked in the notoriously confusing underground parking garage flawlessly.",
+   "urls": [],
+   "metrics": {
+    "likes": 2480,
+    "reposts": 296,
+    "replies": 131,
+    "quotes": 21
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/3840x2160/WPoPh9JVfsgTp1xX.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128461961176457216/img/v8Nv9vnXQz4XtNFo.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/480x270/fJ_X7BFoAx2SuB6N.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/640x360/fSopr9MFrdPHvbLb.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/1280x720/RFpS-lQK9fH7LS5h.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/1920x1080/JDqt8dRk-ODeocJw.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128461961176457216/vid/avc1/3840x2160/WPoPh9JVfsgTp1xX.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 208841
+    }
+   ],
+   "ref": {
+    "id": "2128550418502578524",
+    "author_id": "1263491240336769026",
+    "username": "wholemars",
+    "name": "Whole Mars Catalog",
+    "created_at": "2026-12-03T18:02:20.000Z",
+    "conversation_id": "2128550418502578524"
+   }
+  },
+  {
+   "id": "2128758641230598503",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T07:49:45.000Z",
+   "lang": "en",
+   "conversation_id": "2128758641230598503",
+   "url": "https://x.com/elonmusk/status/2128758641230598503",
+   "kind": "repost",
+   "text": "FSD V15.0.1 ➡️ V15.0.2\n\nFirst 1hr drive.\n\nHonestly? There isn’t anything I can say that I’d be confident about. When a new release drops, you’re looking for differences, so it’s hard to determine whether something new is happening or if it’s placebo. It’s only obvious when changes are major, or after a few hundred miles minimum.\n\nIf you told me they’ve dialed down the over-cautiousness with this point release, I’d believe you. But I need more time to say with any level of confidence.\n\nOverall? It’s the best version of FSD ever released, which was true of 15.0.1. Yes, there have been a couple of very tiny weird things I’ve noticed after my first thousand or so miles on V15, but they are all outweighed by the obvious new benefits (pothole avoidance, better sign reading, etc).\n\nFSD is currently the most incredible implementation of AI I’ve ever experienced by far. LLMs are obviously mindblowing, but this AI is responsible for carrying human life safely. The stakes couldn’t be higher, and it does the job.\n\nEngineering miracle",
+   "urls": [],
+   "metrics": {
+    "likes": 1633,
+    "reposts": 139,
+    "replies": 74,
+    "quotes": 6
+   },
+   "ref": {
+    "id": "2128462312004595826",
+    "author_id": "481812746",
+    "username": "mikepat711",
+    "name": "Mike P",
+    "created_at": "2026-12-03T12:12:14.000Z",
+    "conversation_id": "2128462312004595826"
+   }
+  },
+  {
+   "id": "2128758333796675785",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T07:48:31.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2128758333796675785",
+   "kind": "repost",
+   "text": "BREAKING: SpaceX debunks five major myths about Starlink in India.\n\n❌ MYTH 1 - Starlink rejects Indian security rules\n\n✅ Every security condition was accepted as part of its Indian licence. Following its compliance demonstration, all questions were answered and no unaddressed requirements have been communicated.\n\n❌ MYTH 2 - Starlink never demonstrated security compliance\n\n✅ Its initial Indian network underwent an October 2025 audit. Compliance was demonstrated to over 30 Indian security and telecom representatives on October 30–31.\n\n❌ MYTH 3 - Unauthorised Starlink kits can operate freely in India\n\n✅ Unauthorised terminals cannot receive service in Indian territory. Once commercial service begins, terminals will require India-based accounts and mandatory Know Your Customer checks.\n\n❌ MYTH 4 - Satellite lasers bypass Indian gateways\n\n✅ All Indian traffic must reach an Indian gateway before connecting to the wider internet. Lasers carry traffic towards those gateways, including from remote areas.\n\n❌ MYTH 5 - Indian user information goes overseas\n\n✅ Indian user information stays in India. Access is restricted to Indian personnel within the country, with access monitored and logged.\n\nIndia needs Starlink. The wait has already been too long. Hope the government grants the remaining approvals soon so Starlink can bring reliable internet to more people, especially in rural and remote communities.",
+   "urls": [],
+   "metrics": {
+    "likes": 1550,
+    "reposts": 243,
+    "replies": 154,
+    "quotes": 26
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128555368754315264/vid/avc1/1080x1080/Bm_T-rcqrutBMlMe.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128555368754315264/img/KYvvzKilIncBYKOH.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128555368754315264/vid/avc1/320x320/Bkl09o2OyTb5M52b.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128555368754315264/vid/avc1/540x540/p7sskbfwkMwC1aLC.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128555368754315264/vid/avc1/720x720/IKhVIq1hZXv71hRx.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128555368754315264/vid/avc1/1080x1080/Bm_T-rcqrutBMlMe.mp4",
+       "w": 1080,
+       "h": 1080,
+       "br": 8768000
+      }
+     ],
+     "width": 1080,
+     "height": 1080,
+     "duration_ms": 9760
+    }
+   ],
+   "ref": {
+    "id": "2128555918183067886",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-12-03T18:24:12.000Z",
+    "conversation_id": "2128555918183067886"
+   }
+  },
+  {
+   "id": "2128758069765325167",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T07:47:28.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2128758069765325167",
+   "reply_to": {
+    "id": "2128756537497891096",
+    "username": "as400495"
+   },
+   "kind": "reply",
+   "text": "@as400495 @AdamLowisz ❤️",
+   "urls": [],
+   "metrics": {
+    "likes": 1040,
+    "reposts": 54,
+    "replies": 109,
+    "quotes": 7
+   },
+   "partial": true
+  },
+  {
+   "id": "2128749218772697393",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T07:12:18.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2128749218772697393",
+   "kind": "repost",
+   "text": "Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June.\n\nVolume production still targeting late 2028.\n\nAt full scale, Terafab will stretch across 100M sq ft as the largest building of any kind on Earth.\n\nAfter 2032, it will produce 1 million wafers a month",
+   "urls": [],
+   "metrics": {
+    "likes": 11586,
+    "reposts": 1216,
+    "replies": 336,
+    "quotes": 205
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/3840x2160/ZNVFDdm1nNs15PL8.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128605845588172800/img/mr7cD5oAZOHpj_TD.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/480x270/K3e_TLOyL8BkrgKm.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/640x360/Ut5vw8phQC_AOm2t.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/1280x720/pl51OmC6siBxKDFr.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/1920x1080/Bm2ThsEeWX2zr40v.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/3840x2160/ZNVFDdm1nNs15PL8.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 32323
+    }
+   ],
+   "ref": {
+    "id": "2128606123565748272",
+    "author_id": "13298072",
+    "username": "Tesla",
+    "name": "Tesla",
+    "created_at": "2026-12-03T21:43:42.000Z",
+    "conversation_id": "2128606123565748272"
+   }
+  },
   {
    "id": "2128749101663854695",
    "author_id": "44196397",

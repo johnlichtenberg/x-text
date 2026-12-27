@@ -1,6 +1,6 @@
 {
  "id": "2026-12-p1",
- "updated_at": "2026-12-27T01:30:14Z",
+ "updated_at": "2026-12-27T01:33:59Z",
  "posts": [
   {
    "id": "2136980235430334792",
@@ -1736,6 +1736,60 @@
     "conversation_id": "2136132723613851728"
    },
    "conversation_id": "2136176829778243676"
+  },
+  {
+   "id": "2136171122391724288",
+   "username": "nikitabier",
+   "name": "Nikita Bier",
+   "created_at": "2026-12-24T18:44:18.000Z",
+   "lang": "en",
+   "url": "https://x.com/nikitabier/status/2136171122391724288",
+   "kind": "post",
+   "text": "My girlfriend when I told her I haven’t sold any of my SpaceX shares and 99% of our net worth is controlled by a man who regularly called me a retard.",
+   "urls": [],
+   "metrics": {
+    "likes": 33836,
+    "reposts": 666,
+    "replies": 636,
+    "quotes": 105
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2135808021229879296/vid/avc1/1320x1074/JQ3ubcZIKEh2u0w9.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2135808021229879296/img/6UN_hFVpUdcLMSt6.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2135808021229879296/vid/avc1/330x270/5QNR-xM3T_igz9Jm.mp4",
+       "w": 330,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135808021229879296/vid/avc1/442x360/IWxl_xGlrNTZ9LtC.mp4",
+       "w": 442,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135808021229879296/vid/avc1/884x720/SwZa2-Agym73cIFa.mp4",
+       "w": 884,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135808021229879296/vid/avc1/1320x1074/JQ3ubcZIKEh2u0w9.mp4",
+       "w": 1320,
+       "h": 1074,
+       "br": 10368000
+      }
+     ],
+     "width": 1320,
+     "height": 1074,
+     "duration_ms": 26085
+    }
+   ],
+   "conversation_id": "2136171122391724288"
   },
   {
    "id": "2136167961358643335",
@@ -13644,54 +13698,6 @@
     "quotes": 14
    },
    "conversation_id": "2128973277892854068"
-  },
-  {
-   "id": "2128961147940319704",
-   "username": "shrmodelx",
-   "name": "JacksonS",
-   "created_at": "2026-12-04T21:14:26.000Z",
-   "lang": "en",
-   "url": "https://x.com/shrmodelx/status/2128961147940319704",
-   "kind": "post",
-   "text": "They call this stretch the \"Nürburgring of autonomous driving,\" and FSD's Mad Max mode set a new lap record.\nThe China-trained version of FSD V14.3.8 performed exceptionally well, leaving the test blogger stunned. This stretch of road is genuinely tough: the Chinese driver-assistance systems they usually test need multiple takeovers here. FSD, on the other hand, handled it like a veteran driver who's driven this road countless times. #FSD @elonmusk @aelluswamy  @TeslaSI GOOD JOB\nCredit: 智能车研究所",
-   "urls": [],
-   "metrics": {
-    "likes": 701,
-    "reposts": 76,
-    "replies": 26,
-    "quotes": 17
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2128960567171751936/vid/avc1/1280x720/HERQJPsxYmK3KLNI.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128960567171751936/img/rOfGXqNNvY_ya9ob.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2128960567171751936/vid/avc1/480x270/rQL5FROAZlIX-Gmj.mp4",
-       "w": 480,
-       "h": 270,
-       "br": 256000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2128960567171751936/vid/avc1/640x360/DIAjxY-plsnZRb8_.mp4",
-       "w": 640,
-       "h": 360,
-       "br": 832000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2128960567171751936/vid/avc1/1280x720/HERQJPsxYmK3KLNI.mp4",
-       "w": 1280,
-       "h": 720,
-       "br": 2176000
-      }
-     ],
-     "width": 1280,
-     "height": 720,
-     "duration_ms": 2512788
-    }
-   ],
-   "conversation_id": "2128961147940319704"
   }
  ]
 }

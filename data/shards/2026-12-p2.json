@@ -1,7 +1,295 @@
 {
  "id": "2026-12-p2",
- "updated_at": "2026-12-27T01:29:57Z",
+ "updated_at": "2026-12-27T01:30:10Z",
  "posts": [
+  {
+   "id": "2135251831257223350",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-22T05:51:22.000Z",
+   "lang": "en",
+   "conversation_id": "2135251831257223350",
+   "url": "https://x.com/elonmusk/status/2135251831257223350",
+   "kind": "quote",
+   "text": "Yeah",
+   "urls": [],
+   "metrics": {
+    "likes": 52152,
+    "reposts": 3773,
+    "replies": 2270,
+    "quotes": 157
+   },
+   "ref": {
+    "id": "2135233745188000089",
+    "author_id": "1556550048862928898",
+    "username": "beffjezos",
+    "name": "Beff",
+    "created_at": "2026-12-22T04:39:30.000Z",
+    "text": "The last engineering marvel produced strictly by humans.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/3840x2160/VLcjviHLcwQ2yVYZ.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/480x270/uaNKpryiuJCN_cup.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/640x360/epa0EFGwikEu2JYt.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/1280x720/8X46ltcjIz02hD8B.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/1920x1080/OpeJJEdyMDQDULjv.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/3840x2160/VLcjviHLcwQ2yVYZ.mp4",
+        "w": 3840,
+        "h": 2160,
+        "br": 25128000
+       }
+      ],
+      "width": 3840,
+      "height": 2160,
+      "duration_ms": 36850
+     }
+    ],
+    "conversation_id": "2135233745188000089"
+   }
+  },
+  {
+   "id": "2135247701126103041",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-22T05:34:57.000Z",
+   "lang": "en",
+   "conversation_id": "2135233614015303872",
+   "url": "https://x.com/elonmusk/status/2135247701126103041",
+   "reply_to": {
+    "id": "2135233614015303872",
+    "username": "niccruzpatane"
+   },
+   "kind": "reply",
+   "text": "@niccruzpatane Yeah",
+   "urls": [],
+   "metrics": {
+    "likes": 2477,
+    "reposts": 115,
+    "replies": 142,
+    "quotes": 4
+   }
+  },
+  {
+   "id": "2135247530057220493",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-22T05:34:16.000Z",
+   "lang": "en",
+   "conversation_id": "2135247530057220493",
+   "url": "https://x.com/elonmusk/status/2135247530057220493",
+   "kind": "quote",
+   "text": "Cool",
+   "urls": [],
+   "metrics": {
+    "likes": 5898,
+    "reposts": 604,
+    "replies": 623,
+    "quotes": 33
+   },
+   "ref": {
+    "id": "2135246820578386162",
+    "author_id": "1016059981907386368",
+    "username": "teslaownersSV",
+    "name": "Tesla Owners Silicon Valley",
+    "created_at": "2026-12-22T05:31:27.000Z",
+    "text": "Every day I’m becoming more efficient and productive because of Grok @bot",
+    "conversation_id": "2135246820578386162"
+   }
+  },
+  {
+   "id": "2135247217934176670",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-22T05:33:02.000Z",
+   "lang": "en",
+   "conversation_id": "2135146604558704811",
+   "url": "https://x.com/elonmusk/status/2135247217934176670",
+   "reply_to": {
+    "id": "2135146604558704811",
+    "username": "XFreeze"
+   },
+   "kind": "reply",
+   "text": "@XFreeze It think that’s quite likely at this point, but the rest of the communications industry will grow too, just much slower than SpaceX",
+   "urls": [],
+   "metrics": {
+    "likes": 4461,
+    "reposts": 251,
+    "replies": 186,
+    "quotes": 9
+   }
+  },
+  {
+   "id": "2135246954464760119",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-22T05:31:59.000Z",
+   "lang": "en",
+   "conversation_id": "2135246954464760119",
+   "url": "https://x.com/elonmusk/status/2135246954464760119",
+   "kind": "repost",
+   "text": "Young @SpaceX engineers making critical decisions in real time.\n\nGreat behind-the-scenes footage.",
+   "urls": [],
+   "metrics": {
+    "likes": 26507,
+    "reposts": 1433,
+    "replies": 436,
+    "quotes": 300
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2134776929689489408/vid/avc1/1920x1080/Sa-FbuF-LVqGC5gn.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2134776929689489408/img/NtZ0uPG0gStMLnKQ.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2134776929689489408/vid/avc1/480x270/QopfeZfNp7gRSCU-.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134776929689489408/vid/avc1/640x360/6RIPFIlxbAIgazzR.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134776929689489408/vid/avc1/1280x720/OdaFsg4N3AzOxI1E.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134776929689489408/vid/avc1/1920x1080/Sa-FbuF-LVqGC5gn.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 114072
+    }
+   ],
+   "ref": {
+    "id": "2134777018084368722",
+    "author_id": "22999236",
+    "username": "techgreg",
+    "name": "Tech Greg",
+    "created_at": "2026-12-20T22:24:38.000Z",
+    "conversation_id": "2134777018084368722"
+   }
+  },
+  {
+   "id": "2135246872851931500",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-22T05:31:40.000Z",
+   "lang": "qme",
+   "conversation_id": "2135013246985777411",
+   "url": "https://x.com/elonmusk/status/2135246872851931500",
+   "reply_to": {
+    "id": "2135013246985777411",
+    "username": "brivael"
+   },
+   "kind": "reply",
+   "text": "@brivael ❤️",
+   "urls": [],
+   "metrics": {
+    "likes": 2229,
+    "reposts": 111,
+    "replies": 196,
+    "quotes": 8
+   }
+  },
+  {
+   "id": "2135246848063689162",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-22T05:31:34.000Z",
+   "lang": "en",
+   "conversation_id": "2135246848063689162",
+   "url": "https://x.com/elonmusk/status/2135246848063689162",
+   "kind": "repost",
+   "text": "Usually, I say no.\n\nWhen a product asks to use my data to \"improve the service,\" I almost always decline. Not out of paranoia. Out of clarity.\n\nWe live in a world where it has become very hard to trust entrepreneurs. Many of them are driven by one thing only: making more and more money. And your data is the fuel for that machine.\n\nToday, I said yes. To Grok Bot.\n\nAnd I think the reason applies to the whole era we're entering.\n\nWe judge AI on benchmarks, features, price. That's the wrong question.\n\nWhen you give your data to a model, you're not feeding a product. You're feeding a worldview.\n\nThese models are becoming the infrastructure of thought. They will answer the questions of billions of people. Decide what's true, what's acceptable, what can be said.\n\nSo the real question isn't \"which model is best?\"\n\nThe real question is: what is the ideological foundation of the founders? And what will they do with that power the day it becomes immense?\n\nMy answer is simple.\n\nI trust Elon Musk. I don't trust Sam Altman. I don't trust Dario Amodei.\n\nThat trust can obviously be broken at any moment. But look at what Musk has done over the past 20 years. It's remarkably clean.\n\nIn 2014, Tesla had a wall of patents in its lobby. He took it down and wrote \"All Our Patent Are Belong To You.\" Tesla would not sue anyone using its technology in good faith.\n\nHe could have used patents and regulators to lock out competitors. He didn't.\n\nHe could have made peace with the globalists and played the Davos game. He didn't.\n\nHe could have bought the biggest public square on earth and turned it into 1984. He did the opposite.\n\nHe could have stayed friendly with the Democrats and fed at the ESG trough. Instead, when Tesla was kicked out of the S&P 500 ESG index in 2022 while Exxon stayed in, he called ESG what it is: a scam.\n\nEvery time, the easy path was right there. Every time, he walked away from it.\n\nThat's not a guarantee. It's a track record.\n\nThe product, you use. The vision, you fund.\n\nChoose who gets your data the way you'd choose who gets your vote.",
+   "urls": [],
+   "metrics": {
+    "likes": 2704,
+    "reposts": 311,
+    "replies": 175,
+    "quotes": 46
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaEWgOCW0AElVtC.png",
+     "width": 363,
+     "height": 237
+    }
+   ],
+   "ref": {
+    "id": "2135013246985777411",
+    "author_id": "1874492187070615552",
+    "username": "brivael",
+    "name": "Brivael Le Pogam",
+    "created_at": "2026-12-21T14:03:19.000Z",
+    "conversation_id": "2135013246985777411"
+   }
+  },
+  {
+   "id": "2135246776789778925",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-22T05:31:17.000Z",
+   "lang": "qme",
+   "conversation_id": "2135178365162410037",
+   "url": "https://x.com/elonmusk/status/2135246776789778925",
+   "reply_to": {
+    "id": "2135178365162410037",
+    "username": "Rothmus"
+   },
+   "kind": "reply",
+   "text": "@Rothmus ❤️",
+   "urls": [],
+   "metrics": {
+    "likes": 2007,
+    "reposts": 117,
+    "replies": 190,
+    "quotes": 6
+   }
+  },
   {
    "id": "2135246762902433937",
    "author_id": "44196397",
@@ -17236,406 +17524,6 @@
      }
     ],
     "conversation_id": "2133252259081539722"
-   }
-  },
-  {
-   "id": "2133256359538029039",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-16T17:42:04.000Z",
-   "lang": "en",
-   "conversation_id": "2132975846445257211",
-   "url": "https://x.com/elonmusk/status/2133256359538029039",
-   "reply_to": {
-    "id": "2132975846445257211",
-    "username": "benjitaylor"
-   },
-   "kind": "reply",
-   "text": "@benjitaylor Nice work",
-   "urls": [],
-   "metrics": {
-    "likes": 2319,
-    "reposts": 107,
-    "replies": 155,
-    "quotes": 5
-   }
-  },
-  {
-   "id": "2133256343591231603",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-16T17:42:00.000Z",
-   "lang": "en",
-   "conversation_id": "2133256343591231603",
-   "url": "https://x.com/elonmusk/status/2133256343591231603",
-   "kind": "repost",
-   "text": "I don’t get everything right (no one does!) but the work the team has done over the last 6-9 months to improve every aspect of 𝕏 has been amazing to see. You can really see and feel the difference. It’s a whole new app.",
-   "urls": [],
-   "metrics": {
-    "likes": 4152,
-    "reposts": 205,
-    "replies": 278,
-    "quotes": 24
-   },
-   "ref": {
-    "id": "2132975846445257211",
-    "author_id": "2606432720",
-    "username": "benjitaylor",
-    "name": "Benji Taylor",
-    "created_at": "2026-12-15T23:07:25.000Z",
-    "conversation_id": "2132975846445257211",
-    "quote": {
-     "id": "2132969474840223889",
-     "author_id": "1272541278593564672",
-     "username": "andrewqu",
-     "name": "Andrew Qu",
-     "created_at": "2026-12-15T22:42:06.000Z",
-     "text": "this new X redesign is immaculate, amazing work @benjitaylor",
-     "conversation_id": "2132969474840223889"
-    }
-   }
-  },
-  {
-   "id": "2133251222199275728",
-   "author_id": "34743251",
-   "username": "SpaceX",
-   "name": "SpaceX",
-   "created_at": "2026-12-16T17:21:39.000Z",
-   "lang": "en",
-   "conversation_id": "2133251222199275728",
-   "url": "https://x.com/SpaceX/status/2133251222199275728",
-   "kind": "post",
-   "text": "Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida. Next up, the vehicle will be transported vertically to Starship’s 39A launch pad for a series of tests, including the first propellant loading operation on the newly built pad",
-   "urls": [],
-   "metrics": {
-    "likes": 16212,
-    "reposts": 1964,
-    "replies": 511,
-    "quotes": 218
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZrUYVYXYAA8cw_.jpg",
-     "width": 3000,
-     "height": 2000
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZrUaorXQAA6-oP.jpg",
-     "width": 2000,
-     "height": 3000
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZrUc3GXYAAiyDF.jpg",
-     "width": 3000,
-     "height": 2000
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZrUe9HW0AAf-gS.jpg",
-     "width": 2000,
-     "height": 3000
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZrUgsyXYAALfiU.jpg",
-     "width": 3000,
-     "height": 2000
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZrUhuTWsAIjhxn.jpg",
-     "width": 2000,
-     "height": 3000
-    }
-   ]
-  },
-  {
-   "id": "2133235475754500318",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-16T16:19:05.000Z",
-   "lang": "en",
-   "conversation_id": "2133235475754500318",
-   "url": "https://x.com/elonmusk/status/2133235475754500318",
-   "kind": "quote",
-   "text": "About Neuralink",
-   "urls": [],
-   "metrics": {
-    "likes": 7531,
-    "reposts": 1249,
-    "replies": 660,
-    "quotes": 94
-   },
-   "ref": {
-    "id": "2133235066088378785",
-    "author_id": "81961201",
-    "username": "ashleevance",
-    "name": "Ashlee Vance",
-    "created_at": "2026-12-16T16:17:28.000Z",
-    "text": "Prepare to be moved. Here's Episode Two of our series The Merge on @neuralink and its patients.\n\nThis is the incredible story of The Smiths (@ALScyborg) and the Neuralink engineers helping them to understand how a brain implant works with someone with ALS.\n\nWe followed the Smiths for two years, including time with the family before Brad Smith had his surgery. Brad was forced to live in the dark until his brain implant let him go out and interact with his family again.\n\nThis series was done in conjunction with @LIFE and presented by @figma.\n\nGet a tissue or two ready.",
-    "media": [
-     {
-      "type": "video",
-      "url": "https://video.twimg.com/amplify_video/2133231894733156353/vid/avc1/4096x2160/FBV5LTQgBVAqecqQ.mp4",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2133231894733156353/img/Avz81Au6uEAvuEye.jpg",
-      "variants": [
-       {
-        "url": "https://video.twimg.com/amplify_video/2133231894733156353/vid/avc1/512x270/GaN86c7oX41oZ2aY.mp4",
-        "w": 512,
-        "h": 270,
-        "br": 256000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133231894733156353/vid/avc1/682x360/bE4zKgotRj4hMoe6.mp4",
-        "w": 682,
-        "h": 360,
-        "br": 832000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133231894733156353/vid/avc1/1364x720/du0O3t9W69ry8eTZ.mp4",
-        "w": 1364,
-        "h": 720,
-        "br": 2176000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133231894733156353/vid/avc1/2048x1080/NpqM4W7uNet1iu4P.mp4",
-        "w": 2048,
-        "h": 1080,
-        "br": 10368000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133231894733156353/vid/avc1/4096x2160/FBV5LTQgBVAqecqQ.mp4",
-        "w": 4096,
-        "h": 2160,
-        "br": 25128000
-       }
-      ],
-      "width": 4096,
-      "height": 2160,
-      "duration_ms": 2191689
-     }
-    ],
-    "conversation_id": "2133235066088378785"
-   }
-  },
-  {
-   "id": "2133235020135534832",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-16T16:17:17.000Z",
-   "lang": "en",
-   "conversation_id": "2133109197138989291",
-   "url": "https://x.com/elonmusk/status/2133235020135534832",
-   "reply_to": {
-    "id": "2133109197138989291",
-    "username": "TheJadeWarwick"
-   },
-   "kind": "reply",
-   "text": "@TheJadeWarwick Very troubling",
-   "urls": [],
-   "metrics": {
-    "likes": 21799,
-    "reposts": 736,
-    "replies": 608,
-    "quotes": 39
-   }
-  },
-  {
-   "id": "2133234026949595541",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-16T16:13:20.000Z",
-   "lang": "en",
-   "conversation_id": "2133234026949595541",
-   "url": "https://x.com/elonmusk/status/2133234026949595541",
-   "kind": "quote",
-   "text": "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs.\n\nAt the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea. I told him he was probably right, as we were barely surviving from one week to another. Made me very sad.\n\nHe didn’t mention then that he had already invested in BYD.",
-   "urls": [],
-   "metrics": {
-    "likes": 60122,
-    "reposts": 5000,
-    "replies": 3202,
-    "quotes": 596
-   },
-   "ref": {
-    "id": "2133212577173819653",
-    "author_id": "367237480",
-    "username": "ICannot_Enough",
-    "name": "James Stephenson",
-    "created_at": "2026-12-16T14:48:06.000Z",
-    "text": "Former Berkshire Hathaway executive Todd Combs curiously seems to believe Charlie Munger was “very, very, very right” to ignore @elonmusk ’s 2016 advice (to invest in Tesla and/or SpaceX instead of BYD).\n\nBut time has proven Elon right. Since 2016:\n$BYDDF is up 5x\n$TSLA is up 25x\n$SPCX is up 170x\n\nEven though @Grok is available to instantly fact check this, the post has hundreds of likes with most commenters in unquestioning agreement with Todd’s ice cold take.\n\nBTW— I am not disparaging Charlie Munger. He’s a legendary investor for good reason. I just question why this is the anecdote Todd chose to tell about what made Charlie a good investor, when— in this instance— Charlie could have made vastly more money following Elon Musk’s advice than ignoring it.",
-    "media": [
-     {
-      "type": "video",
-      "url": "https://video.twimg.com/amplify_video/2133212540976934913/vid/avc1/2556x1180/JloIUptxPXQ8IohP.mp4",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2133212540976934913/img/gY5OTpsdze42c2iG.jpg",
-      "variants": [
-       {
-        "url": "https://video.twimg.com/amplify_video/2133212540976934913/vid/avc1/584x270/V9MNdlsf5zCDVoMG.mp4",
-        "w": 584,
-        "h": 270,
-        "br": 256000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133212540976934913/vid/avc1/778x360/dmn9-waLWFrIw5Rv.mp4",
-        "w": 778,
-        "h": 360,
-        "br": 832000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133212540976934913/vid/avc1/1558x720/bUJW3iV8XL6fD3T1.mp4",
-        "w": 1558,
-        "h": 720,
-        "br": 2176000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133212540976934913/vid/avc1/2556x1180/JloIUptxPXQ8IohP.mp4",
-        "w": 2556,
-        "h": 1180,
-        "br": 10368000
-       }
-      ],
-      "width": 2556,
-      "height": 1180,
-      "duration_ms": 10370
-     }
-    ],
-    "conversation_id": "2133212577173819653",
-    "quote": {
-     "id": "2132945788913512591",
-     "author_id": "398514647",
-     "username": "0xmigox",
-     "name": "Migo",
-     "created_at": "2026-12-15T21:07:58.000Z",
-     "text": "Elon Musk spent 2.5 hours telling Charlie Munger why his BYD bet would fail. That night Munger said he had doubled the position, Todd Combs says. Berkshire paid $232M in 2008. The stake peaked near $9B. In 2025 BYD sold 2.26M EVs. Tesla: 1.64M.\n\nin the clip below Todd Combs, who spent 15 years at Buffett's side, tells the story himself\n\naround 2016 he flew out to see Charlie\n\nCharlie said come early, I'm having lunch with Elon. he wants to talk about BYD and batteries\n\nCombs says within 30 seconds he couldn't follow a word about anodes and cathodes\n\nElon's message was basically: here's a million reasons why this is not going to work, you guys should rethink this\n\nBYD back then hadn't scaled. nothing like the company it is today\n\nthat night at dinner Combs asked Charlie if he'd sold BYD\n\nCharlie looked at him. \"No, I doubled the position.\"\n\nCombs asked what in that conversation could possibly give him that confidence\n\nCharlie: \"They have 120,000 of the best engineers in the world from the best universities. They're going to figure it out.\"\n\nCombs calls it the greatest one-line investment thesis of all time\n\nthe math:\n2008: Berkshire puts in about $232M for roughly 10% of BYD\n2011: Musk laughs on Bloomberg TV. \"Have you seen their car?\"\n2022: the stake peaks near $9B. about 39 times the money\n2025: BYD sells 2.26M electric cars. Tesla sells 1.64M\n\nthe smartest engineer in the room said it wouldn't work\nthe 92-year-old lawyer said 120,000 engineers would figure it out\n\nso was that genius conviction or a stubborn old man who got lucky?",
-     "media": [
-      {
-       "type": "video",
-       "url": "https://video.twimg.com/amplify_video/2132945366823714816/vid/avc1/640x360/tAZz6JZjD5RCcUWc.mp4",
-       "poster": "https://pbs.twimg.com/amplify_video_thumb/2132945366823714816/img/8zyXafP3CxNd_9FK.jpg",
-       "variants": [
-        {
-         "url": "https://video.twimg.com/amplify_video/2132945366823714816/vid/avc1/480x270/YxIjYBagJlr3f7ys.mp4",
-         "w": 480,
-         "h": 270,
-         "br": 256000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2132945366823714816/vid/avc1/640x360/tAZz6JZjD5RCcUWc.mp4",
-         "w": 640,
-         "h": 360,
-         "br": 832000
-        }
-       ],
-       "width": 640,
-       "height": 360,
-       "duration_ms": 179630
-      }
-     ],
-     "conversation_id": "2132945788913512591"
-    }
-   }
-  },
-  {
-   "id": "2133231427001167943",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-16T16:03:00.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2133231427001167943",
-   "kind": "quote",
-   "text": "True https://t.co/YkAnfZKf7v",
-   "urls": [],
-   "metrics": {
-    "likes": 11642,
-    "reposts": 1155,
-    "replies": 579,
-    "quotes": 59
-   },
-   "partial": true,
-   "ref": {
-    "id": "2133211777706213708",
-    "author_id": "2066250685512110080",
-    "username": "firesidealpha",
-    "name": "Fireside Alpha",
-    "created_at": "2026-12-16T14:44:55.000Z",
-    "text": "Walter Isaacson reveals the day Elon Musk bought Twitter he spent two hours on the Raptor engine heat shield\n\n\"He has an ability to serially task. People sometimes say he multitasks. No, that's not true. I remember one day when he was buying Twitter. The day the board of Twitter votes to sell it to him, and he's officially going to get Twitter, he flies from San Jose down to Boca Chica, where Starbase is, and he goes into a conference room.\"\n\n\"The whole world is going, oh my god, Elon just bought Twitter. And you've got about 15 engineers in the room. They're all thinking, man, he just bought Twitter. All he did for two hours is focus on the heat shield of the Raptor engine: whether or not it had to be as long, whether or not they needed them all, whether stainless steel versus Inconel was best for some of the components.\"\n\n\"And he focused like a laser on that, and that's why you got a Raptor engine that now gets Starship into orbit.\"",
-    "media": [
-     {
-      "type": "video",
-      "url": "https://video.twimg.com/amplify_video/2133211609908887552/vid/avc1/1920x1080/pCv_kpD3gLA-iKxU.mp4",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2133211609908887552/img/VwgJ-Yr7a3evmTXx.jpg",
-      "variants": [
-       {
-        "url": "https://video.twimg.com/amplify_video/2133211609908887552/vid/avc1/480x270/H5PRjyi6GqORVJC0.mp4",
-        "w": 480,
-        "h": 270,
-        "br": 256000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133211609908887552/vid/avc1/640x360/9Fi5tds7M9bNFRG8.mp4",
-        "w": 640,
-        "h": 360,
-        "br": 832000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133211609908887552/vid/avc1/1280x720/4WAm41N3fKIrnNP_.mp4",
-        "w": 1280,
-        "h": 720,
-        "br": 2176000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133211609908887552/vid/avc1/1920x1080/pCv_kpD3gLA-iKxU.mp4",
-        "w": 1920,
-        "h": 1080,
-        "br": 10368000
-       }
-      ],
-      "width": 1920,
-      "height": 1080,
-      "duration_ms": 55200
-     }
-    ],
-    "conversation_id": "2133211777706213708"
-   }
-  },
-  {
-   "id": "2133230161286049800",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-16T15:57:58.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2133230161286049800",
-   "kind": "quote",
-   "text": "Agents will drive communication bandwidth requirements up by >1000X. Bodes well for Starlink. https://t.co/1bnFz4N4fd",
-   "urls": [],
-   "metrics": {
-    "likes": 21132,
-    "reposts": 1791,
-    "replies": 1013,
-    "quotes": 176
-   },
-   "partial": true,
-   "ref": {
-    "id": "2132907661876142081",
-    "author_id": "1353836358901501952",
-    "username": "AnthropicAI",
-    "name": "Anthropic",
-    "created_at": "2026-12-15T18:36:28.000Z",
-    "text": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents work in teams of 100 or more.\n\nThe expansion of agent teams has dramatically changed the nature of our research work. 99% of our public internal messages are now written to or by an agent. And we’re often able to make progress on hard research tasks by increasing the number of agents that tackle a task at once.\n\nIn this report, we describe these changes in more detail. We also offer a first look at how teams of agents might begin to change scientific discovery in some very similar ways—and at some of the safety and security implications that these teams of agents carry with them.\nhttps://www.anthropic.com/institute/scaling-agents",
-    "conversation_id": "2132907661876142081"
    }
   }
  ]

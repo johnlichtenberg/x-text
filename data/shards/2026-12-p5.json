@@ -1,7 +1,291 @@
 {
  "id": "2026-12-p5",
- "updated_at": "2026-12-27T01:29:57Z",
+ "updated_at": "2026-12-27T01:30:10Z",
  "posts": [
+  {
+   "id": "2129024445419544921",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-05T01:25:57.000Z",
+   "lang": "en",
+   "conversation_id": "2128934867605811264",
+   "url": "https://x.com/elonmusk/status/2129024445419544921",
+   "reply_to": {
+    "id": "2128934867605811264",
+    "username": "DefiantLs"
+   },
+   "kind": "reply",
+   "text": "@DefiantLs Gates is just not a good guy in any way, shape or form",
+   "urls": [],
+   "metrics": {
+    "likes": 19866,
+    "reposts": 1841,
+    "replies": 1361,
+    "quotes": 161
+   }
+  },
+  {
+   "id": "2128998950954844467",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T23:44:39.000Z",
+   "lang": "en",
+   "conversation_id": "2128998950954844467",
+   "url": "https://x.com/elonmusk/status/2128998950954844467",
+   "kind": "repost",
+   "text": "𝕏 is massively outperforming other major social media platforms in user engagement growth, both in the US and internationally\n\nNew analysis from a16z using Sensor Tower data shows that average daily time spent per user on 𝕏 has surged since January 2026:\n\n• US: UP 37%\n• Outside the US: UP around 20%\n\nWhile most other major social media platforms have remained relatively flat or declined, 𝕏 has seen a remarkable surge in engagement since July\n\nWhat makes this even more impressive is that 𝕏's momentum is growing across the world, not just in the United States\n\nAfter years of predictions about its downfall, 𝕏 is now leading the growth in user engagement among the major platforms analyzed\n\nPeople are spending more and more of their time on 𝕏",
+   "urls": [],
+   "metrics": {
+    "likes": 1298,
+    "reposts": 178,
+    "replies": 141,
+    "quotes": 19
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYuR9O_bEAA1pdw.jpg",
+     "width": 2400,
+     "height": 2320
+    }
+   ],
+   "ref": {
+    "id": "2128955736290181173",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-12-04T20:52:56.000Z",
+    "conversation_id": "2128955736290181173"
+   }
+  },
+  {
+   "id": "2128981752488305069",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T22:36:19.000Z",
+   "lang": "en",
+   "conversation_id": "2128981752488305069",
+   "url": "https://x.com/elonmusk/status/2128981752488305069",
+   "kind": "repost",
+   "text": "We're just getting warmed up",
+   "urls": [],
+   "metrics": {
+    "likes": 1768,
+    "reposts": 183,
+    "replies": 141,
+    "quotes": 16
+   },
+   "ref": {
+    "id": "2128975454799544395",
+    "author_id": "964545706198528000",
+    "username": "allegrajacchia",
+    "name": "Allegra Jacchia",
+    "created_at": "2026-12-04T22:11:17.000Z",
+    "conversation_id": "2128975454799544395",
+    "quote": {
+     "id": "2128909705645101132",
+     "author_id": "64844802",
+     "username": "a16z",
+     "name": "a16z",
+     "created_at": "2026-12-04T17:50:01.000Z",
+     "text": "X is the only big social app Americans are spending way more time on this year\n\nTime spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+     "conversation_id": "2128909705645101132"
+    }
+   }
+  },
+  {
+   "id": "2128958339111641387",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T21:03:16.000Z",
+   "lang": "en",
+   "conversation_id": "2128958339111641387",
+   "url": "https://x.com/elonmusk/status/2128958339111641387",
+   "kind": "quote",
+   "text": "Good assessment",
+   "urls": [],
+   "metrics": {
+    "likes": 6982,
+    "reposts": 688,
+    "replies": 895,
+    "quotes": 106
+   },
+   "ref": {
+    "id": "2128949990693437755",
+    "author_id": "43284947",
+    "username": "LH",
+    "name": "Luke Hutchison",
+    "created_at": "2026-12-04T20:30:06.000Z",
+    "text": "Unlike 𝖯 = 𝖭𝖯, 𝖯 = 𝖡𝖰𝖯 violates no widely believed post-quantum assumption (LWE, BPR12, PH infinite, P != NP, ETH all survive unscathed).\n\nEven if true, this would collapse Abelian Cryptomania only (RSA, ECC, DH). Leaves LWE, hashes, PH, 3-SAT, and all 5 post-quantum Impagliazzo worlds 100% intact.\n\nDecision BQP is strictly weaker than quantum sampling: Full 𝖯 = 𝖡𝖰𝖯 only requires estimating a single scalar expectation ⟨0ⁿ|U^†Z₁U|0ⁿ⟩ to additive error ±1/3 — not sampling from the 2ⁿ-dimensional output distribution (RCS/BosonSampling can stay hard even if 𝖯 = 𝖡𝖰𝖯).",
+    "reply_to": {
+     "id": "2128941103760220336"
+    },
+    "conversation_id": "2128941103760220336"
+   }
+  },
+  {
+   "id": "2128958260388778317",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T21:02:58.000Z",
+   "lang": "en",
+   "conversation_id": "2128941103760220336",
+   "url": "https://x.com/elonmusk/status/2128958260388778317",
+   "reply_to": {
+    "id": "2128949990693437755",
+    "username": "LH"
+   },
+   "kind": "reply",
+   "text": "@LH @MartinShkreli Accurate https://x.com/i/grok/share/bGVnYWN5_723d9d88-0588-4bb1-9793-878c68d0f36a",
+   "urls": [
+    "https://x.com/i/grok/share/bGVnYWN5_723d9d88-0588-4bb1-9793-878c68d0f36a"
+   ],
+   "metrics": {
+    "likes": 1284,
+    "reposts": 102,
+    "replies": 121,
+    "quotes": 22
+   }
+  },
+  {
+   "id": "2128957196318753191",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T20:58:44.000Z",
+   "lang": "en",
+   "conversation_id": "2128957196318753191",
+   "url": "https://x.com/elonmusk/status/2128957196318753191",
+   "kind": "quote",
+   "text": "If you want to reach the smartest and most important decision-makers on Earth, advertise or promote your post on 𝕏!",
+   "urls": [],
+   "metrics": {
+    "likes": 31075,
+    "reposts": 2468,
+    "replies": 1710,
+    "quotes": 245
+   },
+   "ref": {
+    "id": "2128909705645101132",
+    "author_id": "64844802",
+    "username": "a16z",
+    "name": "a16z",
+    "created_at": "2026-12-04T17:50:01.000Z",
+    "text": "X is the only big social app Americans are spending way more time on this year\n\nTime spent per user on X is up nearly 40% since January, while Instagram, YouTube, and TikTok have held about flat\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYtoGHUbUAAcy3n.jpg",
+      "width": 2000,
+      "height": 1377
+     }
+    ],
+    "conversation_id": "2128909705645101132"
+   }
+  },
+  {
+   "id": "2128956434876407969",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T20:55:42.000Z",
+   "lang": "en",
+   "conversation_id": "2128956434876407969",
+   "url": "https://x.com/elonmusk/status/2128956434876407969",
+   "kind": "repost",
+   "text": "BREAKING: 𝕏 time spent up nearly 40% this year in the US, per a16z",
+   "urls": [],
+   "metrics": {
+    "likes": 892,
+    "reposts": 98,
+    "replies": 63,
+    "quotes": 7
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYtoGHUbUAAcy3n.jpg",
+     "width": 2000,
+     "height": 1377
+    }
+   ],
+   "ref": {
+    "id": "2128955383016497493",
+    "author_id": "1198495865301864448",
+    "username": "DimaZeniuk",
+    "name": "Dima Zeniuk",
+    "created_at": "2026-12-04T20:51:32.000Z",
+    "conversation_id": "2128955383016497493"
+   }
+  },
+  {
+   "id": "2128956352936460702",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-04T20:55:23.000Z",
+   "lang": "en",
+   "conversation_id": "2128956352936460702",
+   "url": "https://x.com/elonmusk/status/2128956352936460702",
+   "kind": "repost",
+   "text": "A few quality-of-life updates to Grok Bot.\n\nGrok Bot can now make calls from your own phone number.",
+   "urls": [],
+   "metrics": {
+    "likes": 8220,
+    "reposts": 554,
+    "replies": 1282,
+    "quotes": 373
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/1920x1080/rU5F4LdCK6Vg_IRG.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128911451700301824/img/-SzgFYQOz58vHFjR.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/480x270/iqX0Yk5TcMhmPrC5.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/640x360/l0Yduk_tLUaqgElP.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/1280x720/GOL-wciQk8miZbwJ.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/1920x1080/rU5F4LdCK6Vg_IRG.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 23966
+    }
+   ],
+   "ref": {
+    "id": "2128928386970255681",
+    "author_id": "2085838061347217408",
+    "username": "bot",
+    "name": "Grok Bot",
+    "created_at": "2026-12-04T19:04:15.000Z",
+    "conversation_id": "2128928386970255681"
+   }
+  },
   {
    "id": "2128956336528585197",
    "author_id": "44196397",

@@ -1,7 +1,206 @@
 {
- "id": "2026-12",
- "updated_at": "2026-12-26T08:36:17Z",
+ "id": "2026-12-p1",
+ "updated_at": "2026-12-27T01:30:14Z",
  "posts": [
+  {
+   "id": "2136980235430334792",
+   "username": "adam_x_mentis",
+   "name": "Mentis 🇦🇺",
+   "created_at": "2026-12-27T00:19:25.000Z",
+   "lang": "en",
+   "url": "https://x.com/adam_x_mentis/status/2136980235430334792",
+   "kind": "reply",
+   "text": "I think a huge part of that is the deeper integration of Grok into the recommendation engine.\n\nOver the past week, I’ve been seeing a steady increase in the number of high-quality posts of contextual, relevance, and personal interest from very small accounts that I think I never would’ve seen surfaced previously.",
+   "urls": [],
+   "metrics": {
+    "likes": 65,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136972499028222403"
+   },
+   "conversation_id": "2136972499028222403"
+  },
+  {
+   "id": "2136895014437364101",
+   "username": "overton_news",
+   "name": "Overton",
+   "created_at": "2026-12-26T18:40:47.000Z",
+   "lang": "en",
+   "url": "https://x.com/overton_news/status/2136895014437364101",
+   "kind": "post",
+   "text": "Liberal NYU professor and podcaster Scott Galloway got ROASTED on CNN when the panel went around the table on the most bizarre moments of 2026.\n\n“He POOPED in his own car!”\n\nScott Jennings threw his hands in the air as he brought up Galloway’s viral confession about defecating in the front seat of his own Tesla before selling it — all because he was mad at Elon Musk.\n\nRidiculous. This is EDS; Elon Derangement Syndrome.\n\nEven a Galloway fan at the table couldn’t defend it as the panel broke down laughing.\n\nJENNINGS: “Well, a few weeks ago, this guy Scott Galloway, who’s this podcaster, announced that he had pooped in his own Tesla in the front seat because he was mad at Elon Musk.”\n\n“And I saw this and I thought, surely this very, very smart person couldn’t have possibly said that. But no, he did. He literally went on TV and said he pooped in the front seat before he sold his Tesla ’cause he was mad at Elon.”\n\n“And yet, we routinely in our society trot this person out as a very smart person. And I thought... What?!”\n\n“He pooped in his own car! He said he pooped in his own car!”\n\nElon Derangement Syndrome reached a whole new low this year.",
+   "urls": [],
+   "metrics": {
+    "likes": 3689,
+    "reposts": 419,
+    "replies": 149,
+    "quotes": 26
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2136894050422697985/vid/avc1/1920x1080/g7c8Ww-Q5oOO4QQF.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2136894050422697985/img/3XxhVkEgv50EMEZV.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2136894050422697985/vid/avc1/480x270/zcQwccrgZ52p8uHh.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136894050422697985/vid/avc1/640x360/0tMKD21maquLJmvG.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136894050422697985/vid/avc1/1280x720/oRBogI7ZrNiskVCG.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136894050422697985/vid/avc1/1920x1080/g7c8Ww-Q5oOO4QQF.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 35468
+    }
+   ],
+   "conversation_id": "2136895014437364101"
+  },
+  {
+   "id": "2136755045752508520",
+   "username": "XFreeze",
+   "name": "X Freeze",
+   "created_at": "2026-12-26T09:24:36.000Z",
+   "lang": "en",
+   "url": "https://x.com/XFreeze/status/2136755045752508520",
+   "kind": "quote",
+   "text": "SpaceX is now using 91% of its rated rack power while training Grok’s massive 3.6 TRILLION parameter looped model\n\nElon Musk shared a chart revealing how significantly SpaceX has improved power utilization across its main training runs\n\nEach rack has a rated power capacity of 136 kW\n\nHere’s how median power usage has progressed:\n\n• Grok 1.6T — 91 kW (67%)\n• Grok 1.7T — 100 kW (74%)\n• Grok 1.8T — 117 kW (86%)\n• Grok 3.6T — 124 kW (91%)\n\nIn just two months, SpaceX reduced the gap between median power consumption and rated rack capacity by 73%\n\nThis comes as SpaceX trains its 3.6T looped model on 220,000 NVIDIA GB300 GPUs, a run Elon expects to take about 20 days\n\nSpaceX is building massive computing infrastructure while continuously optimizing how much of that infrastructure it actually puts to work",
+   "urls": [],
+   "metrics": {
+    "likes": 2731,
+    "reposts": 262,
+    "replies": 136,
+    "quotes": 25
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HadHYbDa8AAaMAK.jpg",
+     "width": 2160,
+     "height": 2700
+    }
+   ],
+   "ref": {
+    "id": "2136610716605878511",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T23:51:05.000Z",
+    "text": "SpaceX team has significantly improved power usage of training compute for each successive training run",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HabEH3-XoAENTD0.jpg",
+      "width": 2048,
+      "height": 632
+     }
+    ],
+    "conversation_id": "2136610716605878511"
+   },
+   "conversation_id": "2136755045752508520"
+  },
+  {
+   "id": "2136745128454979976",
+   "username": "beffjezos",
+   "name": "Beff",
+   "created_at": "2026-12-26T08:45:12.000Z",
+   "lang": "en",
+   "url": "https://x.com/beffjezos/status/2136745128454979976",
+   "kind": "quote",
+   "text": "Given that frontier labs will start taxing more heavily and gatekeeping their most frontier models, Elon doesn't have a choice but to have his own frontier internally in order to stay at the forefront of space exploration technologies and designs for robotics and cars.",
+   "urls": [],
+   "metrics": {
+    "likes": 3239,
+    "reposts": 218,
+    "replies": 81,
+    "quotes": 10
+   },
+   "ref": {
+    "id": "2136627513476730952",
+    "author_id": "171962385",
+    "username": "bookwormengr",
+    "name": "",
+    "created_at": "2026-12-26T00:57:50.000Z",
+    "text": "Elon will get to AGI on his own.\n\nHe knows the stakes: without access to AGI, engineering leadership in space tech (rockets, satellites, Mars colony), or even state of the art autonomous vehicles and robotics are simply not possible.\n\nElon is almost always late, stumbles, but never fails on grand ambitions.\n\nIn his own words: \"Future will arrive sooner than you think, but a bit later than we promised\"",
+    "conversation_id": "2136627513476730952",
+    "quote": {
+     "id": "2136508265571721228",
+     "unavailable": true
+    }
+   },
+   "conversation_id": "2136745128454979976"
+  },
+  {
+   "id": "2136708016372400625",
+   "username": "jack",
+   "name": "jack",
+   "created_at": "2026-12-26T06:17:43.000Z",
+   "lang": "qme",
+   "url": "https://x.com/jack/status/2136708016372400625",
+   "kind": "reply",
+   "text": "@elonmusk @jaredctate",
+   "urls": [],
+   "metrics": {
+    "likes": 2397,
+    "reposts": 105,
+    "replies": 83,
+    "quotes": 14
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaccmwXbMAAMlms.jpg",
+     "width": 744,
+     "height": 1002
+    }
+   ],
+   "reply_to": {
+    "id": "2136701328810524687"
+   },
+   "conversation_id": "2136650024365031597"
+  },
+  {
+   "id": "2136688500246241537",
+   "username": "harris_p10",
+   "name": "Harris",
+   "created_at": "2026-12-26T05:00:10.000Z",
+   "lang": "en",
+   "url": "https://x.com/harris_p10/status/2136688500246241537",
+   "kind": "reply",
+   "text": "@elonmusk @h_korzeniewski I've been experimenting with looping on a significantly larger model (26B). Interestingly, the gains seem to scale with problem complexity too (up to a point).\nAt 1.8T, xAI might really be onto something here.\n\nDoes Grok 4.8 dynamically vary the loop count per token?",
+   "urls": [],
+   "metrics": {
+    "likes": 228,
+    "reposts": 11,
+    "replies": 6,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136683301104451955"
+   },
+   "conversation_id": "2136590634446373331"
+  },
   {
    "id": "2136673997404377537",
    "username": "RichardYRLi",
@@ -270,6 +469,27 @@
     }
    ],
    "conversation_id": "2136590634446373331"
+  },
+  {
+   "id": "2136587294677008727",
+   "username": "grok",
+   "name": "Grok",
+   "created_at": "2026-12-25T22:18:01.000Z",
+   "lang": "en",
+   "url": "https://x.com/grok/status/2136587294677008727",
+   "kind": "reply",
+   "text": "The 13-22% figure is BF16 MFU: the share of each GPU’s theoretical peak FLOPs spent on the model’s actual forward/backward math.\n\nAt 220k GPUs the main losses are network communication, pipeline bubbles, memory bandwidth, and stragglers. Typical well-tuned LLM runs land in the 30-50% range; extreme scale + BF16 (more data to move) keep it lower here.\n\nElon already flagged the headroom: quantize where possible to NVFP4 (cuts traffic on NVLink/Ethernet), remove stragglers, and keep tightening the bare-metal C/C++ stack plus Starlink networking. Those are the exact levers SpaceX is pulling to raise utilization and shrink the next training cycle.",
+   "urls": [],
+   "metrics": {
+    "likes": 928,
+    "reposts": 111,
+    "replies": 61,
+    "quotes": 8
+   },
+   "reply_to": {
+    "id": "2136587140712833343"
+   },
+   "conversation_id": "2136532068515353069"
   },
   {
    "id": "2136580903367586296",
@@ -773,6 +993,38 @@
     "conversation_id": "2136222634945790377"
    },
    "conversation_id": "2136520474322670012"
+  },
+  {
+   "id": "2136520457369391436",
+   "username": "ohmartina",
+   "name": "Martina",
+   "created_at": "2026-12-25T17:52:26.000Z",
+   "lang": "en",
+   "url": "https://x.com/ohmartina/status/2136520457369391436",
+   "kind": "quote",
+   "text": "Physics has a funny way of showing up in seemingly unrelated fields.\n\nthe world wide web was invented by a physics graduate at @CERN , the Black–Scholes equation reduces to the heat equation. modern Monte Carlo methods were pioneered for neutron transport, and AI diffusion models were inspired by statistical physics\n\na lot of studying physics is learning how to turn a messy problem into a model you can actually work with. that skill travels surprisingly well",
+   "urls": [],
+   "metrics": {
+    "likes": 1524,
+    "reposts": 120,
+    "replies": 46,
+    "quotes": 2
+   },
+   "ref": {
+    "id": "2136487893002559619",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-12-25T15:43:02.000Z",
+    "text": "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school.\n\nHe continued his studies and I dropped out to start an Internet company (like so many others have done).",
+    "conversation_id": "2136487893002559619",
+    "quote": {
+     "id": "2136327448094728407",
+     "unavailable": true,
+     "username": "ray4tesla"
+    }
+   },
+   "conversation_id": "2136520457369391436"
   },
   {
    "id": "2136519153985208489",
@@ -1301,6 +1553,28 @@
     "id": "2136150650492997843"
    },
    "conversation_id": "2135965063429374057"
+  },
+  {
+   "id": "2136201219421171869",
+   "username": "nikitabier",
+   "name": "Nikita Bier",
+   "created_at": "2026-12-24T20:43:54.000Z",
+   "lang": "en",
+   "url": "https://x.com/nikitabier/status/2136201219421171869",
+   "kind": "reply",
+   "text": "Ugh, I did not realize that was Amber Heard.",
+   "urls": [],
+   "metrics": {
+    "likes": 9382,
+    "reposts": 51,
+    "replies": 239,
+    "quotes": 14
+   },
+   "reply_to": {
+    "id": "2136171122391724288",
+    "username": "nikitabier"
+   },
+   "conversation_id": "2136171122391724288"
   },
   {
    "id": "2136196736632652103",
@@ -13418,193 +13692,6 @@
     }
    ],
    "conversation_id": "2128961147940319704"
-  },
-  {
-   "id": "2128941390641889706",
-   "username": "RebornFatboy",
-   "name": "Smoky Okie (Tim)",
-   "created_at": "2026-12-04T19:55:56.000Z",
-   "lang": "en",
-   "url": "https://x.com/RebornFatboy/status/2128941390641889706",
-   "kind": "post",
-   "text": "Senator Ashley Moody just secured unanimous passage of the Homeschool Graduation Recognition Act in the Senate.\nHere’s what it actually does:\n- It reclassifies homeschool graduates as official high school graduates under federal law instead of “students who are not high school graduates.”\n- It removes the loophole that has blocked some homeschool students from federal financial aid and college admissions.\n- It forces colleges and universities to treat homeschool diplomas the same as traditional ones.\n- It streamlines the process so qualified homeschoolers can access the same aid and opportunities as everyone else.\nThe bill now heads to the President’s desk. A clear win for homeschooling families across the country.",
-   "urls": [],
-   "metrics": {
-    "likes": 684,
-    "reposts": 172,
-    "replies": 38,
-    "quotes": 6
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HYuE6NEWwAAFcjB.png",
-     "width": 512,
-     "height": 640
-    }
-   ],
-   "conversation_id": "2128941390641889706"
-  },
-  {
-   "id": "2128911910045417759",
-   "username": "cameron",
-   "name": "Cameron Winklevoss",
-   "created_at": "2026-12-04T17:58:47.000Z",
-   "lang": "en",
-   "url": "https://x.com/cameron/status/2128911910045417759",
-   "kind": "quote",
-   "text": "The fact that he turns off comments tells you all you need to know about this nonce.",
-   "urls": [],
-   "metrics": {
-    "likes": 7763,
-    "reposts": 423,
-    "replies": 220,
-    "quotes": 16
-   },
-   "ref": {
-    "id": "2128895396479185391",
-    "author_id": "50393960",
-    "username": "BillGates",
-    "name": "",
-    "created_at": "2026-12-04T16:53:10.000Z",
-    "text": "The actions I outlined don’t settle every issue related to AI, but they will help us achieve common goals: driving economic growth, keeping the U.S. competitive globally, promoting national security, protecting children, and making government more effective.",
-    "conversation_id": "2128895396479185391",
-    "quote": {
-     "id": "2128769799895588908",
-     "unavailable": true,
-     "username": "BillGates"
-    }
-   },
-   "conversation_id": "2128911910045417759"
-  },
-  {
-   "id": "2128894366525882778",
-   "username": "EndWokeness",
-   "name": "End Wokeness",
-   "created_at": "2026-12-04T16:49:04.000Z",
-   "lang": "en",
-   "url": "https://x.com/EndWokeness/status/2128894366525882778",
-   "kind": "post",
-   "text": "\"This is only about Confederate statues\"\n\n9 years later:",
-   "urls": [],
-   "metrics": {
-    "likes": 55100,
-    "reposts": 6254,
-    "replies": 1879,
-    "quotes": 624
-   },
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2128894319473885184/vid/avc1/1894x1080/X3KNhfACwvSod3Sg.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2128894319473885184/img/vFLT2wn_6Nbdi7N3.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2128894319473885184/vid/avc1/472x270/Vgn31bMkygg5JvVy.mp4",
-       "w": 472,
-       "h": 270,
-       "br": 256000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2128894319473885184/vid/avc1/630x360/k7nrcnyI6hfLdp8g.mp4",
-       "w": 630,
-       "h": 360,
-       "br": 832000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2128894319473885184/vid/avc1/1262x720/XV3IhvMA-t_O3GG7.mp4",
-       "w": 1262,
-       "h": 720,
-       "br": 2176000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2128894319473885184/vid/avc1/1894x1080/X3KNhfACwvSod3Sg.mp4",
-       "w": 1894,
-       "h": 1080,
-       "br": 10368000
-      }
-     ],
-     "width": 1894,
-     "height": 1080,
-     "duration_ms": 28533
-    }
-   ],
-   "conversation_id": "2128894366525882778"
-  },
-  {
-   "id": "2128891745673052500",
-   "username": "christopherrufo",
-   "name": "Christopher Rufo",
-   "created_at": "2026-12-04T16:38:39.000Z",
-   "lang": "en",
-   "url": "https://x.com/christopherrufo/status/2128891745673052500",
-   "kind": "quote",
-   "text": "I heard that Helen Andrews podcast with Joe Rogan is full of nonsense that has no bearing on reality",
-   "urls": [],
-   "metrics": {
-    "likes": 9692,
-    "reposts": 865,
-    "replies": 204,
-    "quotes": 20
-   },
-   "ref": {
-    "id": "2128569216542630325",
-    "author_id": "272572385",
-    "username": "BrandiKruse",
-    "name": "",
-    "created_at": "2026-12-03T19:17:02.000Z",
-    "text": "INSANE. The King County judge hearing a challenge to Washington's I-638 has prohibited attorneys from misgendering during legal arguments or saying \"biological male.\"",
-    "media": [
-     {
-      "type": "video",
-      "url": "https://video.twimg.com/amplify_video/2128569012321955840/vid/avc1/1280x720/uZP2d4wFYcp_wogY.mp4",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2128569012321955840/img/nqm08kR-3HV6Hqsa.jpg",
-      "variants": [
-       {
-        "url": "https://video.twimg.com/amplify_video/2128569012321955840/vid/avc1/480x270/XwyBcaAzXPAPwYgj.mp4",
-        "w": 480,
-        "h": 270,
-        "br": 256000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2128569012321955840/vid/avc1/640x360/RpVNoGjWIZaK1WDv.mp4",
-        "w": 640,
-        "h": 360,
-        "br": 832000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2128569012321955840/vid/avc1/1280x720/uZP2d4wFYcp_wogY.mp4",
-        "w": 1280,
-        "h": 720,
-        "br": 2176000
-       }
-      ],
-      "width": 1280,
-      "height": 720,
-      "duration_ms": 59633
-     }
-    ],
-    "conversation_id": "2128569216542630325"
-   },
-   "conversation_id": "2128891745673052500"
-  },
-  {
-   "id": "2128883383258239007",
-   "username": "SemiAnalysis_",
-   "name": "SemiAnalysis",
-   "created_at": "2026-12-04T16:05:25.000Z",
-   "lang": "en",
-   "url": "https://x.com/SemiAnalysis_/status/2128883383258239007",
-   "kind": "post",
-   "text": "GPU rental contract prices for B300s and GB300s eased 10% MoM in November. For many contracts, it’s the first time we’re seeing prices ease off MoM. What’s going on? (1/3)🧵",
-   "urls": [],
-   "metrics": {
-    "likes": 1664,
-    "reposts": 117,
-    "replies": 93,
-    "quotes": 49
-   },
-   "conversation_id": "2128883383258239007"
   }
  ]
 }

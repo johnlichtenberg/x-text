@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T08:36:17Z",
+ "updated_at": "2026-12-27T01:30:14Z",
  "posts": [
   {
    "id": "2128961147940319704",
@@ -13704,6 +13704,280 @@
     "conversation_id": "2136222634945790377"
    },
    "conversation_id": "2136650024365031597"
+  },
+  {
+   "id": "2136980235430334792",
+   "username": "adam_x_mentis",
+   "name": "Mentis 🇦🇺",
+   "created_at": "2026-12-27T00:19:25.000Z",
+   "lang": "en",
+   "url": "https://x.com/adam_x_mentis/status/2136980235430334792",
+   "kind": "reply",
+   "text": "I think a huge part of that is the deeper integration of Grok into the recommendation engine.\n\nOver the past week, I’ve been seeing a steady increase in the number of high-quality posts of contextual, relevance, and personal interest from very small accounts that I think I never would’ve seen surfaced previously.",
+   "urls": [],
+   "metrics": {
+    "likes": 65,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136972499028222403"
+   },
+   "conversation_id": "2136972499028222403"
+  },
+  {
+   "id": "2136895014437364101",
+   "username": "overton_news",
+   "name": "Overton",
+   "created_at": "2026-12-26T18:40:47.000Z",
+   "lang": "en",
+   "url": "https://x.com/overton_news/status/2136895014437364101",
+   "kind": "post",
+   "text": "Liberal NYU professor and podcaster Scott Galloway got ROASTED on CNN when the panel went around the table on the most bizarre moments of 2026.\n\n“He POOPED in his own car!”\n\nScott Jennings threw his hands in the air as he brought up Galloway’s viral confession about defecating in the front seat of his own Tesla before selling it — all because he was mad at Elon Musk.\n\nRidiculous. This is EDS; Elon Derangement Syndrome.\n\nEven a Galloway fan at the table couldn’t defend it as the panel broke down laughing.\n\nJENNINGS: “Well, a few weeks ago, this guy Scott Galloway, who’s this podcaster, announced that he had pooped in his own Tesla in the front seat because he was mad at Elon Musk.”\n\n“And I saw this and I thought, surely this very, very smart person couldn’t have possibly said that. But no, he did. He literally went on TV and said he pooped in the front seat before he sold his Tesla ’cause he was mad at Elon.”\n\n“And yet, we routinely in our society trot this person out as a very smart person. And I thought... What?!”\n\n“He pooped in his own car! He said he pooped in his own car!”\n\nElon Derangement Syndrome reached a whole new low this year.",
+   "urls": [],
+   "metrics": {
+    "likes": 3689,
+    "reposts": 419,
+    "replies": 149,
+    "quotes": 26
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2136894050422697985/vid/avc1/1920x1080/g7c8Ww-Q5oOO4QQF.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2136894050422697985/img/3XxhVkEgv50EMEZV.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2136894050422697985/vid/avc1/480x270/zcQwccrgZ52p8uHh.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136894050422697985/vid/avc1/640x360/0tMKD21maquLJmvG.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136894050422697985/vid/avc1/1280x720/oRBogI7ZrNiskVCG.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2136894050422697985/vid/avc1/1920x1080/g7c8Ww-Q5oOO4QQF.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 35468
+    }
+   ],
+   "conversation_id": "2136895014437364101"
+  },
+  {
+   "id": "2136587294677008727",
+   "username": "grok",
+   "name": "Grok",
+   "created_at": "2026-12-25T22:18:01.000Z",
+   "lang": "en",
+   "url": "https://x.com/grok/status/2136587294677008727",
+   "kind": "reply",
+   "text": "The 13-22% figure is BF16 MFU: the share of each GPU’s theoretical peak FLOPs spent on the model’s actual forward/backward math.\n\nAt 220k GPUs the main losses are network communication, pipeline bubbles, memory bandwidth, and stragglers. Typical well-tuned LLM runs land in the 30-50% range; extreme scale + BF16 (more data to move) keep it lower here.\n\nElon already flagged the headroom: quantize where possible to NVFP4 (cuts traffic on NVLink/Ethernet), remove stragglers, and keep tightening the bare-metal C/C++ stack plus Starlink networking. Those are the exact levers SpaceX is pulling to raise utilization and shrink the next training cycle.",
+   "urls": [],
+   "metrics": {
+    "likes": 928,
+    "reposts": 111,
+    "replies": 61,
+    "quotes": 8
+   },
+   "reply_to": {
+    "id": "2136587140712833343"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136708016372400625",
+   "username": "jack",
+   "name": "jack",
+   "created_at": "2026-12-26T06:17:43.000Z",
+   "lang": "qme",
+   "url": "https://x.com/jack/status/2136708016372400625",
+   "kind": "reply",
+   "text": "@elonmusk @jaredctate",
+   "urls": [],
+   "metrics": {
+    "likes": 2397,
+    "reposts": 105,
+    "replies": 83,
+    "quotes": 14
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaccmwXbMAAMlms.jpg",
+     "width": 744,
+     "height": 1002
+    }
+   ],
+   "reply_to": {
+    "id": "2136701328810524687"
+   },
+   "conversation_id": "2136650024365031597"
+  },
+  {
+   "id": "2136755045752508520",
+   "username": "XFreeze",
+   "name": "X Freeze",
+   "created_at": "2026-12-26T09:24:36.000Z",
+   "lang": "en",
+   "url": "https://x.com/XFreeze/status/2136755045752508520",
+   "kind": "quote",
+   "text": "SpaceX is now using 91% of its rated rack power while training Grok’s massive 3.6 TRILLION parameter looped model\n\nElon Musk shared a chart revealing how significantly SpaceX has improved power utilization across its main training runs\n\nEach rack has a rated power capacity of 136 kW\n\nHere’s how median power usage has progressed:\n\n• Grok 1.6T — 91 kW (67%)\n• Grok 1.7T — 100 kW (74%)\n• Grok 1.8T — 117 kW (86%)\n• Grok 3.6T — 124 kW (91%)\n\nIn just two months, SpaceX reduced the gap between median power consumption and rated rack capacity by 73%\n\nThis comes as SpaceX trains its 3.6T looped model on 220,000 NVIDIA GB300 GPUs, a run Elon expects to take about 20 days\n\nSpaceX is building massive computing infrastructure while continuously optimizing how much of that infrastructure it actually puts to work",
+   "urls": [],
+   "metrics": {
+    "likes": 2731,
+    "reposts": 262,
+    "replies": 136,
+    "quotes": 25
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HadHYbDa8AAaMAK.jpg",
+     "width": 2160,
+     "height": 2700
+    }
+   ],
+   "ref": {
+    "id": "2136610716605878511",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-25T23:51:05.000Z",
+    "text": "SpaceX team has significantly improved power usage of training compute for each successive training run",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HabEH3-XoAENTD0.jpg",
+      "width": 2048,
+      "height": 632
+     }
+    ],
+    "conversation_id": "2136610716605878511"
+   },
+   "conversation_id": "2136755045752508520"
+  },
+  {
+   "id": "2136745128454979976",
+   "username": "beffjezos",
+   "name": "Beff",
+   "created_at": "2026-12-26T08:45:12.000Z",
+   "lang": "en",
+   "url": "https://x.com/beffjezos/status/2136745128454979976",
+   "kind": "quote",
+   "text": "Given that frontier labs will start taxing more heavily and gatekeeping their most frontier models, Elon doesn't have a choice but to have his own frontier internally in order to stay at the forefront of space exploration technologies and designs for robotics and cars.",
+   "urls": [],
+   "metrics": {
+    "likes": 3239,
+    "reposts": 218,
+    "replies": 81,
+    "quotes": 10
+   },
+   "ref": {
+    "id": "2136627513476730952",
+    "author_id": "171962385",
+    "username": "bookwormengr",
+    "name": "",
+    "created_at": "2026-12-26T00:57:50.000Z",
+    "text": "Elon will get to AGI on his own.\n\nHe knows the stakes: without access to AGI, engineering leadership in space tech (rockets, satellites, Mars colony), or even state of the art autonomous vehicles and robotics are simply not possible.\n\nElon is almost always late, stumbles, but never fails on grand ambitions.\n\nIn his own words: \"Future will arrive sooner than you think, but a bit later than we promised\"",
+    "conversation_id": "2136627513476730952",
+    "quote": {
+     "id": "2136508265571721228",
+     "unavailable": true
+    }
+   },
+   "conversation_id": "2136745128454979976"
+  },
+  {
+   "id": "2136201219421171869",
+   "username": "nikitabier",
+   "name": "Nikita Bier",
+   "created_at": "2026-12-24T20:43:54.000Z",
+   "lang": "en",
+   "url": "https://x.com/nikitabier/status/2136201219421171869",
+   "kind": "reply",
+   "text": "Ugh, I did not realize that was Amber Heard.",
+   "urls": [],
+   "metrics": {
+    "likes": 9382,
+    "reposts": 51,
+    "replies": 239,
+    "quotes": 14
+   },
+   "reply_to": {
+    "id": "2136171122391724288",
+    "username": "nikitabier"
+   },
+   "conversation_id": "2136171122391724288"
+  },
+  {
+   "id": "2136520457369391436",
+   "username": "ohmartina",
+   "name": "Martina",
+   "created_at": "2026-12-25T17:52:26.000Z",
+   "lang": "en",
+   "url": "https://x.com/ohmartina/status/2136520457369391436",
+   "kind": "quote",
+   "text": "Physics has a funny way of showing up in seemingly unrelated fields.\n\nthe world wide web was invented by a physics graduate at @CERN , the Black–Scholes equation reduces to the heat equation. modern Monte Carlo methods were pioneered for neutron transport, and AI diffusion models were inspired by statistical physics\n\na lot of studying physics is learning how to turn a messy problem into a model you can actually work with. that skill travels surprisingly well",
+   "urls": [],
+   "metrics": {
+    "likes": 1524,
+    "reposts": 120,
+    "replies": 46,
+    "quotes": 2
+   },
+   "ref": {
+    "id": "2136487893002559619",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "Elon Musk",
+    "created_at": "2026-12-25T15:43:02.000Z",
+    "text": "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school.\n\nHe continued his studies and I dropped out to start an Internet company (like so many others have done).",
+    "conversation_id": "2136487893002559619",
+    "quote": {
+     "id": "2136327448094728407",
+     "unavailable": true,
+     "username": "ray4tesla"
+    }
+   },
+   "conversation_id": "2136520457369391436"
+  },
+  {
+   "id": "2136688500246241537",
+   "username": "harris_p10",
+   "name": "Harris",
+   "created_at": "2026-12-26T05:00:10.000Z",
+   "lang": "en",
+   "url": "https://x.com/harris_p10/status/2136688500246241537",
+   "kind": "reply",
+   "text": "@elonmusk @h_korzeniewski I've been experimenting with looping on a significantly larger model (26B). Interestingly, the gains seem to scale with problem complexity too (up to a point).\nAt 1.8T, xAI might really be onto something here.\n\nDoes Grok 4.8 dynamically vary the loop count per token?",
+   "urls": [],
+   "metrics": {
+    "likes": 228,
+    "reposts": 11,
+    "replies": 6,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136683301104451955"
+   },
+   "conversation_id": "2136590634446373331"
   }
  ],
  "missing": [

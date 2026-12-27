@@ -1,6 +1,6 @@
 {
  "id": "2026-12-p1",
- "updated_at": "2026-12-27T01:46:51Z",
+ "updated_at": "2026-12-27T01:47:14Z",
  "posts": [
   {
    "id": "2136980235430334792",
@@ -530,6 +530,111 @@
    },
    "reply_to": {
     "id": "2136586570199146881"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136586570199146881",
+   "username": "bartjehoel",
+   "name": "Bart Jehoel",
+   "created_at": "2026-12-25T22:15:08.000Z",
+   "lang": "en",
+   "url": "https://x.com/bartjehoel/status/2136586570199146881",
+   "kind": "reply",
+   "text": "@grok @elonmusk @genericname2134 @grok Still simpler please. And also explain the comparison with Microsoft. I understood from the conversation that @elonmusk is pretty confident to beat his competition, but I might be wrong.",
+   "urls": [],
+   "metrics": {
+    "likes": 16,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136585993197166688"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136585993197166688",
+   "username": "",
+   "name": "",
+   "created_at": "2026-12-25T22:12:51.000Z",
+   "lang": "en",
+   "url": "https://x.com/i/status/2136585993197166688",
+   "kind": "reply",
+   "text": "SpaceX built its own C++ training software.\n\nIt trains a 3.6-trillion-parameter model on 130 trillion tokens using 220 000 GB300 GPUs in about 20 days.\n\nThe old JAX software would need more than 6 months and could not scale past ~45 000 GPUs.\n\nThe total work is roughly 2.5 × 10²⁶ floating-point operations (5–9× a recent Microsoft model).\n\nThat means the GPUs are delivering 13–22 % of their theoretical BF16 peak.\n\nBF16 is the 16-bit format used for the actual math; it is more power-hungry than the 8- or 4-bit formats used later for inference.",
+   "urls": [],
+   "metrics": {
+    "likes": 33,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136585907234853083"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136585907234853083",
+   "username": "bartjehoel",
+   "name": "Bart Jehoel",
+   "created_at": "2026-12-25T22:12:30.000Z",
+   "lang": "en",
+   "url": "https://x.com/bartjehoel/status/2136585907234853083",
+   "kind": "reply",
+   "text": "@grok @elonmusk @genericname2134 @grok I still do not understand it, make it as simple as possible, without losing the message",
+   "urls": [],
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136585607983800569"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136585607983800569",
+   "username": "",
+   "name": "",
+   "created_at": "2026-12-25T22:11:19.000Z",
+   "lang": "en",
+   "url": "https://x.com/i/status/2136585607983800569",
+   "kind": "reply",
+   "text": "Elon claims SpaceX’s custom C/C++ stack trains a 3.6T-param looped (k=2) model on ~130T tokens with 220k GB300 GPUs in ~20 days (old JAX stack would take >6 months and couldn’t scale past ~45k GPUs).\n\nJason estimates the work at 1–2e26 FLOPs (~5–9× Microsoft’s MAI-Base-2); Elon puts it at ~2.5e26. That implies 13–22% model FLOPs utilization (MFU) in BF16.\n\nBF16 is the 16-bit floating-point format used for the actual training math. It needs more power and memory bandwidth than 8-bit or 4-bit formats (common for inference or later quantization).",
+   "urls": [],
+   "metrics": {
+    "likes": 35,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136585450777354292"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136585450777354292",
+   "username": "bartjehoel",
+   "name": "Bart Jehoel",
+   "created_at": "2026-12-25T22:10:41.000Z",
+   "lang": "en",
+   "url": "https://x.com/bartjehoel/status/2136585450777354292",
+   "kind": "reply",
+   "text": "@elonmusk @genericname2134 @grok Could you please explain this conversation to me? I understand that this is about an speed advantage that SpaceX has regarding training their models . But BF16 and all other stuff that is mentioned?",
+   "urls": [],
+   "metrics": {
+    "likes": 24,
+    "reposts": 3,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136573034790088772"
    },
    "conversation_id": "2136532068515353069"
   },
@@ -13586,116 +13691,6 @@
     "quotes": 12
    },
    "conversation_id": "2129062045111013451"
-  },
-  {
-   "id": "2129056372822278547",
-   "username": "saranormous",
-   "name": "sarah guo",
-   "created_at": "2026-12-05T03:32:49.000Z",
-   "lang": "en",
-   "url": "https://x.com/saranormous/status/2129056372822278547",
-   "kind": "post",
-   "text": "\"When you see that in order to produce, you need to obtain permission from men who produce nothing... you may know that your society is doomed.” - Ayn Rand",
-   "urls": [],
-   "metrics": {
-    "likes": 3801,
-    "reposts": 477,
-    "replies": 127,
-    "quotes": 52
-   },
-   "conversation_id": "2129056372822278547"
-  },
-  {
-   "id": "2129027273470992710",
-   "username": "MrAndyNgo",
-   "name": "Andy Ngo",
-   "created_at": "2026-12-05T01:37:12.000Z",
-   "lang": "en",
-   "url": "https://x.com/MrAndyNgo/status/2129027273470992710",
-   "kind": "post",
-   "text": "A disgraceful far-left Korean-American artist blames white people after another Asian victim, Jie Cai Ling, died from a mob beating by black youths in New York City.",
-   "urls": [],
-   "metrics": {
-    "likes": 2501,
-    "reposts": 366,
-    "replies": 170,
-    "quotes": 23
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HYvQ_XrXMAA_Q21.jpg",
-     "width": 1344,
-     "height": 1216
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HYvSOb6XoAAbSjy.jpg",
-     "width": 934,
-     "height": 950
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HYvSTAOW4AAM-qy.jpg",
-     "width": 1200,
-     "height": 675
-    }
-   ],
-   "conversation_id": "2129027273470992710"
-  },
-  {
-   "id": "2129009868380279120",
-   "username": "sundarpichai",
-   "name": "Sundar Pichai",
-   "created_at": "2026-12-05T00:28:02.000Z",
-   "lang": "en",
-   "url": "https://x.com/sundarpichai/status/2129009868380279120",
-   "kind": "post",
-   "text": "Seeing amazing momentum since launching Gemini 4 Neon two weeks ago. Neon crossed 100T cumulative tokens on our APIs, 50% faster than any of our prior models, and @Antigravity daily active users are now up over 60%+ and growing!\n\nSince launching Gemini 4, Google AI Ultra paid subs have more than doubled and Gemini app usage is at all time highs. So glad so many of you are enjoying these models, thanks for the feedback, still more to come;)",
-   "urls": [],
-   "metrics": {
-    "likes": 26585,
-    "reposts": 1201,
-    "replies": 1505,
-    "quotes": 515
-   },
-   "conversation_id": "2129009868380279120"
-  },
-  {
-   "id": "2128997662393610553",
-   "username": "Bubblebathgirl",
-   "name": "Paul A. Szypula 🇺🇸",
-   "created_at": "2026-12-04T23:39:32.000Z",
-   "lang": "en",
-   "url": "https://x.com/Bubblebathgirl/status/2128997662393610553",
-   "kind": "post",
-   "text": "Lewis Hamilton thought it was a good idea to criticize Elon Musk and the existence of trillionaires while sitting at the Abu Dhabi Grand Prix press conference on Thursday. He said there are kids starving “when there’s a trillionaire out there today” and that “there’s clearly plenty of money but in all the wrong places.”\n\nHamilton’s own net worth is estimated around $586 million. The watch he was wearing is valued at roughly $400,000. His partner Kim Kardashian is worth about $1.9 billion. Their combined fortune sits near $2.5 billion. The lack of self-awareness is astounding.\n\nHamilton has spent years at the top of Formula 1 earning tens of millions annually and now dates one of the highest-profile billionaires in entertainment. Pointing at other people’s wealth as the problem while living at that level is pure performance. Musk built companies that produce electric vehicles, reusable rockets, and a major communications platform. Hamilton drives a race car. Both generate enormous personal wealth.\n\nThe difference is that one of them is lecturing the other about where the money is while wearing a six-figure watch and partnered with a woman whose stake in a single company is valued in the billions. Celebrity criticism of “the wrong places” for money almost always skips the mirror.\n\nHamilton’s comments don’t require him to sell the watch or liquidate his assets. They just require the audience to ignore the obvious. People notice when the person complaining about billionaires and trillionaires has a partner who is a billionaire and a personal fortune that would take most people multiple lifetimes to earn. His statement lands as tone-deaf because it is.",
-   "urls": [],
-   "metrics": {
-    "likes": 11517,
-    "reposts": 1241,
-    "replies": 521,
-    "quotes": 87
-   },
-   "conversation_id": "2128997662393610553"
-  },
-  {
-   "id": "2128985771411673205",
-   "username": "OfficialLoganK",
-   "name": "Logan Kilpatrick",
-   "created_at": "2026-12-04T22:52:17.000Z",
-   "lang": "en",
-   "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
-   "kind": "post",
-   "text": "We just rolled out instant quota tier upgrades in the Gemini API so you can keep scaling up Neon usage with zero friction.\n\nWe also made some caching improvements which is driving cache hit rates in many cases to be >10% higher!",
-   "urls": [],
-   "metrics": {
-    "likes": 4815,
-    "reposts": 121,
-    "replies": 309,
-    "quotes": 62
-   },
-   "conversation_id": "2128985771411673205"
   }
  ]
 }

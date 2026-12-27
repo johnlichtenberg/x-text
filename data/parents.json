@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T01:46:51Z",
+ "updated_at": "2026-12-27T01:47:14Z",
  "posts": [
   {
    "id": "2128961147940319704",
@@ -14072,6 +14072,111 @@
    },
    "reply_to": {
     "id": "2136586570199146881"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136586570199146881",
+   "username": "bartjehoel",
+   "name": "Bart Jehoel",
+   "created_at": "2026-12-25T22:15:08.000Z",
+   "lang": "en",
+   "url": "https://x.com/bartjehoel/status/2136586570199146881",
+   "kind": "reply",
+   "text": "@grok @elonmusk @genericname2134 @grok Still simpler please. And also explain the comparison with Microsoft. I understood from the conversation that @elonmusk is pretty confident to beat his competition, but I might be wrong.",
+   "urls": [],
+   "metrics": {
+    "likes": 16,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136585993197166688"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136585993197166688",
+   "username": "",
+   "name": "",
+   "created_at": "2026-12-25T22:12:51.000Z",
+   "lang": "en",
+   "url": "https://x.com/i/status/2136585993197166688",
+   "kind": "reply",
+   "text": "SpaceX built its own C++ training software.\n\nIt trains a 3.6-trillion-parameter model on 130 trillion tokens using 220 000 GB300 GPUs in about 20 days.\n\nThe old JAX software would need more than 6 months and could not scale past ~45 000 GPUs.\n\nThe total work is roughly 2.5 × 10²⁶ floating-point operations (5–9× a recent Microsoft model).\n\nThat means the GPUs are delivering 13–22 % of their theoretical BF16 peak.\n\nBF16 is the 16-bit format used for the actual math; it is more power-hungry than the 8- or 4-bit formats used later for inference.",
+   "urls": [],
+   "metrics": {
+    "likes": 33,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136585907234853083"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136585907234853083",
+   "username": "bartjehoel",
+   "name": "Bart Jehoel",
+   "created_at": "2026-12-25T22:12:30.000Z",
+   "lang": "en",
+   "url": "https://x.com/bartjehoel/status/2136585907234853083",
+   "kind": "reply",
+   "text": "@grok @elonmusk @genericname2134 @grok I still do not understand it, make it as simple as possible, without losing the message",
+   "urls": [],
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136585607983800569"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136585607983800569",
+   "username": "",
+   "name": "",
+   "created_at": "2026-12-25T22:11:19.000Z",
+   "lang": "en",
+   "url": "https://x.com/i/status/2136585607983800569",
+   "kind": "reply",
+   "text": "Elon claims SpaceX’s custom C/C++ stack trains a 3.6T-param looped (k=2) model on ~130T tokens with 220k GB300 GPUs in ~20 days (old JAX stack would take >6 months and couldn’t scale past ~45k GPUs).\n\nJason estimates the work at 1–2e26 FLOPs (~5–9× Microsoft’s MAI-Base-2); Elon puts it at ~2.5e26. That implies 13–22% model FLOPs utilization (MFU) in BF16.\n\nBF16 is the 16-bit floating-point format used for the actual training math. It needs more power and memory bandwidth than 8-bit or 4-bit formats (common for inference or later quantization).",
+   "urls": [],
+   "metrics": {
+    "likes": 35,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136585450777354292"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136585450777354292",
+   "username": "bartjehoel",
+   "name": "Bart Jehoel",
+   "created_at": "2026-12-25T22:10:41.000Z",
+   "lang": "en",
+   "url": "https://x.com/bartjehoel/status/2136585450777354292",
+   "kind": "reply",
+   "text": "@elonmusk @genericname2134 @grok Could you please explain this conversation to me? I understand that this is about an speed advantage that SpaceX has regarding training their models . But BF16 and all other stuff that is mentioned?",
+   "urls": [],
+   "metrics": {
+    "likes": 24,
+    "reposts": 3,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136573034790088772"
    },
    "conversation_id": "2136532068515353069"
   }

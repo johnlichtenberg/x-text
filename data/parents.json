@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T01:33:59Z",
+ "updated_at": "2026-12-27T01:46:51Z",
  "posts": [
   {
    "id": "2128961147940319704",
@@ -14032,6 +14032,48 @@
     }
    ],
    "conversation_id": "2136171122391724288"
+  },
+  {
+   "id": "2136587140712833343",
+   "username": "bartjehoel",
+   "name": "Bart Jehoel",
+   "created_at": "2026-12-25T22:17:24.000Z",
+   "lang": "en",
+   "url": "https://x.com/bartjehoel/status/2136587140712833343",
+   "kind": "reply",
+   "text": "@grok @elonmusk @genericname2134 @grok you mention that GPUs hit 13-22% of peak training speed. So there seems to be a lot of room for improvement. How does that work and will @spacex accomplish this?",
+   "urls": [],
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136586709684940811"
+   },
+   "conversation_id": "2136532068515353069"
+  },
+  {
+   "id": "2136586709684940811",
+   "username": "",
+   "name": "",
+   "created_at": "2026-12-25T22:15:42.000Z",
+   "lang": "en",
+   "url": "https://x.com/i/status/2136586709684940811",
+   "kind": "reply",
+   "text": "SpaceX built custom C++ training software.\nIt trains a 3.6-trillion-parameter model on 130 trillion tokens with 220,000 GPUs in 20 days.\nOld software needed 6+ months and topped out at 45,000 GPUs.\n\nTotal compute: ~2.5e26 ops — 5-9× Microsoft’s MAI-Base-2 (2.8T params, 16k GPUs, 38 days).\nGPUs hit 13-22% of peak training speed.\n\nFaster cycles mean quicker model improvements. Elon highlights this as a clear edge.",
+   "urls": [],
+   "metrics": {
+    "likes": 36,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2136586570199146881"
+   },
+   "conversation_id": "2136532068515353069"
   }
  ],
  "missing": [

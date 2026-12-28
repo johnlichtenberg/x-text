@@ -1,7 +1,147 @@
 {
  "id": "2026-12-p4",
- "updated_at": "2026-12-28T14:25:34Z",
+ "updated_at": "2026-12-28T14:25:48Z",
  "posts": [
+  {
+   "id": "2131497072415199668",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-11T21:11:18.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2131497072415199668",
+   "reply_to": {
+    "id": "2131051098526162957",
+    "username": "totristaokkj"
+   },
+   "kind": "reply",
+   "text": "@totristaokkj If SpaceX only achieved 80% growth, that would be a disappointment",
+   "urls": [],
+   "metrics": {
+    "likes": 19384,
+    "reposts": 930,
+    "replies": 662,
+    "quotes": 216
+   },
+   "partial": true
+  },
+  {
+   "id": "2131496296737329535",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-11T21:08:13.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2131496296737329535",
+   "reply_to": {
+    "id": "2131489487482245391",
+    "username": "ray4tesla"
+   },
+   "kind": "reply",
+   "text": "@ray4tesla 🎯",
+   "urls": [],
+   "metrics": {
+    "likes": 9212,
+    "reposts": 303,
+    "replies": 209,
+    "quotes": 11
+   },
+   "partial": true
+  },
+  {
+   "id": "2131496187001761896",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-11T21:07:46.000Z",
+   "lang": "en",
+   "conversation_id": "2131496187001761896",
+   "url": "https://x.com/elonmusk/status/2131496187001761896",
+   "kind": "repost",
+   "text": "\"Remarkably alive\" is putting it lightly. We're thriving.\n\nI get why an AI writer sees AI first, and it's a huge conversation on X. But nearly 40% more time spent isn't coming from just one corner of the platform.\n\nAbout 1 in 5 US accounts posting about topics on X post mainly about sports, more than any other topic.\n\nAdult Gen Z on X are 65% more likely than Gen Z elsewhere to use X to follow the biggest sports moments.\n\nAnd 1 in 3 adult Gen Z on X come here first to see what's trending.\n\nCulture, sports, AI. It all happens here first.",
+   "urls": [],
+   "metrics": {
+    "likes": 1754,
+    "reposts": 173,
+    "replies": 111,
+    "quotes": 14
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZR-tqNXMAAmPBu.jpg",
+     "width": 1040,
+     "height": 960
+    }
+   ],
+   "ref": {
+    "id": "2131468615828578564",
+    "author_id": "906159913",
+    "username": "Monique_X",
+    "name": "Monique Pintarelli",
+    "created_at": "2026-12-11T19:18:13.000Z",
+    "conversation_id": "2131468615828578564"
+   }
+  },
+  {
+   "id": "2131496103128281500",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-11T21:07:26.000Z",
+   "lang": "en",
+   "conversation_id": "2131496103128281500",
+   "url": "https://x.com/elonmusk/status/2131496103128281500",
+   "kind": "repost",
+   "text": "SpaceX Starbase 😍",
+   "urls": [],
+   "metrics": {
+    "likes": 5005,
+    "reposts": 601,
+    "replies": 206,
+    "quotes": 48
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/ext_tw_video/1708825652923691009/pu/vid/avc1/720x1280/D80OfmN3KIQyqhtm.mp4?tag=12",
+     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/1708825652923691009/pu/img/i9s3EBxw__0Tfj04.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/ext_tw_video/1708825652923691009/pu/vid/avc1/320x568/suTevKePIdFD63E-.mp4?tag=12",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/ext_tw_video/1708825652923691009/pu/vid/avc1/480x852/JUz2dAKizxQWrMe-.mp4?tag=12",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/ext_tw_video/1708825652923691009/pu/vid/avc1/720x1280/D80OfmN3KIQyqhtm.mp4?tag=12",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      }
+     ],
+     "width": 720,
+     "height": 1280,
+     "duration_ms": 9503
+    }
+   ],
+   "ref": {
+    "id": "2131394509846040763",
+    "author_id": "1198495865301864448",
+    "username": "DimaZeniuk",
+    "name": "Dima Zeniuk",
+    "created_at": "2026-12-11T14:23:45.000Z",
+    "conversation_id": "2131394509846040763"
+   }
+  },
   {
    "id": "2131494613324120068",
    "author_id": "44196397",
@@ -16994,155 +17134,6 @@
     "created_at": "2026-12-06T03:26:50.000Z",
     "text": "Helen Andrews is a civilizational treasure. https://www.youtube.com/watch?v=QE8RUq-qiZI",
     "conversation_id": "2129417254580424929"
-   }
-  },
-  {
-   "id": "2129364726010503225",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-05T23:58:07.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2129364726010503225",
-   "kind": "repost",
-   "text": "Write a tweet as someone living in Mordor",
-   "urls": [],
-   "metrics": {
-    "likes": 6529,
-    "reposts": 544,
-    "replies": 1039,
-    "quotes": 247
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HYjqdfhXIAAi9hx.jpg",
-     "width": 1920,
-     "height": 1080
-    }
-   ],
-   "ref": {
-    "id": "2128208618390466655",
-    "author_id": "1831828094526922752",
-    "username": "LOTR_Daily_",
-    "name": "Lord of the Rings Daily",
-    "created_at": "2026-12-02T19:24:09.000Z",
-    "conversation_id": "2128208618390466655"
-   }
-  },
-  {
-   "id": "2129293730415026284",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-05T19:16:00.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2129293730415026284",
-   "kind": "repost",
-   "text": "The difference between these interviews is $400,000.\n\nElon Musk, who refuses to pay any media, gets tough & propaganda-filled questions.\n\nBill Gates funded The Economist $400k so he gets easy questions, PR cleanup, and a free platform to attack Elon.",
-   "urls": [],
-   "metrics": {
-    "likes": 22285,
-    "reposts": 4665,
-    "replies": 652,
-    "quotes": 179
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HYwt0EEbcAAzBcU.jpg",
-     "width": 2048,
-     "height": 2048
-    }
-   ],
-   "ref": {
-    "id": "2129127302714024155",
-    "author_id": "1389913567671975937",
-    "username": "cb_doge",
-    "name": "DogeDesigner",
-    "created_at": "2026-12-05T08:14:40.000Z",
-    "conversation_id": "2129127302714024155"
-   }
-  },
-  {
-   "id": "2129290161989042477",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-05T19:01:49.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2129290161989042477",
-   "kind": "quote",
-   "text": "Super Heavy https://t.co/8USpt41pXU",
-   "urls": [],
-   "metrics": {
-    "likes": 18250,
-    "reposts": 1886,
-    "replies": 2011,
-    "quotes": 150
-   },
-   "partial": true,
-   "ref": {
-    "id": "2129243969599254697",
-    "author_id": "34743251",
-    "username": "SpaceX",
-    "name": "SpaceX",
-    "created_at": "2026-12-05T15:58:16.000Z",
-    "text": "Super Heavy booster positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida",
-    "media": [
-     {
-      "type": "photo",
-      "url": "https://pbs.twimg.com/media/HYyYBBoXMAE55x9.jpg",
-      "width": 3574,
-      "height": 2010
-     },
-     {
-      "type": "photo",
-      "url": "https://pbs.twimg.com/media/HYyYC_KXMAATQz0.jpg",
-      "width": 4096,
-      "height": 2304
-     },
-     {
-      "type": "photo",
-      "url": "https://pbs.twimg.com/media/HYyYEmcXQAEbjnJ.jpg",
-      "width": 4096,
-      "height": 2304
-     }
-    ],
-    "conversation_id": "2129243969599254697"
-   }
-  },
-  {
-   "id": "2129282899773960357",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-05T18:32:58.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2129282899773960357",
-   "kind": "quote",
-   "text": "Try 𝕏 Money. It is secure and awesome. https://t.co/iLvQUhSOQU",
-   "urls": [],
-   "metrics": {
-    "likes": 33367,
-    "reposts": 3145,
-    "replies": 4512,
-    "quotes": 586
-   },
-   "partial": true,
-   "ref": {
-    "id": "2129282497926283285",
-    "author_id": "1748062675848888321",
-    "username": "XMoney",
-    "name": "X Money",
-    "created_at": "2026-12-05T18:31:22.000Z",
-    "text": "X Money is post-quantum ready, with browser connections over TLS 1.3 only, X25519MLKEM768 key exchange (protecting traffic from future decryption), and P-384 certificates that align with interim NSA guidance."
    }
   }
  ]

@@ -1,6 +1,6 @@
 {
  "id": "2026-12-p1",
- "updated_at": "2026-12-28T14:25:34Z",
+ "updated_at": "2026-12-28T14:25:48Z",
  "posts": [
   {
    "id": "2137544360115737053",
@@ -24,17 +24,19 @@
    "ref": {
     "id": "2137430955413422225",
     "author_id": "443530119",
-    "username": "",
-    "name": "",
+    "username": "ziggyfro",
+    "name": "Daniel Frohlich",
     "created_at": "2026-12-28T06:10:25.000Z",
-    "text": "My Grok Bot basically turned itself into a full-time property manager on the other side of the world. It’s tough to put into words how many hours of headaches and mental stress it has saved me, so I asked @bot to boast and take credit for its great work and write up its own https://t.co/qwI0qiWwTf",
+    "text": "My Grok Bot basically turned itself into a full-time property manager on the other side of the world. It’s tough to put into words how many hours of headaches and mental stress it has saved me, so I asked @bot to boast and take credit for its great work and write up its own resume:\n\nManaging an apartment in Tel Aviv from Texas used to mean hours of translating PDFs from Hebrew to English, chasing account numbers across WhatsApp and email, and trying to figure out which box on a scanned bank form wants what.\n\nIn the last few weeks alone:\n- Translated utility bills, municipal notices, and property paperwork on the fly\n- Caught a same-day electricity shutoff warning right before guests arrived, and paid it on the utility website\n- Chased down every missing account number across my emails and WhatsApp, and caught that my electric company had switched me to a brand-new contract number before we sent the wrong form to the bank\n- Pulled the official direct-debit PDFs for internet, electricity, water, and arnona, filled every field in Hebrew, dropped in my signature, and bundled them into one clean email to my banker\n- Set up a daily watch over my inbox and WhatsApp so I never miss a bill, plus weekly status updates to my wife so we're always on the same page\n\nDefinitely going on your resume @bot !",
+    "conversation_id": "2137430955413422225",
     "quote": {
      "id": "2137416651914317937",
      "author_id": "44196397",
      "username": "elonmusk",
      "name": "Elon Musk",
      "created_at": "2026-12-28T05:13:35.000Z",
-     "text": "Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot https://t.co/7OLZdx0D1n"
+     "text": "Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot https://twitter.com/aaronburnett/status/2137274981579170274",
+     "conversation_id": "2137416651914317937"
     }
    }
   },
@@ -71,28 +73,38 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2137544172680999291",
    "kind": "repost",
-   "text": "Yes, this is a real story. He got asylum, raped a 13 year old. We tried to deport him, but he claimed this infringed his human rights. So he raped a 14 year old. Sued us for stairs in his free house so we moved him to a hotel and paid him £75,000 for discrimination. Still here. https://t.co/xleSDTDETE",
+   "text": "Yes, this is a real story. He got asylum, raped a 13 year old. We tried to deport him, but he claimed this infringed his human rights. So he raped a 14 year old. Sued us for stairs in his free house so we moved him to a hotel and paid him £75,000 for discrimination. Still here.",
    "urls": [],
    "metrics": {
-    "likes": 4266,
-    "reposts": 940,
-    "replies": 159,
+    "likes": 4279,
+    "reposts": 941,
+    "replies": 160,
     "quotes": 56
    },
    "partial": true,
    "ref": {
     "id": "2137409050652389844",
     "author_id": "1240595589064282115",
-    "username": "",
-    "name": "",
+    "username": "skedeschi",
+    "name": "SK Tedeschi",
     "created_at": "2026-12-28T04:43:23.000Z",
+    "conversation_id": "2137409050652389844",
     "quote": {
      "id": "2137287212916154414",
      "author_id": "1133510366422392833",
      "username": "DrewPavlou",
      "name": "Drew Pavlou 🇦🇺🇺🇸🇫🇷🇺🇦🇹🇼",
      "created_at": "2026-12-27T20:39:15.000Z",
-     "text": "The most UK news headline in history https://t.co/3BGUrRy5Pu"
+     "text": "The most UK news headline in history",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HakrY-daAAAErVk.jpg",
+       "width": 1320,
+       "height": 1458
+      }
+     ],
+     "conversation_id": "2137287212916154414"
     }
    }
   },
@@ -106,11 +118,11 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2137543397120389613",
    "kind": "repost",
-   "text": "As of 2016, Tesla FSD was doing lane changes. The critics all called Musk a fraud, and said the entire idea was lunacy, or at least many decades away. It’s plausible I will never own or drive a car again now. My daily vehicle is a self-driving Cybercab.\n\nSo take this seriously! https://t.co/G2xsMdR1hT",
+   "text": "As of 2016, Tesla FSD was doing lane changes. The critics all called Musk a fraud, and said the entire idea was lunacy, or at least many decades away. It’s plausible I will never own or drive a car again now. My daily vehicle is a self-driving Cybercab.\n\nSo take this seriously!",
    "urls": [],
    "metrics": {
-    "likes": 566,
-    "reposts": 75,
+    "likes": 571,
+    "reposts": 76,
     "replies": 22,
     "quotes": 1
    },
@@ -121,6 +133,7 @@
     "username": "Indian_Bronson",
     "name": "ib",
     "created_at": "2026-12-28T13:20:51.000Z",
+    "conversation_id": "2137539275902292182",
     "quote": {
      "id": "2137527943018508718",
      "author_id": "44196397",
@@ -131,7 +144,8 @@
      "reply_to": {
       "id": "2137472002810069468",
       "username": "beffjezos"
-     }
+     },
+     "conversation_id": "2137379906271252804"
     }
    }
   },
@@ -169,12 +183,12 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2137541623642796173",
    "kind": "repost",
-   "text": "In the near future, all fuel will be produced directly from solar panels, air, and water. It’ll solve climate change and radically rebalance global power (who cares about the Straits of Hormuz when any open land is enough for energy independence). https://t.co/oKbiCOyIhF",
+   "text": "In the near future, all fuel will be produced directly from solar panels, air, and water. It’ll solve climate change and radically rebalance global power (who cares about the Straits of Hormuz when any open land is enough for energy independence).",
    "urls": [],
    "metrics": {
     "likes": 1252,
     "reposts": 117,
-    "replies": 145,
+    "replies": 146,
     "quotes": 20
    },
    "partial": true,
@@ -184,9 +198,15 @@
     "username": "_sholtodouglas",
     "name": "Sholto Douglas",
     "created_at": "2026-12-28T09:23:56.000Z",
+    "conversation_id": "2137479653036318720",
     "quote": {
      "id": "2137423405225779501",
-     "unavailable": true
+     "author_id": "613926689",
+     "username": "CJHandmer",
+     "name": "Casey Handmer",
+     "created_at": "2026-12-28T05:40:25.000Z",
+     "text": "Five years of toil @TerraformIndies and we got synthetic fuel in the hands of customers. We could have done it faster if we cut a bunch of corners but we did it in the best style and have a very clear path to scale and profit. Looking forward to 2027 when the trickle becomes a flood.",
+     "conversation_id": "2137423405225779501"
     }
    }
   },
@@ -304,10 +324,25 @@
    "ref": {
     "id": "2137486238990946490",
     "author_id": "1948266849520832512",
-    "username": "",
-    "name": "",
+    "username": "xulijian1994",
+    "name": "Kxians",
     "created_at": "2026-12-28T09:50:06.000Z",
-    "text": "笑死，图灵奖得主 Yann LeCun 亲手给自己创造了一个互联网名场面🤣\n\n12 月 5 日，有网友质疑 LeCun 在 AI 领域的预测能力，LeCun 非常自信地回了一句\n\n举出一个你认为我说错了的例子，我会告诉你，你是如何完全误解我的话的\n\n网友回了一个 OK，随后翻出了他 2022 年关于 GPT 无法理解物理世界的言论 https://t.co/ynobTU8ojV"
+    "text": "笑死，图灵奖得主 Yann LeCun 亲手给自己创造了一个互联网名场面🤣\n\n12 月 5 日，有网友质疑 LeCun 在 AI 领域的预测能力，LeCun 非常自信地回了一句\n\n举出一个你认为我说错了的例子，我会告诉你，你是如何完全误解我的话的\n\n网友回了一个 OK，随后翻出了他 2022 年关于 GPT 无法理解物理世界的言论\n\nLeCun：你误解了我的意思\n\n事情到这里本来已经可以结束了\n\n结果三周后，一个叫 Mikhail Samin 的网友专门为他做了一个网站，翻遍过去十年的公开演讲、采访视频、PPT、论文和推文，甚至亲自设计实验，逐项验证\n\n网站最初列出了 11 个反例，当天又增加到了 18 个\n\n向来与 LeCun 不对付的马斯克闻讯赶来，亲自转发，千言万语汇成了一个表情 😂\n\n我特意进去看了一遍，这位网友的工作量是真的大\n\n🔹 2022 年 1 月：即便是 GPT-5000，也无法理解推动桌子时，桌上的手机会跟着移动\n→ 16 个月后，GPT-4 正确回答\n\n🔹 2023 年 1 月：LLM 不具备任何物理直觉\n→ 两年后，ChatGPT 通过了他亲自提出的物理测试\n\n🔹 2023 年 3 月：自回归模型的错误会不断累积，长篇输出注定失败\n→ DeepSeek-V3.2 在数学竞赛测试中取得 94% 的正确率，平均每道题输出数千字\n\n🔹 2023 年 3 月：LLM 对文字背后的现实世界一无所知\n→ 半年后，MIT 研究人员从 Meta 自家的 Llama 2 内部提取出了地理空间表征\n\n🔹 2023 年 4 月：LLM 不擅长使用搜索引擎、计算器等工具\n→ 早在他说这句话的十周前，Meta 自家的研究团队就已经发布了 Toolformer\n\n🔹 2023 年 5 月：人们不会赋予 LLM 自主行动的能力\n→ 六周前，Auto-GPT 就已经诞生\n\n🔹 2023 年 9 月：自回归 LLM 无法进行规划\n→ Gemini 3.1 Pro 在一项规划测试中超过了专业规划软件冠军\n\n🔹 2023 年 11 月：LLM 无法针对更困难的问题投入更多计算\n→ DeepSeek-R1 学会了根据问题难度自主调整思考长度\n\n🔹 2024 年 2 月：自回归 LLM 不具备图灵完备性\n→ 七个月后，研究人员展示了 Gemini 1.5 Pro 在特定条件下的计算通用性\n\n🔹 2024 年 3 月：LLM 不擅长数学\n→ 16 个月后，AI 达到国际数学奥林匹克竞赛金牌水平\n\n🔹 2024 年 5 月：LLM 不具备任何合理定义下的推理能力\n→ 16 周后，OpenAI o1 发布\n\n🔹 2024 年 8 月：LLM 无法解决没有训练过的问题\n→ 21 个月后，OpenAI 的模型推翻了数学家 Erdős 于 1946 年提出的一个猜想\n\n🔹 2025 年 1 月：未来十年内，AI Agent 无法完成被顶级学术会议接受的研究\n→ 不到五个月，AI 生成的研究论文被 ACL 主会接收\n\n🔹 2025 年 3 月：LLM 无法为新问题发明解决方案\n→ 八周后，Google AlphaEvolve 改进了一项保持了 56 年的矩阵乘法算法\n\n🔹 2025 年 3 月：让 AI 生成多个答案再从中挑选最优解，这条路完全没有希望\n→ 2026 年 12 月，他将这种方法解释为现代 AI 擅长数学和编程的原因\n\n🔹 2026 年 11 月：自回归模型产生的错误不可挽回\n→ OpenAI o1 两年前就已经展现出推理过程中的自我纠错能力\n\n🔹 2026 年 12 月：没有搜索式推理，AI 就无法做好数学\n→ GPT-6.2 Astra 在一项禁止输出思考过程的数学测试中取得了 79% 的正确率\n\n🔹 2026 年 12 月：要看到以 LLM 为大脑的实际工作中的人形机器人，他才会改变观点\n→ 中国优必选采用语言模型作为核心骨干的 Walker S2 已经进入汽车工厂\n\n这位网友甚至预判了 LeCun 会如何反驳，每个反例下面都专门设置了一个栏目，讨论 LeCun 还能如何解释自己的言论\n\n当然，他也保留了三条自己认为至今仍然成立的判断\n\n✅ LLM 仍然会产生幻觉\n✅ AI 还无法像青少年一样用 20 个小时学会开车\n✅ 机器人还无法包揽打扫房间、做饭和修马桶\n\n原始视频、演讲页码、实验数据、历史推文、交互演示，一应俱全\n\n连域名都是为 LeCun 量身定做的\n\n从业几十年，拿过图灵奖，万万没想到有一天，自己的黑历史也能拥有独立域名🤣",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HangZC0bIAA7MBA.jpg",
+      "width": 1172,
+      "height": 497
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HangZkGbkAExk4T.jpg",
+      "width": 1200,
+      "height": 1130
+     }
+    ],
+    "conversation_id": "2137486238990946490"
    }
   },
   {
@@ -343,21 +378,52 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2137529482181333108",
    "kind": "repost",
-   "text": "JUST IN: We audited thousands of transgender and gender-studies papers from top U.S. universities and flagship journals.\n\nSix published studies — including the American Psychological Association's flagship journal — contain basic math errors and copy-pasted data tables that https://t.co/vIhwMHdhRo",
+   "text": "JUST IN: We audited thousands of transgender and gender-studies papers from top U.S. universities and flagship journals.\n\nSix published studies — including the American Psychological Association's flagship journal — contain basic math errors and copy-pasted data tables that somehow passed peer review. None have been corrected.\n\nHere is what you are looking at in the video, in plain English:\n\n1. American Psychologist (UW, UIUC & Vanderbilt, Dec 2026)\nStudy: Social support networks of transgender and LGBTQ college students.\nWhat's broken: Table 2 of the public PsyArXiv accepted manuscript contains over a dozen conflicting numbers in one 21-row table. On one transgender row, the main result is negative (-0.54), yet its 95% confidence range is completely positive (+0.11 to +0.20) and its effect size is positive (+1.21). On another transgender row, b = -0.22 (SE = 0.03) calculates to p < 0.000000000001, yet the table prints p = 0.519 (\"not significant\").\nDOI: 10.1037/amp0001827 (PsyArXiv accepted manuscript: udxmy_v1)\n\n2. Harvard T.H. Chan + University of Michigan SPH (AJE Advances, 2026)\nStudy: How cis-sexism, heterosexism, and racism link to severe psychological distress (supported by multi-year NIH grant R01MD012793).\nWhat's broken: In Table 1 (N = 699), the entire 14-column average-score row was copy-pasted into the \"Severe psychological distress\" row, shifting all three distress breakdown rows off by one line.\nPMC13175132 | DOI: 10.1093/ajeadv/uuag007\n\n3. University of Michigan (Cancer Causes & Control, 2025)\nStudy: Women avoiding pelvic exams based on physician gender (supported by multi-year NCI center grant P30CA046592).\nWhat's broken: Table 3 prints 1-to-5 average scores for 8 \"Agree\" and 11 \"Disagree\" patients — yet 23 of the 28 averages are mathematically impossible for groups of 8 and 11 people (every single one fits 18 and 16 instead).\nPMC12630214 | DOI: 10.1007/s10552-025-02081-5\n\n4. Harvard Med / Boston Children's / Fenway (PLoS ONE, 2019 — 176 citations)\nStudy: Health outcomes in transgender women vs. transgender men (supported by NIH-funded Harvard CFAR P30AI060354).\nWhat's broken: Table 4 prints an odds ratio of 0.31 inside a 95% range of 0.98 to 1.76 — impossible, since the estimate must sit inside its own range (likely a typo for 1.31).\nPMC6711503 | DOI: 10.1371/journal.pone.0221583\n\n5. UCSF (BMC Public Health, 2021 — 53 citations)\nStudy: Anti-trans violence and police reporting among trans women (supported by multi-year NIH grants R01MD010678 & T32MH019105).\nWhat's broken: Table 4 prints an odds ratio of 0.55 outside its own 95% range of 0.15 to 0.35.\nPMC8173924 | DOI: 10.1186/s12889-021-11107-x\n\n6. Univ. of Melbourne / MCRI (Clinical Epigenetics, 2022 — 53 citations)\nStudy: DNA changes in trans men on gender-affirming hormone therapy (Australian NHMRC-funded).\nWhat's broken: In Supplementary Table S3, 568 data cells (71 rows x 8 columns) from Cluster 5 were copy-pasted verbatim into Cluster 6.\nPMC8851870 | DOI: 10.1186/s13148-022-01236-4\n\nPeer review didn't catch a single one of these. The authors and journals should release the raw data, confirm whether the paywalled American Psychologist copy fixed Table 2, and issue corrections.",
    "urls": [],
    "metrics": {
-    "likes": 6402,
-    "reposts": 1577,
+    "likes": 6407,
+    "reposts": 1579,
     "replies": 234,
     "quotes": 188
    },
    "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2137415454335422464/vid/avc1/1280x720/5tJAyjloqE-W0YgF.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2137415454335422464/img/MnXYRjV6k_c5Bzvx.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2137415454335422464/vid/avc1/480x270/lgG4foqlYY3wyBnp.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2137415454335422464/vid/avc1/640x360/dGaJxd6wTfmfyDBJ.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2137415454335422464/vid/avc1/1280x720/5tJAyjloqE-W0YgF.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 35107
+    }
+   ],
    "ref": {
     "id": "2137415487558488236",
     "author_id": "1323869257407614977",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-28T05:08:58.000Z"
+    "username": "intrinsicvalyou",
+    "name": "Intrinsic",
+    "created_at": "2026-12-28T05:08:58.000Z",
+    "conversation_id": "2137415487558488236"
    }
   },
   {
@@ -373,7 +439,7 @@
    "text": "@beffjezos @naval Even “locally” there will be many.\n\nLight only travels ~300km per millisecond in air or vacuum or just over 200km in fiber.\n\nSuper intelligences separated by thousands of km will not be able to remain fully synchronized. I think those small differences will matter.",
    "urls": [],
    "metrics": {
-    "likes": 4530,
+    "likes": 4538,
     "reposts": 295,
     "replies": 400,
     "quotes": 59
@@ -388,7 +454,8 @@
     "reply_to": {
      "id": "2137472002810069468",
      "username": "beffjezos"
-    }
+    },
+    "conversation_id": "2137379906271252804"
    }
   },
   {
@@ -397,8 +464,8 @@
    "username": "elonmusk",
    "name": "Elon Musk",
    "created_at": "2026-12-28T12:35:49.000Z",
-   "lang": null,
-   "conversation_id": null,
+   "lang": "en",
+   "conversation_id": "2137379906271252804",
    "url": "https://x.com/elonmusk/status/2137527943018508718",
    "reply_to": {
     "id": "2137472002810069468",
@@ -408,12 +475,11 @@
    "text": "@beffjezos @naval Even “locally” there will be many.\n\nLight only travels ~300km per millisecond in air or vacuum or just over 200km in fiber.\n\nSuper intelligences separated by thousands of km will not be able to remain fully synchronized. I think those small differences will matter.",
    "urls": [],
    "metrics": {
-    "likes": 4530,
+    "likes": 4538,
     "reposts": 295,
     "replies": 400,
     "quotes": 59
-   },
-   "partial": true
+   }
   },
   {
    "id": "2137526634517602760",
@@ -425,10 +491,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2137526634517602760",
    "kind": "repost",
-   "text": "Understand the universe https://t.co/5a44TNFDyV",
+   "text": "Understand the universe",
    "urls": [],
    "metrics": {
-    "likes": 1259,
+    "likes": 1260,
     "reposts": 147,
     "replies": 101,
     "quotes": 20
@@ -445,9 +511,10 @@
    "ref": {
     "id": "2137491755880886740",
     "author_id": "899720210084765696",
-    "username": "",
-    "name": "",
-    "created_at": "2026-12-28T10:12:01.000Z"
+    "username": "tstorm",
+    "name": "Tyler Storm",
+    "created_at": "2026-12-28T10:12:01.000Z",
+    "conversation_id": "2137491755880886740"
    }
   },
   {
@@ -483,8 +550,10 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2137424191162921260",
    "kind": "repost",
-   "text": "Here are eleven: https://t.co/8g8vPsEIS6 https://t.co/Q1T9aWwQlx",
-   "urls": [],
+   "text": "Here are eleven: https://yann.ml",
+   "urls": [
+    "https://yann.ml"
+   ],
    "metrics": {
     "likes": 3503,
     "reposts": 219,
@@ -495,12 +564,21 @@
    "ref": {
     "id": "2137150997378269663",
     "author_id": "3402692151",
-    "username": "",
-    "name": "",
+    "username": "Mihonarium",
+    "name": "Mikhail Samin",
     "created_at": "2026-12-27T11:37:58.000Z",
+    "conversation_id": "2137150997378269663",
     "quote": {
      "id": "2129340287189418026",
-     "unavailable": true
+     "author_id": "48008938",
+     "username": "ylecun",
+     "name": "Yann LeCun",
+     "created_at": "2026-12-05T22:21:00.000Z",
+     "text": "@sidereal111 @Noahpinion Give me one example where you think I was wrong.\nI'll tell you how you totally misunderstood what I said.",
+     "reply_to": {
+      "id": "2129300694415139215"
+     },
+     "conversation_id": "2128941228347760821"
     }
    }
   },
@@ -552,10 +630,16 @@
     "username": "elonmusk",
     "name": "Elon Musk",
     "created_at": "2026-12-28T04:06:57.000Z",
-    "text": "grok https://t.co/XEJd0CGhaP",
+    "text": "grok",
+    "conversation_id": "2137399881270530067",
     "quote": {
      "id": "2137370014374338931",
-     "unavailable": true
+     "author_id": "70057560",
+     "username": "stepango",
+     "name": "Stepan Goncharov",
+     "created_at": "2026-12-28T02:08:16.000Z",
+     "text": "grok https://twitter.com/Nate_Esparza/status/2137363644619116783",
+     "conversation_id": "2137370014374338931"
     }
    }
   },
@@ -569,12 +653,12 @@
    "conversation_id": null,
    "url": "https://x.com/elonmusk/status/2137417780504756559",
    "kind": "repost",
-   "text": "No idea when this was filmed, I just know I've watched it like five times already 🤣 https://t.co/Xm4h06J0ku",
+   "text": "No idea when this was filmed, I just know I've watched it like five times already 🤣",
    "urls": [],
    "metrics": {
-    "likes": 11889,
-    "reposts": 1429,
-    "replies": 508,
+    "likes": 11897,
+    "reposts": 1431,
+    "replies": 509,
     "quotes": 162
    },
    "partial": true,
@@ -619,7 +703,8 @@
     "author_id": "1993449823626809344",
     "username": "SuperMariossss",
     "name": "Super Mario 🇺🇸",
-    "created_at": "2026-12-27T23:30:01.000Z"
+    "created_at": "2026-12-27T23:30:01.000Z",
+    "conversation_id": "2137330188039970995"
    }
   },
   {
@@ -628,26 +713,56 @@
    "username": "elonmusk",
    "name": "Elon Musk",
    "created_at": "2026-12-28T05:13:35.000Z",
-   "lang": null,
-   "conversation_id": null,
+   "lang": "en",
+   "conversation_id": "2137416651914317937",
    "url": "https://x.com/elonmusk/status/2137416651914317937",
    "kind": "quote",
-   "text": "Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot https://t.co/7OLZdx0D1n",
+   "text": "Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot",
    "urls": [],
    "metrics": {
     "likes": 16151,
-    "reposts": 1443,
+    "reposts": 1444,
     "replies": 1089,
     "quotes": 168
    },
-   "partial": true,
    "ref": {
     "id": "2137274981579170274",
     "author_id": "331865640",
     "username": "aaronburnett",
     "name": "Aaron Burnett",
     "created_at": "2026-12-27T19:50:38.000Z",
-    "text": "Over Christmas I heard a story from a family member about how grok bot saved them $900 from their Health Insurance trying to claim a shot they were getting wasn't covered when it was. The bot not only found the exact clause in their insurance, but also called them up (while my https://t.co/7xz6FG7afC"
+    "text": "Over Christmas I heard a story from a family member about how grok bot saved them $900 from their Health Insurance trying to claim a shot they were getting wasn't covered when it was. The bot not only found the exact clause in their insurance, but also called them up (while my family member listened in) and debated with the insurance provider until they agreed they made a mistake in their original decision.\n\nHere is a clip of me trying to tell that story on our pod with @CernBasher",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2137274070769025025/vid/avc1/1280x720/PAfmrkfSaOEr6BON.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137274070769025025/img/poB8DCushRFSgIsj.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2137274070769025025/vid/avc1/480x270/YbvJuxTQcnNRwsur.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2137274070769025025/vid/avc1/640x360/h9bVMsVlUfyynEtt.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2137274070769025025/vid/avc1/1280x720/PAfmrkfSaOEr6BON.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       }
+      ],
+      "width": 1280,
+      "height": 720,
+      "duration_ms": 107033
+     }
+    ],
+    "conversation_id": "2137274981579170274"
    }
   },
   {
@@ -728,6 +843,139 @@
     "quotes": 168
    },
    "partial": true
+  },
+  {
+   "id": "2137404050094305617",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-28T04:23:31.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2137404050094305617",
+   "reply_to": {
+    "id": "2137401097426014483",
+    "username": "BasedMikeLee"
+   },
+   "kind": "reply",
+   "text": "@BasedMikeLee @grok 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 1494,
+    "reposts": 84,
+    "replies": 131,
+    "quotes": 8
+   },
+   "partial": true
+  },
+  {
+   "id": "2137400792306913324",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-28T04:10:34.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2137400792306913324",
+   "kind": "repost",
+   "text": "Most people don’t have a clear picture of Starlink’s sheer scale and coverage vs. competitors.\n\nStarlink has 20x the bandwidth as every other rival constellation COMBINED.\n\nNot 20 percent more. 20 TIMES.\n\nBut that’s not even the crazy part.\n\nThe v3 Starlink satellites alone, which only started launching on the last 3 Starship test flights at half standard payload, have TWICE the total bandwidth as every other constellation combined.\n\n3 half-load test flights sent up 76 satellites that equal 200% the bandwidth as every other constellation COMBINED.\n\nFully operational Starship is going to be much more transformational than most people realize.",
+   "urls": [],
+   "metrics": {
+    "likes": 2036,
+    "reposts": 288,
+    "replies": 79,
+    "quotes": 17
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HakduBpXAAAfZTW.jpg",
+     "width": 2048,
+     "height": 1582
+    }
+   ],
+   "ref": {
+    "id": "2137274870819959046",
+    "author_id": "1855995202001092608",
+    "username": "Big_Picture_89",
+    "name": "The Big Picture",
+    "created_at": "2026-12-27T19:50:12.000Z",
+    "conversation_id": "2137274870819959046",
+    "quote": {
+     "id": "2137222271701803141",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-12-27T16:21:11.000Z",
+     "text": "Starlink gives you high bandwidth and lowest latency in the most remote regions of Earth https://twitter.com/wallstreetmav/status/2137199653154410783",
+     "conversation_id": "2137222271701803141"
+    }
+   }
+  },
+  {
+   "id": "2137399881270530067",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-28T04:06:57.000Z",
+   "lang": "en",
+   "conversation_id": "2137399881270530067",
+   "url": "https://x.com/elonmusk/status/2137399881270530067",
+   "kind": "quote",
+   "text": "grok",
+   "urls": [],
+   "metrics": {
+    "likes": 19218,
+    "reposts": 1379,
+    "replies": 3107,
+    "quotes": 3958
+   },
+   "ref": {
+    "id": "2137370014374338931",
+    "author_id": "70057560",
+    "username": "stepango",
+    "name": "Stepan Goncharov",
+    "created_at": "2026-12-28T02:08:16.000Z",
+    "text": "grok",
+    "conversation_id": "2137370014374338931",
+    "quote": {
+     "id": "2137363644619116783",
+     "author_id": "44553913",
+     "username": "Nate_Esparza",
+     "name": "Nate Esparza",
+     "created_at": "2026-12-28T01:42:57.000Z",
+     "text": "grok https://twitter.com/mattyp/status/2137276372947259530",
+     "conversation_id": "2137363644619116783"
+    }
+   }
+  },
+  {
+   "id": "2137396968959946843",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-28T03:55:22.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2137396968959946843",
+   "kind": "repost",
+   "text": "SpaceXSI has the mandate of heaven",
+   "urls": [],
+   "metrics": {
+    "likes": 2393,
+    "reposts": 204,
+    "replies": 149,
+    "quotes": 19
+   },
+   "partial": true,
+   "ref": {
+    "id": "2137354565150236859",
+    "author_id": "1650509966388731904",
+    "username": "anabology",
+    "name": "anabology",
+    "created_at": "2026-12-28T01:06:53.000Z"
+   }
   },
   {
    "id": "2137365454801015122",
@@ -15660,240 +15908,6 @@
     "name": "Not the Bee",
     "created_at": "2026-12-22T20:09:19.000Z",
     "conversation_id": "2135467742673220001"
-   }
-  },
-  {
-   "id": "2135483144447168877",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-22T21:10:31.000Z",
-   "lang": "en",
-   "conversation_id": "2135483144447168877",
-   "url": "https://x.com/elonmusk/status/2135483144447168877",
-   "kind": "repost",
-   "text": "+1 humanity.  well done @elonmusk @spacex",
-   "urls": [],
-   "metrics": {
-    "likes": 1617,
-    "reposts": 115,
-    "replies": 39,
-    "quotes": 8
-   },
-   "ref": {
-    "id": "2135464730278191178",
-    "author_id": "692023",
-    "username": "billlee",
-    "name": "bill lee",
-    "created_at": "2026-12-22T19:57:21.000Z",
-    "conversation_id": "2135464730278191178",
-    "quote": {
-     "id": "2135462114399494413",
-     "author_id": "34743251",
-     "username": "SpaceX",
-     "name": "SpaceX",
-     "created_at": "2026-12-22T19:46:57.000Z",
-     "text": "Mechazilla catches Starship!",
-     "media": [
-      {
-       "type": "video",
-       "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/3840x2160/iHMJl74D6Ed84Re4.mp4",
-       "poster": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
-       "variants": [
-        {
-         "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/480x270/mdf1JYuHXwHf3fp8.mp4",
-         "w": 480,
-         "h": 270,
-         "br": 256000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/640x360/bTpI-1l9gDrXKaAs.mp4",
-         "w": 640,
-         "h": 360,
-         "br": 832000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/1280x720/R_qnlf1zgeFHPt86.mp4",
-         "w": 1280,
-         "h": 720,
-         "br": 2176000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/1920x1080/CfgdKV1xc_sRwuI8.mp4",
-         "w": 1920,
-         "h": 1080,
-         "br": 10368000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/3840x2160/iHMJl74D6Ed84Re4.mp4",
-         "w": 3840,
-         "h": 2160,
-         "br": 25128000
-        }
-       ],
-       "width": 3840,
-       "height": 2160,
-       "duration_ms": 29790
-      }
-     ],
-     "conversation_id": "2135462114399494413"
-    }
-   }
-  },
-  {
-   "id": "2135482370329600205",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-22T21:07:27.000Z",
-   "lang": "en",
-   "conversation_id": "2135482370329600205",
-   "url": "https://x.com/elonmusk/status/2135482370329600205",
-   "kind": "repost",
-   "text": "For the first time in human history, an orbital rocket was fully recovered.\n\nThe booster, and now the upper starship stage today, landed on the same tower that launched them yesterday.\n\nGo @ElonMusk, Go team SpaceX, go, go, go!",
-   "urls": [],
-   "metrics": {
-    "likes": 2273,
-    "reposts": 242,
-    "replies": 86,
-    "quotes": 20
-   },
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HaKx-N8bkAEGehw.jpg",
-     "width": 792,
-     "height": 1175
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HaKyA5dbIAAdezY.jpg",
-     "width": 3085,
-     "height": 1622
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HaKyBu4bcAAd81i.jpg",
-     "width": 3456,
-     "height": 1607
-    },
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HaKyCUvaIAAPca6.jpg",
-     "width": 2534,
-     "height": 1686
-    }
-   ],
-   "ref": {
-    "id": "2135465642518344094",
-    "author_id": "125499355",
-    "username": "FutureJurvetson",
-    "name": "Steve Jurvetson",
-    "created_at": "2026-12-22T20:00:58.000Z",
-    "conversation_id": "2135465642518344094",
-    "quote": {
-     "id": "2135462114399494413",
-     "author_id": "34743251",
-     "username": "SpaceX",
-     "name": "SpaceX",
-     "created_at": "2026-12-22T19:46:57.000Z",
-     "text": "Mechazilla catches Starship!",
-     "media": [
-      {
-       "type": "video",
-       "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/3840x2160/iHMJl74D6Ed84Re4.mp4",
-       "poster": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
-       "variants": [
-        {
-         "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/480x270/mdf1JYuHXwHf3fp8.mp4",
-         "w": 480,
-         "h": 270,
-         "br": 256000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/640x360/bTpI-1l9gDrXKaAs.mp4",
-         "w": 640,
-         "h": 360,
-         "br": 832000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/1280x720/R_qnlf1zgeFHPt86.mp4",
-         "w": 1280,
-         "h": 720,
-         "br": 2176000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/1920x1080/CfgdKV1xc_sRwuI8.mp4",
-         "w": 1920,
-         "h": 1080,
-         "br": 10368000
-        },
-        {
-         "url": "https://video.twimg.com/amplify_video/2135461960460242945/vid/avc1/3840x2160/iHMJl74D6Ed84Re4.mp4",
-         "w": 3840,
-         "h": 2160,
-         "br": 25128000
-        }
-       ],
-       "width": 3840,
-       "height": 2160,
-       "duration_ms": 29790
-      }
-     ],
-     "conversation_id": "2135462114399494413"
-    }
-   }
-  },
-  {
-   "id": "2135481266715685130",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-22T21:03:03.000Z",
-   "lang": "en",
-   "conversation_id": "2135481266715685130",
-   "url": "https://x.com/elonmusk/status/2135481266715685130",
-   "kind": "repost",
-   "text": "SpaceX just did what no one has done before: return an entire orbital rocket to Earth. Starship’s Flight 16 was a historic success, as both the booster and orbiter reached their launch tower intact. The feat could start a new spaceflight revolution.\n\nhttps://sciam.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/?utm_source=twitter&utm_medium=social&utm_campaign=buffer",
-   "urls": [
-    "https://sciam.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/?utm_source=twitter&utm_medium=social&utm_campaign=buffer"
-   ],
-   "metrics": {
-    "likes": 2861,
-    "reposts": 371,
-    "replies": 112,
-    "quotes": 33
-   },
-   "ref": {
-    "id": "2135462054895010210",
-    "author_id": "14647570",
-    "username": "sciam",
-    "name": "Scientific American",
-    "created_at": "2026-12-22T19:46:43.000Z",
-    "conversation_id": "2135462054895010210"
-   }
-  },
-  {
-   "id": "2135481211774759382",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-22T21:02:50.000Z",
-   "lang": "en",
-   "conversation_id": "2135471890349031472",
-   "url": "https://x.com/elonmusk/status/2135481211774759382",
-   "reply_to": {
-    "id": "2135471890349031472",
-    "username": "beffjezos"
-   },
-   "kind": "reply",
-   "text": "@beffjezos Indeed",
-   "urls": [],
-   "metrics": {
-    "likes": 3188,
-    "reposts": 137,
-    "replies": 193,
-    "quotes": 6
    }
   }
  ]

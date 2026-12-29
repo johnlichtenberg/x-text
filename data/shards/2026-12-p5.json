@@ -1,7 +1,812 @@
 {
  "id": "2026-12-p5",
- "updated_at": "2026-12-29T01:12:44Z",
+ "updated_at": "2026-12-29T01:12:56Z",
  "posts": [
+  {
+   "id": "2129507401728671874",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T09:25:03.000Z",
+   "lang": "en",
+   "conversation_id": "2128985771411673205",
+   "url": "https://x.com/elonmusk/status/2129507401728671874",
+   "reply_to": {
+    "id": "2129215335211335892",
+    "username": "EmanuelTaropa"
+   },
+   "kind": "reply",
+   "text": "@EmanuelTaropa @OfficialLoganK @Oskarlso Nice work",
+   "urls": [],
+   "metrics": {
+    "likes": 779,
+    "reposts": 52,
+    "replies": 67,
+    "quotes": 3
+   }
+  },
+  {
+   "id": "2129481968559825360",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:43:59.000Z",
+   "lang": "en",
+   "conversation_id": "2129481968559825360",
+   "url": "https://x.com/elonmusk/status/2129481968559825360",
+   "kind": "repost",
+   "text": "Bill Gates belongs in prison.",
+   "urls": [],
+   "metrics": {
+    "likes": 12752,
+    "reposts": 1365,
+    "replies": 500,
+    "quotes": 61
+   },
+   "ref": {
+    "id": "2129266662801060117",
+    "author_id": "1355721251180961792",
+    "username": "GuntherEagleman",
+    "name": "Gunther Eagleman™",
+    "created_at": "2026-12-05T17:28:26.000Z",
+    "conversation_id": "2129266662801060117"
+   }
+  },
+  {
+   "id": "2129481901467488282",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:43:43.000Z",
+   "lang": "en",
+   "conversation_id": "2129481901467488282",
+   "url": "https://x.com/elonmusk/status/2129481901467488282",
+   "kind": "quote",
+   "text": "True",
+   "urls": [],
+   "metrics": {
+    "likes": 74307,
+    "reposts": 11018,
+    "replies": 3057,
+    "quotes": 1875
+   },
+   "ref": {
+    "id": "2129182671544947039",
+    "author_id": "1587601034339561472",
+    "username": "tetsuoai",
+    "name": "tetsuo",
+    "created_at": "2026-12-05T11:54:41.000Z",
+    "text": "Bitcoin is EXTREMELY safe.\n\nBitcoin's keyspace is about 10^77.\nEvery miner on Earth combined does roughly 10^21 hashes a second. Aim all of it at one key and you wait 10^48 years. The universe is 10^10 years old.\n\nThe best known shortcut still costs 2^128 operations meaning it would take about 10 billion years. For one key.\n\n\"But quantum.\" The attack needs 1,200+ error-corrected qubits. The best machines have 100 and a signature upgrade is a trivial migration.\n\nCoins get stolen through leaked keys, bad randomness, and exchanges. Never through the math.",
+    "conversation_id": "2129182671544947039"
+   }
+  },
+  {
+   "id": "2129481507685417366",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:42:09.000Z",
+   "lang": "en",
+   "conversation_id": "2129481507685417366",
+   "url": "https://x.com/elonmusk/status/2129481507685417366",
+   "kind": "repost",
+   "text": "Bill Gates said that electric semi-trucks would never happen.\n\nElon Musk:",
+   "urls": [],
+   "metrics": {
+    "likes": 6466,
+    "reposts": 871,
+    "replies": 364,
+    "quotes": 54
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2089770892842926080/vid/avc1/2880x2160/9MRdgi7bOp9r8l9C.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2089770892842926080/img/wzQMIejaoYlspqHY.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2089770892842926080/vid/avc1/360x270/rbH-u4LU6ENKO0x5.mp4",
+       "w": 360,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2089770892842926080/vid/avc1/480x360/tTKYi10Ybwf1q123.mp4",
+       "w": 480,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2089770892842926080/vid/avc1/960x720/ui6Ct88ja2Rs_a4O.mp4",
+       "w": 960,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2089770892842926080/vid/avc1/1440x1080/FSwPWczjbmYbppkh.mp4",
+       "w": 1440,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2089770892842926080/vid/avc1/2880x2160/9MRdgi7bOp9r8l9C.mp4",
+       "w": 2880,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 2880,
+     "height": 2160,
+     "duration_ms": 24566
+    }
+   ],
+   "ref": {
+    "id": "2129156364157231283",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2026-12-05T10:10:09.000Z",
+    "conversation_id": "2129156364157231283"
+   }
+  },
+  {
+   "id": "2129480692505649402",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:38:55.000Z",
+   "lang": "en",
+   "conversation_id": "2129480692505649402",
+   "url": "https://x.com/elonmusk/status/2129480692505649402",
+   "kind": "repost",
+   "text": "If anyone needs U.S. taxpayer funding through USAID, it’s Bill Gates",
+   "urls": [],
+   "metrics": {
+    "likes": 4739,
+    "reposts": 699,
+    "replies": 130,
+    "quotes": 8
+   },
+   "ref": {
+    "id": "2129257293615395314",
+    "author_id": "1551266822460162051",
+    "username": "BasedMikeLee",
+    "name": "Mike Lee",
+    "created_at": "2026-12-05T16:51:13.000Z",
+    "conversation_id": "2129257293615395314",
+    "quote": {
+     "id": "2129235237691412976",
+     "unavailable": true,
+     "username": "elonmusk"
+    }
+   }
+  },
+  {
+   "id": "2129480640668266542",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:38:43.000Z",
+   "lang": "en",
+   "conversation_id": "2129480640668266542",
+   "url": "https://x.com/elonmusk/status/2129480640668266542",
+   "kind": "repost",
+   "text": "This is wild.\n\nUSAID was basically a secret government front for the Gates Foundation.",
+   "urls": [],
+   "metrics": {
+    "likes": 43264,
+    "reposts": 10489,
+    "replies": 575,
+    "quotes": 169
+   },
+   "ref": {
+    "id": "2129362759905419473",
+    "author_id": "875856268056969216",
+    "username": "DC_Draino",
+    "name": "DC_Draino",
+    "created_at": "2026-12-05T23:50:18.000Z",
+    "conversation_id": "2129362759905419473",
+    "quote": {
+     "id": "2129348707510546494",
+     "author_id": "1599510806680535042",
+     "username": "MikeBenzCyber",
+     "name": "Mike Benz",
+     "created_at": "2026-12-05T22:54:27.000Z",
+     "text": "There are 1,911,486 emails between USAID and the Gates Foundation.",
+     "conversation_id": "2129348707510546494"
+    }
+   }
+  },
+  {
+   "id": "2129480515153805619",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:38:13.000Z",
+   "lang": "en",
+   "conversation_id": "2129480515153805619",
+   "url": "https://x.com/elonmusk/status/2129480515153805619",
+   "kind": "repost",
+   "text": "Explosive Receipts Unearthed That Explain Everything About Bill Gates’ Love for USAID\n\nElon Musk put it succinctly, “Gates is just not a good guy in any way, shape or form.”\nhttps://www.thekylebecker.com/p/explosive-receipts-unearthed-that",
+   "urls": [
+    "https://www.thekylebecker.com/p/explosive-receipts-unearthed-that"
+   ],
+   "metrics": {
+    "likes": 4162,
+    "reposts": 922,
+    "replies": 165,
+    "quotes": 31
+   },
+   "ref": {
+    "id": "2129257116636434904",
+    "author_id": "321954654",
+    "username": "kylenabecker",
+    "name": "Kyle Becker",
+    "created_at": "2026-12-05T16:50:30.000Z",
+    "conversation_id": "2129257116636434904"
+   }
+  },
+  {
+   "id": "2129480409696145873",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:37:48.000Z",
+   "lang": "en",
+   "conversation_id": "2129480409696145873",
+   "url": "https://x.com/elonmusk/status/2129480409696145873",
+   "kind": "repost",
+   "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship",
+   "urls": [],
+   "metrics": {
+    "likes": 9511,
+    "reposts": 836,
+    "replies": 335,
+    "quotes": 112
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2129322615802380289/vid/avc1/3840x2160/HQ8RjCoPvz2pk-6I.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2129322615802380289/img/90GybQ7m5S7mW2lY.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2129322615802380289/vid/avc1/480x270/hrj912uaaR-4pe_g.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129322615802380289/vid/avc1/640x360/dRW6YYt-_mSd9ulh.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129322615802380289/vid/avc1/1280x720/T18sOWI6X6ZXZK1r.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129322615802380289/vid/avc1/1920x1080/l32doQ81JwwJCXJf.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2129322615802380289/vid/avc1/3840x2160/HQ8RjCoPvz2pk-6I.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 22710
+    }
+   ],
+   "ref": {
+    "id": "2129322881859604679",
+    "author_id": "34743251",
+    "username": "SpaceX",
+    "name": "SpaceX",
+    "created_at": "2026-12-05T21:11:50.000Z",
+    "conversation_id": "2129322881859604679"
+   }
+  },
+  {
+   "id": "2129480359033405511",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:37:36.000Z",
+   "lang": "en",
+   "conversation_id": "2129480359033405511",
+   "url": "https://x.com/elonmusk/status/2129480359033405511",
+   "kind": "repost",
+   "text": "Terafab is accelerating",
+   "urls": [],
+   "metrics": {
+    "likes": 2523,
+    "reposts": 206,
+    "replies": 48,
+    "quotes": 9
+   },
+   "ref": {
+    "id": "2129249182544208048",
+    "author_id": "845021022",
+    "username": "johnfederspiel",
+    "name": "John Federspiel",
+    "created_at": "2026-12-05T16:18:59.000Z",
+    "conversation_id": "2129249182544208048",
+    "quote": {
+     "id": "2128606123565748272",
+     "author_id": "13298072",
+     "username": "Tesla",
+     "name": "Tesla",
+     "created_at": "2026-12-03T21:43:42.000Z",
+     "text": "Our Chip Fab at Giga Texas will commission machinery in the first half of 2027, with the first test chip around June.\n\nVolume production still targeting late 2028.\n\nAt full scale, Terafab will stretch across 100M sq ft as the largest building of any kind on Earth.\n\nAfter 2032, it will produce 1 million wafers a month",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/3840x2160/ZNVFDdm1nNs15PL8.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2128605845588172800/img/mr7cD5oAZOHpj_TD.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/480x270/K3e_TLOyL8BkrgKm.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/640x360/Ut5vw8phQC_AOm2t.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/1280x720/pl51OmC6siBxKDFr.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/1920x1080/Bm2ThsEeWX2zr40v.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2128605845588172800/vid/avc1/3840x2160/ZNVFDdm1nNs15PL8.mp4",
+         "w": 3840,
+         "h": 2160,
+         "br": 25128000
+        }
+       ],
+       "width": 3840,
+       "height": 2160,
+       "duration_ms": 32323
+      }
+     ],
+     "conversation_id": "2128606123565748272"
+    }
+   }
+  },
+  {
+   "id": "2129480183182680109",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:36:54.000Z",
+   "lang": "en",
+   "conversation_id": "2129480183182680109",
+   "url": "https://x.com/elonmusk/status/2129480183182680109",
+   "kind": "repost",
+   "text": "The USAID Files complete a chilling picture we saw only part of in the Twitter Files: a blueprint for global censorship. Officials say more releases are coming, writes Matt Taibbi. https://www.thefp.com/p/matt-taibbi-usaid-files-global-censorship?utm_campaign=trueanthem&utm_medium=organic-social&utm_source=twitter",
+   "urls": [
+    "https://www.thefp.com/p/matt-taibbi-usaid-files-global-censorship?utm_campaign=trueanthem&utm_medium=organic-social&utm_source=twitter"
+   ],
+   "metrics": {
+    "likes": 2956,
+    "reposts": 739,
+    "replies": 74,
+    "quotes": 38
+   },
+   "ref": {
+    "id": "2129199163896140189",
+    "author_id": "1582466002113249282",
+    "username": "TheFP",
+    "name": "The Free Press",
+    "created_at": "2026-12-05T13:00:13.000Z",
+    "conversation_id": "2129199163896140189"
+   }
+  },
+  {
+   "id": "2129480103126004209",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:36:35.000Z",
+   "lang": "en",
+   "conversation_id": "2129480103126004209",
+   "url": "https://x.com/elonmusk/status/2129480103126004209",
+   "kind": "repost",
+   "text": "Bill Gates turned USAID into a slush fund for his propaganda arm.",
+   "urls": [],
+   "metrics": {
+    "likes": 1809,
+    "reposts": 220,
+    "replies": 46,
+    "quotes": 6
+   },
+   "ref": {
+    "id": "2129474914528690423",
+    "author_id": "17050482",
+    "username": "AdamLowisz",
+    "name": "Adam Lowisz X Meetup 🇺🇸🇵🇱🇪🇺🇬🇧🇺🇦",
+    "created_at": "2026-12-06T07:15:58.000Z",
+    "conversation_id": "2129474914528690423",
+    "quote": {
+     "id": "2129473889491169357",
+     "unavailable": true,
+     "username": "elonmusk"
+    }
+   }
+  },
+  {
+   "id": "2129478366503866876",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:29:41.000Z",
+   "lang": "en",
+   "conversation_id": "2129478366503866876",
+   "url": "https://x.com/elonmusk/status/2129478366503866876",
+   "kind": "repost",
+   "text": "That funniest moment when Elon Musk had the funniest idea to test if SNL was actually live\n\n“Is Saturday Night Live really live, or is there a delay? Well, tonight… we’re gonna find out. And the way I’ll do it is by taking my… “🫢🤣",
+   "urls": [],
+   "metrics": {
+    "likes": 19129,
+    "reposts": 1522,
+    "replies": 782,
+    "quotes": 215
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/1920x1080/2qSkND0ogqDy3Y8w.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/1964435872423485440/img/9RClUfxLo2YUHwDG.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/480x270/CWU4VD5N-rvL1XhF.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/640x360/odMONWYLfbxveKF8.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/1280x720/gp5rdqQukk_BRylZ.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/1920x1080/2qSkND0ogqDy3Y8w.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 341674
+    }
+   ],
+   "ref": {
+    "id": "2129472811316257190",
+    "author_id": "1614879930885574656",
+    "username": "iam_smx",
+    "name": "SMX 🇺🇸",
+    "created_at": "2026-12-06T07:07:36.000Z",
+    "conversation_id": "2129472811316257190"
+   }
+  },
+  {
+   "id": "2129478288037089565",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:29:22.000Z",
+   "lang": "en",
+   "conversation_id": "2129478288037089565",
+   "url": "https://x.com/elonmusk/status/2129478288037089565",
+   "kind": "quote",
+   "text": "Checkmate 🤣🤣",
+   "urls": [],
+   "metrics": {
+    "likes": 40691,
+    "reposts": 3626,
+    "replies": 1961,
+    "quotes": 212
+   },
+   "ref": {
+    "id": "2129472811316257190",
+    "author_id": "1614879930885574656",
+    "username": "iam_smx",
+    "name": "SMX 🇺🇸",
+    "created_at": "2026-12-06T07:07:36.000Z",
+    "text": "That funniest moment when Elon Musk had the funniest idea to test if SNL was actually live\n\n“Is Saturday Night Live really live, or is there a delay? Well, tonight… we’re gonna find out. And the way I’ll do it is by taking my… “🫢🤣",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/1920x1080/2qSkND0ogqDy3Y8w.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/1964435872423485440/img/9RClUfxLo2YUHwDG.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/480x270/CWU4VD5N-rvL1XhF.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/640x360/odMONWYLfbxveKF8.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/1280x720/gp5rdqQukk_BRylZ.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/1964435872423485440/vid/avc1/1920x1080/2qSkND0ogqDy3Y8w.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 341674
+     }
+    ],
+    "conversation_id": "2129472811316257190"
+   }
+  },
+  {
+   "id": "2129476601578696754",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:22:40.000Z",
+   "lang": "en",
+   "conversation_id": "2129476601578696754",
+   "url": "https://x.com/elonmusk/status/2129476601578696754",
+   "kind": "repost",
+   "text": "Yes, they do. Asian Americans have been brainwashed through American education and media to support our enemies.",
+   "urls": [],
+   "metrics": {
+    "likes": 4015,
+    "reposts": 412,
+    "replies": 115,
+    "quotes": 16
+   },
+   "ref": {
+    "id": "2129259402180133337",
+    "author_id": "2835451658",
+    "username": "MrAndyNgo",
+    "name": "Andy Ngo",
+    "created_at": "2026-12-05T16:59:35.000Z",
+    "conversation_id": "2129259402180133337",
+    "quote": {
+     "id": "2129139149169193426",
+     "author_id": "7900962",
+     "username": "lhfang",
+     "name": "Lee Fang",
+     "created_at": "2026-12-05T09:01:45.000Z",
+     "text": "The largest “anti-racist” Asian American NGOs actively work to support racial discrimination against Asians in higher education and campaign to obscure the most brutal slayings of working class Asians as never racially motivated. It’s the most bizarre dynamic in U.S. idpol.",
+     "conversation_id": "2129139149169193426"
+    }
+   }
+  },
+  {
+   "id": "2129476539565867338",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:22:25.000Z",
+   "lang": "en",
+   "conversation_id": "2129476539565867338",
+   "url": "https://x.com/elonmusk/status/2129476539565867338",
+   "kind": "repost",
+   "text": "One of the most fascinating plots you'll see this week:\n\nThe top-1%'s share of surplus income--income generated above subsistence--has been declining for two centuries.\n\nMost surplus income has been going to the 99%!",
+   "urls": [],
+   "metrics": {
+    "likes": 1916,
+    "reposts": 228,
+    "replies": 67,
+    "quotes": 17
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYzPTvSXoAAC9UF.jpg",
+     "width": 4015,
+     "height": 1773
+    }
+   ],
+   "ref": {
+    "id": "2129305022584254663",
+    "author_id": "1637507099558027267",
+    "username": "cremieuxrecueil",
+    "name": "Crémieux",
+    "created_at": "2026-12-05T20:00:52.000Z",
+    "conversation_id": "2129305022584254663"
+   }
+  },
+  {
+   "id": "2129476414072402287",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:21:55.000Z",
+   "lang": "eu",
+   "conversation_id": "2129476414072402287",
+   "url": "https://x.com/elonmusk/status/2129476414072402287",
+   "kind": "quote",
+   "text": "Payola",
+   "urls": [],
+   "metrics": {
+    "likes": 18637,
+    "reposts": 3965,
+    "replies": 1014,
+    "quotes": 174
+   },
+   "ref": {
+    "id": "2129222007611130201",
+    "author_id": "855483824351924224",
+    "username": "liz_churchill10",
+    "name": "Liz Churchill",
+    "created_at": "2026-12-05T14:31:00.000Z",
+    "text": "Bill Gates handed $166,216,526 to 59 media outlets…\n\nThey're not journalists…\nThey're on Bill Gates' payroll…\nThat’s NOT charity…\nTHIS is a PR department…",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HYxzOHrXkAANT3G.jpg",
+      "width": 1536,
+      "height": 2048
+     }
+    ],
+    "conversation_id": "2129222007611130201"
+   }
+  },
+  {
+   "id": "2129476167308849571",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:20:56.000Z",
+   "lang": "en",
+   "conversation_id": "2129252816522977543",
+   "url": "https://x.com/elonmusk/status/2129476167308849571",
+   "reply_to": {
+    "id": "2129252816522977543",
+    "username": "XFreeze"
+   },
+   "kind": "reply",
+   "text": "@XFreeze Yeah",
+   "urls": [],
+   "metrics": {
+    "likes": 1286,
+    "reposts": 68,
+    "replies": 165,
+    "quotes": 6
+   }
+  },
+  {
+   "id": "2129475674222317961",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:18:59.000Z",
+   "lang": "en",
+   "conversation_id": "2129475674222317961",
+   "url": "https://x.com/elonmusk/status/2129475674222317961",
+   "kind": "quote",
+   "text": "Yeah",
+   "urls": [],
+   "metrics": {
+    "likes": 25084,
+    "reposts": 4610,
+    "replies": 833,
+    "quotes": 124
+   },
+   "ref": {
+    "id": "2129371437043483081",
+    "author_id": "1874492187070615552",
+    "username": "brivael",
+    "name": "Brivael Le Pogam",
+    "created_at": "2026-12-06T00:24:47.000Z",
+    "text": "USAID was the GATES Foundation.",
+    "conversation_id": "2129371437043483081",
+    "quote": {
+     "id": "2129348707510546494",
+     "author_id": "1599510806680535042",
+     "username": "MikeBenzCyber",
+     "name": "Mike Benz",
+     "created_at": "2026-12-05T22:54:27.000Z",
+     "text": "There are 1,911,486 emails between USAID and the Gates Foundation.",
+     "conversation_id": "2129348707510546494"
+    }
+   }
+  },
+  {
+   "id": "2129475616454094883",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:18:45.000Z",
+   "lang": "qme",
+   "conversation_id": "2129474187303493720",
+   "url": "https://x.com/elonmusk/status/2129475616454094883",
+   "reply_to": {
+    "id": "2129474187303493720",
+    "username": "AdamLowisz"
+   },
+   "kind": "reply",
+   "text": "@AdamLowisz 💯",
+   "urls": [],
+   "metrics": {
+    "likes": 12287,
+    "reposts": 475,
+    "replies": 225,
+    "quotes": 18
+   }
+  },
+  {
+   "id": "2129475483335115040",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-06T07:18:13.000Z",
+   "lang": "en",
+   "conversation_id": "2129475483335115040",
+   "url": "https://x.com/elonmusk/status/2129475483335115040",
+   "kind": "quote",
+   "text": "Try 𝕏 Money",
+   "urls": [],
+   "metrics": {
+    "likes": 8637,
+    "reposts": 1116,
+    "replies": 1529,
+    "quotes": 147
+   },
+   "ref": {
+    "id": "2129471081077719250",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-12-06T07:00:44.000Z",
+    "text": "𝕏 Money is now officially post-quantum ready, protecting users against the next generation of cybersecurity threats\n\nThe latest security upgrades include:\n\n• TLS 1.3 exclusively for browser connections, eliminating older TLS protocols\n\n• X25519MLKEM768 hybrid key exchange, combining conventional cryptography with quantum-resistant technology\n\n• P-384 certificates aligned with interim NSA cybersecurity guidance\n\n• Protection against “Harvest Now, Decrypt Later” attacks, where attackers collect encrypted data today to decrypt it in the future using quantum computers\n\nWhile building out its financial ecosystem, 𝕏 Money is already securing browser connections against the cybersecurity threats of tomorrow",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HY1mqSAbwAEKHDX.jpg",
+      "width": 2000,
+      "height": 1125
+     }
+    ],
+    "conversation_id": "2129471081077719250"
+   }
+  },
   {
    "id": "2129475318440464467",
    "author_id": "44196397",

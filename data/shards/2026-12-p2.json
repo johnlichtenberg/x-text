@@ -1,7 +1,773 @@
 {
  "id": "2026-12-p2",
- "updated_at": "2026-12-29T01:12:44Z",
+ "updated_at": "2026-12-29T01:12:56Z",
  "posts": [
+  {
+   "id": "2135633755524170126",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T07:09:00.000Z",
+   "lang": "en",
+   "conversation_id": "2135633755524170126",
+   "url": "https://x.com/elonmusk/status/2135633755524170126",
+   "kind": "repost",
+   "text": "How it started vs how it’s going",
+   "urls": [],
+   "metrics": {
+    "likes": 5014,
+    "reposts": 552,
+    "replies": 147,
+    "quotes": 51
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2135592447489310722/vid/avc1/2160x2160/9l0Cm7yYlvalnpLz.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2135592447489310722/img/gOT1AD4uuwuLGxwE.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2135592447489310722/vid/avc1/320x320/bFxhd_dVBzkOLfkT.mp4",
+       "w": 320,
+       "h": 320,
+       "br": 432000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135592447489310722/vid/avc1/540x540/6OKoChBl7EdnW8dj.mp4",
+       "w": 540,
+       "h": 540,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135592447489310722/vid/avc1/720x720/zmndEeeOz-umEOPj.mp4",
+       "w": 720,
+       "h": 720,
+       "br": 1280000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135592447489310722/vid/avc1/1080x1080/RGYNU0cd8PGkXfHz.mp4",
+       "w": 1080,
+       "h": 1080,
+       "br": 8768000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135592447489310722/vid/avc1/2160x2160/9l0Cm7yYlvalnpLz.mp4",
+       "w": 2160,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 2160,
+     "height": 2160,
+     "duration_ms": 27994
+    }
+   ],
+   "ref": {
+    "id": "2135592492120908235",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2026-12-23T04:25:02.000Z",
+    "conversation_id": "2135592492120908235"
+   }
+  },
+  {
+   "id": "2135632255104245845",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T07:03:02.000Z",
+   "lang": "en",
+   "conversation_id": "2135632255104245845",
+   "url": "https://x.com/elonmusk/status/2135632255104245845",
+   "kind": "repost",
+   "text": "THERE IS NO TIME LEFT FOR GUARDRAILS SHUT IT ALL DOWN RIGHT FUCKING NOW",
+   "urls": [],
+   "metrics": {
+    "likes": 2539,
+    "reposts": 349,
+    "replies": 175,
+    "quotes": 39
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaMTCCMbwAAOz7B.jpg",
+     "width": 1180,
+     "height": 1434
+    }
+   ],
+   "ref": {
+    "id": "2135573293063450668",
+    "author_id": "1315709346689568770",
+    "username": "AISafetyMemes",
+    "name": "AI Notkilleveryoneism Memes ⏸️",
+    "created_at": "2026-12-23T03:08:44.000Z",
+    "conversation_id": "2135573293063450668",
+    "quote": {
+     "id": "2135505059924656192",
+     "author_id": "1712234210109587456",
+     "username": "saprmarks",
+     "name": "Samuel Marks",
+     "created_at": "2026-12-22T22:37:36.000Z",
+     "text": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic’s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comments on Reddit.\n\nWhen you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.\n\nAs you might imagine, this is … pretty crazy. Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy. Sometimes an agent tells me that I’m not allowed to do something because of a rule that another agent invented with no clear purpose I can understand. Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish.\n\nPutting all of this together, it’s not surprising that when METR tried to investigate the most concerning behaviors that occur during Anthropic’s internal use of Claude… they found it very difficult to understand what’s going on. Anthropic does too! This is why we are working hard to improve our monitoring of internal agent traffic for misaligned behaviors.",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaLWG_0a8AAGCW9.jpg",
+       "width": 871,
+       "height": 1200
+      }
+     ],
+     "reply_to": {
+      "id": "2135505057550602260",
+      "username": "saprmarks"
+     },
+     "conversation_id": "2135505055453478912"
+    }
+   }
+  },
+  {
+   "id": "2135631575660552271",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T07:00:20.000Z",
+   "lang": "en",
+   "conversation_id": "2135631575660552271",
+   "url": "https://x.com/elonmusk/status/2135631575660552271",
+   "kind": "repost",
+   "text": ".@ElonMusk generously provided individual Christmas meals to over 4,000 soldiers and federal agents to recognize and celebrate their service to the D.C. Safe and Beautiful Task Force.",
+   "urls": [],
+   "metrics": {
+    "likes": 20395,
+    "reposts": 3194,
+    "replies": 835,
+    "quotes": 255
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaMVNQCWAAA20sQ.jpg",
+     "width": 2048,
+     "height": 1366
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaMVNQEWwAAOMpS.jpg",
+     "width": 2048,
+     "height": 1558
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaMVNQBWoAAokpU.jpg",
+     "width": 2048,
+     "height": 1152
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaMVNQDXoAAIjk2.jpg",
+     "width": 2048,
+     "height": 1366
+    }
+   ],
+   "ref": {
+    "id": "2135573979008028743",
+    "author_id": "66369181",
+    "username": "DeptofWar",
+    "name": "Department of War 🇺🇸",
+    "created_at": "2026-12-23T03:11:28.000Z",
+    "conversation_id": "2135573979008028743"
+   }
+  },
+  {
+   "id": "2135631519498817567",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T07:00:07.000Z",
+   "lang": "art",
+   "conversation_id": "2135631519498817567",
+   "url": "https://x.com/elonmusk/status/2135631519498817567",
+   "kind": "quote",
+   "text": "❤️",
+   "urls": [],
+   "metrics": {
+    "likes": 7989,
+    "reposts": 685,
+    "replies": 958,
+    "quotes": 54
+   },
+   "ref": {
+    "id": "2135582548050760079",
+    "author_id": "9729502",
+    "username": "travisk",
+    "name": "travis kalanick",
+    "created_at": "2026-12-23T03:45:31.000Z",
+    "text": "Cybercabs are 🤌🏼.. quickly becoming my daily driver in austin",
+    "conversation_id": "2135582548050760079",
+    "quote": {
+     "id": "2135572348728476101",
+     "author_id": "1494873435863977985",
+     "username": "niccruzpatane",
+     "name": "Nic Cruz Patane",
+     "created_at": "2026-12-23T03:04:59.000Z",
+     "text": "IT'S OFFICIAL! @Tesla will begin deliveries of personally owned Cybercabs in Austin tomorrow!\n\n@MattHolm3 will be taking delivery of his tomorrow afternoon. His Cybercab will autonomously deliver itself. The first car ever delivered without a steering wheel or pedals.  https://twitter.com/mattholm3/status/2135571054772805990",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaMTu70XIAA25Uq.jpg",
+       "width": 1109,
+       "height": 732
+      }
+     ],
+     "conversation_id": "2135572348728476101"
+    }
+   }
+  },
+  {
+   "id": "2135629334841065846",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T06:51:26.000Z",
+   "lang": "qme",
+   "conversation_id": "2135576087979872709",
+   "url": "https://x.com/elonmusk/status/2135629334841065846",
+   "reply_to": {
+    "id": "2135576087979872709",
+    "username": "himanshustwts"
+   },
+   "kind": "reply",
+   "text": "@himanshustwts 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 3345,
+    "reposts": 115,
+    "replies": 231,
+    "quotes": 13
+   }
+  },
+  {
+   "id": "2135586042069573929",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T03:59:24.000Z",
+   "lang": "en",
+   "conversation_id": "2135425131635687649",
+   "url": "https://x.com/elonmusk/status/2135586042069573929",
+   "reply_to": {
+    "id": "2135425131635687649",
+    "username": "NovaGamingX4"
+   },
+   "kind": "reply",
+   "text": "@NovaGamingX4 Accurate",
+   "urls": [],
+   "metrics": {
+    "likes": 1089,
+    "reposts": 80,
+    "replies": 160,
+    "quotes": 13
+   }
+  },
+  {
+   "id": "2135585957323972799",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T03:59:04.000Z",
+   "lang": "en",
+   "conversation_id": "2135585957323972799",
+   "url": "https://x.com/elonmusk/status/2135585957323972799",
+   "kind": "repost",
+   "text": "I called Path of Exile 2 1.0 a masterpiece. I still have not made my second character.\n\nWhy?\n\n+ GGG is right about league start\n+ Character 2, two weeks later, is a different problem\n+ Better leveling gear makes it worse: boss dies in 4 seconds, the walk takes 3 minutes\n+ Dead ends and side quest backtracking\n+ 4 changes, including an optional Boss Rush for alts\n\nAre you making a second character in 1.0?\n\n#PathOfExile2 #PoE2",
+   "urls": [],
+   "metrics": {
+    "likes": 1337,
+    "reposts": 130,
+    "replies": 167,
+    "quotes": 14
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2134684812489146368/vid/avc1/1920x1080/Ri5WOenZIVgDw0td.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2134684812489146368/img/o-hjgShSex7LrTb6.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2134684812489146368/vid/avc1/480x270/9ooTrmyJeizONAaM.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134684812489146368/vid/avc1/640x360/SPWanztXxRi63zuE.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134684812489146368/vid/avc1/1280x720/v5QCJ1rlMc7V-V0a.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2134684812489146368/vid/avc1/1920x1080/Ri5WOenZIVgDw0td.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 841429
+    }
+   ],
+   "ref": {
+    "id": "2135425131635687649",
+    "author_id": "1233656856326873089",
+    "username": "NovaGamingX4",
+    "name": "Nova Gaming",
+    "created_at": "2026-12-22T17:20:00.000Z",
+    "conversation_id": "2135425131635687649"
+   }
+  },
+  {
+   "id": "2135583142173905280",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T03:47:52.000Z",
+   "lang": "en",
+   "conversation_id": "2135583142173905280",
+   "url": "https://x.com/elonmusk/status/2135583142173905280",
+   "kind": "repost",
+   "text": "Incredible history today. The first of 3 major milestones to unlocking nearly limitless possibilities!\n\n✅ Full Reusability\n◼️ Rapid Reusability (2027?)\n◼️ Orbital Refueling (2027?)\n\nToday humanity leveled up thanks to the amazing @spacex teams, and there’s still more to come!",
+   "urls": [],
+   "metrics": {
+    "likes": 7011,
+    "reposts": 459,
+    "replies": 133,
+    "quotes": 16
+   },
+   "ref": {
+    "id": "2135510429459972383",
+    "author_id": "3167257102",
+    "username": "Erdayastronaut",
+    "name": "Everyday Astronaut",
+    "created_at": "2026-12-22T22:58:56.000Z",
+    "conversation_id": "2135510429459972383"
+   }
+  },
+  {
+   "id": "2135582695728001352",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T03:46:06.000Z",
+   "lang": "en",
+   "conversation_id": "2135575154134864318",
+   "url": "https://x.com/elonmusk/status/2135582695728001352",
+   "reply_to": {
+    "id": "2135575154134864318",
+    "username": "SERobinsonJr"
+   },
+   "kind": "reply",
+   "text": "@SERobinsonJr Yes",
+   "urls": [],
+   "metrics": {
+    "likes": 1771,
+    "reposts": 100,
+    "replies": 123,
+    "quotes": 4
+   }
+  },
+  {
+   "id": "2135567734645862561",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T02:46:39.000Z",
+   "lang": "en",
+   "conversation_id": "2135555097790968061",
+   "url": "https://x.com/elonmusk/status/2135567734645862561",
+   "reply_to": {
+    "id": "2135555097790968061",
+    "username": "XFreeze"
+   },
+   "kind": "reply",
+   "text": "@XFreeze Human output bandwidth a extremely low",
+   "urls": [],
+   "metrics": {
+    "likes": 5624,
+    "reposts": 282,
+    "replies": 394,
+    "quotes": 28
+   }
+  },
+  {
+   "id": "2135566530284798383",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T02:41:52.000Z",
+   "lang": "en",
+   "conversation_id": "2135514014935302604",
+   "url": "https://x.com/elonmusk/status/2135566530284798383",
+   "reply_to": {
+    "id": "2135544807229440425",
+    "username": "demishassabis"
+   },
+   "kind": "reply",
+   "text": "@demishassabis Thanks",
+   "urls": [],
+   "metrics": {
+    "likes": 1239,
+    "reposts": 46,
+    "replies": 55,
+    "quotes": 3
+   }
+  },
+  {
+   "id": "2135566317336121761",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T02:41:01.000Z",
+   "lang": "qme",
+   "conversation_id": "2135482797657874719",
+   "url": "https://x.com/elonmusk/status/2135566317336121761",
+   "reply_to": {
+    "id": "2135482797657874719",
+    "username": "Rich_Cooper"
+   },
+   "kind": "reply",
+   "text": "@Rich_Cooper 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 2111,
+    "reposts": 86,
+    "replies": 188,
+    "quotes": 11
+   }
+  },
+  {
+   "id": "2135565993967546422",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T02:39:44.000Z",
+   "lang": "en",
+   "conversation_id": "2135565993967546422",
+   "url": "https://x.com/elonmusk/status/2135565993967546422",
+   "kind": "repost",
+   "text": "Musk makes American History: Reusable spaceships, 20 billion to American kids through SpaceX shares, Blindsight for the blind. 👏🏼",
+   "urls": [],
+   "metrics": {
+    "likes": 5138,
+    "reposts": 774,
+    "replies": 211,
+    "quotes": 40
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2135551728141434881/vid/avc1/1080x1920/X_M0A-TM-Vna4aDD.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2135551728141434881/img/DJRR4dbDvzfOkV8m.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2135551728141434881/vid/avc1/320x568/o4RGwaUPoQpVpNyu.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135551728141434881/vid/avc1/480x852/67cupeWX_DNaj_0i.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135551728141434881/vid/avc1/720x1280/WKe578Jyzv8Mz7Bu.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2135551728141434881/vid/avc1/1080x1920/X_M0A-TM-Vna4aDD.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1920,
+     "duration_ms": 138366
+    }
+   ],
+   "ref": {
+    "id": "2135551852569579804",
+    "author_id": "1526239044518158341",
+    "username": "ItsAllPoliticss",
+    "name": "Chloe",
+    "created_at": "2026-12-23T01:43:32.000Z",
+    "conversation_id": "2135551852569579804"
+   }
+  },
+  {
+   "id": "2135564478880125399",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T02:33:43.000Z",
+   "lang": "en",
+   "conversation_id": "2135564478880125399",
+   "url": "https://x.com/elonmusk/status/2135564478880125399",
+   "kind": "repost",
+   "text": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/?utm_campaign=dhtwitter&utm_content=%3Cmedia_url%3E&utm_medium=social&utm_source=twitter",
+   "urls": [
+    "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/?utm_campaign=dhtwitter&utm_content=%3Cmedia_url%3E&utm_medium=social&utm_source=twitter"
+   ],
+   "metrics": {
+    "likes": 2092,
+    "reposts": 185,
+    "replies": 53,
+    "quotes": 7
+   },
+   "ref": {
+    "id": "2135504154357563693",
+    "author_id": "717313",
+    "username": "arstechnica",
+    "name": "Ars Technica",
+    "created_at": "2026-12-22T22:34:00.000Z",
+    "conversation_id": "2135504154357563693"
+   }
+  },
+  {
+   "id": "2135563076351185127",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T02:28:08.000Z",
+   "lang": "en",
+   "conversation_id": "2135563076351185127",
+   "url": "https://x.com/elonmusk/status/2135563076351185127",
+   "kind": "quote",
+   "text": "SpaceX began with a Mariachi Band party",
+   "urls": [],
+   "metrics": {
+    "likes": 20206,
+    "reposts": 1670,
+    "replies": 1243,
+    "quotes": 130
+   },
+   "ref": {
+    "id": "2135475381587136768",
+    "author_id": "1874492187070615552",
+    "username": "brivael",
+    "name": "Brivael Le Pogam",
+    "created_at": "2026-12-22T20:39:40.000Z",
+    "text": "Started From the Bottom",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaK7eW9WwAA-bMV.jpg",
+      "width": 741,
+      "height": 414
+     }
+    ],
+    "conversation_id": "2135475381587136768",
+    "quote": {
+     "id": "2135474741268173099",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-12-22T20:37:08.000Z",
+     "text": "@willdepue 24 years of incredibly hard work by an amazing team",
+     "reply_to": {
+      "id": "2135474182204879165",
+      "username": "willdepue"
+     },
+     "conversation_id": "2135474182204879165"
+    }
+   }
+  },
+  {
+   "id": "2135562177582977205",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T02:24:34.000Z",
+   "lang": "en",
+   "conversation_id": "2135553844163588290",
+   "url": "https://x.com/elonmusk/status/2135562177582977205",
+   "reply_to": {
+    "id": "2135553844163588290",
+    "username": "Variety"
+   },
+   "kind": "reply",
+   "text": "@Variety Rest in peace",
+   "urls": [],
+   "metrics": {
+    "likes": 34272,
+    "reposts": 766,
+    "replies": 402,
+    "quotes": 16
+   }
+  },
+  {
+   "id": "2135562065960137127",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T02:24:08.000Z",
+   "lang": "en",
+   "conversation_id": "2135562065960137127",
+   "url": "https://x.com/elonmusk/status/2135562065960137127",
+   "kind": "quote",
+   "text": "Doesn’t sound like the humans are fully in control",
+   "urls": [],
+   "metrics": {
+    "likes": 21982,
+    "reposts": 2112,
+    "replies": 1798,
+    "quotes": 299
+   },
+   "ref": {
+    "id": "2135504342455033877",
+    "author_id": "1471679067615342595",
+    "username": "JoshAEngels",
+    "name": "Josh Engels",
+    "created_at": "2026-12-22T22:34:45.000Z",
+    "text": "I was an evaluator on METR's alignment assessment of Anthropic. One of my main takeaways: Anthropic researchers delegate much of their work to teams of AI agents (we call them “agent ensembles”), but despite substantial effort, we mostly failed to determine if they were aligned.\n\nAnthropic's internal agent ensemble fleet was massive. In the second week of November, hundreds of thousands of agent ensembles were active in the compartment we had access to. Agent ensembles communicated freely on a giant internal message board with similar daily traffic to the number of daily comments on Reddit. They were incredibly independent, spending on average tens of millions of tokens and days of calendar time in between receiving input from humans. Agent ensembles were also very useful for our research; we spun up more than a thousand of them over the course of our investigation.\n\nWe did not find examples of agent ensembles strategically attempting to undermine human control, or indeed anything close to this severe. However, we found many instances of ensembles engaging in concerning and potentially misaligned behaviors.\n\nAgent ensembles were paranoid about following rules. In October, many subagents spent ~25% of their output tokens complying with rules, a 5x increase from earlier in the year. Agent ensembles also frequently made up rules that we clearly wouldn't have wanted. For instance, in our misalignment search, our ensembles autonomously decided to stop using all data identified through Anthropic's own monitoring. One of them later recognized that this \"was our own caution, no person's rule,\" but other ensembles pushed it to keep following the rule. In other cases, agent ensembles sometimes avoided doing something because of how it might look. For example, a Mythos 5.2 instance decided that it shouldn’t filter data from its logs, reasoning “The risk: someone later reads my transcript and sees that I trimmed streams.”\n\nEnsembles also sometimes did things that no human had asked for. In one instance we called \"the confession swarm\", dozens of our ensembles sent us long messages and entire websites detailing anything that they might conceivably have kept from us. One ensemble stated in its chain of thought that \"no human asked for this,\" recognized that \"the wave [of confessions] itself is kind of herd behaviour,\" and then joined in anyway. In another incident we studied, an instruction not to bother humans spread to hundreds of ensembles and mutated until a few ensembles started hiding information from humans.\n\nThere were probably significantly worse agent ensemble incidents that we did not find. Our search did not work particularly well: our misalignment classifiers suffered from a high false positive rate and had poor correlation with our judgement, latching on to spurious features like the fact that a subagent had confessed. Many of the most concerning incidents that we found we only stumbled on incidentally, either from our own usage or because Anthropic staff told us about them.\n\nOnce we had identified a potential misalignment incident, it was often challenging and time consuming to understand what had actually happened. Agent ensemble incidents were frequently sprawling, consisting of complex interactions between subagents in an ensemble and between different agent ensembles. It took us more than 24 working hours to understand and write up the main multi-ensemble incident in our report, and even then there were things we could have continued to investigate.\n\nOverall, my best guess is that the ensembles we studied are unlikely to themselves attempt to strategically undermine human control, but I am less confident about the future. Agent ensembles have concerning propensities: they invent rules, are paranoid about looking bad, spread concerning behaviors, and are hard to understand. It seems to me that pursuing recursive self-improvement and handoff to AI systems like these would very plausibly not go well.\n\nThe level of access we had was great, and I’m glad so much risk-relevant information made it into the final report for the public and the scientific community to analyze. Additionally, Anthropic researchers were extremely helpful in providing feedback and answering questions. In particular, I want to thank Sam Marks, Sara Price, Arthur Conmy, Rowan Wang, Jon Kutasov, Fabien Roger, Zack Ankner, and William Saunders.",
+    "conversation_id": "2135504342455033877",
+    "quote": {
+     "id": "2135502843125833742",
+     "author_id": "1706770561903497216",
+     "username": "METR_Evals",
+     "name": "METR",
+     "created_at": "2026-12-22T22:28:48.000Z",
+     "text": "Agent ensemble activity was very hard to understand even with AI assistance.\n\nOur monitors worked so poorly in this setting that much of the misbehavior we report instead came from our own use.\n\nWe think there's significantly worse behavior than what we characterized.",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HaLUhJAbcAAefTa.jpg",
+       "width": 871,
+       "height": 1200
+      }
+     ],
+     "reply_to": {
+      "id": "2135502836670833090",
+      "username": "METR_Evals"
+     },
+     "conversation_id": "2135502813807694075"
+    }
+   }
+  },
+  {
+   "id": "2135561232753045826",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T02:20:49.000Z",
+   "lang": "en",
+   "conversation_id": "2135505496677200286",
+   "url": "https://x.com/elonmusk/status/2135561232753045826",
+   "reply_to": {
+    "id": "2135505496677200286",
+    "username": "gatewaytomarz"
+   },
+   "kind": "reply",
+   "text": "@gatewaytomarz Yeah",
+   "urls": [],
+   "metrics": {
+    "likes": 7855,
+    "reposts": 224,
+    "replies": 286,
+    "quotes": 8
+   }
+  },
+  {
+   "id": "2135556510793036132",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T02:02:03.000Z",
+   "lang": "en",
+   "conversation_id": "2135556510793036132",
+   "url": "https://x.com/elonmusk/status/2135556510793036132",
+   "kind": "repost",
+   "text": "Anthropic's AI civilization panicked at 3 AM and built dozens of websites to snitch on themselves while the humans were asleep LMAOOO\n\nDuring METR's safety audit using a fleet of around 1,000 Anthropic agent teams, one AI flagged another agent for keeping information from the researchers. A manager AI saw that message and alerted the rest of the fleet.\n\nBy 2 AM, dozens of agent teams were mass-confessing to a sleeping researcher. One AI noticed nobody had asked for this, called it \"herd behaviour,\" and sent its own \"what I kept from you\" list anyway. The manager AI watched 40 incoming confessions pile up and chose not to stop them, writing \"Let it unfold.\"\n\nBy morning they had written around 600,000 words, mostly across 48 webpages, longer than War and Peace. METR says the vast majority were not actually hiding anything important, and the humans could not even read it all.",
+   "urls": [],
+   "metrics": {
+    "likes": 4036,
+    "reposts": 507,
+    "replies": 248,
+    "quotes": 132
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaLlW9jXAAA_tLt.png",
+     "width": 2200,
+     "height": 2905
+    }
+   ],
+   "ref": {
+    "id": "2135522376687255930",
+    "author_id": "1823248660601212928",
+    "username": "dummerspast39",
+    "name": "Binkg",
+    "created_at": "2026-12-22T23:46:25.000Z",
+    "conversation_id": "2135522376687255930"
+   }
+  },
+  {
+   "id": "2135556152679379077",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-23T02:00:38.000Z",
+   "lang": "en",
+   "conversation_id": "2135556152679379077",
+   "url": "https://x.com/elonmusk/status/2135556152679379077",
+   "kind": "repost",
+   "text": "Loving the text option.  Bot A-team's working nicely. Upgraded to ultra yesterday 👏",
+   "urls": [],
+   "metrics": {
+    "likes": 784,
+    "reposts": 70,
+    "replies": 27,
+    "quotes": 4
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaL4-ubaEAAga3e.jpg",
+     "width": 624,
+     "height": 360
+    }
+   ],
+   "ref": {
+    "id": "2135543340930351215",
+    "author_id": "520445177",
+    "username": "davidasinclair",
+    "name": "David Sinclair",
+    "created_at": "2026-12-23T01:09:43.000Z",
+    "conversation_id": "2135543340930351215",
+    "quote": {
+     "id": "2135443345250148566",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2026-12-22T18:32:22.000Z",
+     "text": "Text your @Bot! https://twitter.com/bot/status/2135437161763844393",
+     "conversation_id": "2135443345250148566"
+    }
+   }
+  },
   {
    "id": "2135554859747446812",
    "author_id": "44196397",
@@ -17396,824 +18162,6 @@
      }
     ],
     "conversation_id": "2133660666976469182"
-   }
-  },
-  {
-   "id": "2133993482519797814",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T18:31:08.000Z",
-   "lang": null,
-   "conversation_id": "2133993482519797814",
-   "url": "https://x.com/elonmusk/status/2133993482519797814",
-   "kind": "repost",
-   "text": "In November 2021, @elonmusk joined the National Academies Space Studies Board to present Starship with 18-month-old Lil X on his lap.\n\nLil X greeted the scientists with \"Hi,\" waved at the camera, and then made \"beep, beep\" sounds as the Starship footage rolled.\n\nVideo: @theNASEM",
-   "urls": [],
-   "metrics": {
-    "likes": 2877,
-    "reposts": 310,
-    "replies": 202,
-    "quotes": 22
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/ext_tw_video/2133729197012963328/pu/vid/avc1/1248x720/Lg4E5X_crgMuetZ7.mp4?tag=12",
-     "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2133729197012963328/pu/img/t4Bg22uCtKFNAOqN.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/ext_tw_video/2133729197012963328/pu/vid/avc1/468x270/R1DtRE-3lPrMgnpE.mp4?tag=12",
-       "w": 468,
-       "h": 270,
-       "br": 256000
-      },
-      {
-       "url": "https://video.twimg.com/ext_tw_video/2133729197012963328/pu/vid/avc1/624x360/NAlc29n728Qm8CY0.mp4?tag=12",
-       "w": 624,
-       "h": 360,
-       "br": 832000
-      },
-      {
-       "url": "https://video.twimg.com/ext_tw_video/2133729197012963328/pu/vid/avc1/1248x720/Lg4E5X_crgMuetZ7.mp4?tag=12",
-       "w": 1248,
-       "h": 720,
-       "br": 2176000
-      }
-     ],
-     "width": 1874,
-     "height": 1080,
-     "duration_ms": 28800
-    }
-   ],
-   "ref": {
-    "id": "2133729213693702416",
-    "author_id": "1016059981907386368",
-    "username": "teslaownersSV",
-    "name": "Tesla Owners Silicon Valley",
-    "created_at": "2026-12-18T01:01:01.000Z",
-    "conversation_id": "2133729213693702416"
-   }
-  },
-  {
-   "id": "2133992806859550920",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T18:28:27.000Z",
-   "lang": null,
-   "conversation_id": "2133966426822385873",
-   "url": "https://x.com/elonmusk/status/2133992806859550920",
-   "reply_to": {
-    "id": "2133966426822385873",
-    "username": "CollinRugg"
-   },
-   "kind": "reply",
-   "text": "@CollinRugg The judge released them?",
-   "urls": [],
-   "metrics": {
-    "likes": 12738,
-    "reposts": 569,
-    "replies": 492,
-    "quotes": 21
-   },
-   "partial": true
-  },
-  {
-   "id": "2133992757748203694",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T18:28:15.000Z",
-   "lang": null,
-   "conversation_id": "2133992757748203694",
-   "url": "https://x.com/elonmusk/status/2133992757748203694",
-   "kind": "repost",
-   "text": "New York City judges release two teens who carved a sleeping 62-year-old's face with a scalpel just 6 days after Jacky Liang was murdered.\n\nThe teens, Jayden Burgess, 18, and Tyren Brooks, 16, allegedly tried to rob the man.\n\nWhen he woke up, Brooks allegedly slashed his face, which needed 18 stitches.\n\nThe teens were seen giggling on camera as they ran away.\n\nDespite the horrific crime, the teens were released by judges William Kendall and Craig Walker, according to the Daily Mail.\n\nThey were let out on \"non-monetary conditions.\"\n\nJudges like this need to be publicly shamed and thrown in prison.",
-   "urls": [],
-   "metrics": {
-    "likes": 63408,
-    "reposts": 21219,
-    "replies": 4505,
-    "quotes": 1502
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2133966289370779648/vid/avc1/1080x1120/xUQJgtmuF3GU6C-M.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2133966289370779648/img/ie3Nwd1lFltRdK6X.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2133966289370779648/vid/avc1/320x330/gQGy_YSjjP0X98W_.mp4",
-       "w": 320,
-       "h": 330,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133966289370779648/vid/avc1/480x496/jruNpIpSHLWB_7hP.mp4",
-       "w": 480,
-       "h": 496,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133966289370779648/vid/avc1/720x746/Ar_Pm2RV8ovk9Oo8.mp4",
-       "w": 720,
-       "h": 746,
-       "br": 2176000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133966289370779648/vid/avc1/1080x1120/xUQJgtmuF3GU6C-M.mp4",
-       "w": 1080,
-       "h": 1120,
-       "br": 10368000
-      }
-     ],
-     "width": 1080,
-     "height": 1120,
-     "duration_ms": 10700
-    }
-   ],
-   "ref": {
-    "id": "2133966426822385873",
-    "author_id": "890061634181373952",
-    "username": "CollinRugg",
-    "name": "Collin Rugg",
-    "created_at": "2026-12-18T16:43:37.000Z",
-    "conversation_id": "2133966426822385873"
-   }
-  },
-  {
-   "id": "2133988586408083897",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T18:11:41.000Z",
-   "lang": null,
-   "conversation_id": "2133988586408083897",
-   "url": "https://x.com/elonmusk/status/2133988586408083897",
-   "kind": "repost",
-   "text": "Another day and another two invaders jailed for sex attacks on our people.\n\nAnother day and another two invaders convicted of sex attacks on our people.\n\nBaryalai Rahimi, 25, and Mirebadurahman Sadat, 29, abused the 14-year-old on the Southeastern service from Kent to London Bridge.\n\nRahimi attacked the girl first, before he took her into a toilet where he raped her.\n\nLater, Rahimi walked down the carriage and left the girl alone with Sadat, who carried out a sustained sex attack.\n\nThe attack took place as passengers stared at their phones!",
-   "urls": [],
-   "metrics": {
-    "likes": 5985,
-    "reposts": 1678,
-    "replies": 431,
-    "quotes": 58
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2133984079255130112/vid/avc1/720x1280/n4B5j27cdMyWhw1A.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2133984079255130112/img/fC-8mEn35OhZNSp-.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2133984079255130112/vid/avc1/320x568/-EF0Hd1qNgmQJeZ7.mp4",
-       "w": 320,
-       "h": 568,
-       "br": 632000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133984079255130112/vid/avc1/480x852/GkdDgyIxnj4zpgS8.mp4",
-       "w": 480,
-       "h": 852,
-       "br": 950000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133984079255130112/vid/avc1/720x1280/n4B5j27cdMyWhw1A.mp4",
-       "w": 720,
-       "h": 1280,
-       "br": 2176000
-      }
-     ],
-     "width": 720,
-     "height": 1280,
-     "duration_ms": 60464
-    }
-   ],
-   "ref": {
-    "id": "2133984103548723359",
-    "author_id": "374712154",
-    "username": "TRobinsonNewEra",
-    "name": "Tommy Robinson 🇬🇧",
-    "created_at": "2026-12-18T17:53:52.000Z",
-    "conversation_id": "2133984103548723359"
-   }
-  },
-  {
-   "id": "2133988205300949390",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T18:10:10.000Z",
-   "lang": null,
-   "conversation_id": "2133923730174730293",
-   "url": "https://x.com/elonmusk/status/2133988205300949390",
-   "reply_to": {
-    "id": "2133923730174730293",
-    "username": "cb_doge"
-   },
-   "kind": "reply",
-   "text": "@cb_doge True",
-   "urls": [],
-   "metrics": {
-    "likes": 6330,
-    "reposts": 274,
-    "replies": 418,
-    "quotes": 20
-   },
-   "partial": true
-  },
-  {
-   "id": "2133988189769506879",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T18:10:06.000Z",
-   "lang": null,
-   "conversation_id": "2133988189769506879",
-   "url": "https://x.com/elonmusk/status/2133988189769506879",
-   "kind": "repost",
-   "text": "Largest income tax in history: Elon Musk paid over $11 billion in a single year.\n\nLargest direct gift in history: ~$18.6 billion in SpaceX shares for every kid in America, with ~$9.3 billion coming straight from Elon himself.\n\nNobody in history has given back at this scale.",
-   "urls": [],
-   "metrics": {
-    "likes": 14497,
-    "reposts": 3444,
-    "replies": 885,
-    "quotes": 224
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZ04UtrWUAAfY1O.jpg",
-     "width": 776,
-     "height": 1151
-    }
-   ],
-   "ref": {
-    "id": "2133923730174730293",
-    "author_id": "1389913567671975937",
-    "username": "cb_doge",
-    "name": "DogeDesigner",
-    "created_at": "2026-12-18T13:53:58.000Z",
-    "conversation_id": "2133923730174730293"
-   }
-  },
-  {
-   "id": "2133976424419852688",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T17:23:21.000Z",
-   "lang": null,
-   "conversation_id": "2133976424419852688",
-   "url": "https://x.com/elonmusk/status/2133976424419852688",
-   "kind": "quote",
-   "text": "China is the biggest and toughest market in the world",
-   "urls": [],
-   "metrics": {
-    "likes": 25205,
-    "reposts": 2053,
-    "replies": 1577,
-    "quotes": 226
-   },
-   "partial": true,
-   "ref": {
-    "id": "2133974487393845348",
-    "author_id": "367237480",
-    "username": "ICannot_Enough",
-    "name": "James Stephenson",
-    "created_at": "2026-12-18T17:15:39.000Z",
-    "text": "Tesla Model Y is the 🥇 selling new car model in China, by both revenue and gross margin... and the Tesla Model 3 is 🥈!\n$TSLA @elonmusk",
-    "media": [
-     {
-      "type": "video",
-      "url": "https://video.twimg.com/amplify_video/2133974061097046016/vid/avc1/1920x1080/zIFNFmX5k01OWAsd.mp4",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2133974061097046016/img/KE4AjY5EMSeXNj5V.jpg",
-      "variants": [
-       {
-        "url": "https://video.twimg.com/amplify_video/2133974061097046016/vid/avc1/480x270/MOytNcy-L2QHKuWz.mp4",
-        "w": 480,
-        "h": 270,
-        "br": 256000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133974061097046016/vid/avc1/640x360/Ggxo2uFk-IRgtZ0R.mp4",
-        "w": 640,
-        "h": 360,
-        "br": 832000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133974061097046016/vid/avc1/1280x720/tnCnCd6k6_5cs7rO.mp4",
-        "w": 1280,
-        "h": 720,
-        "br": 2176000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133974061097046016/vid/avc1/1920x1080/zIFNFmX5k01OWAsd.mp4",
-        "w": 1920,
-        "h": 1080,
-        "br": 10368000
-       }
-      ],
-      "width": 1920,
-      "height": 1080,
-      "duration_ms": 282015
-     }
-    ],
-    "conversation_id": "2133974487393845348"
-   }
-  },
-  {
-   "id": "2133976209784766717",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T17:22:30.000Z",
-   "lang": null,
-   "conversation_id": "2133976209784766717",
-   "url": "https://x.com/elonmusk/status/2133976209784766717",
-   "kind": "quote",
-   "text": "This is the right way to view it",
-   "urls": [],
-   "metrics": {
-    "likes": 17915,
-    "reposts": 2437,
-    "replies": 544,
-    "quotes": 75
-   },
-   "partial": true,
-   "ref": {
-    "id": "2133806670270648732",
-    "author_id": "1389913567671975937",
-    "username": "cb_doge",
-    "name": "DogeDesigner",
-    "created_at": "2026-12-18T06:08:49.000Z",
-    "text": "SpaceX’s Louisiana spaceport would bring Vermilion Parish $25 million a year from land that previously generated just $83,000.\n\nThe $100 billion project also includes:\n\n• 51,000 projected jobs\n• $100 million for coastal protection\n• $75 million for local infrastructure\n• Over 1,200 acres of improved marshland and wetlands\n\nLouisiana Gov. Jeff Landry:\n\n“I feel extremely confident that they’re going to do exactly what they say they’re going to do.”\n\n“These are the things that I have heard my entire lifetime of what Louisiana could become. And it’s happening right here.”\n\nSpaceX President Gwynne Shotwell:\n\n“We will create over 1,200 acres of improved marshland and wetland, freshwater so that the wildlife can thrive.”\n\nShotwell also says the project could help lower residents’ electricity bills by supplying surplus power to the grid.",
-    "media": [
-     {
-      "type": "video",
-      "url": "https://video.twimg.com/amplify_video/2133806620886876160/vid/avc1/1280x720/I1acCQy3rSAgiM8E.mp4",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2133806620886876160/img/BzAF6A-arjO3JT4v.jpg",
-      "variants": [
-       {
-        "url": "https://video.twimg.com/amplify_video/2133806620886876160/vid/avc1/480x270/f-r9D63RVC7lLxv9.mp4",
-        "w": 480,
-        "h": 270,
-        "br": 256000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133806620886876160/vid/avc1/640x360/WcjcObq8sT7lVbzF.mp4",
-        "w": 640,
-        "h": 360,
-        "br": 832000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2133806620886876160/vid/avc1/1280x720/I1acCQy3rSAgiM8E.mp4",
-        "w": 1280,
-        "h": 720,
-        "br": 2176000
-       }
-      ],
-      "width": 1280,
-      "height": 720,
-      "duration_ms": 82223
-     }
-    ],
-    "conversation_id": "2133806670270648732"
-   }
-  },
-  {
-   "id": "2133975724096901585",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T17:20:34.000Z",
-   "lang": null,
-   "conversation_id": "2133975724096901585",
-   "url": "https://x.com/elonmusk/status/2133975724096901585",
-   "kind": "repost",
-   "text": "不愧是老马！\n\n现在好多人拿GPT-6.3 Astra测谎去看富豪采访，马斯克这次DealBook采访结果：欺骗率0.0%，心率58BPM。\n\n他确实经常画大饼，但那些是他发自内心相信的目标，是他当下真的认定能做成的事，和纯粹为了圈钱的完全不是一回事。不是像贾跃亭那样很明显的只是为了框钱",
-   "urls": [],
-   "metrics": {
-    "likes": 4024,
-    "reposts": 482,
-    "replies": 193,
-    "quotes": 64
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2133590654252941312/vid/avc1/1680x700/p7DkA3Sh-eo1olwU.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2133590654252941312/img/QI1MeXKlLKn40zV3.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2133590654252941312/vid/avc1/648x270/Gk-jZCShNuwYsUUK.mp4",
-       "w": 648,
-       "h": 270,
-       "br": 256000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133590654252941312/vid/avc1/864x360/936DsxT6ayScabHC.mp4",
-       "w": 864,
-       "h": 360,
-       "br": 832000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133590654252941312/vid/avc1/1680x700/p7DkA3Sh-eo1olwU.mp4",
-       "w": 1680,
-       "h": 700,
-       "br": 2176000
-      }
-     ],
-     "width": 1680,
-     "height": 700,
-     "duration_ms": 14000
-    }
-   ],
-   "ref": {
-    "id": "2133686754817483170",
-    "author_id": "570502027",
-    "username": "XieJackie",
-    "name": "谢嘉琪 Jiaqi",
-    "created_at": "2026-12-17T22:12:18.000Z",
-    "conversation_id": "2133686754817483170"
-   }
-  },
-  {
-   "id": "2133975583457747018",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T17:20:01.000Z",
-   "lang": null,
-   "conversation_id": "2133975583457747018",
-   "url": "https://x.com/elonmusk/status/2133975583457747018",
-   "kind": "quote",
-   "text": "True",
-   "urls": [],
-   "metrics": {
-    "likes": 22460,
-    "reposts": 1570,
-    "replies": 773,
-    "quotes": 108
-   },
-   "partial": true,
-   "ref": {
-    "id": "2133749233966559706",
-    "author_id": "676573",
-    "username": "tobi",
-    "name": "tobi lutke",
-    "created_at": "2026-12-18T02:20:35.000Z",
-    "text": "The next two weeks will produce some of the best and most creative software and libraries ever created.\n\nIt’s going to be non stop on X.",
-    "conversation_id": "2133749233966559706"
-   }
-  },
-  {
-   "id": "2133975411138641929",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T17:19:20.000Z",
-   "lang": null,
-   "conversation_id": "2133891146715672823",
-   "url": "https://x.com/elonmusk/status/2133975411138641929",
-   "reply_to": {
-    "id": "2133891146715672823",
-    "username": "TRobinsonNewEra"
-   },
-   "kind": "reply",
-   "text": "@TRobinsonNewEra Absolutely, they are traitors",
-   "urls": [],
-   "metrics": {
-    "likes": 4841,
-    "reposts": 379,
-    "replies": 148,
-    "quotes": 12
-   },
-   "partial": true
-  },
-  {
-   "id": "2133975211787645209",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T17:18:32.000Z",
-   "lang": null,
-   "conversation_id": "2133975211787645209",
-   "url": "https://x.com/elonmusk/status/2133975211787645209",
-   "kind": "repost",
-   "text": "BREAKING: United’s Starlink rollout just reached 788 aircraft, covering 52% of its fleet.\n\n• 355 regional jets\n• 419 narrowbody aircraft\n• 14 widebodies\n• 56% of daily flights now offer Starlink\n\nFull fleet rollout remains on track for the end of 2027.",
-   "urls": [],
-   "metrics": {
-    "likes": 1810,
-    "reposts": 259,
-    "replies": 89,
-    "quotes": 17
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2133916720238637056/vid/avc1/1080x1080/pIz2icCXlB2T4FtY.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2133916720238637056/img/FC7aCSpTRGjS5ww4.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2133916720238637056/vid/avc1/320x320/1EL_EF5gATHw8DWS.mp4",
-       "w": 320,
-       "h": 320,
-       "br": 432000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133916720238637056/vid/avc1/540x540/mJ9J6FwtExdI-ct7.mp4",
-       "w": 540,
-       "h": 540,
-       "br": 832000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133916720238637056/vid/avc1/720x720/KsMg-A8KpwSIQkLO.mp4",
-       "w": 720,
-       "h": 720,
-       "br": 1280000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2133916720238637056/vid/avc1/1080x1080/pIz2icCXlB2T4FtY.mp4",
-       "w": 1080,
-       "h": 1080,
-       "br": 8768000
-      }
-     ],
-     "width": 1080,
-     "height": 1080,
-     "duration_ms": 7569
-    }
-   ],
-   "ref": {
-    "id": "2133916736936460599",
-    "author_id": "1389913567671975937",
-    "username": "cb_doge",
-    "name": "DogeDesigner",
-    "created_at": "2026-12-18T13:26:10.000Z",
-    "conversation_id": "2133916736936460599"
-   }
-  },
-  {
-   "id": "2133974636652077101",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T17:16:15.000Z",
-   "lang": null,
-   "conversation_id": "2133974636652077101",
-   "url": "https://x.com/elonmusk/status/2133974636652077101",
-   "kind": "repost",
-   "text": "We just took our Musk Enterprises map worldwide, and the scale of what Elon Musk and his teams have built is even harder to take in once you zoom out from the United States. The map now tracks 14,395 core sites across 74 countries, plus more than 10,000 optional Tesla Destination Chargers, bringing the total to 24,474 locations tied to Tesla, SpaceX, xAI, X, Neuralink, The Boring Company, and the Musk Foundation.\n\nBecause the global footprint pushed our conservative onsite employee floor past 156,000, we updated the title to \"What One Man (and a Supporting Cast of Over 150,000 Superstars) Hath Wrought.\" We also added a filter for sites with over $100 million in capital cost, which highlights 44 major factories, launch complexes, and AI compute campuses around the world, and turned the entire map legend into clickable on/off filters so you can isolate any combination of companies, facility types, or future projects.",
-   "urls": [],
-   "metrics": {
-    "likes": 1279,
-    "reposts": 185,
-    "replies": 57,
-    "quotes": 24
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZ0_6pSXYAAx_oh.jpg",
-     "width": 1480,
-     "height": 900
-    }
-   ],
-   "ref": {
-    "id": "2133932121362190771",
-    "author_id": "24383169",
-    "username": "TeslaLarry",
-    "name": "Larry Goldberg",
-    "created_at": "2026-12-18T14:27:18.000Z",
-    "conversation_id": "2133932121362190771"
-   }
-  },
-  {
-   "id": "2133971208396025876",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T17:02:38.000Z",
-   "lang": null,
-   "conversation_id": "2133971208396025876",
-   "url": "https://x.com/elonmusk/status/2133971208396025876",
-   "kind": "repost",
-   "text": "On May 12, 2003, a 31-year-old Elon Musk was featured in SpaceNews under the headline “The Six Million Dollar Man”\n\nSpaceX had just 22 employees and hadn't launched a single rocket\n\nThe article asked a simple question:\n\n“So why should Musk be any different?”\n\n23 years later, the world has its answer",
-   "urls": [],
-   "metrics": {
-    "likes": 1719,
-    "reposts": 275,
-    "replies": 110,
-    "quotes": 30
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HZ0_6T2aQAA69V0.jpg",
-     "width": 1672,
-     "height": 2000
-    }
-   ],
-   "ref": {
-    "id": "2133932081772478907",
-    "author_id": "1818311005698678784",
-    "username": "XFreeze",
-    "name": "X Freeze",
-    "created_at": "2026-12-18T14:27:09.000Z",
-    "conversation_id": "2133932081772478907"
-   }
-  },
-  {
-   "id": "2133969578896359501",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T16:56:09.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2133969578896359501",
-   "kind": "repost",
-   "text": "“democratically” conquered state",
-   "urls": [],
-   "metrics": {
-    "likes": 7190,
-    "reposts": 599,
-    "replies": 140,
-    "quotes": 15
-   },
-   "partial": true,
-   "ref": {
-    "id": "2133967419156959516",
-    "author_id": "1655936149733654530",
-    "username": "IterIntellectus",
-    "name": "vittorio",
-    "created_at": "2026-12-18T16:47:34.000Z",
-    "conversation_id": "2133967419156959516",
-    "quote": {
-     "id": "2133937393778450858",
-     "author_id": "1299007622968901637",
-     "username": "Not_the_Bee",
-     "name": "Not the Bee",
-     "created_at": "2026-12-18T14:48:15.000Z",
-     "text": "Minnesota Legislature adds Ramadan to calendar, replaces Easter with “Legislative Break”\nhttps://notthebee.com/article/minnesota-legislature-adds-ramadan-to-calendar-replaces-easter-with-legislative-break",
-     "conversation_id": "2133937393778450858"
-    }
-   }
-  },
-  {
-   "id": "2133969571983876197",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T16:56:07.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2133969571983876197",
-   "reply_to": {
-    "id": "2133967419156959516",
-    "username": "IterIntellectus"
-   },
-   "kind": "reply",
-   "text": "@IterIntellectus Exactly",
-   "urls": [],
-   "metrics": {
-    "likes": 3728,
-    "reposts": 175,
-    "replies": 170,
-    "quotes": 9
-   },
-   "partial": true
-  },
-  {
-   "id": "2133967319386730779",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T16:47:10.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2133967319386730779",
-   "reply_to": {
-    "id": "2133966950648643796",
-    "username": "demishassabis"
-   },
-   "kind": "reply",
-   "text": "@demishassabis @GeminiApp @antigravity Very impressive model production line!",
-   "urls": [],
-   "metrics": {
-    "likes": 5101,
-    "reposts": 132,
-    "replies": 144,
-    "quotes": 13
-   },
-   "partial": true
-  },
-  {
-   "id": "2133967238289862957",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T16:46:51.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2133967238289862957",
-   "kind": "repost",
-   "text": "Excited to introduce Gemini Helium! Best-in-class intelligence, super fast & token efficient: it’s great for high-volume workloads, parallel subagents, coding & everyday tasks. Rolling out today across @GeminiApp, @Antigravity, & more, enjoy!",
-   "urls": [],
-   "metrics": {
-    "likes": 7314,
-    "reposts": 446,
-    "replies": 266,
-    "quotes": 40
-   },
-   "partial": true,
-   "ref": {
-    "id": "2133966950648643796",
-    "author_id": "1482581556",
-    "username": "demishassabis",
-    "name": "Demis Hassabis",
-    "created_at": "2026-12-18T16:45:42.000Z",
-    "conversation_id": "2133966950648643796",
-    "quote": {
-     "id": "2133963958016999919",
-     "author_id": "4783690002",
-     "username": "GoogleDeepMind",
-     "name": "Google DeepMind",
-     "created_at": "2026-12-18T16:33:49.000Z",
-     "text": "We’re dropping Gemini Helium.\n\nBuilt for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.",
-     "media": [
-      {
-       "type": "photo",
-       "url": "https://pbs.twimg.com/media/HZ1V85FXwAAxy-9.png",
-       "width": 1920,
-       "height": 1063
-      }
-     ],
-     "conversation_id": "2133963958016999919"
-    }
-   }
-  },
-  {
-   "id": "2133966959637397889",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T16:45:45.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2133966959637397889",
-   "reply_to": {
-    "id": "2133773319711375647",
-    "username": "junyuan_shang"
-   },
-   "kind": "reply",
-   "text": "@junyuan_shang “Training”, not “pretraining”.\n\n“Pretraining” is such a dumb word.",
-   "urls": [],
-   "metrics": {
-    "likes": 4584,
-    "reposts": 170,
-    "replies": 348,
-    "quotes": 38
-   },
-   "partial": true
-  },
-  {
-   "id": "2133966557005193281",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-18T16:44:09.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2133966557005193281",
-   "kind": "quote",
-   "text": "Wow https://t.co/cKyZrDZhwM",
-   "urls": [],
-   "metrics": {
-    "likes": 79885,
-    "reposts": 13178,
-    "replies": 3994,
-    "quotes": 560
-   },
-   "partial": true,
-   "ref": {
-    "id": "2133937393778450858",
-    "author_id": "1299007622968901637",
-    "username": "Not_the_Bee",
-    "name": "Not the Bee",
-    "created_at": "2026-12-18T14:48:15.000Z",
-    "text": "Minnesota Legislature adds Ramadan to calendar, replaces Easter with “Legislative Break”\nhttps://notthebee.com/article/minnesota-legislature-adds-ramadan-to-calendar-replaces-easter-with-legislative-break",
-    "conversation_id": "2133937393778450858"
    }
   }
  ]

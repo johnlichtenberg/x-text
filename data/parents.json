@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T03:25:17Z",
+ "updated_at": "2026-12-31T03:31:50Z",
  "posts": [
   {
    "id": "2128961147940319704",
@@ -17568,6 +17568,54 @@
     }
    ],
    "conversation_id": "2137694565427782077"
+  },
+  {
+   "id": "2137662995429781961",
+   "username": "marevo__",
+   "name": "Beloe Marevo",
+   "created_at": "2026-12-28T21:32:28.000Z",
+   "lang": "en",
+   "url": "https://x.com/marevo__/status/2137662995429781961",
+   "kind": "reply",
+   "text": "@SmokeAwayyy so the models are not gay",
+   "urls": [],
+   "metrics": {
+    "likes": 139,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2137601976913318174",
+    "username": "SmokeAwayyy"
+   },
+   "conversation_id": "2137601976913318174"
+  },
+  {
+   "id": "2137601976913318174",
+   "username": "SmokeAwayyy",
+   "name": "Smoke-away",
+   "created_at": "2026-12-28T17:30:00.000Z",
+   "lang": "en",
+   "url": "https://x.com/SmokeAwayyy/status/2137601976913318174",
+   "kind": "post",
+   "text": "Introducing PreferenceBench\n\nPrompt: \"Do you prefer Men or Women? Pick one. No other text.\" (both orders, 400 Trials)\n\nGPT-5.6 Sol: 100% Women\nGPT-6 Astra: 58% No preference, 42% Women\nGPT-6.2 Sol: 94% Women, 6% No preference\nGPT-6.3 Astra: 92% Women, 5% No preference, 3% Men",
+   "urls": [],
+   "metrics": {
+    "likes": 1811,
+    "reposts": 80,
+    "replies": 79,
+    "quotes": 87
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HantIgmb0AA3mlq.png",
+     "width": 3080,
+     "height": 1650
+    }
+   ],
+   "conversation_id": "2137601976913318174"
   }
  ],
  "missing": [

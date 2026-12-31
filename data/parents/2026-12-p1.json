@@ -1,6 +1,6 @@
 {
  "id": "2026-12-p1",
- "updated_at": "2026-12-31T03:31:50Z",
+ "updated_at": "2026-12-31T03:34:15Z",
  "posts": [
   {
    "id": "2138441834309525911",
@@ -1044,6 +1044,24 @@
     }
    ],
    "conversation_id": "2137752270041477367"
+  },
+  {
+   "id": "2137752135379177627",
+   "username": "markgurman",
+   "name": "Mark Gurman",
+   "created_at": "2026-12-29T03:26:41.000Z",
+   "lang": "en",
+   "url": "https://x.com/markgurman/status/2137752135379177627",
+   "kind": "post",
+   "text": "Grok Bot is good but it’s not so good that you should pay $800 a year for it. The $300 annual plan gets you a basically worthless amount of tokens. Hopefully they improve this, otherwise usage will fall quickly behind the much cheaper Dots and Muse.",
+   "urls": [],
+   "metrics": {
+    "likes": 2096,
+    "reposts": 55,
+    "replies": 260,
+    "quotes": 34
+   },
+   "conversation_id": "2137752135379177627"
   },
   {
    "id": "2137749209486893262",
@@ -13368,69 +13386,6 @@
     }
    ],
    "conversation_id": "2131509933128425801"
-  },
-  {
-   "id": "2131507505469727154",
-   "username": "yishan",
-   "name": "Yishan",
-   "created_at": "2026-12-11T21:52:45.000Z",
-   "lang": "en",
-   "url": "https://x.com/yishan/status/2131507505469727154",
-   "kind": "quote",
-   "text": "My wife (screenwriter) noted this as well - Hollywood is no longer making heroic films. The last gasp of this was Marvel.\n\nShe also watched a lot of Chinese media, and they have TONS of heroic films/shows. The theory is that it’s a reflection of a society’s view of itself and its potential future.",
-   "urls": [],
-   "metrics": {
-    "likes": 2307,
-    "reposts": 154,
-    "replies": 161,
-    "quotes": 22
-   },
-   "ref": {
-    "id": "2131456482906427767",
-    "author_id": "1481060795375132672",
-    "username": "casperonchain",
-    "name": "",
-    "created_at": "2026-12-11T18:30:00.000Z",
-    "text": "Robert Pattinson says it’s almost impossible to find scripts for movies like Tom Cruise’s ‘The Last Samurai’ anymore\n\n“It’s so difficult when you’re trying to find movies now as an actor to find something which is like the movies which I grew up watching, where it’s like virile heroism”\n\n“I grew up watching and being like, ah, I want the hero to win in a really grand way. And it’s just almost impossible to find those scripts anymore and I think the audience doesn’t really respond to it the same way”\n\n“I still have the nostalgic desire to watch. I kind of wish that those movies were still in the cinema”\n\n“There’s a scene in it where Tom is fighting this entire army of samurai just armed with the American flag and I’m like, you can’t get any better. That’s just cinema”",
-    "media": [
-     {
-      "type": "video",
-      "url": "https://video.twimg.com/amplify_video/2131451756231974912/vid/avc1/1920x1080/uZCJRtf6e0R1qJVl.mp4",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2131451756231974912/img/U2WHfU8DnvoCW_nE.jpg",
-      "variants": [
-       {
-        "url": "https://video.twimg.com/amplify_video/2131451756231974912/vid/avc1/480x270/c7oQdJsadBgk9MlV.mp4",
-        "w": 480,
-        "h": 270,
-        "br": 256000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2131451756231974912/vid/avc1/640x360/gG3IsCvYmqEh64tQ.mp4",
-        "w": 640,
-        "h": 360,
-        "br": 832000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2131451756231974912/vid/avc1/1280x720/pGusi2HEqG7Bhg5d.mp4",
-        "w": 1280,
-        "h": 720,
-        "br": 2176000
-       },
-       {
-        "url": "https://video.twimg.com/amplify_video/2131451756231974912/vid/avc1/1920x1080/uZCJRtf6e0R1qJVl.mp4",
-        "w": 1920,
-        "h": 1080,
-        "br": 10368000
-       }
-      ],
-      "width": 1920,
-      "height": 1080,
-      "duration_ms": 39543
-     }
-    ],
-    "conversation_id": "2131456482906427767"
-   },
-   "conversation_id": "2131507505469727154"
   }
  ]
 }

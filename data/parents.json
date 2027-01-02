@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T14:08:04Z",
+ "updated_at": "2027-01-02T14:24:59Z",
  "posts": [
   {
    "id": "2128961147940319704",
@@ -18180,6 +18180,97 @@
     "conversation_id": "2138774005779755413"
    },
    "conversation_id": "2138791051167212019"
+  },
+  {
+   "id": "2139020542518735317",
+   "username": "ylecun",
+   "name": "Yann LeCun",
+   "created_at": "2027-01-01T15:26:53.000Z",
+   "lang": "en",
+   "url": "https://x.com/ylecun/status/2139020542518735317",
+   "kind": "reply",
+   "text": "Nice.\n- If the brains of those 2030 robots are built around a discrete-token LLMs, I'll say \"I was wrong\"\n- If they're based on world models, I'll say \"I was right\"\n- If they're based on JEPA and planning, I'll say \"I was so right 🤣 \"\n- if they're based on AMI Labs technology, I'll say \"you're welcome 🙏🍾🥂\"\n\nJust curious: do you know what type of AI architecture powers this Optimus demo?",
+   "urls": [],
+   "metrics": {
+    "likes": 4739,
+    "reposts": 164,
+    "replies": 115,
+    "quotes": 48
+   },
+   "reply_to": {
+    "id": "2138734285117177974",
+    "username": "brivael"
+   },
+   "conversation_id": "2138734285117177974"
+  },
+  {
+   "id": "2138734285117177974",
+   "username": "brivael",
+   "name": "Brivael Le Pogam",
+   "created_at": "2026-12-31T20:29:23.000Z",
+   "lang": "en",
+   "url": "https://x.com/brivael/status/2138734285117177974",
+   "kind": "quote",
+   "text": "Has anyone heard from our dear AMI @ylecun? 🇫🇷\n\nAs a Frenchman, I can tell you that Yann LeCun is the final boss of French academic arrogance.\n\nBy 2030, an army of Optimus robots will have autonomously designed and built a second Notre-Dame de Paris, from quarrying the limestone to carving the gargoyles and crafting the stained-glass windows.\n\nAnd Yann will be standing in the middle of that cathedral, delivering a two-hour lecture explaining why he was right all along and why these machines still have a poorer understanding of the physical world than a house cat.\n\nMeanwhile, the cat will be stuck in the bell tower.\n\nAn Optimus will go rescue it.\n\nI genuinely believe we will achieve artificial superintelligence, reverse aging and colonize Mars before we manage to get a French academic to say three simple words.\n\n« I was wrong. »",
+   "urls": [],
+   "metrics": {
+    "likes": 2491,
+    "reposts": 109,
+    "replies": 100,
+    "quotes": 33
+   },
+   "ref": {
+    "id": "2138675713834365309",
+    "author_id": "13298072",
+    "username": "tesla",
+    "name": "",
+    "created_at": "2026-12-31T16:36:39.000Z",
+    "text": "Optimus Gen 3\n\nEverything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself.\n\nJoin us @Tesla_Optimus!",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/3840x2160/wHiNbt9lxaSjDipN.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/480x270/4uorZK0GwaylYmx_.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/640x360/mMNvnjNjI2DDYwF7.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/1280x720/AqYx1RqaBKMc_JcW.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/1920x1080/a3c8HObX6DW43DIT.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/3840x2160/wHiNbt9lxaSjDipN.mp4",
+        "w": 3840,
+        "h": 2160,
+        "br": 25128000
+       }
+      ],
+      "width": 3840,
+      "height": 2160,
+      "duration_ms": 158869
+     }
+    ],
+    "conversation_id": "2138675713834365309"
+   },
+   "conversation_id": "2138734285117177974"
   }
  ],
  "missing": [

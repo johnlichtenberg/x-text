@@ -1,7 +1,161 @@
 {
  "id": "2026-12-p1",
- "updated_at": "2026-12-31T03:25:13Z",
+ "updated_at": "2027-01-02T13:40:13Z",
  "posts": [
+  {
+   "id": "2138780457689129350",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-31T23:32:52.000Z",
+   "lang": "qme",
+   "conversation_id": "2138776493962719565",
+   "url": "https://x.com/elonmusk/status/2138780457689129350",
+   "reply_to": {
+    "id": "2138776493962719565"
+   },
+   "kind": "reply",
+   "text": "@trbrashears 💯",
+   "urls": [],
+   "metrics": {
+    "likes": 2585,
+    "reposts": 113,
+    "replies": 175,
+    "quotes": 12
+   }
+  },
+  {
+   "id": "2138777966830068061",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-31T23:22:58.000Z",
+   "lang": "en",
+   "conversation_id": "2138777966830068061",
+   "url": "https://x.com/elonmusk/status/2138777966830068061",
+   "kind": "repost",
+   "text": "I had Grok 5 rebuild an entire Diablo-like game simply by watching publicly available gameplay videos—while simultaneously shipping FSD v15 and handling many other tasks.\n\nOne of the most labor-intensive parts of game development is character animation. Grok 5 self-improved by generating generalized skeletal joints and blend shapes, then optimized performance all the way down to low-level texture caching.\n\nIt also independently built rich dialogue trees and intelligent NPCs. I ended up spending countless hours playing the Diablo clone.",
+   "urls": [],
+   "metrics": {
+    "likes": 4862,
+    "reposts": 391,
+    "replies": 344,
+    "quotes": 105
+   },
+   "ref": {
+    "id": "2138757094245318975",
+    "author_id": "1577705091737432070",
+    "username": "yunta_tsai",
+    "name": "Yun-Ta Tsai",
+    "created_at": "2026-12-31T22:00:02.000Z",
+    "conversation_id": "2138757094245318975"
+   }
+  },
+  {
+   "id": "2138776380817170668",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-31T23:16:40.000Z",
+   "lang": "en",
+   "conversation_id": "2138776380817170668",
+   "url": "https://x.com/elonmusk/status/2138776380817170668",
+   "kind": "repost",
+   "text": "Just a single Grok 5 session of mine was able to launch over 29k+ agents on its own to fully reconstruct Manhattan down to every building (inside and out), subway stop, and even scaffolding placed from real city permit data (a detail Grok came up with itself).\n\nThis is a truly powerful model, capable of managing entire virtual engineering company. A game makes that easy to see, but the same intelligence applies to all kinds of coding and professional work.\n\nTry it out: http://the-manhattan-project-grok.com",
+   "urls": [
+    "http://the-manhattan-project-grok.com"
+   ],
+   "metrics": {
+    "likes": 12152,
+    "reposts": 977,
+    "replies": 694,
+    "quotes": 471
+   },
+   "ref": {
+    "id": "2138740997534212226",
+    "author_id": "1325862778603769856",
+    "username": "JasonBud",
+    "name": "Jason Ginsberg",
+    "created_at": "2026-12-31T20:56:04.000Z",
+    "conversation_id": "2138740997534212226"
+   }
+  },
+  {
+   "id": "2138775621660770660",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-31T23:13:39.000Z",
+   "lang": "qme",
+   "conversation_id": "2138774005779755413",
+   "url": "https://x.com/elonmusk/status/2138775621660770660",
+   "reply_to": {
+    "id": "2138774862139437415"
+   },
+   "kind": "reply",
+   "text": "@Recliningdad 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 1736,
+    "reposts": 44,
+    "replies": 83,
+    "quotes": 4
+   }
+  },
+  {
+   "id": "2138775577318625604",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-31T23:13:28.000Z",
+   "lang": "en",
+   "conversation_id": "2138775577318625604",
+   "url": "https://x.com/elonmusk/status/2138775577318625604",
+   "kind": "repost",
+   "text": "EVERYBODY is missing the actual headline on Grok 5.\n\nit just scored 60 on Artificial Analysis for $6.97/task.\n\nbeating Gemini 4 Neon ($10.79) and Sonnet 5.6 max ($7.96) while costing LESS than BOTH.\n\nOpus 5.6 is still #1 (65), but xAI just took the frontier price-to-intelligence crown.",
+   "urls": [],
+   "metrics": {
+    "likes": 1291,
+    "reposts": 140,
+    "replies": 73,
+    "quotes": 12
+   },
+   "ref": {
+    "id": "2138747550505284073",
+    "author_id": "1288047478483193856",
+    "username": "",
+    "name": "",
+    "created_at": "2026-12-31T21:22:06.000Z",
+    "conversation_id": "2138747550505284073"
+   }
+  },
+  {
+   "id": "2138774872109310277",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-31T23:10:40.000Z",
+   "lang": "en",
+   "conversation_id": "2138774872109310277",
+   "url": "https://x.com/elonmusk/status/2138774872109310277",
+   "kind": "repost",
+   "text": "Happy New Year! Here's rocket god @lrocket on the Core Memory podcast.\n\nTom Mueller helped build @SpaceX and now he's making engines and spacecraft to move things around in space at @GoToImpulse.  AND he's helping the US build a Moon Base.\n\nIn this episode, we get into SpaceX war stories, @elonmusk building a Starship every six days, space data centers, the Moon and the aerospace market overall.\n\nTimestamps\n00:00:00 Intro\n00:04:07 Where Falcon 9 Leaves Off\n00:09:33 Supplying NASA’s Moon Base\n00:16:42 Why Put Servers in Space?\n00:23:59 Tom’s First Starship Launch\n00:26:50 Who Can Build Enough Rockets?\n00:33:12 NASA Under Jared Isaacman\n00:38:32 India’s Private Rocket Boom",
+   "urls": [],
+   "metrics": {
+    "likes": 893,
+    "reposts": 111,
+    "replies": 42,
+    "quotes": 9
+   },
+   "ref": {
+    "id": "2138688763480133783",
+    "author_id": "81961201",
+    "username": "ashleevance",
+    "name": "Ashlee Vance",
+    "created_at": "2026-12-31T17:28:30.000Z",
+    "conversation_id": "2138688763480133783"
+   }
+  },
   {
    "id": "2138475914967330927",
    "author_id": "44196397",
@@ -14317,207 +14471,6 @@
      "conversation_id": "2136132751807901909"
     }
    }
-  },
-  {
-   "id": "2136256331673927919",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-25T00:22:53.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2136256331673927919",
-   "reply_to": {
-    "id": "2136163058083041549",
-    "username": "DillonLoomis"
-   },
-   "kind": "reply",
-   "text": "@DillonLoomis Yeah",
-   "urls": [],
-   "metrics": {
-    "likes": 1205,
-    "reposts": 58,
-    "replies": 105,
-    "quotes": 1
-   },
-   "partial": true
-  },
-  {
-   "id": "2136255348927594910",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-25T00:18:59.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2136255348927594910",
-   "reply_to": {
-    "id": "2136254863915057329",
-    "username": "Dogetothemoon"
-   },
-   "kind": "reply",
-   "text": "@Dogetothemoon 💯🤣",
-   "urls": [],
-   "metrics": {
-    "likes": 563,
-    "reposts": 28,
-    "replies": 68,
-    "quotes": 2
-   },
-   "partial": true
-  },
-  {
-   "id": "2136255256904270213",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-25T00:18:37.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2136255256904270213",
-   "kind": "repost",
-   "text": "Wishing you a Merry Christmas from us 🛷🎄\n\nThank you to our owners, supporters & employees 💫",
-   "urls": [],
-   "metrics": {
-    "likes": 3927,
-    "reposts": 238,
-    "replies": 126,
-    "quotes": 8
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "photo",
-     "url": "https://pbs.twimg.com/media/HaQyl10a4AACJ9z.jpg",
-     "width": 1080,
-     "height": 1080
-    }
-   ],
-   "ref": {
-    "id": "2136212824724832760",
-    "author_id": "1676905146482315264",
-    "username": "TeslaAUNZ",
-    "name": "Tesla Australia & New Zealand",
-    "created_at": "2026-12-24T21:30:00.000Z",
-    "conversation_id": "2136212824724832760"
-   }
-  },
-  {
-   "id": "2136255171638264135",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-25T00:18:17.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2136255171638264135",
-   "kind": "repost",
-   "text": "Dear Tesla, please stop.\n\nYou are shipping holographic tap to park updates in FSD v15.2 every few days while other automakers still need a dealership visit to fix a laggy Bluetooth menu.\n\nYou are genuinely making the entire auto industry look helpless. At least pretend to slow down so they can catch their breath.",
-   "urls": [],
-   "metrics": {
-    "likes": 2972,
-    "reposts": 227,
-    "replies": 100,
-    "quotes": 14
-   },
-   "partial": true,
-   "media": [
-    {
-     "type": "video",
-     "url": "https://video.twimg.com/amplify_video/2136176987131592704/vid/avc1/3840x2160/S7rU8KINHypBqg8U.mp4",
-     "poster": "https://pbs.twimg.com/amplify_video_thumb/2136176987131592704/img/9sK7CGzcSvqqA2x2.jpg",
-     "variants": [
-      {
-       "url": "https://video.twimg.com/amplify_video/2136176987131592704/vid/avc1/480x270/OYYxLlSUc3MqcmQi.mp4",
-       "w": 480,
-       "h": 270,
-       "br": 256000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2136176987131592704/vid/avc1/640x360/simAVpCm3u4NchfF.mp4",
-       "w": 640,
-       "h": 360,
-       "br": 832000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2136176987131592704/vid/avc1/1280x720/AON0p_twyJhgLSue.mp4",
-       "w": 1280,
-       "h": 720,
-       "br": 2176000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2136176987131592704/vid/avc1/1920x1080/K8WGWGCP_g3rE71P.mp4",
-       "w": 1920,
-       "h": 1080,
-       "br": 10368000
-      },
-      {
-       "url": "https://video.twimg.com/amplify_video/2136176987131592704/vid/avc1/3840x2160/S7rU8KINHypBqg8U.mp4",
-       "w": 3840,
-       "h": 2160,
-       "br": 25128000
-      }
-     ],
-     "width": 3840,
-     "height": 2160,
-     "duration_ms": 3816
-    }
-   ],
-   "ref": {
-    "id": "2136178340167897513",
-    "author_id": "1265526183137067010",
-    "username": "TheCaptainEli",
-    "name": "Captain Eli",
-    "created_at": "2026-12-24T19:12:59.000Z",
-    "conversation_id": "2136178340167897513"
-   }
-  },
-  {
-   "id": "2136253823962272105",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-25T00:12:55.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2136253823962272105",
-   "reply_to": {
-    "id": "2136229180811739425"
-   },
-   "kind": "reply",
-   "text": "@Yudh9662 Yes",
-   "urls": [],
-   "metrics": {
-    "likes": 768,
-    "reposts": 43,
-    "replies": 88,
-    "quotes": 2
-   },
-   "partial": true
-  },
-  {
-   "id": "2136253634279018677",
-   "author_id": "44196397",
-   "username": "elonmusk",
-   "name": "Elon Musk",
-   "created_at": "2026-12-25T00:12:10.000Z",
-   "lang": null,
-   "conversation_id": null,
-   "url": "https://x.com/elonmusk/status/2136253634279018677",
-   "reply_to": {
-    "id": "2136251151515300060",
-    "username": "elonmusk"
-   },
-   "kind": "reply",
-   "text": "(While naked and only wearing sandals 👀)",
-   "urls": [],
-   "metrics": {
-    "likes": 3654,
-    "reposts": 115,
-    "replies": 647,
-    "quotes": 55
-   },
-   "partial": true
   }
  ]
 }

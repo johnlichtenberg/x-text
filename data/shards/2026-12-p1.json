@@ -1,6 +1,6 @@
 {
  "id": "2026-12-p1",
- "updated_at": "2027-01-02T13:40:13Z",
+ "updated_at": "2027-01-02T13:41:13Z",
  "posts": [
   {
    "id": "2138780457689129350",
@@ -37,11 +37,121 @@
    "text": "I had Grok 5 rebuild an entire Diablo-like game simply by watching publicly available gameplay videos—while simultaneously shipping FSD v15 and handling many other tasks.\n\nOne of the most labor-intensive parts of game development is character animation. Grok 5 self-improved by generating generalized skeletal joints and blend shapes, then optimized performance all the way down to low-level texture caching.\n\nIt also independently built rich dialogue trees and intelligent NPCs. I ended up spending countless hours playing the Diablo clone.",
    "urls": [],
    "metrics": {
-    "likes": 4862,
-    "reposts": 391,
-    "replies": 344,
-    "quotes": 105
+    "likes": 4980,
+    "reposts": 404,
+    "replies": 353,
+    "quotes": 122
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2138753000617156608/vid/avc1/1600x900/fSOD1yNu-ziObRdm.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2138753000617156608/img/PZBsoQ3myovvKZLP.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2138753000617156608/vid/avc1/480x270/UfjeVdRWkOqweWPG.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138753000617156608/vid/avc1/640x360/wjdhz5fsh0VWdt19.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138753000617156608/vid/avc1/1280x720/nfAarNICksRO7KwF.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138753000617156608/vid/avc1/1600x900/fSOD1yNu-ziObRdm.mp4",
+       "w": 1600,
+       "h": 900,
+       "br": 10368000
+      }
+     ],
+     "width": 1600,
+     "height": 900,
+     "duration_ms": 72000
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha5g3jcXYAA3HjD.jpg",
+     "width": 1500,
+     "height": 1800
+    },
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2138754462415978496/vid/avc1/1920x1080/K6bUrCtiMtMh_fyt.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2138754462415978496/img/qTqo77o1kLy-t68K.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2138754462415978496/vid/avc1/480x270/iEhRMwXWHqDyTsHn.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138754462415978496/vid/avc1/640x360/02HBDFpXifFa9RI6.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138754462415978496/vid/avc1/1280x720/7BcEYnFhaxQc-BOD.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138754462415978496/vid/avc1/1920x1080/K6bUrCtiMtMh_fyt.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 85000
+    },
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2138755962953424896/vid/avc1/1920x1080/zWyrQmClCNRX-unz.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2138755962953424896/img/FjqDRl-C9RGO_5_7.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2138755962953424896/vid/avc1/480x270/594b64_GJRilpxwC.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138755962953424896/vid/avc1/640x360/7hkSZ9Z_0Qixe2f_.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138755962953424896/vid/avc1/1280x720/eTJSxrc8GPx1M4h0.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138755962953424896/vid/avc1/1920x1080/zWyrQmClCNRX-unz.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 52000
+    }
+   ],
    "ref": {
     "id": "2138757094245318975",
     "author_id": "1577705091737432070",
@@ -66,11 +176,47 @@
     "http://the-manhattan-project-grok.com"
    ],
    "metrics": {
-    "likes": 12152,
-    "reposts": 977,
-    "replies": 694,
-    "quotes": 471
+    "likes": 13349,
+    "reposts": 1083,
+    "replies": 766,
+    "quotes": 528
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2138738595288543232/vid/avc1/1920x1080/BPoc5iKXNpE_7v0Q.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2138738595288543232/img/SgBvNIfvLUlKy7a3.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2138738595288543232/vid/avc1/480x270/O--8660RScPaQBQ6.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138738595288543232/vid/avc1/640x360/Em3WcaIunr_pdxyo.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138738595288543232/vid/avc1/1280x720/ZbjPNrT2NsfT3-ZC.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138738595288543232/vid/avc1/1920x1080/BPoc5iKXNpE_7v0Q.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 84010
+    }
+   ],
    "ref": {
     "id": "2138740997534212226",
     "author_id": "1325862778603769856",
@@ -115,16 +261,24 @@
    "text": "EVERYBODY is missing the actual headline on Grok 5.\n\nit just scored 60 on Artificial Analysis for $6.97/task.\n\nbeating Gemini 4 Neon ($10.79) and Sonnet 5.6 max ($7.96) while costing LESS than BOTH.\n\nOpus 5.6 is still #1 (65), but xAI just took the frontier price-to-intelligence crown.",
    "urls": [],
    "metrics": {
-    "likes": 1291,
+    "likes": 1304,
     "reposts": 140,
-    "replies": 73,
-    "quotes": 12
+    "replies": 76,
+    "quotes": 14
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha5bLR1XwAAMQ8D.jpg",
+     "width": 2400,
+     "height": 1560
+    }
+   ],
    "ref": {
     "id": "2138747550505284073",
     "author_id": "1288047478483193856",
-    "username": "",
-    "name": "",
+    "username": "kmurakmi",
+    "name": "Kai Morales",
     "created_at": "2026-12-31T21:22:06.000Z",
     "conversation_id": "2138747550505284073"
    }
@@ -142,11 +296,53 @@
    "text": "Happy New Year! Here's rocket god @lrocket on the Core Memory podcast.\n\nTom Mueller helped build @SpaceX and now he's making engines and spacecraft to move things around in space at @GoToImpulse.  AND he's helping the US build a Moon Base.\n\nIn this episode, we get into SpaceX war stories, @elonmusk building a Starship every six days, space data centers, the Moon and the aerospace market overall.\n\nTimestamps\n00:00:00 Intro\n00:04:07 Where Falcon 9 Leaves Off\n00:09:33 Supplying NASA’s Moon Base\n00:16:42 Why Put Servers in Space?\n00:23:59 Tom’s First Starship Launch\n00:26:50 Who Can Build Enough Rockets?\n00:33:12 NASA Under Jared Isaacman\n00:38:32 India’s Private Rocket Boom",
    "urls": [],
    "metrics": {
-    "likes": 893,
+    "likes": 906,
     "reposts": 111,
     "replies": 42,
     "quotes": 9
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2138680382400966656/vid/avc1/3840x2160/SPDU48vupYulMbNO.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2138680382400966656/img/HERMaEGxgcqU0Esc.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2138680382400966656/vid/avc1/480x270/iqNBWW36AOMBzJ_j.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138680382400966656/vid/avc1/640x360/dzcj2gMV9F55K7L_.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138680382400966656/vid/avc1/1280x720/p7QPkGmddp-wDoiF.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138680382400966656/vid/avc1/1920x1080/ev7eJvd5j2JqoIjo.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138680382400966656/vid/avc1/3840x2160/SPDU48vupYulMbNO.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 3793583
+    }
+   ],
    "ref": {
     "id": "2138688763480133783",
     "author_id": "81961201",

@@ -780,6 +780,27 @@ assertPreview(open([reply], [reply, parent, quotedArchiveCopy]), "filtered");
     if ((node.type === "video" || node.type === "animated_gif") && typeof node.url === "string") fn(node);
     Object.keys(node).forEach((k) => { if (k !== "variants") eachMedia(node[k], fn); });
   }
+  // Quoted post photo (Techmeme-style rewritten quote): hidden Show photo on the quoted card, URL kept out of the DOM.
+  {
+    const chart = "https://pbs.twimg.com/media/Ha5xD6YbUAAIwnw.jpg";
+    const quoted = { id: "2138771189162287371", username: "andrew_n_carr", name: "Andrew Carr",
+      created_at: "2026-12-31T22:56:02.000Z", text: "This may be the most impressive figure of the bunch.",
+      media: [{ type: "photo", url: chart, width: 1080, height: 1307 }] };
+    const quote = P({ id: "2139066448525865413", kind: "quote", username: "elonmusk", name: "Elon Musk",
+      text: "All super intelligence companies are experiencing the same curve", ref: quoted });
+    const html = R.renderList([quote], [quote], following);
+    const card = html.slice(html.indexOf('class="quote"'));
+    ok(card.includes("Show photo") && card.includes('aria-expanded="false"'), "quoted post photo stays behind Show photo");
+    ok(!card.includes("<img") && !html.includes("Ha5xD6YbUAAIwnw"), "quoted post photo URL stays out of the page until tapped");
+    ok(!/x\.com|t\.co/.test(html.replace(/https:\/\/x\.com\/[^"\s]*/g, "")), "quoted card adds no x.com or t.co link");
+    const nested = { id: "nq", username: "deep", name: "Deep", text: "nested", media: [{ type: "video", url: "https://video.twimg.com/ext_tw_video/1/pu/vid/640x360/a.mp4" }] };
+    const outer = { id: "oq", username: "bob", name: "Bob", text: "outer", quote: nested };
+    const repost = P({ id: "rp", kind: "repost", username: "elonmusk", name: "Elon Musk", text: "outer", ref: outer });
+    const rhtml = R.renderList([repost], [repost], following);
+    ok(rhtml.includes("Show video"), "nested quoted video stays behind Show video");
+    ok(!rhtml.includes("video.twimg.com"), "nested quoted video URL stays out of the page");
+  }
+
   const published = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "posts.json"), "utf8")).posts || [];
   let checked = 0, saw4k = 0, sawPlain = 0;
   function pickedWidth(m, chosen) {

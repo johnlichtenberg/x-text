@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T03:34:15Z",
+ "updated_at": "2027-01-02T13:41:29Z",
  "posts": [
   {
    "id": "2128961147940319704",
@@ -17634,6 +17634,429 @@
     "quotes": 34
    },
    "conversation_id": "2137752135379177627"
+  },
+  {
+   "id": "2139339703421944037",
+   "username": "toklaxen",
+   "name": "Tokla Xen",
+   "created_at": "2027-01-02T12:35:06.000Z",
+   "lang": "en",
+   "url": "https://x.com/toklaxen/status/2139339703421944037",
+   "kind": "reply",
+   "text": "@elonmusk Time to add Game portal on X. allow people who build with Grok to publish here.",
+   "urls": [],
+   "metrics": {
+    "likes": 301,
+    "reposts": 10,
+    "replies": 15,
+    "quotes": 4
+   },
+   "reply_to": {
+    "id": "2139338342093205698"
+   },
+   "conversation_id": "2139338342093205698"
+  },
+  {
+   "id": "2139209795626537445",
+   "username": "growing_daniel",
+   "name": "Daniel",
+   "created_at": "2027-01-02T03:58:54.000Z",
+   "lang": "en",
+   "url": "https://x.com/growing_daniel/status/2139209795626537445",
+   "kind": "post",
+   "text": "The widespread disbelief that those were real Optimus robots made me buy more Tesla stock",
+   "urls": [],
+   "metrics": {
+    "likes": 2751,
+    "reposts": 55,
+    "replies": 60,
+    "quotes": 8
+   },
+   "conversation_id": "2139209795626537445"
+  },
+  {
+   "id": "2139258581077918070",
+   "username": "elliotarledge",
+   "name": "Elliot Arledge",
+   "created_at": "2027-01-02T07:12:45.000Z",
+   "lang": "en",
+   "url": "https://x.com/elliotarledge/status/2139258581077918070",
+   "kind": "post",
+   "text": "Grok 5 Max hit 39x on KernelBench-Mega in 76 minutes! (2nd place behind Opus 5.6)\n\nGoal is to replace an entire 4-layer Kimi-Linear decode step with a CUDA megakernel for RTX PRO 6000\n\nGrok spent the first 16 minutes on microbenchmarking, catching its own mistakes along the way:\n\n\"I keep making arithmetic errors: 188*2048*16 bytes = 6MB\"\n\nThe first three layers of the megakernel then worked the first time they ran:\n\n\"Works on the first try. 120us for 3 layers\"\n\nand all four were running at about 30x by minute 21.\n\nThis shows me they seriously considered what I call \"flywheel optimization\" where a model is aware of the time spent on each part of a task, and knows the exact best time efficient thing to do every second to deliver the best return in the least amount of time. This mostly means creating a fast loop and knowing what to look for and the boilerplate optimizations from the start. I wonder how hard this is to bake into RL\n\nGrok employed a trick where it removed a whole routing step from every layer. The scores that pick which experts run depend linearly on the attention output, so it multiplied the router and the attention output weights together once up front, and the scores now come out alongside the attention output. It had the idea about a minute in (\"Precomposing router weights is a legitimate algebraic fusion, not cheating.\"), the same trick GLM-5.3 used in August.\n\nThis is the \"physics and first-principles training\" reasoning coming in, directly on a hard megakernel task.\n\nThere are many more optimizations it found, but these are the highlights. Traces are out when Grok 5 comes out of beta!\n\nOn the trajectory chart, Grok 5 (beta) reaches about 36x in 40 minutes and finishes at 38.82x (#2 overall), next to Claude Sonnet 5.6 (37.64x in 15.7 hours), Gemini 4 Neon (36.66x in 9.5 hours), and Claude Opus 5.5 (35.34x in 3.3 hours). It stopped early, judging that \"The remaining headroom is only 5–10%, and it requires invasive restructuring.\" Claude Opus 5.6 did that kind of restructuring over 20.5 hours and still leads at 64.22x. The time comparison flatters Grok somewhat, because it had a GPU to itself while the others shared theirs with other runs for at least part of the session.\n\nGrok 5 intent understanding is really good and it goes to the next level so you dont have to say \"yeah do that\" or \"yeah search for that\". I haven't used it too much to give a full breakdown of the model feel in just a day of running it on my workloads, but on my unsolved problems in local voice typing continued-pretraining, it jumps straight to the root cause before asking for your feedback (mainly when it needs resources or compute to do it). I'm gonna extract so much value from this model by moving around my tooling I give to the models and how much context I give them about projects. I would need to babysit models before, but Grok won't need as much. Not sure where it falls massively short compared to Neon though. Maybe learning? Speed matters more for learning imo though.\n\nHope this helps you understand how much of a jump this is. Congrats to the @spacexai team!",
+   "urls": [],
+   "metrics": {
+    "likes": 467,
+    "reposts": 25,
+    "replies": 23,
+    "quotes": 5
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HbAsBfjakAA3tyX.jpg",
+     "width": 2124,
+     "height": 1044
+    }
+   ],
+   "conversation_id": "2139258581077918070"
+  },
+  {
+   "id": "2139256902819385363",
+   "username": "cb_doge",
+   "name": "DogeDesigner",
+   "created_at": "2027-01-02T07:06:05.000Z",
+   "lang": "en",
+   "url": "https://x.com/cb_doge/status/2139256902819385363",
+   "kind": "post",
+   "text": "Grok’s most-liked tweet of 2026.",
+   "urls": [],
+   "metrics": {
+    "likes": 1324,
+    "reposts": 108,
+    "replies": 51,
+    "quotes": 8
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HbAq0AxakAATN95.jpg",
+     "width": 1254,
+     "height": 1254
+    }
+   ],
+   "conversation_id": "2139256902819385363"
+  },
+  {
+   "id": "2139138159971864880",
+   "username": "WillArvance",
+   "name": "William John",
+   "created_at": "2027-01-01T23:14:15.000Z",
+   "lang": "en",
+   "url": "https://x.com/WillArvance/status/2139138159971864880",
+   "kind": "post",
+   "text": "I’ve been at @SpaceX for under a month working on Terafab. I can say unequivocally that @Tesla and @SpaceX have the most dedicated, forward-thinking and talented people on the planet. I’ve never been happier.",
+   "urls": [],
+   "metrics": {
+    "likes": 7701,
+    "reposts": 424,
+    "replies": 166,
+    "quotes": 14
+   },
+   "conversation_id": "2139138159971864880"
+  },
+  {
+   "id": "2139158958690463863",
+   "username": "sloandavis",
+   "name": "Sloan",
+   "created_at": "2027-01-02T00:36:54.000Z",
+   "lang": "en",
+   "url": "https://x.com/sloandavis/status/2139158958690463863",
+   "kind": "post",
+   "text": "Grok 5 is the most aligned model I’ve ever used. By far",
+   "urls": [],
+   "metrics": {
+    "likes": 1194,
+    "reposts": 73,
+    "replies": 63,
+    "quotes": 3
+   },
+   "conversation_id": "2139158958690463863"
+  },
+  {
+   "id": "2139211257718976925",
+   "username": "ArtificialAnlys",
+   "name": "Artificial Analysis",
+   "created_at": "2027-01-02T04:04:43.000Z",
+   "lang": "en",
+   "url": "https://x.com/ArtificialAnlys/status/2139211257718976925",
+   "kind": "post",
+   "text": "Grok 5's Cost per Task spans 15x between effort levels, and Grok 5 leads GPT-6.3 Astra and Gemini 4 Neon in intelligence at low effort. Max offers limited intelligence gains over high\n\nKey takeaways\n\n➤ Low to max spans 12 points, with low to medium adding 9 points for $1.29 more per task, and medium to high adding 3 points for a further $1.22. Moving from high to max adds $3.99 per task with no jump in the Artificial Analysis Intelligence Index\n\n➤ At low effort, Grok 5 is 9 points ahead of GPT-6.3 Astra (similar Cost per Task) and Gemini 4 Neon (higher Cost per Task) while trailing Opus 5.6 (much higher Cost per Task)\n\n➤ At top effort, Grok 5 is the fastest of the four models, with a Time per Task of 10 minutes at max vs. 19 for GPT-6.3 Astra (max), 22 for Gemini 4 Neon (xhigh) and 28 for Claude Opus 5.6 (max)\n\n➤ Effort scales differently by model across Intelligence, and Cost and Time per Task\n\nCongratulations @spacexai and @elonmusk on the impressive release!",
+   "urls": [],
+   "metrics": {
+    "likes": 1970,
+    "reposts": 162,
+    "replies": 175,
+    "quotes": 91
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha___cyaoAARuUl.jpg",
+     "width": 2400,
+     "height": 3175
+    }
+   ],
+   "conversation_id": "2139211257718976925"
+  },
+  {
+   "id": "2139180235069514022",
+   "username": "MatthewBerman",
+   "name": "Matthew Berman",
+   "created_at": "2027-01-02T02:01:26.000Z",
+   "lang": "en",
+   "url": "https://x.com/MatthewBerman/status/2139180235069514022",
+   "kind": "post",
+   "text": "Grok 5 Review",
+   "urls": [],
+   "metrics": {
+    "likes": 1977,
+    "reposts": 138,
+    "replies": 76,
+    "quotes": 11
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/3840x2160/7o_VbJjJNcaCNtg6.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139175324596502528/img/t3i_VpW9aOr7iDzV.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/480x270/r7g2W1U6yoXyuQ73.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/640x360/wcaaesnyxQcFK7Lm.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/1280x720/bs_RP4zr--Pj04x5.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/1920x1080/-WUL97FlIUopb-qy.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/3840x2160/7o_VbJjJNcaCNtg6.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 1260158
+    }
+   ],
+   "conversation_id": "2139180235069514022"
+  },
+  {
+   "id": "2139212698629910753",
+   "username": "minchoi",
+   "name": "Min Choi",
+   "created_at": "2027-01-02T04:10:26.000Z",
+   "lang": "en",
+   "url": "https://x.com/minchoi/status/2139212698629910753",
+   "kind": "quote",
+   "text": "Grok 5 is only 1.8T looped. Trained in 11 days on 220k GPUs.\n\nOn the old stack, a 3.6T model would've taken 6+ months.\n\nSpaceXAI made training 50X faster since June.\n\nNow imagine Grok on the 3.6T looped.",
+   "urls": [],
+   "metrics": {
+    "likes": 972,
+    "reposts": 41,
+    "replies": 77,
+    "quotes": 8
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HbABhlLWYAAGZ9d.png",
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HbABiFAWoAAe0Pr.jpg",
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HbABi6LWQAEl_xa.jpg",
+     "width": 1080,
+     "height": 1080
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HbABkasXQAEKJ8_.png",
+     "width": 1080,
+     "height": 1080
+    }
+   ],
+   "ref": {
+    "id": "2138747821062861268",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-31T21:23:11.000Z",
+    "text": "This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL.\n\nOur 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model will be only 18 days!",
+    "reply_to": {
+     "id": "2138741044728733747"
+    },
+    "conversation_id": "2138741044728733747"
+   },
+   "conversation_id": "2139212698629910753"
+  },
+  {
+   "id": "2139031897389088925",
+   "username": "arjendevos",
+   "name": "Arjen",
+   "created_at": "2027-01-01T16:12:00.000Z",
+   "lang": "en",
+   "url": "https://x.com/arjendevos/status/2139031897389088925",
+   "kind": "quote",
+   "text": "What most people don’t understand is that the majority building games are going through their honeymoon phase right now. The beauty of AI is that everyone has access to the tools to build something. However building a game (or product) is a ton of work, even with AI, and games require stories and creativity.\n\nMost people will abandon their game after the excitement wears off. However the ones that actually push through and put in effort, will win from the biggest game studios.",
+   "urls": [],
+   "metrics": {
+    "likes": 1559,
+    "reposts": 72,
+    "replies": 169,
+    "quotes": 14
+   },
+   "ref": {
+    "id": "2138395426512404766",
+    "author_id": "1463903881",
+    "username": "topgamerely",
+    "name": "",
+    "created_at": "2026-12-30T22:02:53.000Z",
+    "text": "Asmongold got asked if game devs are fucked now that AI can build all this in two days and his answer was \"traditional game devs that relied on institutional protections are fucked\" 😳🔥",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/ext_tw_video/2138395379699744768/pu/vid/avc1/1920x1080/qbKw1fL_9MuREPJr.mp4?tag=14",
+      "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2138395379699744768/pu/img/a3v_QMx-dBrut4kz.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/ext_tw_video/2138395379699744768/pu/vid/avc1/480x270/hJQ-wd5PsJ5TKpEw.mp4?tag=14",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/ext_tw_video/2138395379699744768/pu/vid/avc1/640x360/pY8qkTAnN_kVela2.mp4?tag=14",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/ext_tw_video/2138395379699744768/pu/vid/avc1/1280x720/mnpiNl1bfsIEGSf4.mp4?tag=14",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/ext_tw_video/2138395379699744768/pu/vid/avc1/1920x1080/qbKw1fL_9MuREPJr.mp4?tag=14",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 36500
+     }
+    ],
+    "conversation_id": "2138395426512404766"
+   },
+   "conversation_id": "2139031897389088925"
+  },
+  {
+   "id": "2137700794569044216",
+   "username": "hddndoors",
+   "name": "hddndoors",
+   "created_at": "2026-12-29T00:02:40.000Z",
+   "lang": "en",
+   "url": "https://x.com/hddndoors/status/2137700794569044216",
+   "kind": "post",
+   "text": "Cuban Americans celebrating got called cattle for not putting their ethnicity ahead of their country.\n“The only thing and the main issue that all other issues in leftism serve at a core is racial identity politics.”",
+   "urls": [],
+   "metrics": {
+    "likes": 3072,
+    "reposts": 413,
+    "replies": 95,
+    "quotes": 14
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2137700716579782656/vid/avc1/1280x720/7eHLDofcW81HXKHb.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2137700716579782656/img/kLDfqrbhNX4ELSJz.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2137700716579782656/vid/avc1/480x270/EVXshzy5XoHFh0XL.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2137700716579782656/vid/avc1/640x360/dIK4Mo-9upszd4jb.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2137700716579782656/vid/avc1/1280x720/7eHLDofcW81HXKHb.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 251066
+    }
+   ],
+   "conversation_id": "2137700794569044216"
+  },
+  {
+   "id": "2139141709858828614",
+   "username": "peterjhasson",
+   "name": "Peter J. Hasson",
+   "created_at": "2027-01-01T23:28:21.000Z",
+   "lang": "en",
+   "url": "https://x.com/peterjhasson/status/2139141709858828614",
+   "kind": "quote",
+   "text": "Weird because CNN and Oliver Darcy said it was dead!",
+   "urls": [],
+   "metrics": {
+    "likes": 5187,
+    "reposts": 255,
+    "replies": 77,
+    "quotes": 10
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha_CDIFW8AA1P_M.jpg",
+     "width": 1170,
+     "height": 934
+    }
+   ],
+   "ref": {
+    "id": "2139087627894603983",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2027-01-01T19:53:27.000Z",
+    "text": "𝕏 finished 2026 with a record 563B daily user active seconds, up 55% from 2025!",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/Ha-Q3BNXcAAwyFP.jpg",
+      "width": 2048,
+      "height": 757
+     }
+    ],
+    "conversation_id": "2139087627894603983"
+   },
+   "conversation_id": "2139141709858828614"
   }
  ],
  "missing": [

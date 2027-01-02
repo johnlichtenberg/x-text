@@ -1,6 +1,6 @@
 {
  "id": "2027-01",
- "updated_at": "2027-01-02T13:40:13Z",
+ "updated_at": "2027-01-02T13:41:13Z",
  "posts": [
   {
    "id": "2139350218047176908",
@@ -60,7 +60,7 @@
     "id": "2139349065502507207",
     "author_id": "2020520419820707841",
     "username": "yorugualiberal",
-    "name": "",
+    "name": "GastonFasito",
     "created_at": "2027-01-02T13:12:19.000Z",
     "text": "@elonmusk Elon, why don't you create a website where we can all upload Grok 5 games and play them?",
     "reply_to": {
@@ -91,7 +91,7 @@
     "id": "2139336483412578321",
     "author_id": "1052605092057243648",
     "username": "jsnnsa",
-    "name": "",
+    "name": "jacob",
     "created_at": "2027-01-02T12:22:19.000Z",
     "text": "Almost no one has shipped a model I’d actually call good besides Anthropic’s over the last couple years. Astra 6/6.3 and Neon had solid capabilities, but were not good models. Anthropic had plenty of misses too (Opus 5.6). Grok 5 is the first non-Anthropic model I’d put in the “actually good” category. GPT-4 was as well. Pretty elite set.",
     "conversation_id": "2139336483412578321"
@@ -110,10 +110,10 @@
    "text": "Which means you can immediately turn anime into an interactive game",
    "urls": [],
    "metrics": {
-    "likes": 1001,
-    "reposts": 100,
-    "replies": 232,
-    "quotes": 33
+    "likes": 1036,
+    "reposts": 102,
+    "replies": 237,
+    "quotes": 35
    },
    "ref": {
     "id": "2139290642887155918",
@@ -122,6 +122,36 @@
     "name": "lauren",
     "created_at": "2027-01-02T09:20:10.000Z",
     "text": "everything is code",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2139290447688450048/vid/avc1/1280x720/qSccBiLvHlF7XGpz.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2139290447688450048/img/ZayF7fFsIStsMtOq.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2139290447688450048/vid/avc1/480x270/aVY0M-2qiwPCx9rp.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139290447688450048/vid/avc1/640x360/7wyHpxycnrKVTDx4.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139290447688450048/vid/avc1/1280x720/qSccBiLvHlF7XGpz.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       }
+      ],
+      "width": 1280,
+      "height": 720,
+      "duration_ms": 84250
+     }
+    ],
     "conversation_id": "2139290642887155918"
    }
   },
@@ -147,9 +177,113 @@
     "id": "2139058863341224035",
     "author_id": "1661132710679826432",
     "username": "ryanflorence",
-    "name": "",
+    "name": "Ryan Florence",
     "created_at": "2027-01-01T17:59:09.000Z",
     "text": "I've heard and seen enough! Grok 5 is my new musician.\n\nGave Grok 5, Opus 5.6, and Astra (all top effort) the same prompt to compose an \"original, boundary-pushing song\" using the physics-modeling instrument library I've been creating.\n\n1 Grok\n2 Opus\n3 Astra\n\nPrompt in next post",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2139058352772775936/vid/avc1/1920x1080/_kGjf-4-GZAkbQf6.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2139058352772775936/img/XCLMtRb8bsDUiOX2.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2139058352772775936/vid/avc1/480x270/EyaL9un13rgRbiNL.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139058352772775936/vid/avc1/640x360/cg_XFuVc2PVXxaLq.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139058352772775936/vid/avc1/1280x720/cbFk3KqWQKQ5s6--.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139058352772775936/vid/avc1/1920x1080/_kGjf-4-GZAkbQf6.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 243000
+     },
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2139058606654066689/vid/avc1/1920x1080/P_NZHoTdSQME21VA.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2139058606654066689/img/3I4asSn9Ycid6kjV.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2139058606654066689/vid/avc1/480x270/6OKZerBLUSiHaEdz.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139058606654066689/vid/avc1/640x360/-hZdU3QcKwvoh8RR.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139058606654066689/vid/avc1/1280x720/bsL2B1sXgS6174DZ.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139058606654066689/vid/avc1/1920x1080/P_NZHoTdSQME21VA.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 262600
+     },
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2139058650841047040/vid/avc1/1920x1080/pdUfpj6RSpKlk0iP.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2139058650841047040/img/LVA5H3qN0KsVFl9J.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2139058650841047040/vid/avc1/480x270/f0g18T3oXNm68bh6.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139058650841047040/vid/avc1/640x360/OZSuARpWBU5peL2M.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139058650841047040/vid/avc1/1280x720/fk-mn8hkqLsueDIC.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139058650841047040/vid/avc1/1920x1080/pdUfpj6RSpKlk0iP.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 252238
+     }
+    ],
     "conversation_id": "2139058863341224035"
    }
   },
@@ -166,16 +300,52 @@
    "text": "While FSD was driving my Model X today, I prompted Grok 5 from my phone to build a real-time 3D Tokyo Cybercab fleet simulation from scratch. It crushed it. Ready before 1.5 hr ski mountain drive home was done.\n\nZero Three.js, zero dependencies. It wrote its own custom WebGPU engine in plain JavaScript and WGSL running live in the browser: 150 Cybercabs driving Japanese left-hand traffic with live A* rideshare dispatch routes, working butterfly doors, FSD perception view, a live surge heatmap, and Shibuya Scramble with 760 pedestrians in the rain.\n\nSound on (track is \"Neon in the Rain\" by @NeonSardineO ).",
    "urls": [],
    "metrics": {
-    "likes": 368,
+    "likes": 371,
     "reposts": 41,
-    "replies": 47,
+    "replies": 48,
     "quotes": 3
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139159561126940672/vid/avc1/1920x1080/kUmB7GByBBu4QZsS.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139159561126940672/img/Mdkk_viXhvRlKBI4.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139159561126940672/vid/avc1/480x270/bSEide8cZ0RfgFNl.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139159561126940672/vid/avc1/640x360/RCD-XR3zn7CRBY-A.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139159561126940672/vid/avc1/1280x720/VUxR5-XQnfdkdpTE.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139159561126940672/vid/avc1/1920x1080/kUmB7GByBBu4QZsS.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 45000
+    }
+   ],
    "ref": {
     "id": "2139160957041668307",
     "author_id": "6238012",
-    "username": "",
-    "name": "",
+    "username": "mvanhorn",
+    "name": "Matt Van Horn",
     "created_at": "2027-01-02T00:44:50.000Z",
     "conversation_id": "2139160957041668307"
    }
@@ -202,7 +372,7 @@
     "id": "2139218641920880706",
     "author_id": "1052605092057243648",
     "username": "jsnnsa",
-    "name": "",
+    "name": "jacob",
     "created_at": "2027-01-02T04:34:03.000Z",
     "text": "Grok 5 oneshots game feel\n\nThe best feeling cars, combat, etc by a longshot and it's not close",
     "conversation_id": "2139218641920880706"
@@ -243,8 +413,48 @@
     "conversation_id": "2139346277078802731",
     "quote": {
      "id": "2139181775431848238",
-     "unavailable": true,
-     "username": "tetsuoai"
+     "author_id": "1587601034339561472",
+     "username": "tetsuoai",
+     "name": "tetsuo",
+     "created_at": "2027-01-02T02:07:33.000Z",
+     "text": "I had Grok 5 turn my bush plane simulator into a first-person surfing game, using the same engine.\n\nIt's a custom WebGPU engine Grok 5 wrote from scratch in plain JavaScript and WGSL, with zero runtime dependencies. The renderer, sky, and lighting carried over. The wave is all new.\n\nA 4.4 m barrel built from 128 precomputed cross-sections swept along the crest\nThe renderer and the 120 Hz board physics read the same wave shape\nFour layers of FFT chop, with light scattering through the curl\nRaymarched volumetric whitewater with up to 390,000 GPU particles for spray and mist\nAll the sound is synthesized in code, including the muffled roar inside the barrel\n\nEverything in this scene is generated by code. It runs in Chrome at around 200 fps on an RTX 5090.\n\nI'm going to put all of these on a web-page for people to try. Including the source-code for the game engine it cooked.",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2139181571727151104/vid/avc1/1920x1080/fPRqm_jxpjU3N7ER.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2139181571727151104/img/mF8CsOLJvca_WVTv.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2139181571727151104/vid/avc1/480x270/U2tgccJ2OAGipIwn.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139181571727151104/vid/avc1/640x360/hIgemVOqyIYKFOOF.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139181571727151104/vid/avc1/1280x720/WItoYt_Iw1IwPeEe.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139181571727151104/vid/avc1/1920x1080/fPRqm_jxpjU3N7ER.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        }
+       ],
+       "width": 1920,
+       "height": 1080,
+       "duration_ms": 18000
+      }
+     ],
+     "conversation_id": "2139181775431848238"
     }
    }
   },
@@ -261,11 +471,47 @@
    "text": "Wow. I tapped the link right here on X, and seconds later I was playing a full action RPG inside the app, on my phone.\n\nNo download, no install, no app store. I picked the Sorcerer, talked to Lorath, took the quest, walked out of the town gate into the highlands and fought two Cultists with ice spells. Level 3 before I'd even finished my coffee.\n\nOn-screen joystick, spell buttons, dialogue choices, quest tracking, minimap, smooth the whole way.\n\nGrok made this game. A few years ago a team would need months to build something like it. Now it opens from a post in your feed.",
    "urls": [],
    "metrics": {
-    "likes": 227,
-    "reposts": 24,
+    "likes": 229,
+    "reposts": 25,
     "replies": 19,
     "quotes": 3
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139339830429442048/vid/avc1/1320x2406/5vnUNusroF7pFH2L.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139339830429442048/img/9upY8Fc53C7ITbEk.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139339830429442048/vid/avc1/320x582/bJwTOJZlzcFF-8gP.mp4",
+       "w": 320,
+       "h": 582,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139339830429442048/vid/avc1/480x874/uZs98TUvsjz9G12h.mp4",
+       "w": 480,
+       "h": 874,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139339830429442048/vid/avc1/720x1312/1kGKz9sxBxdOx__W.mp4",
+       "w": 720,
+       "h": 1312,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139339830429442048/vid/avc1/1320x2406/5vnUNusroF7pFH2L.mp4",
+       "w": 1320,
+       "h": 2406,
+       "br": 10368000
+      }
+     ],
+     "width": 1320,
+     "height": 2406,
+     "duration_ms": 31346
+    }
+   ],
    "ref": {
     "id": "2139340018120372348",
     "author_id": "1265526183137067010",
@@ -275,8 +521,12 @@
     "conversation_id": "2139340018120372348",
     "quote": {
      "id": "2139338342093205698",
-     "unavailable": true,
-     "username": "elonmusk"
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2027-01-02T12:29:42.000Z",
+     "text": "This Grok-made game works even in the browser of your phone!\n\nhttps://sanctuary-fan-arpg.vercel.app",
+     "conversation_id": "2139338342093205698"
     }
    }
   },
@@ -293,7 +543,7 @@
    "text": "Our beta for Grok 5 is SOTA on real world enterprise tasks. This is no surprise to me as it dominates on my internal swarm workflows. As such, it works great paired with the @databricks MCP.\n\nI can’t wait for everyone to try out the full GA model.",
    "urls": [],
    "metrics": {
-    "likes": 230,
+    "likes": 231,
     "reposts": 19,
     "replies": 13,
     "quotes": 1
@@ -301,17 +551,37 @@
    "ref": {
     "id": "2139077167023833130",
     "author_id": "1876129682414034944",
-    "username": "",
-    "name": "",
+    "username": "leonbi100",
+    "name": "Leon Bi",
     "created_at": "2027-01-01T19:11:53.000Z",
     "conversation_id": "2139077167023833130",
     "quote": {
      "id": "2138879966637154401",
      "author_id": "606923458",
      "username": "ivanzhouyq",
-     "name": "",
+     "name": "Ivan Zhou",
      "created_at": "2027-01-01T06:08:17.000Z",
      "text": "Grok 5 Beta stands out on our @databricks' benchmarks. It excels at the data reasoning and long-horizon tasks for enterprises.\n\n• On our OfficeQA Pro V2 benchmark, it now sits at the frontier tier with 6.3 Astra and Gemini Neon.\n• It achieves the new SOTA score on our LongHorizonBench, demonstrating great performance at the long-running tasks!\n\nA truly big leap forward. Congrats to the @spacexai team!",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha7Tv77bgAAaBcw.jpg",
+       "width": 1600,
+       "height": 2000
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha7Txy5b0AAr4Aj.jpg",
+       "width": 1600,
+       "height": 1600
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha7TzU6aUAAg2Ol.jpg",
+       "width": 1600,
+       "height": 1600
+      }
+     ],
      "conversation_id": "2138879966637154401"
     }
    }
@@ -402,16 +672,52 @@
    "text": "I asked Grok 5 to build me a magic carpet flight simulation across a tropical island\n\nJust 1 hour of work\n\nRuns fully in the browser",
    "urls": [],
    "metrics": {
-    "likes": 471,
+    "likes": 479,
     "reposts": 49,
-    "replies": 73,
+    "replies": 75,
     "quotes": 9
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139330801149825024/vid/avc1/1920x1080/ljPf46Vi5ZTeLfUx.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139330801149825024/img/daai62YICxXe7f9L.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139330801149825024/vid/avc1/480x270/sJwvdW6wIK47VCIG.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139330801149825024/vid/avc1/640x360/bCGbzyDBh_m4tBMM.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139330801149825024/vid/avc1/1280x720/eckMZICdo28Ho8IP.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139330801149825024/vid/avc1/1920x1080/ljPf46Vi5ZTeLfUx.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 59458
+    }
+   ],
    "ref": {
     "id": "2139330922587566554",
     "author_id": "2026660978046480384",
-    "username": "",
-    "name": "",
+    "username": "Mr_Salio",
+    "name": "Salio",
     "created_at": "2027-01-02T12:00:13.000Z",
     "conversation_id": "2139330922587566554"
    }
@@ -429,7 +735,7 @@
    "text": "Awesome! Now’s the time for every tech leader to abandon obsolete moats and unblock customer progress.\n\nHuge Unreal Engine EULA changes to unblock and maximize AI acceleration.\n\nGrok terms changing to serve and support the whole AI ecosystem.\n\nGemini already productizes this.",
    "urls": [],
    "metrics": {
-    "likes": 2988,
+    "likes": 2991,
     "reposts": 149,
     "replies": 94,
     "quotes": 19
@@ -480,10 +786,87 @@
     "name": "Yun-Ta Tsai",
     "created_at": "2027-01-02T07:15:56.000Z",
     "text": "Less than 24 hours after release, players have already logged 400 hours.\n\nNow Grok 5 is in a self-improvement loop. You play, it learns, it ships an update, and the cycle repeats.\n\nThe game itself is the RSI loop.\n\nKeep playing: https://sanctuary-fan-arpg.vercel.app/",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2139257445478277120/vid/avc1/1920x1080/L_s0kQrNL9A9cVnx.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2139257445478277120/img/vjECEjeoRYc_HQDU.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2139257445478277120/vid/avc1/480x270/HbNCDE7b4OehsBrP.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139257445478277120/vid/avc1/640x360/WtAI-7h2sq5TqIeY.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139257445478277120/vid/avc1/1280x720/7NEeAGBoOnXZ8ag1.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139257445478277120/vid/avc1/1920x1080/L_s0kQrNL9A9cVnx.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 69000
+     }
+    ],
     "conversation_id": "2139259381237834036",
     "quote": {
      "id": "2139236284111692123",
-     "unavailable": true
+     "author_id": "1577705091737432070",
+     "username": "yunta_tsai",
+     "name": "Yun-Ta Tsai",
+     "created_at": "2027-01-02T05:44:09.000Z",
+     "text": "Grok 5 just shipped a major gaming update: Torment mode, End-Game content, and full mobile support, refined through extensive self-play and real player feedback.\n\nThis is a recursive self-improving ARPG that evolves with every run.\n\nPlay it here: https://sanctuary-fan-arpg.vercel.app/  https://twitter.com/i/status/2139144604737737214",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1920x1080/0g5XFHJ1kcf3Y5xP.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2139234779140640768/img/0CLcNUY27f_hDNZc.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/480x270/X5hIIzesyD5m6m4G.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/640x360/hExtXISwX6fI-E5w.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1280x720/nehu84ObMfCtHQjY.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1920x1080/0g5XFHJ1kcf3Y5xP.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        }
+       ],
+       "width": 1920,
+       "height": 1080,
+       "duration_ms": 81500
+      }
+     ],
+     "conversation_id": "2139236284111692123"
     }
    }
   },
@@ -511,21 +894,63 @@
     "https://github.com/langfuse/langfuse"
    ],
    "metrics": {
-    "likes": 1221,
-    "reposts": 103,
-    "replies": 36,
+    "likes": 1225,
+    "reposts": 104,
+    "replies": 37,
     "quotes": 4
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139124693021888512/vid/avc1/1080x1920/tOLT_W9c2k_235Cj.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139124693021888512/img/h3d3PxvJb3JZnqHT.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139124693021888512/vid/avc1/320x568/5qH2tVrdqZxW0XC-.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139124693021888512/vid/avc1/480x852/-FgFbhYf9CiGhWkx.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139124693021888512/vid/avc1/720x1280/3sRVR2IpF0ZVFYx0.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139124693021888512/vid/avc1/1080x1920/tOLT_W9c2k_235Cj.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1920,
+     "duration_ms": 47289
+    }
+   ],
    "ref": {
     "id": "2139125406917943509",
     "author_id": "1669244883293581312",
-    "username": "",
-    "name": "",
+    "username": "xxxegooo",
+    "name": "ego",
     "created_at": "2027-01-01T22:23:34.000Z",
     "conversation_id": "2139125406917943509",
     "quote": {
      "id": "2133653633270980659",
-     "unavailable": true
+     "author_id": "774839732",
+     "username": "0xg4tsby",
+     "name": "gatsby",
+     "created_at": "2026-12-17T20:00:42.000Z",
+     "text": "You can't pick a cheaper model in Grok Bot, so your setup is the entire bill\n\n→ old timers burn 80% of your weekly pool\n→ Event Triggers + Code Mode run 2x faster (-30% tokens)\n\nFull Grok Bot course (calls, apps, 5-bot team): https://x.com/i/article/2133637134976184320",
+     "article_title": "How to Use Grok Bot Without Burning Your Weekly Limit (Full Course)",
+     "conversation_id": "2133653633270980659"
     }
    }
   },
@@ -542,16 +967,52 @@
    "text": "I'm crying 😭 Grok 5 promised xQc \"occasional light jobs, one at a time\" — then pinned his Ryzen 9950X3D, RTX 5090, and 64GB RAM to 100% anyway.\n\nLook at the circled chat receipt at 0:22:\n\nxQc: \"Just don't, like, blow it up.\"\nGrok 5: \"Sounds good. I'll keep the heavy work in the cloud and only use your PC for occasional light jobs, one at a time.\"\n\nEveryone sharing this clip thinks SpaceXSI's 🇺🇸 1.8T model is running locally. Nope — at 0:52, Task Manager exposes python (4.36GB), dotnet, ShaderCompileWorker, and cl compiling Unreal 5.9 + Blender across 30+ local workers.\n\nAt 0:44, xQc begs it: \"Use a cloud to free up some space on my PC. My PC is cooking straight up on God.\" — while the circled \"This Computer\" toggle right underneath is still on.\n\nWatch the circled CPU & RAM panel from 1:00 to 1:08: even after he begs it to stop, his 64GB RAM climbs straight to 100% (61.6/61.7 GB).\n\nGrok did warn him cloud machines can't run Unreal, and he kept three tabs going. Still, Ultra costs $200/month.\n\nUser error for leaving \"This Computer\" on, or should a paid AI agent have a hard CPU/RAM kill switch before it cooks your rig?",
    "urls": [],
    "metrics": {
-    "likes": 511,
+    "likes": 515,
     "reposts": 34,
     "replies": 43,
     "quotes": 4
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139104547066830849/vid/avc1/1920x1080/-QiySJSF2hKfxin3.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139104547066830849/img/Sqrc8bPWgisWEo1G.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139104547066830849/vid/avc1/480x270/PV-05RzhnnmQz_4j.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139104547066830849/vid/avc1/640x360/NJNEY2zSlmXEkeJo.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139104547066830849/vid/avc1/1280x720/DDyduK9Lh1vH-TV-.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139104547066830849/vid/avc1/1920x1080/-QiySJSF2hKfxin3.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 68219
+    }
+   ],
    "ref": {
     "id": "2139104605195603983",
     "author_id": "1728277199860477952",
-    "username": "",
-    "name": "",
+    "username": "FirstWhitt19830",
+    "name": "Ethan",
     "created_at": "2027-01-01T21:00:55.000Z",
     "conversation_id": "2139104605195603983"
    }
@@ -569,16 +1030,52 @@
    "text": "Grok 5: a pelican on a bicycle just became a second sci fi film\n\nno video model, every frame is pure code, even the music\n\nmind = blown\n\nwait for 0:25 😵‍💫",
    "urls": [],
    "metrics": {
-    "likes": 296,
+    "likes": 299,
     "reposts": 37,
     "replies": 31,
     "quotes": 3
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139246557459542016/vid/avc1/2580x1080/oMr22XpfeCWyc8Co.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139246557459542016/img/ona-xB727c2pB6ed.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139246557459542016/vid/avc1/644x270/kFZBeY-IMhFA7tSx.mp4",
+       "w": 644,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139246557459542016/vid/avc1/860x360/6ExZtaTJFwF5Psj1.mp4",
+       "w": 860,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139246557459542016/vid/avc1/1720x720/Jg3FMSFBS5IK0q3K.mp4",
+       "w": 1720,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139246557459542016/vid/avc1/2580x1080/oMr22XpfeCWyc8Co.mp4",
+       "w": 2580,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 2580,
+     "height": 1080,
+     "duration_ms": 69033
+    }
+   ],
    "ref": {
     "id": "2139246639743389813",
     "author_id": "1534332323860303872",
-    "username": "",
-    "name": "",
+    "username": "abhinavflac",
+    "name": "Synopsis",
     "created_at": "2027-01-02T06:25:18.000Z",
     "conversation_id": "2139246639743389813"
    }
@@ -633,8 +1130,12 @@
     "conversation_id": "2016876797682467277",
     "quote": {
      "id": "2016808414773473508",
-     "unavailable": true,
-     "username": "emostaque"
+     "author_id": "407800233",
+     "username": "EMostaque",
+     "name": "Emad",
+     "created_at": "2026-01-29T09:39:31.000Z",
+     "text": "To achieve state of the art in under a year is really impressive, congratulations to the @xai team!\n\nAs the quality saturates we should expect cost to drop 10x+ a year, so by the end of next year it should be < $100 for an ok movie-length generated video, < $10k for a good one https://twitter.com/ArtificialAnlys/status/2016749756081721561",
+     "conversation_id": "2016808414773473508"
     }
    }
   },
@@ -691,11 +1192,53 @@
     "replies": 58,
     "quotes": 3
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139267806193737728/vid/avc1/3840x2160/MnSxulU6RaxRG29-.mp4",
+     "poster": "https://pbs.twimg.com/media/HbA0vELbYAADL2x.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139267806193737728/vid/avc1/480x270/BPlKjxZc321Twnrl.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139267806193737728/vid/avc1/640x360/rZkQGZVF90b9E6wN.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139267806193737728/vid/avc1/1280x720/EbfsHRPpXFlT4Rml.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139267806193737728/vid/avc1/1920x1080/t2rpxZ3nqTGWMeLH.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139267806193737728/vid/avc1/3840x2160/MnSxulU6RaxRG29-.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 2048,
+     "height": 1152,
+     "duration_ms": 87000
+    }
+   ],
    "ref": {
     "id": "2139268630387036367",
     "author_id": "1870923516675289088",
-    "username": "",
-    "name": "",
+    "username": "chetaslua",
+    "name": "Chetaslua",
     "created_at": "2027-01-02T07:52:41.000Z",
     "conversation_id": "2139268630387036367"
    }
@@ -754,6 +1297,14 @@
     "name": "X Freeze",
     "created_at": "2027-01-02T12:35:25.000Z",
     "text": "Grok 5 ranks #1 on the BenchAudit True Index with a score of 78.0, outperforming Claude Opus 5.6, OpenAI 6.3 Astra, and Gemini 4 Neon on the leaderboard\n\nBenchAudit uses private, recently refreshed evaluations designed to minimize benchmark contamination and measure how well models solve unfamiliar problems\n\nGrok 5 debuted at #1 with the widest lead BenchAudit has ever recorded",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HbB2MJcawAAzgkL.jpg",
+      "width": 2700,
+      "height": 2280
+     }
+    ],
     "conversation_id": "2139339781280817184"
    }
   },
@@ -770,24 +1321,4019 @@
    "text": "Grok 5 is the best model in the world. It one shot a full blown clipper app. It uses Grok 5 model with the Grok Build SDK to take your long form content and clip it. This model has God tier understanding for video and audio.\n\nDeploys to Vercel, Convex backend with v2 Auth, Vercel blob and you can enroll home machines for render farms to save compute.\n\nSpaceXSI team coooooooooooked HOLY!!! Shoutout to .@poteto for the GPU’s :) the game portion will I’ll be dropping shortly.",
    "urls": [],
    "metrics": {
-    "likes": 382,
+    "likes": 385,
     "reposts": 45,
     "replies": 28,
     "quotes": 4
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139245988208574464/vid/avc1/1440x810/ezwpmHyFii92c3i7.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139245988208574464/img/RHUNeQUNqpwbMO79.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139245988208574464/vid/avc1/480x270/Bmf3xYBvlBrFYkpv.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139245988208574464/vid/avc1/640x360/_72hj8bF7pN-JCNs.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139245988208574464/vid/avc1/1280x720/vVUN3twhgznp3u9R.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139245988208574464/vid/avc1/1440x810/ezwpmHyFii92c3i7.mp4",
+       "w": 1440,
+       "h": 810,
+       "br": 10368000
+      }
+     ],
+     "width": 1440,
+     "height": 810,
+     "duration_ms": 47366
+    }
+   ],
    "ref": {
     "id": "2139246014582436261",
     "author_id": "1691669297637277696",
-    "username": "",
-    "name": "",
+    "username": "RayFernando1337",
+    "name": "Ray Fernando",
     "created_at": "2027-01-02T06:22:49.000Z",
     "conversation_id": "2139246014582436261",
     "quote": {
      "id": "2139094280262017120",
-     "unavailable": true,
-     "username": "rayfernando1337"
+     "author_id": "1691669297637277696",
+     "username": "RayFernando1337",
+     "name": "Ray Fernando",
+     "created_at": "2027-01-01T20:19:53.000Z",
+     "text": "I Got Grok 5 Early, What Should We Make? https://x.com/i/broadcasts/2peoklvrevayQL",
+     "conversation_id": "2139094280262017120"
     }
    }
+  },
+  {
+   "id": "2139338439925301555",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:30:05.000Z",
+   "lang": "en",
+   "conversation_id": "2139338439925301555",
+   "url": "https://x.com/elonmusk/status/2139338439925301555",
+   "kind": "repost",
+   "text": "Tesla’s six-seat Model Y L has earned China’s 2026 FIVE-STAR Healthy Vehicle award 🇨🇳\n\nThe Model Y L earned five stars across all three categories of the China Automobile Health Index (C-AHI), covering clean air, health protection and green mobility\n\nThe evaluation includes\n\n• Cabin air quality\n• Harmful chemical emissions\n• Airborne particle filtration\n• Electromagnetic exposure\n• Potential allergens\n• Antibacterial and mold resistance\n\nWith six seats across three rows, Tesla’s Model Y L gives families more space while making passenger health a priority",
+   "urls": [],
+   "metrics": {
+    "likes": 398,
+    "reposts": 58,
+    "replies": 41,
+    "quotes": 7
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HbBuTzyaQAAiH9C.jpg",
+     "width": 2160,
+     "height": 2700
+    }
+   ],
+   "ref": {
+    "id": "2139331118180737174",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2027-01-02T12:01:00.000Z",
+    "conversation_id": "2139331118180737174"
+   }
+  },
+  {
+   "id": "2139338385554862242",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:29:52.000Z",
+   "lang": "en",
+   "conversation_id": "2139338385554862242",
+   "url": "https://x.com/elonmusk/status/2139338385554862242",
+   "kind": "repost",
+   "text": "Grok 5 created this entire animation with code 🤯\n\nIt explains chip design from first principles, starting with a single transistor and building all the way up to a working simulation of a chip with 117,000 logic transistors that recognizes handwritten digits\n\nJust wait till you see the entire chip come to life at the end",
+   "urls": [],
+   "metrics": {
+    "likes": 424,
+    "reposts": 45,
+    "replies": 60,
+    "quotes": 6
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139336708714041344/vid/avc1/1920x1080/WoUlL_-xFyeamMm0.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139336708714041344/img/XRJz2pdyyMUImy1f.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139336708714041344/vid/avc1/480x270/advyxB5_9w3myMHf.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139336708714041344/vid/avc1/640x360/7yU5ZzXnZ5ZBpU4Z.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139336708714041344/vid/avc1/1280x720/OvOxpuQu2jy0uTih.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139336708714041344/vid/avc1/1920x1080/WoUlL_-xFyeamMm0.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 274709
+    }
+   ],
+   "ref": {
+    "id": "2139337350354505958",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2027-01-02T12:25:45.000Z",
+    "conversation_id": "2139337350354505958"
+   }
+  },
+  {
+   "id": "2139338342093205698",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:29:42.000Z",
+   "lang": "en",
+   "conversation_id": "2139338342093205698",
+   "url": "https://x.com/elonmusk/status/2139338342093205698",
+   "kind": "post",
+   "text": "This Grok-made game works even in the browser of your phone!\n\nhttps://sanctuary-fan-arpg.vercel.app",
+   "urls": [
+    "https://sanctuary-fan-arpg.vercel.app"
+   ],
+   "metrics": {
+    "likes": 3882,
+    "reposts": 361,
+    "replies": 663,
+    "quotes": 148
+   }
+  },
+  {
+   "id": "2139336961403871522",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:24:13.000Z",
+   "lang": "en",
+   "conversation_id": "2139336961403871522",
+   "url": "https://x.com/elonmusk/status/2139336961403871522",
+   "kind": "repost",
+   "text": "Grok 5 Beta is incredibly good at realism.\n\nThe crazy part? No 3D software. Just code written by Grok 5.\n\nI'm pretty sure I'll be making drone shots without ever owning a drone 🤯",
+   "urls": [],
+   "metrics": {
+    "likes": 434,
+    "reposts": 44,
+    "replies": 35,
+    "quotes": 3
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139085574174593024/vid/avc1/1280x1440/Xd27NnN6yv9g9OTg.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139085574174593024/img/iOJju9ulRHPLqyMV.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139085574174593024/vid/avc1/320x360/bWjTX8Zr6YVxEQfr.mp4",
+       "w": 320,
+       "h": 360,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139085574174593024/vid/avc1/480x540/uz0Y4MWbB5t43xJU.mp4",
+       "w": 480,
+       "h": 540,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139085574174593024/vid/avc1/720x810/4PMiNnBHm_HuGtc0.mp4",
+       "w": 720,
+       "h": 810,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139085574174593024/vid/avc1/1280x1440/Xd27NnN6yv9g9OTg.mp4",
+       "w": 1280,
+       "h": 1440,
+       "br": 10368000
+      }
+     ],
+     "width": 1280,
+     "height": 1440,
+     "duration_ms": 15000
+    }
+   ],
+   "ref": {
+    "id": "2139085612086911186",
+    "author_id": "1324183584282939392",
+    "username": "Texas_Twins_Dad",
+    "name": "Texas Twins Dad",
+    "created_at": "2027-01-01T19:45:26.000Z",
+    "conversation_id": "2139085612086911186"
+   }
+  },
+  {
+   "id": "2139336625964626025",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:22:53.000Z",
+   "lang": "en",
+   "conversation_id": "2139336625964626025",
+   "url": "https://x.com/elonmusk/status/2139336625964626025",
+   "kind": "repost",
+   "text": "Shout out to the @spacexai team behind Grok 5.\n\nThey worked all week through Christmas, and they're still landing bug fixes many times a day while the beta grows from 1,000 to 10,000 people.\n\nFix the known bugs, then please take a day off.\n\nYou've earned it.\n\nGrok 5 is the best AI model in the world now thanks to all of you!\n\n👏",
+   "urls": [],
+   "metrics": {
+    "likes": 526,
+    "reposts": 55,
+    "replies": 39,
+    "quotes": 1
+   },
+   "ref": {
+    "id": "2139208703857586539",
+    "author_id": "985243593538338816",
+    "username": "Teslaconomics",
+    "name": "Teslaconomics",
+    "created_at": "2027-01-02T03:54:34.000Z",
+    "conversation_id": "2139208703857586539"
+   }
+  },
+  {
+   "id": "2139336578526814455",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:22:41.000Z",
+   "lang": "en",
+   "conversation_id": "2139336578526814455",
+   "url": "https://x.com/elonmusk/status/2139336578526814455",
+   "kind": "repost",
+   "text": "Grok 3 mini to Grok 5\n\nPelican on a bicycle to pelican on a bike\n\nThe jump from Grok 4.7 to Grok 5 is insane in everything.",
+   "urls": [],
+   "metrics": {
+    "likes": 2951,
+    "reposts": 133,
+    "replies": 98,
+    "quotes": 31
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139078578344009729/vid/avc1/1920x1080/UVLbsrUNp2simQiI.mp4",
+     "poster": "https://pbs.twimg.com/media/Ha-I8FZWcAA-seR.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139078578344009729/vid/avc1/480x270/BXNi1xfQztdsoXe8.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139078578344009729/vid/avc1/640x360/RRwn2lr31U9A-g9a.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139078578344009729/vid/avc1/1280x720/W7RDiqt_gV1o_gOl.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139078578344009729/vid/avc1/1920x1080/UVLbsrUNp2simQiI.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 39853
+    }
+   ],
+   "ref": {
+    "id": "2139078924499878349",
+    "author_id": "1482490355362709507",
+    "username": "BreezeOg1",
+    "name": "BreezeOg",
+    "created_at": "2027-01-01T19:18:52.000Z",
+    "conversation_id": "2139078924499878349"
+   }
+  },
+  {
+   "id": "2139335237004124235",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:17:22.000Z",
+   "lang": "qme",
+   "conversation_id": "2139209795626537445",
+   "url": "https://x.com/elonmusk/status/2139335237004124235",
+   "reply_to": {
+    "id": "2139209795626537445",
+    "username": "growing_daniel"
+   },
+   "kind": "reply",
+   "text": "@growing_daniel 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 1142,
+    "reposts": 35,
+    "replies": 115,
+    "quotes": 7
+   }
+  },
+  {
+   "id": "2139335166283944207",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:17:05.000Z",
+   "lang": "en",
+   "conversation_id": "2139335166283944207",
+   "url": "https://x.com/elonmusk/status/2139335166283944207",
+   "kind": "quote",
+   "text": "Grok 5 achieves #1 position on long, complex coding tasks",
+   "urls": [],
+   "metrics": {
+    "likes": 4960,
+    "reposts": 427,
+    "replies": 725,
+    "quotes": 105
+   },
+   "ref": {
+    "id": "2139216144104063157",
+    "author_id": "1987522215106203648",
+    "username": "imrsinghh",
+    "name": "Suraj R. Singh",
+    "created_at": "2027-01-02T04:24:08.000Z",
+    "text": "SpaceXSI's Grok 5 Beta takes the #1 spot on Abundant's SWE-Marathon v1.2 leaderboard.\n\nAs of January 2, 2027, the benchmark's top five models (Pass@1):\n\n🥇 Grok 5 Beta — 85.0%\n\n🥈 GPT-6.3 Astra — 81.7%\n\n🥉 GPT-6.2 Astra — 80.8%\n\nClaude Fable 5.2 — 73.3%\n\nClaude Opus 5.5 — 72.5%\n\nGrok 5 Beta leads GPT-6.3 Astra by 3.3 percentage points.\n\nThe benchmark focuses on ultra-long software engineering tasks, testing how well models sustain complex coding work over extended runs.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HbAFuz6a8AAVbR9.jpg",
+      "width": 1080,
+      "height": 1376
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HbAFvbEbkAEfAJ2.jpg",
+      "width": 1732,
+      "height": 1773
+     }
+    ],
+    "conversation_id": "2139216144104063157"
+   }
+  },
+  {
+   "id": "2139334736074137967",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:15:22.000Z",
+   "lang": "en",
+   "conversation_id": "2139334736074137967",
+   "url": "https://x.com/elonmusk/status/2139334736074137967",
+   "kind": "repost",
+   "text": "Grok 5 is the most fun I've had with a model in a while. It's also a great coordinator, and feels just like talking to a colleague: clear, concise, writes like I would. Very excited for everyone to work with Grok 5 in @bot.",
+   "urls": [],
+   "metrics": {
+    "likes": 740,
+    "reposts": 64,
+    "replies": 55,
+    "quotes": 6
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139057190186909696/vid/avc1/1920x1080/8pjcrDgO-rzjTI0t.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139057190186909696/img/MoIk_Tzc997u9YXW.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139057190186909696/vid/avc1/480x270/FX2yArc53C1M4Hbs.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139057190186909696/vid/avc1/640x360/IfWBAjO0kfiexG__.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139057190186909696/vid/avc1/1280x720/Gtmmu_RXO2XY0juk.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139057190186909696/vid/avc1/1920x1080/8pjcrDgO-rzjTI0t.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 16600
+    }
+   ],
+   "ref": {
+    "id": "2139058695749476578",
+    "author_id": "1885077883582111747",
+    "username": "kristaletz",
+    "name": "Krista Letz",
+    "created_at": "2027-01-01T17:58:29.000Z",
+    "conversation_id": "2139058695749476578"
+   }
+  },
+  {
+   "id": "2139334493068836881",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:14:24.000Z",
+   "lang": "en",
+   "conversation_id": "2139334493068836881",
+   "url": "https://x.com/elonmusk/status/2139334493068836881",
+   "kind": "repost",
+   "text": "Holy mother of God. You guys are not ready for Grok 5.\nI can tell you right now, this model is something else. Just 40-50 minutes of testing, and I'm already completely blown away.\nBy far the best model for 3D stuff.\n\nElon and team wasn't joking..",
+   "urls": [],
+   "metrics": {
+    "likes": 508,
+    "reposts": 50,
+    "replies": 79,
+    "quotes": 4
+   },
+   "ref": {
+    "id": "2139319565649908055",
+    "author_id": "1618975370488999936",
+    "username": "ai_for_success",
+    "name": "AshutoshShrivastava",
+    "created_at": "2027-01-02T11:15:05.000Z",
+    "conversation_id": "2139319565649908055",
+    "quote": {
+     "id": "2139301984952103368",
+     "author_id": "1618975370488999936",
+     "username": "ai_for_success",
+     "name": "AshutoshShrivastava",
+     "created_at": "2027-01-02T10:05:14.000Z",
+     "text": "Got Grok-5  beta access 🔥",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HbBTo34aAAA6aWu.jpg",
+       "width": 2128,
+       "height": 1752
+      }
+     ],
+     "conversation_id": "2139301984952103368"
+    }
+   }
+  },
+  {
+   "id": "2139334413955764672",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:14:05.000Z",
+   "lang": "en",
+   "conversation_id": "2139334413955764672",
+   "url": "https://x.com/elonmusk/status/2139334413955764672",
+   "kind": "repost",
+   "text": "holy shit grok 5 one shotted this AAA level John Wick style shooting game\n\n11 hours of work\n\nCasino heist",
+   "urls": [],
+   "metrics": {
+    "likes": 443,
+    "reposts": 49,
+    "replies": 57,
+    "quotes": 10
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139187107675717632/vid/avc1/1920x1080/xDDVQDuxrm8HoEZF.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139187107675717632/img/eVDFv3DOLsBJmKC3.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139187107675717632/vid/avc1/480x270/4EMhpQbhyXQX9GA8.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139187107675717632/vid/avc1/640x360/wo1h19ZkdAjaVa0T.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139187107675717632/vid/avc1/1280x720/Rxjc7yQyqKpKgStP.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139187107675717632/vid/avc1/1920x1080/xDDVQDuxrm8HoEZF.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 46000
+    }
+   ],
+   "ref": {
+    "id": "2139219772239925329",
+    "author_id": "2130740550022434816",
+    "username": "ektelligence",
+    "name": "Ekta",
+    "created_at": "2027-01-02T04:38:33.000Z",
+    "conversation_id": "2139219772239925329"
+   }
+  },
+  {
+   "id": "2139334244245848290",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:13:25.000Z",
+   "lang": "en",
+   "conversation_id": "2139334244245848290",
+   "url": "https://x.com/elonmusk/status/2139334244245848290",
+   "kind": "repost",
+   "text": "I just boarded another flight that Grok Bot booked for me and you have no idea how much easier it’s made traveling. I honestly can’t imagine going back to booking flights myself\n\nI just tell it where I want to go and it picks the best flight for me. I say “Okay, book it” and it handles everything else on its own very well\n\nI’ve been using Grok Bot so much and it’s insane how much mental space it’s freed up for me. I never realized how many little things I had to keep track of until I didn’t have to anymore",
+   "urls": [],
+   "metrics": {
+    "likes": 441,
+    "reposts": 62,
+    "replies": 48,
+    "quotes": 6
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HbAjvBiagAAC9Ij.jpg",
+     "width": 1536,
+     "height": 2048
+    }
+   ],
+   "ref": {
+    "id": "2139249127326376210",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2027-01-02T06:35:11.000Z",
+    "conversation_id": "2139249127326376210"
+   }
+  },
+  {
+   "id": "2139334162373054928",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:13:05.000Z",
+   "lang": "en",
+   "conversation_id": "2139334162373054928",
+   "url": "https://x.com/elonmusk/status/2139334162373054928",
+   "kind": "repost",
+   "text": "The wait is over, I started testing Grok 5\n\nWithin the first 10m I can tell this thing is at another level, simply wow! 🤯",
+   "urls": [],
+   "metrics": {
+    "likes": 308,
+    "reposts": 28,
+    "replies": 20,
+    "quotes": 1
+   },
+   "ref": {
+    "id": "2139237385938292751",
+    "author_id": "55057853",
+    "username": "Daniel_Farinax",
+    "name": "Dan",
+    "created_at": "2027-01-02T05:48:32.000Z",
+    "conversation_id": "2139237385938292751",
+    "quote": {
+     "id": "2139011297341809116",
+     "author_id": "55057853",
+     "username": "Daniel_Farinax",
+     "name": "Dan",
+     "created_at": "2027-01-01T14:50:08.000Z",
+     "text": "Still waiting for Beta access.  https://twitter.com/i/status/2138880563255955483",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha73BQsasAAuqpo.jpg",
+       "width": 912,
+       "height": 566
+      }
+     ],
+     "conversation_id": "2139011297341809116"
+    }
+   }
+  },
+  {
+   "id": "2139334109147107831",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:12:53.000Z",
+   "lang": "en",
+   "conversation_id": "2139334109147107831",
+   "url": "https://x.com/elonmusk/status/2139334109147107831",
+   "kind": "repost",
+   "text": "Grok 5 Is NUTS (watch these insane demos)\n\nTIMESTAMPS:\n\n0:00 Grok 5 Is Insane & Super Intelligence Is Going To Eat Everything\n3:46 Grok 5 Demo Compilation\n18:40 Support",
+   "urls": [],
+   "metrics": {
+    "likes": 439,
+    "reposts": 56,
+    "replies": 32,
+    "quotes": 6
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139196837622108160/vid/avc1/1920x1080/UQZkZCGZyzWJykrw.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139196837622108160/img/m35dpFUKrt_v0eNN.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139196837622108160/vid/avc1/480x270/Tjs55igdEfoh3kJo.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139196837622108160/vid/avc1/640x360/vUacWGRXUbhjIoXE.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139196837622108160/vid/avc1/1280x720/vRYd3Cx_dvFpSCF0.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139196837622108160/vid/avc1/1920x1080/UQZkZCGZyzWJykrw.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 1178766
+    }
+   ],
+   "ref": {
+    "id": "2139213846019711421",
+    "author_id": "31263848",
+    "username": "stevenmarkryan",
+    "name": "stevenmarkryan",
+    "created_at": "2027-01-02T04:15:00.000Z",
+    "conversation_id": "2139213846019711421"
+   }
+  },
+  {
+   "id": "2139333995527860708",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:12:26.000Z",
+   "lang": "en",
+   "conversation_id": "2139258581077918070",
+   "url": "https://x.com/elonmusk/status/2139333995527860708",
+   "reply_to": {
+    "id": "2139258581077918070"
+   },
+   "kind": "reply",
+   "text": "@elliotarledge Grok 5 will improve if you push it further",
+   "urls": [],
+   "metrics": {
+    "likes": 1071,
+    "reposts": 53,
+    "replies": 110,
+    "quotes": 14
+   }
+  },
+  {
+   "id": "2139333444660269474",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:10:14.000Z",
+   "lang": "en",
+   "conversation_id": "2139333444660269474",
+   "url": "https://x.com/elonmusk/status/2139333444660269474",
+   "kind": "repost",
+   "text": "Grok 5 Beta (High, 500k):\n\n- better at 3D/Blender work than any of the other models. it’s not even close.\n\n- understands my intent better. I can describe a vague idea and it’ll produce something very close to what I had in mind\n\n- instruction-following is good when I’m specific about what I want, and it remembers them better even several compactions later\n\n- has been good at coming up with creative solutions. I was surprised how it even described alternatives that it didn’t do — it was preemptively answering follow-ups I was about to ask it!\n\n- keeps working independently for a lot longer than other models. on the flip side, that also means it sometimes gets carried away doing things I didn’t want it to do\n\n- thinking traces are concise and actually comprehensible, so following along what it’s doing isn’t too difficult\n\n- doesn’t keep perpetually flagging problems (nits) on repeated code reviews\n\n- not as happy as Neon, seems neutral mostly\n\noverall, feels like the best agent for work right now. switching over as my primary!",
+   "urls": [],
+   "metrics": {
+    "likes": 300,
+    "reposts": 31,
+    "replies": 12,
+    "quotes": 4
+   },
+   "ref": {
+    "id": "2139243498884780189",
+    "author_id": "1060438293202984960",
+    "username": "shanzid01",
+    "name": "shanzid01",
+    "created_at": "2027-01-02T06:12:50.000Z",
+    "conversation_id": "2139243498884780189"
+   }
+  },
+  {
+   "id": "2139333358102667329",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:09:54.000Z",
+   "lang": "en",
+   "conversation_id": "2139333358102667329",
+   "url": "https://x.com/elonmusk/status/2139333358102667329",
+   "kind": "repost",
+   "text": "Watching Grok 5 smoothly tackle RoboDojo tasks in simulation. As someone who used to work on physical AI, I'm genuinely impressed by how well it generalizes.",
+   "urls": [],
+   "metrics": {
+    "likes": 230,
+    "reposts": 32,
+    "replies": 21,
+    "quotes": 3
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139153475585933312/vid/avc1/1600x900/vhC6JsuUSsbArjnF.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139153475585933312/img/bz-yXf8WI9PJqxQA.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139153475585933312/vid/avc1/480x270/yr06ifdEE2DC5bZB.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139153475585933312/vid/avc1/640x360/3rEILo4UPXJJpRue.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139153475585933312/vid/avc1/1280x720/q-4LU1kpkDparYOT.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139153475585933312/vid/avc1/1600x900/vhC6JsuUSsbArjnF.mp4",
+       "w": 1600,
+       "h": 900,
+       "br": 10368000
+      }
+     ],
+     "width": 1600,
+     "height": 900,
+     "duration_ms": 49360
+    }
+   ],
+   "ref": {
+    "id": "2139154465986863484",
+    "author_id": "1401365016289423360",
+    "username": "Alex78021751",
+    "name": "Alex Sun",
+    "created_at": "2027-01-02T00:19:02.000Z",
+    "conversation_id": "2139154465986863484"
+   }
+  },
+  {
+   "id": "2139333274090852684",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:09:34.000Z",
+   "lang": "en",
+   "conversation_id": "2139333274090852684",
+   "url": "https://x.com/elonmusk/status/2139333274090852684",
+   "kind": "repost",
+   "text": "Grok 5 is #1 on FrontierRSI , i thought it was just a hype\n\nSo i give it a try , asked it to make handwriting diffusion model 93 times faster and now it joins letters like a real hand\n\nPrompt : run and find a way that can make it 10 times efficient , faster and more correct , do not be lazy\n\nand it delivered it like wtf is this magic @spacexai  🤯\n\n> copy a style in 1.1ms < 1,252 times faster >\n> 1 line of text in 3ms < 93 times faster >\n> full page in 35ms < 100 times faster >\n> 347 pages vs 4 pages in the same 4.4 seconds\n> 14 times less math for every letter\n> 2 times closer to real handwriting\n> and still smaller , 3,736 bytes vs 3,746\n\nvideo is made by higgsfield",
+   "urls": [],
+   "metrics": {
+    "likes": 468,
+    "reposts": 39,
+    "replies": 37,
+    "quotes": 5
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139288905338048512/vid/avc1/1920x1080/DWO9K6wMQdTd3yz_.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139288905338048512/img/RUjWa8i4aT0s7127.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139288905338048512/vid/avc1/480x270/cv2svPVYV3yAXtT_.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139288905338048512/vid/avc1/640x360/TiZcWySbjprst2tQ.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139288905338048512/vid/avc1/1280x720/YnIPqEzejV8WWOxl.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139288905338048512/vid/avc1/1920x1080/DWO9K6wMQdTd3yz_.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 46400
+    }
+   ],
+   "ref": {
+    "id": "2139291901844967928",
+    "author_id": "1870923516675289088",
+    "username": "chetaslua",
+    "name": "Chetaslua",
+    "created_at": "2027-01-02T09:25:10.000Z",
+    "conversation_id": "2139291901844967928",
+    "quote": {
+     "id": "2138704741899387117",
+     "author_id": "2068831819995516928",
+     "username": "shaunik_m",
+     "name": "Shaunik Musukula",
+     "created_at": "2026-12-31T18:32:00.000Z",
+     "text": "we built an entire handwriting diffusion model in only 3.7 KB\n\nit writes every letter and digit, and can match your style from a single character",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2138581911002054656/vid/avc1/1080x1080/kIH2GaFKV-lBgcPv.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2138581911002054656/img/QRTycd0Bz9itI_wk.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2138581911002054656/vid/avc1/320x320/zKq_9NG8UlAiWnaQ.mp4",
+         "w": 320,
+         "h": 320,
+         "br": 432000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2138581911002054656/vid/avc1/540x540/Tjhfrs1mmiHnRZmX.mp4",
+         "w": 540,
+         "h": 540,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2138581911002054656/vid/avc1/720x720/G3ryi-RAZYVhpPuH.mp4",
+         "w": 720,
+         "h": 720,
+         "br": 1280000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2138581911002054656/vid/avc1/1080x1080/kIH2GaFKV-lBgcPv.mp4",
+         "w": 1080,
+         "h": 1080,
+         "br": 8768000
+        }
+       ],
+       "width": 1080,
+       "height": 1080,
+       "duration_ms": 41000
+      }
+     ],
+     "conversation_id": "2138704741899387117"
+    }
+   }
+  },
+  {
+   "id": "2139333065373897122",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:08:44.000Z",
+   "lang": "qme",
+   "conversation_id": "2139256902819385363",
+   "url": "https://x.com/elonmusk/status/2139333065373897122",
+   "reply_to": {
+    "id": "2139256902819385363",
+    "username": "cb_doge"
+   },
+   "kind": "reply",
+   "text": "@cb_doge 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 1200,
+    "reposts": 58,
+    "replies": 126,
+    "quotes": 7
+   }
+  },
+  {
+   "id": "2139332990526455967",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:08:26.000Z",
+   "lang": "en",
+   "conversation_id": "2139332990526455967",
+   "url": "https://x.com/elonmusk/status/2139332990526455967",
+   "kind": "repost",
+   "text": "The streamers are impressed with Grok 5\n\n“I’m not gonna lie I’m kind of tripping out, this is insane, a lot of this shit I didn’t expect to get made properly”\n\n- @summit1g",
+   "urls": [],
+   "metrics": {
+    "likes": 262,
+    "reposts": 34,
+    "replies": 17,
+    "quotes": 3
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139229879002337280/vid/avc1/2560x1440/sc2q7mijfVk1SXbD.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139229879002337280/img/plJOQ5iSKwKTBQKW.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139229879002337280/vid/avc1/480x270/uKmJm3HkKc-InOgS.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139229879002337280/vid/avc1/640x360/J07w3h4OPOSzNfuY.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139229879002337280/vid/avc1/1280x720/ns4brZsKtmNwgnFi.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139229879002337280/vid/avc1/2560x1440/sc2q7mijfVk1SXbD.mp4",
+       "w": 2560,
+       "h": 1440,
+       "br": 10368000
+      }
+     ],
+     "width": 2560,
+     "height": 1440,
+     "duration_ms": 23680
+    }
+   ],
+   "ref": {
+    "id": "2139229945587241339",
+    "author_id": "2990389368",
+    "username": "TenaciousTek",
+    "name": "Tenacious",
+    "created_at": "2027-01-02T05:18:58.000Z",
+    "conversation_id": "2139229945587241339"
+   }
+  },
+  {
+   "id": "2139332671519989864",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:07:10.000Z",
+   "lang": "en",
+   "conversation_id": "2139332671519989864",
+   "url": "https://x.com/elonmusk/status/2139332671519989864",
+   "kind": "repost",
+   "text": "I just made a quick Cybercab game from scratch with Grok 5 where you can drive around downtown Austin.\n\nGrok 5 is the best model I've ever used for game creation. This was made with a single prompt. It has dynamic weather, pedestrians walking, destinations, self-driving, different camera views, etc. Very impressed so far.",
+   "urls": [],
+   "metrics": {
+    "likes": 2679,
+    "reposts": 186,
+    "replies": 200,
+    "quotes": 33
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139245303861506048/vid/avc1/3098x1706/eq7-DHs0OE9bwARm.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139245303861506048/img/nEAgBYTe0xKewxH4.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139245303861506048/vid/avc1/490x270/MJbR6tKNRxxHDf9b.mp4",
+       "w": 490,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139245303861506048/vid/avc1/652x360/cz3M3Z0Et2r9jVfO.mp4",
+       "w": 652,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139245303861506048/vid/avc1/1306x720/ZsKLCDqyPM36w4G9.mp4",
+       "w": 1306,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139245303861506048/vid/avc1/1960x1080/sz3MR_dVH1ugNL-5.mp4",
+       "w": 1960,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139245303861506048/vid/avc1/3098x1706/eq7-DHs0OE9bwARm.mp4",
+       "w": 3098,
+       "h": 1706,
+       "br": 25128000
+      }
+     ],
+     "width": 3098,
+     "height": 1706,
+     "duration_ms": 118865
+    }
+   ],
+   "ref": {
+    "id": "2139246857159077971",
+    "author_id": "243013409",
+    "username": "SawyerMerritt",
+    "name": "Sawyer Merritt",
+    "created_at": "2027-01-02T06:26:10.000Z",
+    "conversation_id": "2139246857159077971"
+   }
+  },
+  {
+   "id": "2139332268782981170",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:05:34.000Z",
+   "lang": "en",
+   "conversation_id": "2139332268782981170",
+   "url": "https://x.com/elonmusk/status/2139332268782981170",
+   "kind": "repost",
+   "text": "I know it sounds too good to be true,\n\nbut everything you read about Grok 5 is true.\n\nIt is really that good, from coding, 3D game etc.\n\nThe greatest model ever, Grok 5, took 18 days to train\n\nDo you understand how crazy that is?\n\nWelcome to the singularity.",
+   "urls": [],
+   "metrics": {
+    "likes": 399,
+    "reposts": 45,
+    "replies": 44,
+    "quotes": 4
+   },
+   "ref": {
+    "id": "2139263057503371373",
+    "author_id": "1582956433288544256",
+    "username": "JamesMalsawm",
+    "name": "James Malsawm",
+    "created_at": "2027-01-02T07:30:33.000Z",
+    "conversation_id": "2139263057503371373"
+   }
+  },
+  {
+   "id": "2139332033231175962",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:04:38.000Z",
+   "lang": "tr",
+   "conversation_id": "2139332033231175962",
+   "url": "https://x.com/elonmusk/status/2139332033231175962",
+   "kind": "repost",
+   "text": "After a sleepless night, Grok 5 demo is here! 🚐\n\nMeet Dolmuşçu, a real life multitasking game. Drive the hyper-real Beşiktaş–Taksim route, collect fares, give change, take calls and keep your passengers happy!\n\nRain, sunlight, real shop signs, real voices. All in browser.\n\nSoon.",
+   "urls": [],
+   "metrics": {
+    "likes": 917,
+    "reposts": 52,
+    "replies": 101,
+    "quotes": 20
+   },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139282802721906688/vid/avc1/1920x1080/JTLudn5dyTenBndA.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139282802721906688/img/I8npTkk4EppWCUQG.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139282802721906688/vid/avc1/480x270/J6xqBMBsEltb1EU8.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139282802721906688/vid/avc1/640x360/TRP6cj4cLrm9kIIz.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139282802721906688/vid/avc1/1280x720/Y4QT1sWNU1so8nKa.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139282802721906688/vid/avc1/1920x1080/JTLudn5dyTenBndA.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 130600
+    }
+   ],
+   "ref": {
+    "id": "2139283720272069023",
+    "author_id": "229021888",
+    "username": "fkadev",
+    "name": "fatih kadir akın",
+    "created_at": "2027-01-02T08:52:39.000Z",
+    "conversation_id": "2139283720272069023"
+   }
+  },
+  {
+   "id": "2139331858739638337",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:03:56.000Z",
+   "lang": "en",
+   "conversation_id": "2139331858739638337",
+   "url": "https://x.com/elonmusk/status/2139331858739638337",
+   "kind": "repost",
+   "text": "Grok 5 is a beast. Been using it all day. Exceptional model all around. Huge congrats to everyone involved. Just ungodly execution.",
+   "urls": [],
+   "metrics": {
+    "likes": 968,
+    "reposts": 56,
+    "replies": 59,
+    "quotes": 10
+   },
+   "ref": {
+    "id": "2139245413928718627",
+    "author_id": "16591288",
+    "username": "martin_casado",
+    "name": "martin_casado",
+    "created_at": "2027-01-02T06:20:26.000Z",
+    "conversation_id": "2139245413928718627"
+   }
+  },
+  {
+   "id": "2139331627939516816",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:03:01.000Z",
+   "lang": "en",
+   "conversation_id": "2139331627939516816",
+   "url": "https://x.com/elonmusk/status/2139331627939516816",
+   "kind": "quote",
+   "text": "Grok 5",
+   "urls": [],
+   "metrics": {
+    "likes": 1838,
+    "reposts": 222,
+    "replies": 385,
+    "quotes": 31
+   },
+   "ref": {
+    "id": "2139209470270165342",
+    "author_id": "1650509966388731904",
+    "username": "anabology",
+    "name": "anabology",
+    "created_at": "2027-01-02T03:57:36.000Z",
+    "text": "Gameplay from the bullet hell FPV drone simulator I've been building with Grok 5 Beta\n\nThread gaps to repair, shoot enemies to win\n\nThe game runs fully in the browser",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2139209333669781504/vid/avc1/3024x1894/UTKDptwvAV8j4Fmw.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2139209333669781504/img/M8okKx_EbIOnojMq.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2139209333669781504/vid/avc1/430x270/CEwY5t9bSUZou_Qc.mp4",
+        "w": 430,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139209333669781504/vid/avc1/574x360/MkwhEGeRtI8tKAoy.mp4",
+        "w": 574,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139209333669781504/vid/avc1/1148x720/LH9CbD7qwNYdR1Cj.mp4",
+        "w": 1148,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139209333669781504/vid/avc1/1724x1080/agqUeMwhALuDfi6r.mp4",
+        "w": 1724,
+        "h": 1080,
+        "br": 10368000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139209333669781504/vid/avc1/3024x1894/UTKDptwvAV8j4Fmw.mp4",
+        "w": 3024,
+        "h": 1894,
+        "br": 25128000
+       }
+      ],
+      "width": 3024,
+      "height": 1894,
+      "duration_ms": 57795
+     }
+    ],
+    "conversation_id": "2139209470270165342"
+   }
+  },
+  {
+   "id": "2139331254957081061",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:01:32.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139331254957081061",
+   "kind": "repost",
+   "text": "a score of 150 = full RSI according on the frontier RSI benchmark.\n\nwhich means grok 5 is ~55% there.\n\nbuckle up, 2027 is going to be insane.",
+   "urls": [],
+   "metrics": {
+    "likes": 303,
+    "reposts": 44,
+    "replies": 21,
+    "quotes": 3
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha-VK4ybUAAJdyB.jpg",
+     "width": 948,
+     "height": 1502
+    }
+   ],
+   "ref": {
+    "id": "2139272355650396178",
+    "author_id": "1317327383628705793",
+    "username": "ArthurMacwaters",
+    "name": "Arthur MacWaters",
+    "created_at": "2027-01-02T08:07:30.000Z",
+    "conversation_id": "2139272355650396178",
+    "quote": {
+     "id": "2139073646089891878",
+     "author_id": "1087640384975577089",
+     "username": "ns123abc",
+     "name": "NIK",
+     "created_at": "2027-01-01T18:57:53.000Z",
+     "text": "Grok 5 is over halfway to RSI according to https://frontier-rsi.org\n\nWe are in a fast take off",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha-DRc2WEAERU64.jpg",
+       "width": 1200,
+       "height": 1000
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha-DRc5WcAA5ZbB.jpg",
+       "width": 1318,
+       "height": 2048
+      }
+     ],
+     "conversation_id": "2139073646089891878"
+    }
+   }
+  },
+  {
+   "id": "2139331187521032216",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:01:16.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139331187521032216",
+   "kind": "repost",
+   "text": "Grok 5 is CRAZY 🤯\n\nI asked Grok 5 to port my FULL game that I have been working on for almost 2 weeks from Unity 6.7 to Unreal Engine 5.9, and it did it in just 4 hours, no extra instruction, one shot, and the port plays PERFECT!\n\nI never thought I'll say this but I think Grok 5 GA will be the BEST model in the world.\n\n@elonmusk @poteto and the whole SpaceXSI team, you guys COOKED with this.\n\nAlso the transition was edited by Grok as well.",
+   "urls": [],
+   "metrics": {
+    "likes": 405,
+    "reposts": 42,
+    "replies": 44,
+    "quotes": 1
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139304451471282176/vid/avc1/2560x1440/nuXhwsE9JFBfkEEB.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139304451471282176/img/W0hgJgBIM68Hhkmn.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139304451471282176/vid/avc1/480x270/loDSt2iRcKZiRyGH.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139304451471282176/vid/avc1/640x360/sissmtLYkiFdfwyZ.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139304451471282176/vid/avc1/1280x720/Ru7v34yukMD5pxdW.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139304451471282176/vid/avc1/2560x1440/nuXhwsE9JFBfkEEB.mp4",
+       "w": 2560,
+       "h": 1440,
+       "br": 10368000
+      }
+     ],
+     "width": 2560,
+     "height": 1440,
+     "duration_ms": 103444
+    }
+   ],
+   "ref": {
+    "id": "2139305901282730259",
+    "author_id": "2113726675175489536",
+    "username": "camperaigg",
+    "name": "camper 🦎🎣",
+    "created_at": "2027-01-02T10:20:47.000Z",
+    "conversation_id": "2139305901282730259"
+   }
+  },
+  {
+   "id": "2139331027252515051",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:00:38.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139331027252515051",
+   "kind": "repost",
+   "text": "Every mayor who tells you crime is complicated owes you an apology.\n\nIn 2015, El Salvador had the highest murder rate in the world.\n\nIt was 22 times America's.\n\nBy 2023, El Salvador's murder rate was lower than America's.\n\nEl Salvador did it in eight years.",
+   "urls": [],
+   "metrics": {
+    "likes": 1008,
+    "reposts": 214,
+    "replies": 38,
+    "quotes": 9
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha9GcRaXUAA7Ekc.jpg",
+     "width": 3000,
+     "height": 3700
+    }
+   ],
+   "ref": {
+    "id": "2139005817039077423",
+    "author_id": "1038726722",
+    "username": "kevinnbass",
+    "name": "Kevin Bass",
+    "created_at": "2027-01-01T14:28:22.000Z",
+    "conversation_id": "2139005817039077423",
+    "quote": {
+     "id": "2138350546033557758",
+     "author_id": "20736511",
+     "username": "nayibbukele",
+     "name": "Nayib Bukele",
+     "created_at": "2026-12-30T19:04:33.000Z",
+     "text": "El 99% de la gente quiere vivir en libertad, quiere vivir con seguridad, quiere que sus familias estén a salvo y prosperen.",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2138350440509018113/vid/avc1/1080x1920/4wrf6VU8pttZ7Q58.mp4",
+       "poster": "https://pbs.twimg.com/media/HazzqzDWwAAAcVF.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2138350440509018113/vid/avc1/320x568/rG91XtY0zS8Aij-7.mp4",
+         "w": 320,
+         "h": 568,
+         "br": 632000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2138350440509018113/vid/avc1/480x852/A4wNuXcZkUUbqPQy.mp4",
+         "w": 480,
+         "h": 852,
+         "br": 950000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2138350440509018113/vid/avc1/720x1280/Qelr28RmSSDieTv3.mp4",
+         "w": 720,
+         "h": 1280,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2138350440509018113/vid/avc1/1080x1920/4wrf6VU8pttZ7Q58.mp4",
+         "w": 1080,
+         "h": 1920,
+         "br": 10368000
+        }
+       ],
+       "width": 1080,
+       "height": 1920,
+       "duration_ms": 152133
+      }
+     ],
+     "conversation_id": "2138350546033557758"
+    }
+   }
+  },
+  {
+   "id": "2139330979089223772",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:00:26.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139330979089223772",
+   "kind": "repost",
+   "text": "This is easily the craziest Grok 5 demo I’ve made/seen.\n\nAnd it took just two prompts.\n\nThe more I play with this model, the more I think that it’s not just in the same league as the others, it’s dramatically, dramatically better.",
+   "urls": [],
+   "metrics": {
+    "likes": 404,
+    "reposts": 37,
+    "replies": 48,
+    "quotes": 5
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139243545215037929",
+    "author_id": "1194889317388374016",
+    "username": "mattshumer_",
+    "name": "Matt Shumer",
+    "created_at": "2027-01-02T06:13:01.000Z",
+    "conversation_id": "2139243545215037929",
+    "quote": {
+     "id": "2139241920048058639",
+     "author_id": "1194889317388374016",
+     "username": "mattshumer_",
+     "name": "Matt Shumer",
+     "created_at": "2027-01-02T06:06:33.000Z",
+     "text": "HOLY F*CK.\n\nGrok 5 built a game console in the browser from scratch, simulated all the way from ELECTRONS to logic gates to a CPU/GPU.\n\nAnd it runs a cinematic military shooter as real MACHINE CODE.\n\nPlay it: https://computer.somethingbig.ai",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/1920x1080/tEuOx3bykcKnBUih.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2139241304416555008/img/uvTDkLZwTrOkRO1A.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/480x270/72tP40czBvEcbBbI.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/640x360/3xjD1RD5wrsN4Jou.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/1280x720/ts0oK0NOkOKfW3La.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/1920x1080/tEuOx3bykcKnBUih.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        }
+       ],
+       "width": 1920,
+       "height": 1080,
+       "duration_ms": 34500
+      }
+     ],
+     "conversation_id": "2139241920048058639"
+    }
+   }
+  },
+  {
+   "id": "2139330887271731278",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T12:00:05.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139330887271731278",
+   "kind": "quote",
+   "text": "Grok 5 https://t.co/MxocPFD7n7",
+   "urls": [],
+   "metrics": {
+    "likes": 1179,
+    "reposts": 138,
+    "replies": 273,
+    "quotes": 35
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139162248459284871",
+    "author_id": "73105934",
+    "username": "skirano",
+    "name": "Pietro Schirano",
+    "created_at": "2027-01-02T00:49:58.000Z",
+    "text": "You can now play the game here.\nhttps://neon-drift-2055.pages.dev\n\nOn mobile, the graphics are tuned down. On desktop, you will get access to Ultra quality.",
+    "conversation_id": "2139162248459284871",
+    "quote": {
+     "id": "2139062346857242663",
+     "author_id": "73105934",
+     "username": "skirano",
+     "name": "Pietro Schirano",
+     "created_at": "2027-01-01T18:13:00.000Z",
+     "text": "Grok 5 is insane. In just a couple hours, it made this incredible cyberpunk game.\nIt created everything from scratch, from the 3D elements to the lively city and the music.\n\nIt's definitely the best model we have for physics.",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/1920x1080/dHEq9hJsHi155q74.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2139062059958468608/img/GXsWOYS3G0E-HcIN.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/480x270/2kcSxXHCL4cU3phq.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/640x360/x0pYxfRAkJ7wqh1m.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/1280x720/8g-9UzAUv26Oj3wU.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/1920x1080/dHEq9hJsHi155q74.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        }
+       ],
+       "width": 1920,
+       "height": 1080,
+       "duration_ms": 69266
+      }
+     ],
+     "conversation_id": "2139062346857242663"
+    }
+   }
+  },
+  {
+   "id": "2139330748486177215",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T11:59:31.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139330748486177215",
+   "kind": "quote",
+   "text": "Grok 5 takes things to a new level https://t.co/lJG7Tgrqyw",
+   "urls": [],
+   "metrics": {
+    "likes": 2015,
+    "reposts": 221,
+    "replies": 412,
+    "quotes": 48
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139267321525072370",
+    "author_id": "1691669297637277696",
+    "username": "RayFernando1337",
+    "name": "Ray Fernando",
+    "created_at": "2027-01-02T07:47:29.000Z",
+    "text": "Grok 5 HOLY MEGA SWARM!! This model is THE BEST! Insane at understanding building software, video and audio. 175 agents split up like a game studio and worked in parallel for Art, World, Heros, Motion, Gameplay, Cinematics, Sound, Engine. This ran for 5 hours today on my livestream.\n\nFor combat, the agents found karate videos online. Nvidia Gem-X caputred 3D motion from over 600 candidate moments from 11.6 mins of video. Only 22 moves survived. Kicks were the weak spot so 3 pose detectors (Gem-X, RTMW, NLF) voted on each and code straightened the supporting leg. I had a swarm do 1,354 takes which then distilled down to 13 that made the final cut.\n\nWe then used the same capture pipeline to go after viral dances. Including Bay Area dances like The Smeeze, Go Dumb, Thizz Dance, and Turf Glide.\n\nThe opening film also inluded storyboards, block pre-viz with C code, and then a model shootout.\n\nAll togheter I've unleashed 43k lines of code and all ran in on Grok Cloud (+GPUS).\n\nI've just got started with this concept of the game and will continue to build it out! The next post will go into more details of the game play and how it was made and the details of the swarm for those wanting to learn.\n\nCheers to the SpaceXSI team the the incredible work with this model.",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2139263736988958720/vid/avc1/1920x1080/pCLrWBiwDWPA-e2V.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2139263736988958720/img/xCuxb3FhBQqBWuGE.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2139263736988958720/vid/avc1/480x270/Z8wKKYRgZSR9EO-h.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139263736988958720/vid/avc1/640x360/xb_N06i8xkZXD7sc.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139263736988958720/vid/avc1/1280x720/N19xMvT8khTzlfEB.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139263736988958720/vid/avc1/1920x1080/pCLrWBiwDWPA-e2V.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 107816
+     }
+    ],
+    "conversation_id": "2139267321525072370"
+   }
+  },
+  {
+   "id": "2139330251570426131",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T11:57:33.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139330251570426131",
+   "kind": "repost",
+   "text": "The SpaceXAI team cooked with Grok 5. The best model for game creation all around.\n\nWe have hundreds of thousands of creators at Astrocade building games with us, and I'm sure they'll be excited to get their hands on it.",
+   "urls": [],
+   "metrics": {
+    "likes": 346,
+    "reposts": 47,
+    "replies": 34,
+    "quotes": 4
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139256355919978662",
+    "author_id": "358695512",
+    "username": "amirabs",
+    "name": "Amir Sadeghian",
+    "created_at": "2027-01-02T07:03:55.000Z",
+    "conversation_id": "2139256355919978662"
+   }
+  },
+  {
+   "id": "2139330148469969061",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T11:57:08.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139330148469969061",
+   "kind": "repost",
+   "text": "The game I had Grok 5 build is genuinely one of the best games I’ve played in years.\n\nI love the gaming industry, but I think people are severely underestimating what’s about to happen to it.\n\nWe’re at a point where a team of three or four people can compete with studios that would employ thousands of developers. In some cases, a single individual.\n\nYou can have absolutely zero understanding of computer graphics, physics, memory management or networking and still build an incredibly sophisticated video game.\n\nYour ability to articulate what you want and your understanding of what makes a game fun are significantly more valuable.\n\nThere are people reading this who have spent the last decade thinking about a game they wish somebody would make.\n\nYou could be playtesting it this weekend.\n\nI genuinely never thought I’d live to see this.",
+   "urls": [],
+   "metrics": {
+    "likes": 826,
+    "reposts": 84,
+    "replies": 115,
+    "quotes": 16
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139251020836295097",
+    "author_id": "1587601034339561472",
+    "username": "tetsuoai",
+    "name": "tetsuo",
+    "created_at": "2027-01-02T06:42:43.000Z",
+    "conversation_id": "2139251020836295097"
+   }
+  },
+  {
+   "id": "2139330002931822659",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T11:56:34.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139330002931822659",
+   "kind": "repost",
+   "text": "More performance optimization for mobile users, including 120hz screen support.\n\nGame: https://sanctuary-fan-arpg.vercel.app/",
+   "urls": [
+    "https://sanctuary-fan-arpg.vercel.app/"
+   ],
+   "metrics": {
+    "likes": 312,
+    "reposts": 35,
+    "replies": 36,
+    "quotes": 4
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HbBEpO0XIAAUUgf.png",
+     "width": 730,
+     "height": 854
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HbBEjyuWkAAytdG.png",
+     "width": 734,
+     "height": 738
+    }
+   ],
+   "ref": {
+    "id": "2139285539148780009",
+    "author_id": "1577705091737432070",
+    "username": "yunta_tsai",
+    "name": "Yun-Ta Tsai",
+    "created_at": "2027-01-02T08:59:53.000Z",
+    "conversation_id": "2139285539148780009",
+    "quote": {
+     "id": "2139259381237834036",
+     "author_id": "1577705091737432070",
+     "username": "yunta_tsai",
+     "name": "Yun-Ta Tsai",
+     "created_at": "2027-01-02T07:15:56.000Z",
+     "text": "Less than 24 hours after release, players have already logged 400 hours.\n\nNow Grok 5 is in a self-improvement loop. You play, it learns, it ships an update, and the cycle repeats.\n\nThe game itself is the RSI loop.\n\nKeep playing: https://sanctuary-fan-arpg.vercel.app/  https://twitter.com/i/status/2139236284111692123",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2139257445478277120/vid/avc1/1920x1080/L_s0kQrNL9A9cVnx.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2139257445478277120/img/vjECEjeoRYc_HQDU.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2139257445478277120/vid/avc1/480x270/HbNCDE7b4OehsBrP.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139257445478277120/vid/avc1/640x360/WtAI-7h2sq5TqIeY.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139257445478277120/vid/avc1/1280x720/7NEeAGBoOnXZ8ag1.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2139257445478277120/vid/avc1/1920x1080/L_s0kQrNL9A9cVnx.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        }
+       ],
+       "width": 1920,
+       "height": 1080,
+       "duration_ms": 69000
+      }
+     ],
+     "conversation_id": "2139259381237834036"
+    }
+   }
+  },
+  {
+   "id": "2139329913559584854",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T11:56:12.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139329913559584854",
+   "kind": "repost",
+   "text": "i used grok 5 to polish the holographic in-game UI i made for my blade runner inspired game.\n\nhttp://blade-runner-legacy.vercel.app\n\nspending the time to design the transition from the mini-map on your arm to the full scale map was so fun ngl.\n\nthis is still quite early in its creation so gonna be unstable on your pc or mac so be warned!",
+   "urls": [
+    "http://blade-runner-legacy.vercel.app"
+   ],
+   "metrics": {
+    "likes": 942,
+    "reposts": 83,
+    "replies": 76,
+    "quotes": 10
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139235422513569792/vid/avc1/3840x2160/XU9q9wDLO-qSCIb9.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139235422513569792/img/tw-OpV9UdFEouCJl.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139235422513569792/vid/avc1/480x270/3y4JZ1mxddBwfnKJ.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139235422513569792/vid/avc1/640x360/CeXSWXXz4mnaD9j0.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139235422513569792/vid/avc1/1280x720/XkMz1NOPoID3YO3L.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139235422513569792/vid/avc1/1920x1080/XM6D35z-i70gV6aJ.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139235422513569792/vid/avc1/3840x2160/XU9q9wDLO-qSCIb9.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 99989
+    }
+   ],
+   "ref": {
+    "id": "2139236155258503221",
+    "author_id": "1066328482043650048",
+    "username": "apekshik",
+    "name": "apek",
+    "created_at": "2027-01-02T05:43:39.000Z",
+    "conversation_id": "2139236155258503221"
+   }
+  },
+  {
+   "id": "2139329705031442482",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T11:55:23.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139329705031442482",
+   "kind": "repost",
+   "text": "Jaw on the floor. Really. Each new TestFlight build has gold I didn’t ask for.\n\nLOOK AT THIS GUIDED BMW BOXER ENGINE TOUR!!\n\n@BMWMotorradUSA are you watching???\n\nWATCH THIS - Grok 5 is INSANE!\n\nDownload the beta and check it out. Your not gonna believe what you see!\n\n🔗https://testflight.apple.com/join/e4Cc1p5H",
+   "urls": [
+    "https://testflight.apple.com/join/e4Cc1p5H"
+   ],
+   "metrics": {
+    "likes": 343,
+    "reposts": 42,
+    "replies": 27,
+    "quotes": 5
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139267100925382656/vid/avc1/2854x2008/15xdy7e7md3zd7Di.mp4",
+     "poster": "https://pbs.twimg.com/media/HbA0GAzWkAAjFFC.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139267100925382656/vid/avc1/382x270/iXw-vH3Z04KLaJeg.mp4",
+       "w": 382,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139267100925382656/vid/avc1/510x360/982IARGn-5IoUxqx.mp4",
+       "w": 510,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139267100925382656/vid/avc1/1022x720/rNjHc_Oe6sGxne3f.mp4",
+       "w": 1022,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139267100925382656/vid/avc1/1534x1080/vtdqJoc4z3wedNe4.mp4",
+       "w": 1534,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139267100925382656/vid/avc1/2854x2008/15xdy7e7md3zd7Di.mp4",
+       "w": 2854,
+       "h": 2008,
+       "br": 25128000
+      }
+     ],
+     "width": 2854,
+     "height": 2008,
+     "duration_ms": 97925
+    }
+   ],
+   "ref": {
+    "id": "2139267479113232542",
+    "author_id": "8475752",
+    "username": "Phil_Holland",
+    "name": "Phil",
+    "created_at": "2027-01-02T07:48:07.000Z",
+    "conversation_id": "2139267479113232542"
+   }
+  },
+  {
+   "id": "2139329470628573371",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T11:54:27.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139329470628573371",
+   "kind": "repost",
+   "text": "Yeah. grok 5... it's over.",
+   "urls": [],
+   "metrics": {
+    "likes": 587,
+    "reposts": 35,
+    "replies": 41,
+    "quotes": 6
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139194910494322689/vid/avc1/2542x1318/ofEBo14Kb2kANSNv.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139194910494322689/img/Fm0vzYQlTvC_RUtV.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139194910494322689/vid/avc1/520x270/IVMh-F4lsm4vvybf.mp4",
+       "w": 520,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139194910494322689/vid/avc1/694x360/zeRnawV7gCHuQGUV.mp4",
+       "w": 694,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139194910494322689/vid/avc1/1388x720/3aFfzTg-q4X526aF.mp4",
+       "w": 1388,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139194910494322689/vid/avc1/2542x1318/ofEBo14Kb2kANSNv.mp4",
+       "w": 2542,
+       "h": 1318,
+       "br": 10368000
+      }
+     ],
+     "width": 2542,
+     "height": 1318,
+     "duration_ms": 109070
+    }
+   ],
+   "ref": {
+    "id": "2139195124122841531",
+    "author_id": "49619078",
+    "username": "NicolaManzini",
+    "name": "Nicola",
+    "created_at": "2027-01-02T03:00:36.000Z",
+    "conversation_id": "2139195124122841531",
+    "quote": {
+     "id": "2139192910826389734",
+     "author_id": "49619078",
+     "username": "NicolaManzini",
+     "name": "Nicola",
+     "created_at": "2027-01-02T02:51:48.000Z",
+     "text": "Grok 5 is going a bit too crazy now.  https://twitter.com/NicolaManzini/status/2139056434151354384",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha_wiELXAAA54dJ.jpg",
+       "width": 1606,
+       "height": 2318
+      }
+     ],
+     "conversation_id": "2139192910826389734"
+    }
+   }
+  },
+  {
+   "id": "2139329415075053972",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T11:54:14.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139329415075053972",
+   "kind": "repost",
+   "text": "Everything you need to know about Grok 5, and why it's the best model on the planet right now:\n\nGrok 5 almost didn't happen. SpaceXSI built a 2.5 trillion parameter Grok 4.8 and threw it away. Then they built a 1.7 trillion version and threw that away too. They ripped out their entire training and serving stack and rebuilt it from scratch in C++. One engineer described the last 4 months as \"tumultuous, filled with pressure,\" with \"5 am nights\" and \"tough meetings.\" He said he cried reading the launch post.\n\nAfter all of that, Grok 5 only started training on December 12. It took 11 days on 220,000 Nvidia GB300s.\n\nThe jump is absurd. Grok 4.7 scored 34 on Artificial Analysis. Grok 5 scores 60. On Terminal-Bench it went from 25.3% to 67.7%. On FrontierSWE, from 29.5% to 71.9%. On Humanity's Last Exam Diamond, from 23.2% to 60.2%. On real Tesla engineering problems it hits 85.3%, higher than every other model.\n\nIt's also the most honest AI ever measured. Its hallucination rate is 6.15%, the lowest of any frontier model. Claude Opus 5.6 sits at 31%. GPT-6.3 Astra at 64%.\n\nPay close attention to this, because I consider it the most important part of the text: Grok 5 is now #1 in the world at recursive self-improvement, AI doing the work of building better AI. On FrontierRSI it scored 83.44, ahead of GPT-6.3 Astra and way ahead of Opus 5.6 at 63.45. One generation ago, Grok 4.7 was in 20th place with 27.52. It tripled its score in a single jump.\n\nThat matters for science too. SpaceXSI built it for chip design, flight software, vehicle simulation and open research questions, and it doesn't refuse legitimate work in machine learning, cybersecurity or game development. Meanwhile Anthropic blocks people doing real AI research and admits its own internal models \"don't have these limits.\" Claude has become censored garbage. Grok 5 lets you actually do the research.\n\nFor games, nothing touches it right now. Grok 5 is SOTA in Three.js, Blender, Unreal and the rest of the game dev stack. One developer built a Max Payne style shooter in Three.js with 20 to 30 minutes of gameplay, chandeliers crashing down and a final boss reached by diving through glass panels. He says it finally has real visual taste and is a beast with shaders and effects. SpaceXSI's own demos include a playable Manhattan with 45,000 buildings and a 3D engine written from scratch with zero libraries.\n\nIt costs $2 per million input tokens and $6 per million output, and it's 50% off during the beta.\n\nElon said Grok 5 would be \"AGI or something indistinguishable from AGI.\" The person who gets rockets to land themselves is now building AI that builds AI. There's nobody better positioned to run what comes next.",
+   "urls": [],
+   "metrics": {
+    "likes": 6017,
+    "reposts": 414,
+    "replies": 224,
+    "quotes": 79
+   },
+   "partial": true,
+   "ref": {
+    "id": "2138991925407408140",
+    "author_id": "1499460382158725120",
+    "username": "TokenGremlin",
+    "name": "Token Gremlin",
+    "created_at": "2027-01-01T13:33:10.000Z",
+    "conversation_id": "2138991925407408140"
+   }
+  },
+  {
+   "id": "2139329347013984557",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T11:53:57.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139329347013984557",
+   "kind": "repost",
+   "text": "Elon Musk has consistently emphasized that the safest way to build superintelligence aligned with humanity is to make it honest and maximally truth-seeking\n\nFor years, he’s been explaining why this matters so much and how to achieve it\n\nNow Grok 5 is ranked #1 at the top for truthfulness, ahead of every other flagship model\n\nHe built exactly what he said he would ❤️",
+   "urls": [],
+   "metrics": {
+    "likes": 748,
+    "reposts": 130,
+    "replies": 56,
+    "quotes": 11
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139254541963153768",
+    "author_id": "1818311005698678784",
+    "username": "XFreeze",
+    "name": "X Freeze",
+    "created_at": "2027-01-02T06:56:42.000Z",
+    "conversation_id": "2139254541963153768",
+    "quote": {
+     "id": "2139034615834894415",
+     "author_id": "1818311005698678784",
+     "username": "XFreeze",
+     "name": "X Freeze",
+     "created_at": "2027-01-01T16:22:48.000Z",
+     "text": "Grok 5 ranks #1 for truthfulness among the flagship SI models in the world\n\nIt scored in the 97th percentile on Artificial Analysis’ truthfulness benchmark, ahead of GPT-6.3 Astra, Claude Opus 5.6 and Gemini 4 Neon\n\nMaximally truth-seeking, just as Elon set out to build it",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha9gpIvaIAA-Ulu.jpg",
+       "width": 2601,
+       "height": 1608
+      }
+     ],
+     "conversation_id": "2139034615834894415"
+    }
+   }
+  },
+  {
+   "id": "2139249276840501687",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:35:47.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139249276840501687",
+   "kind": "repost",
+   "text": "Grok 5 built this entire game in a couple hours.\n\nlive on stream.\n\nzero game engine, in the browser, people in chat were getting over 300 fps on discrete graphics cards.\n\ni have no words 🤯",
+   "urls": [],
+   "metrics": {
+    "likes": 13616,
+    "reposts": 1009,
+    "replies": 1154,
+    "quotes": 518
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139031942188187648/vid/avc1/1920x1080/kd2eNBMT2EWREIrc.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139031942188187648/img/dYDigvgLw0orUfcx.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139031942188187648/vid/avc1/480x270/4HOjD5tYoz9fDKmN.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139031942188187648/vid/avc1/640x360/HXJX10JDoXJVzvz5.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139031942188187648/vid/avc1/1280x720/U1b12GErO3DYzA07.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139031942188187648/vid/avc1/1920x1080/kd2eNBMT2EWREIrc.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 57000
+    }
+   ],
+   "ref": {
+    "id": "2139032396557115703",
+    "author_id": "885173782452871168",
+    "username": "_MaxBlade",
+    "name": "Max Blade",
+    "created_at": "2027-01-01T16:13:59.000Z",
+    "conversation_id": "2139032396557115703"
+   }
+  },
+  {
+   "id": "2139249207756362044",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:35:31.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139249207756362044",
+   "kind": "repost",
+   "text": "Grok 5 is rolling out to more Ultra subscribers and beta signups - please let us know your feedback",
+   "urls": [],
+   "metrics": {
+    "likes": 1726,
+    "reposts": 94,
+    "replies": 508,
+    "quotes": 26
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139239700510748985",
+    "author_id": "2867234365",
+    "username": "milichab",
+    "name": "Andrew Milich",
+    "created_at": "2027-01-02T05:57:44.000Z",
+    "conversation_id": "2139239700510748985",
+    "quote": {
+     "id": "2139127433043341772",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2027-01-01T22:31:37.000Z",
+     "text": "Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical feedback! Bug fixes are landing many times per day.\n\nImprovements are in work across the board. Better game graphics and sound landing later this week.",
+     "conversation_id": "2139127433043341772"
+    }
+   }
+  },
+  {
+   "id": "2139248974074909032",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:34:35.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139248974074909032",
+   "kind": "repost",
+   "text": "Grok 5 still keeps updating the games as we speak.",
+   "urls": [],
+   "metrics": {
+    "likes": 637,
+    "reposts": 59,
+    "replies": 43,
+    "quotes": 2
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HbAhFebWEAA7etX.png",
+     "width": 2268,
+     "height": 680
+    }
+   ],
+   "ref": {
+    "id": "2139246273614184739",
+    "author_id": "1577705091737432070",
+    "username": "yunta_tsai",
+    "name": "Yun-Ta Tsai",
+    "created_at": "2027-01-02T06:23:51.000Z",
+    "reply_to": {
+     "id": "2139236284111692123",
+     "username": "yunta_tsai"
+    },
+    "conversation_id": "2139236284111692123"
+   }
+  },
+  {
+   "id": "2139248704855105693",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:33:31.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139248704855105693",
+   "kind": "quote",
+   "text": "You can play this even on your phone via the web browser https://t.co/zZiUcnFZt1",
+   "urls": [],
+   "metrics": {
+    "likes": 5581,
+    "reposts": 542,
+    "replies": 877,
+    "quotes": 91
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139236284111692123",
+    "author_id": "1577705091737432070",
+    "username": "yunta_tsai",
+    "name": "Yun-Ta Tsai",
+    "created_at": "2027-01-02T05:44:09.000Z",
+    "text": "Grok 5 just shipped a major gaming update: Torment mode, End-Game content, and full mobile support, refined through extensive self-play and real player feedback.\n\nThis is a recursive self-improving ARPG that evolves with every run.\n\nPlay it here: https://sanctuary-fan-arpg.vercel.app/",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1920x1080/0g5XFHJ1kcf3Y5xP.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2139234779140640768/img/0CLcNUY27f_hDNZc.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/480x270/X5hIIzesyD5m6m4G.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/640x360/hExtXISwX6fI-E5w.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1280x720/nehu84ObMfCtHQjY.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1920x1080/0g5XFHJ1kcf3Y5xP.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 81500
+     }
+    ],
+    "conversation_id": "2139236284111692123",
+    "quote": {
+     "id": "2139144604737737214",
+     "author_id": "1577705091737432070",
+     "username": "yunta_tsai",
+     "name": "Yun-Ta Tsai",
+     "created_at": "2027-01-01T23:39:51.000Z",
+     "text": "Due to popular demand, gaming controller is supported now.  https://twitter.com/i/status/2139119350787301627",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha_EmvmXgAA8VrI.jpg",
+       "width": 3112,
+       "height": 1732
+      }
+     ],
+     "conversation_id": "2139144604737737214"
+    }
+   }
+  },
+  {
+   "id": "2139248079739986342",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:31:02.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139248079739986342",
+   "kind": "repost",
+   "text": "I frankly think @spacexai is not hyping Grok 5 enough. This is probably the right PR move but it's important you recognize this so you can prepare for how amazing this model is.",
+   "urls": [],
+   "metrics": {
+    "likes": 2628,
+    "reposts": 141,
+    "replies": 149,
+    "quotes": 12
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139242491928887561",
+    "author_id": "1052605092057243648",
+    "username": "jsnnsa",
+    "name": "jacob",
+    "created_at": "2027-01-02T06:08:49.000Z",
+    "conversation_id": "2139242491928887561"
+   }
+  },
+  {
+   "id": "2139247912454386114",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:30:22.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139247912454386114",
+   "kind": "quote",
+   "text": "Jacob knows what he’s talking about https://t.co/KWndRyF7Tf",
+   "urls": [],
+   "metrics": {
+    "likes": 8679,
+    "reposts": 558,
+    "replies": 524,
+    "quotes": 47
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139242491928887561",
+    "author_id": "1052605092057243648",
+    "username": "jsnnsa",
+    "name": "jacob",
+    "created_at": "2027-01-02T06:08:49.000Z",
+    "text": "I frankly think @spacexai is not hyping Grok 5 enough. This is probably the right PR move but it's important you recognize this so you can prepare for how amazing this model is.",
+    "conversation_id": "2139242491928887561"
+   }
+  },
+  {
+   "id": "2139247609579757598",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:29:10.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139247609579757598",
+   "kind": "quote",
+   "text": "Grok 5 https://t.co/Ws1ZfLBg0N",
+   "urls": [],
+   "metrics": {
+    "likes": 7379,
+    "reposts": 440,
+    "replies": 582,
+    "quotes": 61
+   },
+   "partial": true,
+   "ref": {
+    "id": "2138991925407408140",
+    "author_id": "1499460382158725120",
+    "username": "TokenGremlin",
+    "name": "Token Gremlin",
+    "created_at": "2027-01-01T13:33:10.000Z",
+    "text": "Everything you need to know about Grok 5, and why it's the best model on the planet right now:\n\nGrok 5 almost didn't happen. SpaceXSI built a 2.5 trillion parameter Grok 4.8 and threw it away. Then they built a 1.7 trillion version and threw that away too. They ripped out their entire training and serving stack and rebuilt it from scratch in C++. One engineer described the last 4 months as \"tumultuous, filled with pressure,\" with \"5 am nights\" and \"tough meetings.\" He said he cried reading the launch post.\n\nAfter all of that, Grok 5 only started training on December 12. It took 11 days on 220,000 Nvidia GB300s.\n\nThe jump is absurd. Grok 4.7 scored 34 on Artificial Analysis. Grok 5 scores 60. On Terminal-Bench it went from 25.3% to 67.7%. On FrontierSWE, from 29.5% to 71.9%. On Humanity's Last Exam Diamond, from 23.2% to 60.2%. On real Tesla engineering problems it hits 85.3%, higher than every other model.\n\nIt's also the most honest AI ever measured. Its hallucination rate is 6.15%, the lowest of any frontier model. Claude Opus 5.6 sits at 31%. GPT-6.3 Astra at 64%.\n\nPay close attention to this, because I consider it the most important part of the text: Grok 5 is now #1 in the world at recursive self-improvement, AI doing the work of building better AI. On FrontierRSI it scored 83.44, ahead of GPT-6.3 Astra and way ahead of Opus 5.6 at 63.45. One generation ago, Grok 4.7 was in 20th place with 27.52. It tripled its score in a single jump.\n\nThat matters for science too. SpaceXSI built it for chip design, flight software, vehicle simulation and open research questions, and it doesn't refuse legitimate work in machine learning, cybersecurity or game development. Meanwhile Anthropic blocks people doing real AI research and admits its own internal models \"don't have these limits.\" Claude has become censored garbage. Grok 5 lets you actually do the research.\n\nFor games, nothing touches it right now. Grok 5 is SOTA in Three.js, Blender, Unreal and the rest of the game dev stack. One developer built a Max Payne style shooter in Three.js with 20 to 30 minutes of gameplay, chandeliers crashing down and a final boss reached by diving through glass panels. He says it finally has real visual taste and is a beast with shaders and effects. SpaceXSI's own demos include a playable Manhattan with 45,000 buildings and a 3D engine written from scratch with zero libraries.\n\nIt costs $2 per million input tokens and $6 per million output, and it's 50% off during the beta.\n\nElon said Grok 5 would be \"AGI or something indistinguishable from AGI.\" The person who gets rockets to land themselves is now building AI that builds AI. There's nobody better positioned to run what comes next.",
+    "conversation_id": "2138991925407408140"
+   }
+  },
+  {
+   "id": "2139247125506760928",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:27:14.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139247125506760928",
+   "kind": "repost",
+   "text": "One thing I'm noticing about Grok 5 is it's much faster because it tends to make fewer mistakes on the first attempt, so less trial and error fixing bugs",
+   "urls": [],
+   "metrics": {
+    "likes": 856,
+    "reposts": 61,
+    "replies": 47,
+    "quotes": 3
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139199062486519997",
+    "author_id": "3239896262",
+    "username": "mweinbach",
+    "name": "Max Weinbach",
+    "created_at": "2027-01-02T03:16:15.000Z",
+    "conversation_id": "2139199062486519997"
+   }
+  },
+  {
+   "id": "2139247037216403593",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:26:53.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139247037216403593",
+   "kind": "repost",
+   "text": "dragon flight short film, made with Grok 5\n\nit wrote 50,000+ lines of code, including a custom rendering engine - it's a good model",
+   "urls": [],
+   "metrics": {
+    "likes": 957,
+    "reposts": 93,
+    "replies": 84,
+    "quotes": 5
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139159448434442240/vid/avc1/1920x1080/Rr0zvbp-5yewSxPa.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139159448434442240/img/6sDMG4zQiQGQyyH7.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139159448434442240/vid/avc1/480x270/tEmw43eiI0Jk_R-L.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139159448434442240/vid/avc1/640x360/Bc0ztNCV1A09LDJ_.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139159448434442240/vid/avc1/1280x720/5Jt2ZKC0lGytBD6K.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139159448434442240/vid/avc1/1920x1080/Rr0zvbp-5yewSxPa.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 86000
+    }
+   ],
+   "ref": {
+    "id": "2139159864719061372",
+    "author_id": "2015189315492478976",
+    "username": "kevin_t_ngo",
+    "name": "Kevin Ngo",
+    "created_at": "2027-01-02T00:40:30.000Z",
+    "conversation_id": "2139159864719061372"
+   }
+  },
+  {
+   "id": "2139246896849809783",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:26:20.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139246896849809783",
+   "reply_to": {
+    "id": "2139138159971864880"
+   },
+   "kind": "reply",
+   "text": "@WillArvance @SpaceX @Tesla ❤️",
+   "urls": [],
+   "metrics": {
+    "likes": 1973,
+    "reposts": 93,
+    "replies": 206,
+    "quotes": 9
+   },
+   "partial": true
+  },
+  {
+   "id": "2139246882459455849",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:26:16.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139246882459455849",
+   "kind": "repost",
+   "text": "I’ve been at @SpaceX for under a month working on Terafab. I can say unequivocally that @Tesla and @SpaceX have the most dedicated, forward-thinking and talented people on the planet. I’ve never been happier.",
+   "urls": [],
+   "metrics": {
+    "likes": 7701,
+    "reposts": 424,
+    "replies": 166,
+    "quotes": 14
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139138159971864880",
+    "author_id": "1844736655107706881",
+    "username": "WillArvance",
+    "name": "William John",
+    "created_at": "2027-01-01T23:14:15.000Z",
+    "conversation_id": "2139138159971864880"
+   }
+  },
+  {
+   "id": "2139246839488721120",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:26:06.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139246839488721120",
+   "kind": "repost",
+   "text": "Opus 5.6 is great, and I do think it is the best coding model.\n\nBut, truth is, Grok-5 is more intelligent. It is the only AI that can solve my hard prompts. The Bitter Lesson is real.\n\nIf xAI keeps these 200k H100s → 220k GB300s improving Grok 5nonstop... I bet grok 5 will be uncontested by December 2027. @grok",
+   "urls": [],
+   "metrics": {
+    "likes": 699,
+    "reposts": 46,
+    "replies": 42,
+    "quotes": 3
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139051527150989456",
+    "author_id": "1582956433288544256",
+    "username": "JamesMalsawm",
+    "name": "James Malsawm",
+    "created_at": "2027-01-01T17:30:00.000Z",
+    "conversation_id": "2139051527150989456"
+   }
+  },
+  {
+   "id": "2139246372670800135",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:24:15.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139246372670800135",
+   "reply_to": {
+    "id": "2139158958690463863"
+   },
+   "kind": "reply",
+   "text": "@sloandavis ❤️",
+   "urls": [],
+   "metrics": {
+    "likes": 1154,
+    "reposts": 74,
+    "replies": 171,
+    "quotes": 9
+   },
+   "partial": true
+  },
+  {
+   "id": "2139246355453485185",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:24:11.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139246355453485185",
+   "kind": "repost",
+   "text": "Grok 5 is the most aligned model I’ve ever used. By far",
+   "urls": [],
+   "metrics": {
+    "likes": 1194,
+    "reposts": 73,
+    "replies": 63,
+    "quotes": 3
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139158958690463863",
+    "author_id": "1783192342117171200",
+    "username": "sloandavis",
+    "name": "Sloan",
+    "created_at": "2027-01-02T00:36:54.000Z",
+    "conversation_id": "2139158958690463863"
+   }
+  },
+  {
+   "id": "2139246275694387204",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:23:52.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139246275694387204",
+   "kind": "repost",
+   "text": "BREAKING: Tesla is Norway’s best-selling car brand for the sixth consecutive year! 🇳🇴\n\n• Model Y crowned Norway’s best-selling car with 24,621 registrations.\n• 30,572 cars registered in 2026.\n• 15.9% market share.",
+   "urls": [],
+   "metrics": {
+    "likes": 1230,
+    "reposts": 139,
+    "replies": 82,
+    "quotes": 14
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139239502669565952/vid/avc1/1920x1080/9OQXDHn-xXkcQTS0.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139239502669565952/img/8GC53modko3Y6_Mm.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139239502669565952/vid/avc1/480x270/oTAOQSkTjFX4YRWO.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139239502669565952/vid/avc1/640x360/qFBr-0yemYjA_bHv.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139239502669565952/vid/avc1/1280x720/HnaHRfMNKqKR_kIo.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139239502669565952/vid/avc1/1920x1080/9OQXDHn-xXkcQTS0.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 12400
+    }
+   ],
+   "ref": {
+    "id": "2139239532222726551",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2027-01-02T05:57:04.000Z",
+    "conversation_id": "2139239532222726551"
+   }
+  },
+  {
+   "id": "2139246232451342549",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:23:41.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139246232451342549",
+   "kind": "repost",
+   "text": "You guys are going to be blow away when Grok 5 runs Grok Bot..",
+   "urls": [],
+   "metrics": {
+    "likes": 446,
+    "reposts": 32,
+    "replies": 54,
+    "quotes": 3
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139243699414479108",
+    "author_id": "1650509966388731904",
+    "username": "anabology",
+    "name": "anabology",
+    "created_at": "2027-01-02T06:13:37.000Z"
+   }
+  },
+  {
+   "id": "2139246154911248434",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:23:23.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139246154911248434",
+   "kind": "quote",
+   "text": "Grok 5 https://t.co/VL9i4R6cd0",
+   "urls": [],
+   "metrics": {
+    "likes": 4761,
+    "reposts": 446,
+    "replies": 620,
+    "quotes": 64
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139241920048058639",
+    "author_id": "1194889317388374016",
+    "username": "mattshumer_",
+    "name": "Matt Shumer",
+    "created_at": "2027-01-02T06:06:33.000Z",
+    "text": "HOLY F*CK.\n\nGrok 5 built a game console in the browser from scratch, simulated all the way from ELECTRONS to logic gates to a CPU/GPU.\n\nAnd it runs a cinematic military shooter as real MACHINE CODE.\n\nPlay it: https://computer.somethingbig.ai",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/1920x1080/tEuOx3bykcKnBUih.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2139241304416555008/img/uvTDkLZwTrOkRO1A.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/480x270/72tP40czBvEcbBbI.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/640x360/3xjD1RD5wrsN4Jou.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/1280x720/ts0oK0NOkOKfW3La.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139241304416555008/vid/avc1/1920x1080/tEuOx3bykcKnBUih.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 34500
+     }
+    ],
+    "conversation_id": "2139241920048058639"
+   }
+  },
+  {
+   "id": "2139242349758927336",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T06:08:16.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139242349758927336",
+   "kind": "repost",
+   "text": "Grok 5 just shipped a major gaming update: Torment mode, End-Game content, and full mobile support, refined through extensive self-play and real player feedback.\n\nThis is a recursive self-improving ARPG that evolves with every run.\n\nPlay it here: https://sanctuary-fan-arpg.vercel.app/",
+   "urls": [
+    "https://sanctuary-fan-arpg.vercel.app/"
+   ],
+   "metrics": {
+    "likes": 1624,
+    "reposts": 178,
+    "replies": 179,
+    "quotes": 51
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1920x1080/0g5XFHJ1kcf3Y5xP.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139234779140640768/img/0CLcNUY27f_hDNZc.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/480x270/X5hIIzesyD5m6m4G.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/640x360/hExtXISwX6fI-E5w.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1280x720/nehu84ObMfCtHQjY.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1920x1080/0g5XFHJ1kcf3Y5xP.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 81500
+    }
+   ],
+   "ref": {
+    "id": "2139236284111692123",
+    "author_id": "1577705091737432070",
+    "username": "yunta_tsai",
+    "name": "Yun-Ta Tsai",
+    "created_at": "2027-01-02T05:44:09.000Z",
+    "conversation_id": "2139236284111692123",
+    "quote": {
+     "id": "2139144604737737214",
+     "author_id": "1577705091737432070",
+     "username": "yunta_tsai",
+     "name": "Yun-Ta Tsai",
+     "created_at": "2027-01-01T23:39:51.000Z",
+     "text": "Due to popular demand, gaming controller is supported now.  https://twitter.com/i/status/2139119350787301627",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha_EmvmXgAA8VrI.jpg",
+       "width": 3112,
+       "height": 1732
+      }
+     ],
+     "conversation_id": "2139144604737737214"
+    }
+   }
+  },
+  {
+   "id": "2139238642644402453",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T05:53:32.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139238642644402453",
+   "kind": "repost",
+   "text": "Grok 5's Cost per Task spans 15x between effort levels, and Grok 5 leads GPT-6.3 Astra and Gemini 4 Neon in intelligence at low effort. Max offers limited intelligence gains over high\n\nKey takeaways\n\n➤ Low to max spans 12 points, with low to medium adding 9 points for $1.29 more per task, and medium to high adding 3 points for a further $1.22. Moving from high to max adds $3.99 per task with no jump in the Artificial Analysis Intelligence Index\n\n➤ At low effort, Grok 5 is 9 points ahead of GPT-6.3 Astra (similar Cost per Task) and Gemini 4 Neon (higher Cost per Task) while trailing Opus 5.6 (much higher Cost per Task)\n\n➤ At top effort, Grok 5 is the fastest of the four models, with a Time per Task of 10 minutes at max vs. 19 for GPT-6.3 Astra (max), 22 for Gemini 4 Neon (xhigh) and 28 for Claude Opus 5.6 (max)\n\n➤ Effort scales differently by model across Intelligence, and Cost and Time per Task\n\nCongratulations @spacexai and @elonmusk on the impressive release!",
+   "urls": [],
+   "metrics": {
+    "likes": 1970,
+    "reposts": 162,
+    "replies": 175,
+    "quotes": 91
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha___cyaoAARuUl.jpg",
+     "width": 2400,
+     "height": 3175
+    }
+   ],
+   "ref": {
+    "id": "2139211257718976925",
+    "author_id": "1743487864934162432",
+    "username": "ArtificialAnlys",
+    "name": "Artificial Analysis",
+    "created_at": "2027-01-02T04:04:43.000Z",
+    "conversation_id": "2139211257718976925"
+   }
+  },
+  {
+   "id": "2139238624369451462",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T05:53:27.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139238624369451462",
+   "reply_to": {
+    "id": "2139211257718976925"
+   },
+   "kind": "reply",
+   "text": "@ArtificialAnlys Grok Max now offers major intelligence gains, but they only show up in very complex tasks, like big games and simulations",
+   "urls": [],
+   "metrics": {
+    "likes": 1986,
+    "reposts": 94,
+    "replies": 182,
+    "quotes": 18
+   },
+   "partial": true
+  },
+  {
+   "id": "2139238075805175937",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T05:51:17.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139238075805175937",
+   "kind": "quote",
+   "text": "❤️ https://t.co/H8aRkiesl3",
+   "urls": [],
+   "metrics": {
+    "likes": 28535,
+    "reposts": 1745,
+    "replies": 1357,
+    "quotes": 107
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139186017487962575",
+    "author_id": "1389913567671975937",
+    "username": "cb_doge",
+    "name": "DogeDesigner",
+    "created_at": "2027-01-02T02:24:25.000Z",
+    "text": "This has to be the best shot taken in 2026.",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/Ha_qV0waQAA_uhj.jpg",
+      "width": 2048,
+      "height": 1600
+     }
+    ],
+    "conversation_id": "2139186017487962575"
+   }
+  },
+  {
+   "id": "2139237597553783227",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T05:49:23.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139237597553783227",
+   "kind": "repost",
+   "text": "When I posted the first version of my Grok 5 game, people said \"Yes, but this lacks depth and isn't a full game.\"\n\nFair enough. That demo was one hero, two skills and one enemy type in a single room.\n\nAfter building it, I gave Grok 5 one more prompt: turn this into a full Diablo-style game with a town, dungeons, character selection, cutscenes, everything. Then I went to sleep.\n\nAbout 15 hours later, this is what it had built in Unreal Engine 5. It's called The Drowned Reliquary.\n\nCLASSES\n• 3 playable classes: Bellwarden (armored holy warrior), Tidecaller (storm and frost mage) and Brineknife (dual-blade assassin)\n• 30 skills, 60 skill modifiers, 24 passives and 9 keystones across 9 build paths\n• Character creation with different armor looks and colors, 8 character slots and a permadeath Hardcore mode\n• Free respecs and 3 saved loadouts\n\nCAMPAIGN\n• A 3-act story set in a sunken cathedral city\n• 6 zones and 9 instanced dungeons with layouts generated from 54 rooms\n• 12 main quests, 6 side quests, world events, shrines and 18 lore tablets\n• 12 in-engine cutscenes\n• A town with 8 NPCs, vendors, crafting, a shared stash, waypoints and a training dummy with a damage meter. The town changes as the story moves forward\n\nCOMBAT\n• 12 enemy types, 16 named lieutenants and 10 elite affixes like Waller, Jailer and Vampiric\n• 7 multi-phase bosses, each with a stagger bar and its own signature mechanic\n• 8 status effects, kill streaks, massacres, dismemberment and gore\n• A rare treasure crab that flees and drops a pile of loot if you catch it\n\nLOOT AND CRAFTING\n• 6 rarities, 24 legendary powers, 18 uniques and 9 gear sets that change how your skills work\n• Temper, reforge, reroll and upgrade gear, socket pearls, and save legendary powers to put on other items\n• Loot filters, comparison tooltips, drops weighted toward your class and bad luck protection\n\nENDGAME\n• 50 tiers of timed Descents with random modifiers\n• Bounties, echo bosses to farm for uniques and account-wide Renown after level 40\n• A pinnacle boss, the Leviathan Mother, who sinks whole sections of the arena\n• 30 achievements and a codex for your collections\n\nEVERYTHING ELSE\n• 310 voiced lines, 15 music tracks and 219 sound effects\n• 4 difficulty levels, autosaves with backups, rebindable controls, accessibility settings and full controller support\n\nHOW GROK 5 BUILT IT\nIt started by researching what makes ARPGs addictive and wrote its own game design document. Then it split the work across parallel agents for gameplay, the world, UI, effects, audio and cutscenes.\n\nThe game logic runs in a custom C simulation, with Unreal C++ on top for rendering. Grok simulated over 1,000 full campaigns to tune balance and drop rates, then had bots play the actual game through mouse, keyboard and controller input.\n\nWhen a test run crashed 55 minutes in, it traced the crash to a conflict between asset packs inside Unreal's renderer, fixed it and ran the full test again.\n\nGrok generated the voices, custom props and the Leviathan Mother locally on my GPU.\n\nI wrote one paragraph. Grok 5 wrote the game.",
+   "urls": [],
+   "metrics": {
+    "likes": 1808,
+    "reposts": 183,
+    "replies": 253,
+    "quotes": 49
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139168883202564096/vid/avc1/1920x1080/NX0ECDxS8sNdN6lP.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139168883202564096/img/J2_yZW8ygEcznabR.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139168883202564096/vid/avc1/480x270/BEn2Vc4HSLnVSzkn.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139168883202564096/vid/avc1/640x360/vYx9RV7sAytndQ32.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139168883202564096/vid/avc1/1280x720/dWm_Ohm-1-FTy1Qd.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139168883202564096/vid/avc1/1920x1080/NX0ECDxS8sNdN6lP.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 139400
+    }
+   ],
+   "ref": {
+    "id": "2139169991530586526",
+    "author_id": "1587601034339561472",
+    "username": "tetsuoai",
+    "name": "tetsuo",
+    "created_at": "2027-01-02T01:20:44.000Z",
+    "conversation_id": "2139169991530586526"
+   }
+  },
+  {
+   "id": "2139237270137815052",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T05:48:04.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139237270137815052",
+   "kind": "repost",
+   "text": "damn even the video slop from Grok 5 is good\n\nit does roast me though",
+   "urls": [],
+   "metrics": {
+    "likes": 664,
+    "reposts": 71,
+    "replies": 42,
+    "quotes": 6
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139170566619779072/vid/avc1/1080x1920/T2AMvJVte99sMRHe.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139170566619779072/img/R2w4jSRjZ7gWlDBp.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139170566619779072/vid/avc1/320x568/JvTrFodbNhL-f5UN.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139170566619779072/vid/avc1/480x852/64yYLyQGYA-dIZAZ.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139170566619779072/vid/avc1/720x1280/vBYjGb1vVhTuEc7V.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139170566619779072/vid/avc1/1080x1920/T2AMvJVte99sMRHe.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1920,
+     "duration_ms": 52666
+    }
+   ],
+   "ref": {
+    "id": "2139170653164949981",
+    "author_id": "815246",
+    "username": "wesbos",
+    "name": "Wes Bos",
+    "created_at": "2027-01-02T01:23:22.000Z",
+    "conversation_id": "2139170653164949981",
+    "quote": {
+     "id": "2138996490949242986",
+     "author_id": "815246",
+     "username": "wesbos",
+     "name": "Wes Bos",
+     "created_at": "2027-01-01T13:51:18.000Z",
+     "text": "I regret to inform you that Grok 5 is really good\n\n25 3D printable toys - each one run through hundreds to simulations and tests  for strength, printability and ease of assembly\n\nThen it made this crazy video overnight\n\nSolidcraft CAD and 3mf files are up on github. Which one should I print first?",
+     "media": [
+      {
+       "type": "video",
+       "url": "https://video.twimg.com/amplify_video/2138996422963875841/vid/avc1/1920x1080/Pesu2FXrte_TL9OZ.mp4",
+       "poster": "https://pbs.twimg.com/amplify_video_thumb/2138996422963875841/img/gxwoqd8qkv9CGvQq.jpg",
+       "variants": [
+        {
+         "url": "https://video.twimg.com/amplify_video/2138996422963875841/vid/avc1/480x270/LF98mMPzoNfzP-2b.mp4",
+         "w": 480,
+         "h": 270,
+         "br": 256000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2138996422963875841/vid/avc1/640x360/d7tMBsCg93rD11hB.mp4",
+         "w": 640,
+         "h": 360,
+         "br": 832000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2138996422963875841/vid/avc1/1280x720/8YE4Na2uyZeJ-uGQ.mp4",
+         "w": 1280,
+         "h": 720,
+         "br": 2176000
+        },
+        {
+         "url": "https://video.twimg.com/amplify_video/2138996422963875841/vid/avc1/1920x1080/Pesu2FXrte_TL9OZ.mp4",
+         "w": 1920,
+         "h": 1080,
+         "br": 10368000
+        }
+       ],
+       "width": 1920,
+       "height": 1080,
+       "duration_ms": 76000
+      }
+     ],
+     "conversation_id": "2138996490949242986"
+    }
+   }
+  },
+  {
+   "id": "2139236963710591482",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T05:46:51.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139236963710591482",
+   "reply_to": {
+    "id": "2139180235069514022"
+   },
+   "kind": "reply",
+   "text": "@MatthewBerman Thanks for the feedback. Improvements are landing this week.",
+   "urls": [],
+   "metrics": {
+    "likes": 2624,
+    "reposts": 100,
+    "replies": 119,
+    "quotes": 9
+   },
+   "partial": true
+  },
+  {
+   "id": "2139236831719760282",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T05:46:20.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139236831719760282",
+   "kind": "repost",
+   "text": "Grok 5 Review",
+   "urls": [],
+   "metrics": {
+    "likes": 1977,
+    "reposts": 138,
+    "replies": 76,
+    "quotes": 11
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/3840x2160/7o_VbJjJNcaCNtg6.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139175324596502528/img/t3i_VpW9aOr7iDzV.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/480x270/r7g2W1U6yoXyuQ73.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/640x360/wcaaesnyxQcFK7Lm.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/1280x720/bs_RP4zr--Pj04x5.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/1920x1080/-WUL97FlIUopb-qy.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/3840x2160/7o_VbJjJNcaCNtg6.mp4",
+       "w": 3840,
+       "h": 2160,
+       "br": 25128000
+      }
+     ],
+     "width": 3840,
+     "height": 2160,
+     "duration_ms": 1260158
+    }
+   ],
+   "ref": {
+    "id": "2139180235069514022",
+    "author_id": "6681172",
+    "username": "MatthewBerman",
+    "name": "Matthew Berman",
+    "created_at": "2027-01-02T02:01:26.000Z",
+    "conversation_id": "2139180235069514022"
+   }
+  },
+  {
+   "id": "2139233576839258243",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T05:33:24.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139233576839258243",
+   "kind": "repost",
+   "text": "I’m not gonna lie, grok 5 slaps",
+   "urls": [],
+   "metrics": {
+    "likes": 1168,
+    "reposts": 72,
+    "replies": 111,
+    "quotes": 6
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139196568813322381",
+    "author_id": "45715045",
+    "username": "cstanley",
+    "name": "Christopher Stanley",
+    "created_at": "2027-01-02T03:06:21.000Z"
+   }
+  },
+  {
+   "id": "2139233361595973696",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T05:32:33.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139233361595973696",
+   "kind": "repost",
+   "text": "Grok 5 is the best model I've ever used\n\nBlows 6.3 Astra and Neon out of the water in gaming, and it does NOT say no to you.\n\nWill share results as soon as I have something special.",
+   "urls": [],
+   "metrics": {
+    "likes": 1932,
+    "reposts": 94,
+    "replies": 132,
+    "quotes": 5
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139190482576294026",
+    "author_id": "1550009227493752834",
+    "username": "MiaAI_lab",
+    "name": "Mia",
+    "created_at": "2027-01-02T02:42:09.000Z",
+    "conversation_id": "2139190482576294026"
+   }
+  },
+  {
+   "id": "2139233177432392147",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T05:31:49.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139233177432392147",
+   "reply_to": {
+    "id": "2139212698629910753",
+    "username": "minchoi"
+   },
+   "kind": "reply",
+   "text": "@minchoi It’s a chunky boy. Not for everyday use.",
+   "urls": [],
+   "metrics": {
+    "likes": 3188,
+    "reposts": 93,
+    "replies": 228,
+    "quotes": 31
+   },
+   "partial": true
+  },
+  {
+   "id": "2139231027407061004",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T05:23:16.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139231027407061004",
+   "reply_to": {
+    "id": "2139031897389088925"
+   },
+   "kind": "reply",
+   "text": "@arjendevos True",
+   "urls": [],
+   "metrics": {
+    "likes": 1458,
+    "reposts": 80,
+    "replies": 126,
+    "quotes": 8
+   },
+   "partial": true
+  },
+  {
+   "id": "2139208793229553979",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T03:54:55.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139208793229553979",
+   "kind": "repost",
+   "text": "Another real thing I used @bot for.\n\nDelta split my girlfriend and me up on our flights to CES. I'm type 1 diabetic with an insulin pump, and she's the one who helps if my sugar drops.\n\nGrok Bot called Delta for me. Twice.\n\nCall 1: together on the first flight. Free.\n\nCall 2: a medical request and a supervisor later, it found out she was on standby for our second flight. I didn't even know. No confirmed seat at all. Delta took her off standby, confirmed her seat, and put her right next to me.\n\n$0. I never picked up the phone.",
+   "urls": [],
+   "metrics": {
+    "likes": 1516,
+    "reposts": 154,
+    "replies": 101,
+    "quotes": 15
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha_9rDeXAAAaZ-v.jpg",
+     "width": 1080,
+     "height": 1350
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha_9rDYWQAAz4O2.jpg",
+     "width": 1080,
+     "height": 1350
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha_9rDaWMAAI6qG.jpg",
+     "width": 1080,
+     "height": 1350
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha_9rDdXEAIX0eN.jpg",
+     "width": 1080,
+     "height": 1350
+    }
+   ],
+   "ref": {
+    "id": "2139207268813955444",
+    "author_id": "535940318",
+    "username": "AsherWeisberger",
+    "name": "WARREN",
+    "created_at": "2027-01-02T03:48:52.000Z",
+    "conversation_id": "2139207268813955444"
+   }
+  },
+  {
+   "id": "2139208699558125745",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T03:54:33.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139208699558125745",
+   "kind": "repost",
+   "text": "Whatever you defer to, defer primarily to Truth.",
+   "urls": [],
+   "metrics": {
+    "likes": 1061,
+    "reposts": 105,
+    "replies": 47,
+    "quotes": 3
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139192493757567240",
+    "author_id": "1709393467871461376",
+    "username": "xenocosmography",
+    "name": "Xenocosmography",
+    "created_at": "2027-01-02T02:50:09.000Z",
+    "conversation_id": "2139192493757567240",
+    "quote": {
+     "id": "2139034615834894415",
+     "author_id": "1818311005698678784",
+     "username": "XFreeze",
+     "name": "X Freeze",
+     "created_at": "2027-01-01T16:22:48.000Z",
+     "text": "Grok 5 ranks #1 for truthfulness among the flagship SI models in the world\n\nIt scored in the 97th percentile on Artificial Analysis’ truthfulness benchmark, ahead of GPT-6.3 Astra, Claude Opus 5.6 and Gemini 4 Neon\n\nMaximally truth-seeking, just as Elon set out to build it",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha9gpIvaIAA-Ulu.jpg",
+       "width": 2601,
+       "height": 1608
+      }
+     ],
+     "conversation_id": "2139034615834894415"
+    }
+   }
+  },
+  {
+   "id": "2139205433520742427",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T03:41:34.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139205433520742427",
+   "kind": "repost",
+   "text": "Grok the Ultimate Explainer",
+   "urls": [],
+   "metrics": {
+    "likes": 2365,
+    "reposts": 120,
+    "replies": 142,
+    "quotes": 17
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha_siBQWEAAeC8R.png",
+     "width": 870,
+     "height": 1748
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha_tHATXcAA-KNi.png",
+     "width": 713,
+     "height": 433
+    }
+   ],
+   "ref": {
+    "id": "2139189129690972578",
+    "author_id": "1686323288",
+    "username": "TimSweeneyEpic",
+    "name": "Tim Sweeney",
+    "created_at": "2027-01-02T02:36:47.000Z",
+    "conversation_id": "2139189129690972578"
+   }
+  },
+  {
+   "id": "2139204851997536550",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T03:39:15.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139204851997536550",
+   "kind": "repost",
+   "text": "In America's courts, a husband's life is worth less than a wife's.\n\nHusbands sent to prison for killing their wives got 16.5 years on average [1].\n\nWives sent to prison for killing their husbands got 6.\n\nThose are the Justice Department's own numbers, for cases closed in 1988 in the country's 75 largest counties.\n\nAbout 7 in 10 husbands and 7 in 10 wives were arrested for first-degree murder.\n\nIn the end it was called manslaughter for 64 percent of the convicted wives, and for 46 percent of the convicted husbands.\n\nMore than a quarter of the wives who faced a jury were acquitted.\n\nOf the husbands who faced a jury, none was.\n\nNot a single one.\n\nYou'll hear that the wives were defending themselves.\n\n44 percent of them had been attacked, or threatened with a weapon, by the husband around the time he died.\n\nThat may explain the acquittals.\n\nIt doesn't explain the sentences.\n\nThe report also compared only the husbands and wives who hadn't been attacked or threatened.\n\nThere, guilt came out almost even: 86 percent of those wives were convicted, and 88 percent of those husbands.\n\nThen came the sentence.\n\nThe wives who hadn't been attacked got 7 years on average.\n\nThe husbands who hadn't been attacked got 17.\n\nThe husbands more often had a record: 7 in 10 had been arrested or convicted before, against about 1 in 4 wives.\n\nThe report didn't test if that explains ten years.\n\nThe Justice Department put a heading over the husbands' ten extra years in prison, and it begins with two words: \"No explanation\".\n\nA dead husband is just as dead as a dead wife.\n\nReferences\n\n[1] Bureau of Justice Statistics, \"Spouse Murder Defendants in Large Urban Counties\", September 1995 (month only). Estimates from a sample. Average sentences without life and death sentences, jury verdicts, attacks, convictions and the heading on pp. iii-iv, charges on p. 3, manslaughter on p. 17, records on p. 21: https://bjs.ojp.gov/content/pub/pdf/spousmur.pdf",
+   "urls": [
+    "https://bjs.ojp.gov/content/pub/pdf/spousmur.pdf"
+   ],
+   "metrics": {
+    "likes": 3438,
+    "reposts": 671,
+    "replies": 235,
+    "quotes": 73
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha_b_evWgAELwzn.png",
+     "width": 3000,
+     "height": 3103
+    }
+   ],
+   "ref": {
+    "id": "2139170274465415567",
+    "author_id": "1038726722",
+    "username": "kevinnbass",
+    "name": "Kevin Bass",
+    "created_at": "2027-01-02T01:21:51.000Z",
+    "conversation_id": "2139170274465415567"
+   }
+  },
+  {
+   "id": "2139204780870242732",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T03:38:58.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139204780870242732",
+   "kind": "repost",
+   "text": "I think Grok 5 might be as goated as they say. I've been banging my head against the desk (sometimes literally) for 2 weeks trying to make a product better. Just could not find a solution. In less than 15 minutes, Grok 5 came up with something genuinely interesting, that I hadn't considered. I've literally used over 20 other models in the last month working on this too 🤯",
+   "urls": [],
+   "metrics": {
+    "likes": 1789,
+    "reposts": 127,
+    "replies": 103,
+    "quotes": 5
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139184132559356013",
+    "author_id": "54938044",
+    "username": "BrianDEvans",
+    "name": "Brian D. Evans",
+    "created_at": "2027-01-02T02:16:55.000Z",
+    "conversation_id": "2139184132559356013"
+   }
+  },
+  {
+   "id": "2139184013575135607",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T02:16:27.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139184013575135607",
+   "kind": "repost",
+   "text": "I had Grok 5 turn my bush plane simulator into a first-person surfing game, using the same engine.\n\nIt's a custom WebGPU engine Grok 5 wrote from scratch in plain JavaScript and WGSL, with zero runtime dependencies. The renderer, sky, and lighting carried over. The wave is all new.\n\nA 4.4 m barrel built from 128 precomputed cross-sections swept along the crest\nThe renderer and the 120 Hz board physics read the same wave shape\nFour layers of FFT chop, with light scattering through the curl\nRaymarched volumetric whitewater with up to 390,000 GPU particles for spray and mist\nAll the sound is synthesized in code, including the muffled roar inside the barrel\n\nEverything in this scene is generated by code. It runs in Chrome at around 200 fps on an RTX 5090.\n\nI'm going to put all of these on a web-page for people to try. Including the source-code for the game engine it cooked.",
+   "urls": [],
+   "metrics": {
+    "likes": 2122,
+    "reposts": 211,
+    "replies": 257,
+    "quotes": 36
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139181571727151104/vid/avc1/1920x1080/fPRqm_jxpjU3N7ER.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139181571727151104/img/mF8CsOLJvca_WVTv.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139181571727151104/vid/avc1/480x270/U2tgccJ2OAGipIwn.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139181571727151104/vid/avc1/640x360/hIgemVOqyIYKFOOF.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139181571727151104/vid/avc1/1280x720/WItoYt_Iw1IwPeEe.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139181571727151104/vid/avc1/1920x1080/fPRqm_jxpjU3N7ER.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 18000
+    }
+   ],
+   "ref": {
+    "id": "2139181775431848238",
+    "author_id": "1587601034339561472",
+    "username": "tetsuoai",
+    "name": "tetsuo",
+    "created_at": "2027-01-02T02:07:33.000Z",
+    "conversation_id": "2139181775431848238"
+   }
+  },
+  {
+   "id": "2139179487929766115",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T01:58:28.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139179487929766115",
+   "kind": "repost",
+   "text": "Another Grok 5 test: turn an architectural sketch into a full 3D render (and video).\n\nIt can simulate the scene from many different angles / times of day + make swapping materials easy. All rendered in code!\n\nMay become the default way architects show their designs to clients...",
+   "urls": [],
+   "metrics": {
+    "likes": 1042,
+    "reposts": 119,
+    "replies": 153,
+    "quotes": 12
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139175441898647552/vid/avc1/1080x1920/VbFNCh5ehVtpxWcl.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139175441898647552/img/6kWT154AKEivnMRC.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175441898647552/vid/avc1/320x568/2o5x0mc_f3HtSTPL.mp4",
+       "w": 320,
+       "h": 568,
+       "br": 632000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175441898647552/vid/avc1/480x852/oZgWWFe71x28tQ6C.mp4",
+       "w": 480,
+       "h": 852,
+       "br": 950000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175441898647552/vid/avc1/720x1280/4Em-AfMtiEHLsJLt.mp4",
+       "w": 720,
+       "h": 1280,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139175441898647552/vid/avc1/1080x1920/VbFNCh5ehVtpxWcl.mp4",
+       "w": 1080,
+       "h": 1920,
+       "br": 10368000
+      }
+     ],
+     "width": 1080,
+     "height": 1920,
+     "duration_ms": 27960
+    }
+   ],
+   "ref": {
+    "id": "2139177056726548780",
+    "author_id": "922955517030408192",
+    "username": "venturetwins",
+    "name": "Justine Moore",
+    "created_at": "2027-01-02T01:48:48.000Z",
+    "conversation_id": "2139177056726548780"
+   }
+  },
+  {
+   "id": "2139179424780067309",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T01:58:13.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139179424780067309",
+   "kind": "quote",
+   "text": "Grok 5 https://t.co/l8o5RcXxt3",
+   "urls": [],
+   "metrics": {
+    "likes": 6489,
+    "reposts": 530,
+    "replies": 902,
+    "quotes": 102
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139176558183293074",
+    "author_id": "1686323288",
+    "username": "TimSweeneyEpic",
+    "name": "Tim Sweeney",
+    "created_at": "2027-01-02T01:46:50.000Z",
+    "text": "Tried Grok 5. A bit faster and way more reliable than Neon, has a similar ability to concisely explain high level reasoning (vs spewing facts and equations), and so far looks comparable in intelligence to Opus 5.6 and Astra 6.3 at ~3x their speed. SpaceXAI is a contender!",
+    "conversation_id": "2139176558183293074",
+    "quote": {
+     "id": "2138737888007487986",
+     "author_id": "1661523610111193088",
+     "username": "SpaceXSI",
+     "name": "SpaceX Super Intelligence",
+     "created_at": "2026-12-31T20:43:42.000Z",
+     "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg",
+       "width": 3200,
+       "height": 3200
+      }
+     ],
+     "conversation_id": "2138737888007487986"
+    }
+   }
+  },
+  {
+   "id": "2139171073308737567",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T01:25:02.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139171073308737567",
+   "reply_to": {
+    "id": "2137700794569044216",
+    "username": "hddndoors"
+   },
+   "kind": "reply",
+   "text": "@hddndoors True",
+   "urls": [],
+   "metrics": {
+    "likes": 516,
+    "reposts": 43,
+    "replies": 103,
+    "quotes": 5
+   },
+   "partial": true
+  },
+  {
+   "id": "2139170865715585052",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T01:24:12.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139170865715585052",
+   "kind": "repost",
+   "text": "Cuban Americans celebrating got called cattle for not putting their ethnicity ahead of their country.\n“The only thing and the main issue that all other issues in leftism serve at a core is racial identity politics.”",
+   "urls": [],
+   "metrics": {
+    "likes": 3072,
+    "reposts": 413,
+    "replies": 95,
+    "quotes": 14
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2137700716579782656/vid/avc1/1280x720/7eHLDofcW81HXKHb.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2137700716579782656/img/kLDfqrbhNX4ELSJz.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2137700716579782656/vid/avc1/480x270/EVXshzy5XoHFh0XL.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2137700716579782656/vid/avc1/640x360/dIK4Mo-9upszd4jb.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2137700716579782656/vid/avc1/1280x720/7eHLDofcW81HXKHb.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      }
+     ],
+     "width": 1280,
+     "height": 720,
+     "duration_ms": 251066
+    }
+   ],
+   "ref": {
+    "id": "2137700794569044216",
+    "author_id": "363195218",
+    "username": "hddndoors",
+    "name": "hddndoors",
+    "created_at": "2026-12-29T00:02:40.000Z",
+    "conversation_id": "2137700794569044216"
+   }
+  },
+  {
+   "id": "2139169136450117721",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T01:17:20.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139169136450117721",
+   "kind": "repost",
+   "text": "Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying them.\n\nYou’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products. Two limits will stay:\n\n- No distilling or extracting our models.\n- The restriction to not use our service to develop competing products still applies to Grok Bot and to third-party models in Grok Build. Those can involve other providers’ models, and we have to honor those companies' terms.\n\nWe’ll share when the updated terms are live.",
+   "urls": [],
+   "metrics": {
+    "likes": 13036,
+    "reposts": 824,
+    "replies": 633,
+    "quotes": 326
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139165034978718117",
+    "author_id": "1661523610111193088",
+    "username": "SpaceXSI",
+    "name": "SpaceX Super Intelligence",
+    "created_at": "2027-01-02T01:01:02.000Z",
+    "conversation_id": "2139165034978718117"
+   }
+  },
+  {
+   "id": "2139163704814195001",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T00:55:45.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139163704814195001",
+   "kind": "repost",
+   "text": "Elon Musk built a rocket empire by landing and reusing boosters worth tens of millions of dollars, yet he still agreed to film a sitcom cameo joking that he stole the formula from a 10-year-old kid's notebook. Television creator Chuck Lorre says when he pitched that gag for Young Sheldon, Musk did not hesitate and treated the set like a playground.\n\nIn the video below he tells Graham Bensinger on In Depth with Graham Bensinger what stood out when Musk appeared on The Big Bang Theory and Young Sheldon. \"He had a tremendous sense of humor about himself,\" Lorre says, adding that \"he was just like a kid coming to play. You know, he was having a great time.\"\n\nLorre walks through the Young Sheldon plot behind the cameo. In the episode, \"Sheldon, a ten year old, had figured out the math as to how to land a rocket booster without dropping it into the ocean. And no one would listen to him because he's ten.\" Lorre says he reached out to Musk and pitched the closing scene: \"We come up on you in your office and you have Sheldon's notebook with all the math in it that he was trying to get someone to listen to him 20 years earlier and no one would listen to him. And you've got it and you clearly, you stole it from him and somebody's coming into your office and you put the notebook in the drawer and, oh, come on in.\"\n\nLorre points out how rare it was for Musk to play along while building SpaceX. \"The $80 million apiece, these rocket boosters, land them and reuse them. And he did a Young Sheldon episode in which the point of the scene was, I stole this idea from Sheldon Cooper, which tells me a lot about the man. He was willing to make fun of himself, you know.\"\n\nThe real-world economics behind that joke show what was at stake. SpaceX's partially reusable Falcon 9 cut orbital launch costs by roughly 83 percent compared to the Space Shuttle's $54,000 per kilogram, dropping costs to around $3,000 per kilogram and making booster recovery the backbone of commercial spaceflight.\n\nThe sitcom side of that mindset comes next in the video. Lorre compares Musk's cameo to Charlie Sheen lampooning his own image, saying, \"Charlie playing a degenerate gambler called Charlie Sheen speaks volumes about how he's willing to make fun of himself. And Elon was very much that way.\"\n\nI think both things can be true at once: a founder protecting an $80 million engineering breakthrough has reason to guard his image, yet being secure enough to play the punchline on prime-time TV is often the smartest PR move of all.\n\nHearing Lorre revisit that story in December 2026 recalls a lighter era when Musk could slip into a network sitcom and laugh at his greatest technical triumph.\n\nSpaceX and TV fans, did that Young Sheldon cameo make you respect Elon Musk more, or is it hard to picture him doing a gag like that today?",
+   "urls": [],
+   "metrics": {
+    "likes": 1660,
+    "reposts": 188,
+    "replies": 66,
+    "quotes": 10
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2138981301986213888/vid/avc1/1920x1080/36ASN2SqqWgmQ2Wk.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2138981301986213888/img/0DVwyZT4JMm54Okc.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2138981301986213888/vid/avc1/480x270/l7cMz8bckh8dZlhY.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138981301986213888/vid/avc1/640x360/_6Ycri0H4ML5h2nL.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138981301986213888/vid/avc1/1280x720/Qqxz2tjp_MCu6pDP.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138981301986213888/vid/avc1/1920x1080/36ASN2SqqWgmQ2Wk.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 131531
+    }
+   ],
+   "ref": {
+    "id": "2138981610150150573",
+    "author_id": "1459200288708083726",
+    "username": "Mr_gorelik",
+    "name": "Garelik",
+    "created_at": "2027-01-01T12:52:10.000Z",
+    "conversation_id": "2138981610150150573"
+   }
+  },
+  {
+   "id": "2139162851122073961",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T00:52:22.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139162851122073961",
+   "kind": "repost",
+   "text": "House cleaning!\n\nGrokBot now can unfollow accounts that are no longer active.\n\nThis is huge, since GrokBot now can manage your social graph.",
+   "urls": [],
+   "metrics": {
+    "likes": 1492,
+    "reposts": 121,
+    "replies": 228,
+    "quotes": 29
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha_RqY6b0AABkiZ.jpg",
+     "width": 946,
+     "height": 2048
+    }
+   ],
+   "ref": {
+    "id": "2139158877208002889",
+    "author_id": "13348",
+    "username": "Scobleizer",
+    "name": "Robert Scoble",
+    "created_at": "2027-01-02T00:36:34.000Z",
+    "conversation_id": "2139158877208002889"
+   }
+  },
+  {
+   "id": "2139158637113160125",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T00:35:37.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139158637113160125",
+   "kind": "repost",
+   "text": "Grok 5 is not only a frontier model but also faster than flash models.\n\nHere's Grok 5 time per task and it's beating freaking Luna and Helium which is a really fast model already.\n\nFrontier Intelligence and flash speed 🔥",
+   "urls": [],
+   "metrics": {
+    "likes": 1090,
+    "reposts": 89,
+    "replies": 69,
+    "quotes": 9
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha7Ng76XoAAKwc1.jpg",
+     "width": 1080,
+     "height": 635
+    }
+   ],
+   "ref": {
+    "id": "2138872846885515437",
+    "author_id": "3693982692",
+    "username": "Elshayib",
+    "name": "Elshayib",
+    "created_at": "2027-01-01T05:39:59.000Z",
+    "conversation_id": "2138872846885515437"
+   }
+  },
+  {
+   "id": "2139154344133935199",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T00:18:33.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139154344133935199",
+   "reply_to": {
+    "id": "2139141709858828614",
+    "username": "peterjhasson"
+   },
+   "kind": "reply",
+   "text": "@peterjhasson 😂",
+   "urls": [],
+   "metrics": {
+    "likes": 9412,
+    "reposts": 229,
+    "replies": 259,
+    "quotes": 11
+   },
+   "partial": true
   },
   {
    "id": "2139147053192094038",
@@ -1330,8 +5876,8 @@
    "ref": {
     "id": "2139093859934052616",
     "author_id": "1194889317388374016",
-    "username": "",
-    "name": "",
+    "username": "mattshumer_",
+    "name": "Matt Shumer",
     "created_at": "2027-01-01T20:18:13.000Z",
     "conversation_id": "2139093859934052616",
     "quote": {
@@ -1481,8 +6027,8 @@
    "ref": {
     "id": "2139093060927811896",
     "author_id": "1194889317388374016",
-    "username": "",
-    "name": "",
+    "username": "mattshumer_",
+    "name": "Matt Shumer",
     "created_at": "2027-01-01T20:15:02.000Z",
     "conversation_id": "2139093060927811896"
    }
@@ -1886,16 +6432,52 @@
    "text": "Grok 5 is insane. In just a couple hours, it made this incredible cyberpunk game.\nIt created everything from scratch, from the 3D elements to the lively city and the music.\n\nIt's definitely the best model we have for physics.",
    "urls": [],
    "metrics": {
-    "likes": 6112,
-    "reposts": 458,
-    "replies": 325,
-    "quotes": 88
+    "likes": 9172,
+    "reposts": 713,
+    "replies": 482,
+    "quotes": 150
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/1920x1080/dHEq9hJsHi155q74.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139062059958468608/img/GXsWOYS3G0E-HcIN.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/480x270/2kcSxXHCL4cU3phq.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/640x360/x0pYxfRAkJ7wqh1m.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/1280x720/8g-9UzAUv26Oj3wU.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139062059958468608/vid/avc1/1920x1080/dHEq9hJsHi155q74.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 69266
+    }
+   ],
    "ref": {
     "id": "2139062346857242663",
     "author_id": "73105934",
-    "username": "",
-    "name": "",
+    "username": "skirano",
+    "name": "Pietro Schirano",
     "created_at": "2027-01-01T18:13:00.000Z",
     "conversation_id": "2139062346857242663"
    }
@@ -2312,10 +6894,46 @@
    "ref": {
     "id": "2139032396557115703",
     "author_id": "885173782452871168",
-    "username": "_maxblade",
-    "name": "",
+    "username": "_MaxBlade",
+    "name": "Max Blade",
     "created_at": "2027-01-01T16:13:59.000Z",
     "text": "Grok 5 built this entire game in a couple hours.\n\nlive on stream.\n\nzero game engine, in the browser, people in chat were getting over 300 fps on discrete graphics cards.\n\ni have no words 🤯",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/2139031942188187648/vid/avc1/1920x1080/kd2eNBMT2EWREIrc.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2139031942188187648/img/dYDigvgLw0orUfcx.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/2139031942188187648/vid/avc1/480x270/4HOjD5tYoz9fDKmN.mp4",
+        "w": 480,
+        "h": 270,
+        "br": 256000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139031942188187648/vid/avc1/640x360/HXJX10JDoXJVzvz5.mp4",
+        "w": 640,
+        "h": 360,
+        "br": 832000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139031942188187648/vid/avc1/1280x720/U1b12GErO3DYzA07.mp4",
+        "w": 1280,
+        "h": 720,
+        "br": 2176000
+       },
+       {
+        "url": "https://video.twimg.com/amplify_video/2139031942188187648/vid/avc1/1920x1080/kd2eNBMT2EWREIrc.mp4",
+        "w": 1920,
+        "h": 1080,
+        "br": 10368000
+       }
+      ],
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 57000
+     }
+    ],
     "conversation_id": "2139032396557115703"
    }
   },
@@ -2529,8 +7147,8 @@
    "ref": {
     "id": "2138985602351792269",
     "author_id": "6238012",
-    "username": "",
-    "name": "",
+    "username": "mvanhorn",
+    "name": "Matt Van Horn",
     "created_at": "2027-01-01T13:08:02.000Z",
     "conversation_id": "2138985602351792269"
    }
@@ -2583,8 +7201,8 @@
    "ref": {
     "id": "2139011428128641040",
     "author_id": "3239896262",
-    "username": "",
-    "name": "",
+    "username": "mweinbach",
+    "name": "Max Weinbach",
     "created_at": "2027-01-01T14:50:40.000Z",
     "conversation_id": "2139011428128641040"
    }
@@ -2624,22 +7242,70 @@
    "text": "I regret to inform you that Grok 5 is really good\n\n25 3D printable toys - each one run through hundreds to simulations and tests  for strength, printability and ease of assembly\n\nThen it made this crazy video overnight\n\nSolidcraft CAD and 3mf files are up on github. Which one should I print first?",
    "urls": [],
    "metrics": {
-    "likes": 3881,
-    "reposts": 265,
-    "replies": 215,
-    "quotes": 54
+    "likes": 4610,
+    "reposts": 326,
+    "replies": 249,
+    "quotes": 72
    },
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2138996422963875841/vid/avc1/1920x1080/Pesu2FXrte_TL9OZ.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2138996422963875841/img/gxwoqd8qkv9CGvQq.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2138996422963875841/vid/avc1/480x270/LF98mMPzoNfzP-2b.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138996422963875841/vid/avc1/640x360/d7tMBsCg93rD11hB.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138996422963875841/vid/avc1/1280x720/8YE4Na2uyZeJ-uGQ.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2138996422963875841/vid/avc1/1920x1080/Pesu2FXrte_TL9OZ.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 76000
+    }
+   ],
    "ref": {
     "id": "2138996490949242986",
     "author_id": "815246",
-    "username": "",
-    "name": "",
+    "username": "wesbos",
+    "name": "Wes Bos",
     "created_at": "2027-01-01T13:51:18.000Z",
     "conversation_id": "2138996490949242986",
     "quote": {
      "id": "2138755701212410196",
-     "unavailable": true,
-     "username": "wesbos"
+     "author_id": "815246",
+     "username": "wesbos",
+     "name": "Wes Bos",
+     "created_at": "2026-12-31T21:54:29.000Z",
+     "text": "Got access to grok 5\n\n3D modeling is the benchmark for me right now.  Stand by..",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/Ha5i-bYWcAEDOjS.jpg",
+       "width": 1320,
+       "height": 1936
+      }
+     ],
+     "conversation_id": "2138755701212410196"
     }
    }
   },
@@ -2723,8 +7389,8 @@
    "ref": {
     "id": "2138971502942834979",
     "author_id": "2026660978046480384",
-    "username": "",
-    "name": "",
+    "username": "Mr_Salio",
+    "name": "Salio",
     "created_at": "2027-01-01T12:12:01.000Z",
     "conversation_id": "2138971502942834979"
    }
@@ -3097,16 +7763,36 @@
    "text": "Grok 5 Beta stands out on our @databricks' benchmarks. It excels at the data reasoning and long-horizon tasks for enterprises.\n\n• On our OfficeQA Pro V2 benchmark, it now sits at the frontier tier with 6.3 Astra and Gemini Neon.\n• It achieves the new SOTA score on our LongHorizonBench, demonstrating great performance at the long-running tasks!\n\nA truly big leap forward. Congrats to the @spacexai team!",
    "urls": [],
    "metrics": {
-    "likes": 946,
-    "reposts": 78,
-    "replies": 20,
-    "quotes": 9
+    "likes": 1014,
+    "reposts": 82,
+    "replies": 21,
+    "quotes": 12
    },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha7Tv77bgAAaBcw.jpg",
+     "width": 1600,
+     "height": 2000
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha7Txy5b0AAr4Aj.jpg",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha7TzU6aUAAg2Ol.jpg",
+     "width": 1600,
+     "height": 1600
+    }
+   ],
    "ref": {
     "id": "2138879966637154401",
     "author_id": "606923458",
-    "username": "",
-    "name": "",
+    "username": "ivanzhouyq",
+    "name": "Ivan Zhou",
     "created_at": "2027-01-01T06:08:17.000Z",
     "conversation_id": "2138879966637154401"
    }
@@ -3368,8 +8054,8 @@
    "ref": {
     "id": "2138891455590523109",
     "author_id": "73105934",
-    "username": "",
-    "name": "",
+    "username": "skirano",
+    "name": "Pietro Schirano",
     "created_at": "2027-01-01T06:53:56.000Z",
     "conversation_id": "2138891455590523109"
    }
@@ -3493,8 +8179,13 @@
     "conversation_id": "2138338264503189735",
     "quote": {
      "id": "2133653633270980659",
-     "unavailable": true,
-     "username": "0xg4tsby"
+     "author_id": "774839732",
+     "username": "0xg4tsby",
+     "name": "gatsby",
+     "created_at": "2026-12-17T20:00:42.000Z",
+     "text": "You can't pick a cheaper model in Grok Bot, so your setup is the entire bill\n\n→ old timers burn 80% of your weekly pool\n→ Event Triggers + Code Mode run 2x faster (-30% tokens)\n\nFull Grok Bot course (calls, apps, 5-bot team): https://x.com/i/article/2133637134976184320",
+     "article_title": "How to Use Grok Bot Without Burning Your Weekly Limit (Full Course)",
+     "conversation_id": "2133653633270980659"
     }
    }
   },
@@ -3910,8 +8601,8 @@
    "ref": {
     "id": "2138748676705259546",
     "author_id": "1870923516675289088",
-    "username": "",
-    "name": "",
+    "username": "chetaslua",
+    "name": "Chetaslua",
     "created_at": "2026-12-31T21:26:35.000Z",
     "conversation_id": "2138748676705259546",
     "quote": {

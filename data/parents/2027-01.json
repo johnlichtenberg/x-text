@@ -1,6 +1,6 @@
 {
  "id": "2027-01",
- "updated_at": "2027-01-02T14:38:32Z",
+ "updated_at": "2027-01-02T15:00:59Z",
  "posts": [
   {
    "id": "2139339703421944037",
@@ -313,6 +313,62 @@
     "quotes": 14
    },
    "conversation_id": "2139138159971864880"
+  },
+  {
+   "id": "2139110375484428685",
+   "username": "SchmidhuberAI",
+   "name": "Jürgen Schmidhuber",
+   "created_at": "2027-01-01T21:23:50.000Z",
+   "lang": "en",
+   "url": "https://x.com/SchmidhuberAI/status/2139110375484428685",
+   "kind": "quote",
+   "text": "@elonmusk @ylecun @brivael Who invented convolutional neural networks? Hint: it wasn't LeCun. CNN basics: Fukushima (1979-86). Backpropagation for CNNs: Zhang et al. (1988-), others. Zhang also scaled it. See https://x.com/SchmidhuberAI/status/1952007922721919219 and https://x.com/SchmidhuberAI/status/1991167082231144758 and",
+   "urls": [
+    "https://x.com/SchmidhuberAI/status/1952007922721919219",
+    "https://x.com/SchmidhuberAI/status/1991167082231144758"
+   ],
+   "metrics": {
+    "likes": 501,
+    "reposts": 49,
+    "replies": 20,
+    "quotes": 9
+   },
+   "ref": {
+    "id": "1995875626092315116",
+    "author_id": "1163786515144724485",
+    "username": "SchmidhuberAI",
+    "name": "Jürgen Schmidhuber",
+    "created_at": "2025-12-02T15:20:05.000Z",
+    "text": "Fukushima's video (1986) shows a CNN that recognises handwritten digits [3], three years before LeCun's video (1989).\n\nCNN timeline taken from [5]:\n\n★ 1969: Kunihiko Fukushima published rectified linear units or ReLUs [1] which are now extensively used in CNNs.\n\n★ 1979: Fukushima published the basic CNN architecture with convolution layers and downsampling layers [2]. He called it neocognitron. It was trained by unsupervised learning rules. Compute was 100 times more expensive than in 1989, and a billion times more expensive than today.\n\n★ 1986: Fukushima's video on recognising hand-written digits [3].\n\n★ 1988: Wei Zhang et al had the first \"modern\" 2-dimensional CNN trained by backpropagation, and also applied it to character recognition [4]. Compute was about 10 million times more expensive than today.\n\n★ 1989-: later work by others [5].\n\nREFERENCES (more in [5])\n\n[1] K. Fukushima (1969). Visual feature extraction by a multilayered network of analog threshold elements. IEEE Transactions on Systems Science and Cybernetics. 5 (4): 322-333. This work introduced rectified linear units or ReLUs, now widely used in CNNs and other neural nets.\n\n[2] K. Fukushima (1979). Neural network model for a mechanism of pattern recognition unaffected by shift in position—Neocognitron. Trans. IECE, vol. J62-A, no. 10, pp. 658-665, 1979. The first deep convolutional neural network architecture, with alternating convolutional layers and downsampling layers. In Japanese. English version: 1980.\n\n[3] Movie produced by K. Fukushima, S. Miyake and T. Ito (NHK Science and Technical Research Laboratories), in 1986. YouTube: https://www.youtube.com/watch?v=oVYCjL54qoY\n\n[4] W. Zhang, J. Tanida, K. Itoh, Y. Ichioka. Shift-invariant pattern recognition neural network and its optical architecture. Proc. Annual Conference of the Japan Society of Applied Physics, 1988. First \"modern\" backpropagation-trained 2-dimensional CNN, applied to character recognition.\n\n[5] J. Schmidhuber (AI Blog, 2025). Who invented convolutional neural networks? https://x.com/SchmidhuberAI/status/1952007922721919219",
+    "media": [
+     {
+      "type": "video",
+      "url": "https://video.twimg.com/amplify_video/1995874290957246464/vid/avc1/352x240/VSCZqLw2Q8FfeDGB.mp4",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/1995874290957246464/img/eSqWV92Ig7PvvIiH.jpg",
+      "variants": [
+       {
+        "url": "https://video.twimg.com/amplify_video/1995874290957246464/vid/avc1/352x240/VSCZqLw2Q8FfeDGB.mp4",
+        "w": 352,
+        "h": 240,
+        "br": 256000
+       }
+      ],
+      "width": 352,
+      "height": 240,
+      "duration_ms": 262269
+     }
+    ],
+    "conversation_id": "1995875626092315116",
+    "quote": {
+     "id": "1994408751923966087",
+     "unavailable": true,
+     "username": "kimmonismus"
+    }
+   },
+   "reply_to": {
+    "id": "2139054172116840614"
+   },
+   "conversation_id": "2138734285117177974"
   },
   {
    "id": "2139056938440683636",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T14:30:55Z",
+ "updated_at": "2027-01-02T14:32:35Z",
  "posts": [
   {
    "id": "2128961147940319704",
@@ -18292,6 +18292,46 @@
     "id": "2139032942047318245"
    },
    "conversation_id": "2138734285117177974"
+  },
+  {
+   "id": "2138923345983013060",
+   "username": "tstorm",
+   "name": "Tyler Storm",
+   "created_at": "2027-01-01T09:00:39.000Z",
+   "lang": "en",
+   "url": "https://x.com/tstorm/status/2138923345983013060",
+   "kind": "reply",
+   "text": "@xQc We are cooking on sounds and making some harness changes to enable the model to actually hear",
+   "urls": [],
+   "metrics": {
+    "likes": 603,
+    "reposts": 14,
+    "replies": 11,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2138917382944858143",
+    "username": "xQc"
+   },
+   "conversation_id": "2138917382944858143"
+  },
+  {
+   "id": "2138917382944858143",
+   "username": "xQc",
+   "name": "xQc",
+   "created_at": "2027-01-01T08:36:57.000Z",
+   "lang": "en",
+   "url": "https://x.com/xQc/status/2138917382944858143",
+   "kind": "post",
+   "text": "Grok5 unbiased review (compared to Opus5.6/astra6.3):\n✅\n-Good to access other models at once\n-Great (insane) compute and VM access + fast\n-Good at fitting music and stays on theme for art\n-Fills holes left by prompt nicely\n❌\n-Still does \"AI sounds\"\n-Overcooks on game features",
+   "urls": [],
+   "metrics": {
+    "likes": 26219,
+    "reposts": 602,
+    "replies": 577,
+    "quotes": 433
+   },
+   "conversation_id": "2138917382944858143"
   }
  ],
  "missing": [

@@ -1,7 +1,786 @@
 {
  "id": "2027-01",
- "updated_at": "2027-01-02T16:14:25Z",
+ "updated_at": "2027-01-02T19:10:01Z",
  "posts": [
+  {
+   "id": "2139415871022080128",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:37:46.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139415871022080128",
+   "kind": "repost",
+   "text": "To achieve state of the art in under a year is really impressive, congratulations to the @xai team!\n\nAs the quality saturates we should expect cost to drop 10x+ a year, so by the end of next year it should be < $100 for an ok movie-length generated video, < $10k for a good one",
+   "urls": [],
+   "metrics": {
+    "likes": 2009,
+    "reposts": 170,
+    "replies": 102,
+    "quotes": 24
+   },
+   "partial": true,
+   "ref": {
+    "id": "2016808414773473508",
+    "author_id": "407800233",
+    "username": "EMostaque",
+    "name": "Emad",
+    "created_at": "2026-01-29T09:39:31.000Z",
+    "conversation_id": "2016808414773473508",
+    "quote": {
+     "id": "2016749756081721561",
+     "unavailable": true,
+     "username": "ArtificialAnlys"
+    }
+   }
+  },
+  {
+   "id": "2139415657741688923",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:36:55.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139415657741688923",
+   "kind": "repost",
+   "text": "马斯克刚甩出个浏览器版暗黑 4\n\n就在刚才，马斯克直接贴了个网页链接，配文一句话，这个用 Grok 做出来的游戏，连手机浏览器里都能直接跑\n\n点开卡片一看，名字直接写着《暗黑破坏神 https://t.co/8OahsF6wn0",
+   "urls": [],
+   "metrics": {
+    "likes": 457,
+    "reposts": 51,
+    "replies": 27,
+    "quotes": 4
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139376524721860919",
+    "author_id": "1789757492873789440",
+    "username": "",
+    "name": "",
+    "created_at": "2027-01-02T15:01:25.000Z",
+    "quote": {
+     "id": "2139338342093205698",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2027-01-02T12:29:42.000Z",
+     "text": "This Grok-made game works even in the browser of your phone!\n\nhttps://sanctuary-fan-arpg.vercel.app",
+     "conversation_id": "2139338342093205698"
+    }
+   }
+  },
+  {
+   "id": "2139415421182775599",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:35:59.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139415421182775599",
+   "kind": "repost",
+   "text": "Foundation by Isaac Asimov, all 48 chapters voiced and playable, made with Grok 5 on MAX. Guide a self-running galaxy of 180 sectors, project its future in a separate view and steer one shared galaxy in live co-op for up to six.\n\nhttps://t.co/wD3hjFe8Gv https://t.co/oamFupUmzv",
+   "urls": [],
+   "metrics": {
+    "likes": 1874,
+    "reposts": 212,
+    "replies": 130,
+    "quotes": 50
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139346493731684450",
+    "author_id": "14961859",
+    "username": "",
+    "name": "",
+    "created_at": "2027-01-02T13:02:05.000Z"
+   }
+  },
+  {
+   "id": "2139415410613358733",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:35:56.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139415410613358733",
+   "kind": "quote",
+   "text": "Grok 5 game based on Asimov’s Foundation books https://t.co/KhnyFdkBH9",
+   "urls": [],
+   "metrics": {
+    "likes": 3296,
+    "reposts": 327,
+    "replies": 521,
+    "quotes": 57
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139346493731684450",
+    "author_id": "14961859",
+    "username": "",
+    "name": "",
+    "created_at": "2027-01-02T13:02:05.000Z",
+    "text": "Foundation by Isaac Asimov, all 48 chapters voiced and playable, made with Grok 5 on MAX. Guide a self-running galaxy of 180 sectors, project its future in a separate view and steer one shared galaxy in live co-op for up to six.\n\nhttps://t.co/wD3hjFe8Gv https://t.co/oamFupUmzv"
+   }
+  },
+  {
+   "id": "2139414905128177666",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:33:56.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139414905128177666",
+   "kind": "post",
+   "text": "Grok 5 take top position on RSI https://t.co/iJXjIlcBhy",
+   "urls": [],
+   "metrics": {
+    "likes": 7165,
+    "reposts": 604,
+    "replies": 837,
+    "quotes": 213
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HbC6hIOXYAAtHfm.jpg",
+     "width": 905,
+     "height": 1434
+    }
+   ]
+  },
+  {
+   "id": "2139413882913292325",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:29:52.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139413882913292325",
+   "reply_to": {
+    "id": "2139340045823992083",
+    "username": "xulijian1994"
+   },
+   "kind": "reply",
+   "text": "@xulijian1994 It worked!",
+   "urls": [],
+   "metrics": {
+    "likes": 5758,
+    "reposts": 204,
+    "replies": 221,
+    "quotes": 14
+   },
+   "partial": true
+  },
+  {
+   "id": "2139412906131468720",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:25:59.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139412906131468720",
+   "reply_to": {
+    "id": "2139403730495901835"
+   },
+   "kind": "reply",
+   "text": "@teortaxesTex I think that might be possible. 63 for sure.",
+   "urls": [],
+   "metrics": {
+    "likes": 1900,
+    "reposts": 76,
+    "replies": 118,
+    "quotes": 19
+   },
+   "partial": true
+  },
+  {
+   "id": "2139411754383716761",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:21:25.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139411754383716761",
+   "kind": "post",
+   "text": "Sign up for the Grok Ultra plan if you want early access the beta",
+   "urls": [],
+   "metrics": {
+    "likes": 8072,
+    "reposts": 501,
+    "replies": 2133,
+    "quotes": 259
+   },
+   "partial": true
+  },
+  {
+   "id": "2139410869876322421",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:17:54.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139410869876322421",
+   "kind": "quote",
+   "text": "True https://t.co/aJIapkJy89",
+   "urls": [],
+   "metrics": {
+    "likes": 1371,
+    "reposts": 172,
+    "replies": 232,
+    "quotes": 13
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139345208420495846",
+    "author_id": "1533606715832389632",
+    "username": "DrivenByNikiG",
+    "name": "Niki Georgiev",
+    "created_at": "2027-01-02T12:56:59.000Z",
+    "text": "Grok 5 trails Opus 5.6 by 5 points on Artificial Analysis. On private tests built to be hard to train on, it leads by 4.1.\n\nBenchAudit only scores models on private, freshly refreshed evaluations. Grok 5 got 78.0, Opus 5.6 got 73.9 and GPT-6.3 Astra got 70.1.\n\nThe sample is still https://t.co/vO0ss4VDLV",
+    "quote": {
+     "id": "2139341009758683626",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2027-01-02T12:40:18.000Z",
+     "text": "Grok 5 is the least benchmaxxed model https://twitter.com/xfreeze/status/2139339781280817184",
+     "conversation_id": "2139341009758683626"
+    }
+   }
+  },
+  {
+   "id": "2139409624310726692",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:12:57.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139409624310726692",
+   "kind": "repost",
+   "text": "БЛЯТЬ Я ПРОСТО В АХУЕ ОТ ЭТОГО\n\nGrok 5 взял и за ночь собрал полноценный Diablo-like ARPG - Cinderwake. Кампания, 5 классов, боссы, лут, парогон, мультиплеер до 4 человек - и всё это крутится прямо в браузере телефона. Без скачивания, без аккаунта, тач-контролы, можно вертикально",
+   "urls": [],
+   "metrics": {
+    "likes": 729,
+    "reposts": 89,
+    "replies": 59,
+    "quotes": 12
+   },
+   "partial": true,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1920x1080/0g5XFHJ1kcf3Y5xP.mp4",
+     "poster": "https://pbs.twimg.com/amplify_video_thumb/2139234779140640768/img/0CLcNUY27f_hDNZc.jpg",
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/480x270/X5hIIzesyD5m6m4G.mp4",
+       "w": 480,
+       "h": 270,
+       "br": 256000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/640x360/hExtXISwX6fI-E5w.mp4",
+       "w": 640,
+       "h": 360,
+       "br": 832000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1280x720/nehu84ObMfCtHQjY.mp4",
+       "w": 1280,
+       "h": 720,
+       "br": 2176000
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1920x1080/0g5XFHJ1kcf3Y5xP.mp4",
+       "w": 1920,
+       "h": 1080,
+       "br": 10368000
+      }
+     ],
+     "width": 1920,
+     "height": 1080,
+     "duration_ms": 81500
+    }
+   ],
+   "ref": {
+    "id": "2139360322557182049",
+    "author_id": "2123668757063012352",
+    "username": "",
+    "name": "",
+    "created_at": "2027-01-02T13:57:02.000Z"
+   }
+  },
+  {
+   "id": "2139409616035365090",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:12:55.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139409616035365090",
+   "reply_to": {
+    "id": "2139360322557182049"
+   },
+   "kind": "reply",
+   "text": "@Klasteriks And this game gets better every day",
+   "urls": [],
+   "metrics": {
+    "likes": 832,
+    "reposts": 59,
+    "replies": 96,
+    "quotes": 5
+   },
+   "partial": true
+  },
+  {
+   "id": "2139409312091099186",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:11:42.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139409312091099186",
+   "kind": "repost",
+   "text": "🎮 马斯克刚分享了一款免费游戏。\n手机打开浏览器就能玩，还不用下载。\n\n做这款游戏的是特斯拉 AI 团队的高级工程师 Yun-Ta Tsai。\n当时 Yun-Ta Tsai 正忙着发布特斯拉 FSD v15。\n他让 Grok 5 去看网上的游戏视频，照着做一款暗黑破坏神风格的游戏。\n结果 Yun-Ta Tsai 自己玩了好多个小时 😂 https://t.co/KtGk97StvN https://t.co/fI9ehWHSAQ",
+   "urls": [],
+   "metrics": {
+    "likes": 453,
+    "reposts": 70,
+    "replies": 30,
+    "quotes": 6
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139265763722637680",
+    "author_id": "1864359658523439104",
+    "username": "",
+    "name": "",
+    "created_at": "2027-01-02T07:41:18.000Z",
+    "quote": {
+     "id": "2139248704855105693",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2027-01-02T06:33:31.000Z",
+     "text": "You can play this even on your phone via the web browser https://t.co/zZiUcnFZt1"
+    }
+   }
+  },
+  {
+   "id": "2139409005806071824",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:10:29.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139409005806071824",
+   "kind": "repost",
+   "text": "I worked for Jacob at Spawn. Can confirm he’s a tough judge 😂\n\nCool to see these two interacting!\n\nImagine Savi running 100% on Grok 5, fully integrated into X.\n\nWe might finally get the metaverse promised in sci-fi books and movies.\n\nIf anyone can pull this off, it’s these two! https://t.co/Nqj8QDb0dl",
+   "urls": [],
+   "metrics": {
+    "likes": 440,
+    "reposts": 44,
+    "replies": 20,
+    "quotes": 2
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139361646942539991",
+    "author_id": "3107766927",
+    "username": "",
+    "name": "",
+    "created_at": "2027-01-02T14:02:18.000Z",
+    "quote": {
+     "id": "2139349153503199602",
+     "author_id": "44196397",
+     "username": "elonmusk",
+     "name": "Elon Musk",
+     "created_at": "2027-01-02T13:12:40.000Z",
+     "text": "High praise for Grok 5 from a tough judge https://twitter.com/jsnnsa/status/2139336483412578321",
+     "conversation_id": "2139349153503199602"
+    }
+   }
+  },
+  {
+   "id": "2139408774888558859",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:09:34.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139408774888558859",
+   "kind": "repost",
+   "text": "Grok 5 might be one of the biggest leaps we've seen in AI.\n\nAnd the story behind it is just as crazy as the model itself.\n\nBefore getting here, SpaceXSI reportedly scrapped two massive versions of Grok, rebuilt its entire training and serving infrastructure in C++, and started",
+   "urls": [],
+   "metrics": {
+    "likes": 440,
+    "reposts": 56,
+    "replies": 38,
+    "quotes": 3
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139338423320109356",
+    "author_id": "2124511643325665280",
+    "username": "",
+    "name": "",
+    "created_at": "2027-01-02T12:30:01.000Z"
+   }
+  },
+  {
+   "id": "2139408458994614563",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:08:19.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139408458994614563",
+   "kind": "repost",
+   "text": "我Grok5的额度已经快要用完了，相信我，绝对会让你彻底忘记ChatGPT和Claude的存在，tiktok什么的已经过时了。接下来就是全民创作的vibecoding时代。因为Grok5会满足你的任何愿望。我强烈建议官方推出1000美金月额度订阅计划。我会第一时间购买。 https://t.co/OEaVPBAXJr",
+   "urls": [],
+   "metrics": {
+    "likes": 1336,
+    "reposts": 76,
+    "replies": 257,
+    "quotes": 23
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139096156416401672",
+    "author_id": "1558317849508122629",
+    "username": "",
+    "name": "",
+    "created_at": "2027-01-01T20:27:20.000Z"
+   }
+  },
+  {
+   "id": "2139408320788316503",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:07:46.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139408320788316503",
+   "kind": "repost",
+   "text": "Grok 5 is a masterpiece",
+   "urls": [],
+   "metrics": {
+    "likes": 558,
+    "reposts": 52,
+    "replies": 22,
+    "quotes": 3
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139275866798776556",
+    "author_id": "484511209",
+    "username": "DevinSoto",
+    "name": "Devin Soto",
+    "created_at": "2027-01-02T08:21:27.000Z"
+   }
+  },
+  {
+   "id": "2139408171341169041",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:07:10.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139408171341169041",
+   "kind": "repost",
+   "text": "It takes very few people to terrorize a country.\n\nIn a Swedish study, 1% of the people had 63% of the violent crime convictions.\n\nEl Salvador arrested 90,000 gang suspects.\n\nBukele followed the science. https://t.co/zJxEx6IZpE https://t.co/kSAyE3cU9V",
+   "urls": [],
+   "metrics": {
+    "likes": 2726,
+    "reposts": 563,
+    "replies": 55,
+    "quotes": 24
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139357380848533701",
+    "author_id": "1038726722",
+    "username": "kevinnbass",
+    "name": "Kevin Bass",
+    "created_at": "2027-01-02T13:45:21.000Z",
+    "quote": {
+     "id": "2138990373666177534",
+     "unavailable": true
+    }
+   }
+  },
+  {
+   "id": "2139408109588172899",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:06:56.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139408109588172899",
+   "kind": "quote",
+   "text": "This Grok 5 New York sim will blow your mind!\n\nYou can walk down to the park and play chess with NPCs.\n\nWe’re adding personalities to the NPCs with Grok simulating their characters, so they’re like talking to real people, not just a short dialogue tree with no depth. https://t.co/QwTzh9lkLN",
+   "urls": [],
+   "metrics": {
+    "likes": 9904,
+    "reposts": 717,
+    "replies": 692,
+    "quotes": 107
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139401303516225816",
+    "author_id": "1325862778603769856",
+    "username": "JasonBud",
+    "name": "Jason Ginsberg",
+    "created_at": "2027-01-02T16:39:53.000Z",
+    "text": "@elonmusk https://t.co/bEGZvEst5p",
+    "reply_to": {
+     "id": "2139399526859645363",
+     "username": "elonmusk"
+    }
+   }
+  },
+  {
+   "id": "2139407183767109988",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T17:03:15.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139407183767109988",
+   "kind": "repost",
+   "text": "Grok 5 built this on stream in ONE HOUR.\n\n100 of my actual live stream chat vs 2 angry optimi ( I played as optimus )\n\nINSANELY FUN.\n\nI am in SHOCK at the level of graphical fidelity this model can achieve in so little time.\n\nSWARM IT! https://t.co/hMXwfH8Drz",
+   "urls": [],
+   "metrics": {
+    "likes": 815,
+    "reposts": 87,
+    "replies": 92,
+    "quotes": 11
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139403108887249024",
+    "author_id": "885173782452871168",
+    "username": "_MaxBlade",
+    "name": "Max Blade",
+    "created_at": "2027-01-02T16:47:04.000Z"
+   }
+  },
+  {
+   "id": "2139405541965496394",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T16:56:44.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139405541965496394",
+   "kind": "repost",
+   "text": "I got access to Grok 5 beta & let me just say “OMG”, it’s shockingly good! I’ll share some examples shortly, but Grok is back big time. It’s not just for games, it’s extremely good in biomedical science and bioengineering as well. Easy to grok & just beautiful! 😍 Super excited!",
+   "urls": [],
+   "metrics": {
+    "likes": 1126,
+    "reposts": 91,
+    "replies": 62,
+    "quotes": 3
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139350086664765585",
+    "author_id": "1228098150012981249",
+    "username": "",
+    "name": "",
+    "created_at": "2027-01-02T13:16:22.000Z"
+   }
+  },
+  {
+   "id": "2139405048224555347",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T16:54:46.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139405048224555347",
+   "kind": "repost",
+   "text": "Always thrill to see what Grok 5 can come up with overnight. It's like seeing RSI-loop for maximum fun.\n\nTons of improvement including:\n\n- Hero transfers between desktop and mobile\n- Better battle experience\n- Mobile experience optimization\n\nAnd more.\n\nJoin the RSI game and see https://t.co/IW25KMceFl https://t.co/uNmIlT45O6",
+   "urls": [],
+   "metrics": {
+    "likes": 481,
+    "reposts": 57,
+    "replies": 52,
+    "quotes": 9
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139390617675276294",
+    "author_id": "1577705091737432070",
+    "username": "yunta_tsai",
+    "name": "Yun-Ta Tsai",
+    "created_at": "2027-01-02T15:57:25.000Z",
+    "quote": {
+     "id": "2139285539148780009",
+     "author_id": "1577705091737432070",
+     "username": "yunta_tsai",
+     "name": "Yun-Ta Tsai",
+     "created_at": "2027-01-02T08:59:53.000Z",
+     "text": "More performance optimization for mobile users, including 120hz screen support.\n\nGame: https://sanctuary-fan-arpg.vercel.app/  https://twitter.com/i/status/2139259381237834036",
+     "media": [
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HbBEpO0XIAAUUgf.png",
+       "width": 730,
+       "height": 854
+      },
+      {
+       "type": "photo",
+       "url": "https://pbs.twimg.com/media/HbBEjyuWkAAytdG.png",
+       "width": 734,
+       "height": 738
+      }
+     ],
+     "conversation_id": "2139285539148780009"
+    }
+   }
+  },
+  {
+   "id": "2139404764685189622",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T16:53:38.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139404764685189622",
+   "kind": "repost",
+   "text": "This is f*cking insane. Elon Musk just shared a game that improves itself while you play. A Tesla engineer had Grok 5 watch gameplay videos, it built a Diablo clone, and players burned 400 hours in less than a day:\n\nHis name is Yun-Ta Tsai, and he says he did it while also https://t.co/Bj2aKLzqt9 https://t.co/nlIepZfFsL",
+   "urls": [],
+   "metrics": {
+    "likes": 575,
+    "reposts": 79,
+    "replies": 36,
+    "quotes": 12
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139369834731225268",
+    "author_id": "2996231296",
+    "username": "",
+    "name": "",
+    "created_at": "2027-01-02T14:34:50.000Z",
+    "quote": {
+     "id": "2139356915884794090",
+     "unavailable": true
+    }
+   }
+  },
+  {
+   "id": "2139403983802282079",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T16:50:32.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139403983802282079",
+   "kind": "quote",
+   "text": "Grok @Bot can make great phone calls on your behalf https://t.co/1QReVZuPNl",
+   "urls": [],
+   "metrics": {
+    "likes": 1657,
+    "reposts": 219,
+    "replies": 452,
+    "quotes": 53
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139060604845359523",
+    "author_id": "1893898401252618240",
+    "username": "",
+    "name": "",
+    "created_at": "2027-01-01T18:06:04.000Z",
+    "text": "This is f*cking insane. Right after Grok 5 beta went live as a 1.8T looped model trained in 11 days on 220,000 GB300 GPUs and Elon confirmed it has NOT been nerfed, SpaceXSI's Matt Palmer showed Grok Bot literally picking up the phone and calling real people for you:\n\n\"Grok Bot https://t.co/dycAnTNeEe https://t.co/Wl0p3VVa2N",
+    "quote": {
+     "id": "2130704656703561750",
+     "unavailable": true
+    }
+   }
+  },
+  {
+   "id": "2139403341109371380",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T16:47:59.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139403341109371380",
+   "kind": "repost",
+   "text": "Grok 5 MEGA COOKED overnight this is crazy, I have no idea how to create an actual game but made this\n\nWTF https://t.co/NiCm30ype4",
+   "urls": [],
+   "metrics": {
+    "likes": 987,
+    "reposts": 90,
+    "replies": 83,
+    "quotes": 25
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139392133148667986",
+    "author_id": "743196688836341760",
+    "username": "",
+    "name": "",
+    "created_at": "2027-01-02T16:03:27.000Z"
+   }
+  },
+  {
+   "id": "2139403290974777453",
+   "author_id": "44196397",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2027-01-02T16:47:47.000Z",
+   "lang": null,
+   "conversation_id": null,
+   "url": "https://x.com/elonmusk/status/2139403290974777453",
+   "kind": "quote",
+   "text": "Another great game made with Grok 5 https://t.co/C85g5QOGPt",
+   "urls": [],
+   "metrics": {
+    "likes": 2894,
+    "reposts": 244,
+    "replies": 395,
+    "quotes": 50
+   },
+   "partial": true,
+   "ref": {
+    "id": "2139356107546239260",
+    "author_id": "21211490",
+    "username": "DannyLimanseta",
+    "name": "Danny Limanseta",
+    "created_at": "2027-01-02T13:40:18.000Z",
+    "text": "I think a AAA-game made by 1 person is within reach in 2027.\n\nThis is a Dark Souls-inspired First Person Action game, built in about 2 days by Grok 5 in Kaigen3D engine.\n\nFor this game, I wanted to test a few things:\n- How far can I push Grok 5's 3D capabilities\n- Can Grok 5 https://t.co/lKTyz3W65T"
+   }
+  },
   {
    "id": "2139393036614598942",
    "author_id": "44196397",

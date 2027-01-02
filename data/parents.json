@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T13:47:57Z",
+ "updated_at": "2027-01-02T14:08:04Z",
  "posts": [
   {
    "id": "2128961147940319704",
@@ -18131,6 +18131,55 @@
     }
    ],
    "conversation_id": "2138782853051609222"
+  },
+  {
+   "id": "2138791053079502997",
+   "username": "_jainyash",
+   "name": "Yash Jain",
+   "created_at": "2027-01-01T00:14:58.000Z",
+   "lang": "en",
+   "url": "https://x.com/_jainyash/status/2138791053079502997",
+   "kind": "reply",
+   "text": "I wonder if grok 5 is trained in fp8 (or less) and have any dead neurons.",
+   "urls": [],
+   "metrics": {
+    "likes": 223,
+    "reposts": 11,
+    "replies": 6,
+    "quotes": 0
+   },
+   "reply_to": {
+    "id": "2138791051167212019",
+    "username": "_jainyash"
+   },
+   "conversation_id": "2138791051167212019"
+  },
+  {
+   "id": "2138791051167212019",
+   "username": "_jainyash",
+   "name": "Yash Jain",
+   "created_at": "2027-01-01T00:14:58.000Z",
+   "lang": "en",
+   "url": "https://x.com/_jainyash/status/2138791051167212019",
+   "kind": "quote",
+   "text": "Training a 1.8T looped transformer on 100T tokens using 220K GB300s is an engineering marvel.\n\nBasically, their heartbeat runs are efficient enough to publish a frontier model every month!",
+   "urls": [],
+   "metrics": {
+    "likes": 1724,
+    "reposts": 57,
+    "replies": 15,
+    "quotes": 3
+   },
+   "ref": {
+    "id": "2138774005779755413",
+    "author_id": "44196397",
+    "username": "elonmusk",
+    "name": "",
+    "created_at": "2026-12-31T23:07:14.000Z",
+    "text": "Grok 5 only started training on Dec 12",
+    "conversation_id": "2138774005779755413"
+   },
+   "conversation_id": "2138791051167212019"
   }
  ],
  "missing": [

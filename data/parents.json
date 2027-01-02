@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T14:24:59Z",
+ "updated_at": "2027-01-02T14:30:55Z",
  "posts": [
   {
    "id": "2128961147940319704",
@@ -18269,6 +18269,27 @@
      }
     ],
     "conversation_id": "2138675713834365309"
+   },
+   "conversation_id": "2138734285117177974"
+  },
+  {
+   "id": "2139033899191734312",
+   "username": "ylecun",
+   "name": "Yann LeCun",
+   "created_at": "2027-01-01T16:19:57.000Z",
+   "lang": "en",
+   "url": "https://x.com/ylecun/status/2139033899191734312",
+   "kind": "reply",
+   "text": "@elonmusk @brivael Precisely.\nI suspect you might be using a combination of convolutional blocks for the low levels (or at least conv-like spatio-temporally local attention) and transformer blocks for the higher levels to maximize efficiency.",
+   "urls": [],
+   "metrics": {
+    "likes": 4008,
+    "reposts": 87,
+    "replies": 82,
+    "quotes": 35
+   },
+   "reply_to": {
+    "id": "2139032942047318245"
    },
    "conversation_id": "2138734285117177974"
   }

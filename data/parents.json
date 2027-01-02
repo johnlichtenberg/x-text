@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T13:41:29Z",
+ "updated_at": "2027-01-02T13:46:25Z",
  "posts": [
   {
    "id": "2128961147940319704",
@@ -18057,6 +18057,54 @@
     "conversation_id": "2139087627894603983"
    },
    "conversation_id": "2139141709858828614"
+  },
+  {
+   "id": "2138774862139437415",
+   "username": "Recliningdad",
+   "name": "Recliner",
+   "created_at": "2026-12-31T23:10:38.000Z",
+   "lang": "en",
+   "url": "https://x.com/Recliningdad/status/2138774862139437415",
+   "kind": "reply",
+   "text": "@elonmusk Grok 5 should have a good training montage.",
+   "urls": [],
+   "metrics": {
+    "likes": 1858,
+    "reposts": 20,
+    "replies": 20,
+    "quotes": 1
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/Ha50Zx8XwAEK6il.jpg",
+     "width": 588,
+     "height": 330
+    }
+   ],
+   "reply_to": {
+    "id": "2138774005779755413",
+    "username": "elonmusk"
+   },
+   "conversation_id": "2138774005779755413"
+  },
+  {
+   "id": "2138774005779755413",
+   "username": "elonmusk",
+   "name": "Elon Musk",
+   "created_at": "2026-12-31T23:07:14.000Z",
+   "lang": "en",
+   "url": "https://x.com/elonmusk/status/2138774005779755413",
+   "kind": "post",
+   "text": "Grok 5 only started training on Dec 12",
+   "urls": [],
+   "metrics": {
+    "likes": 60753,
+    "reposts": 2584,
+    "replies": 2853,
+    "quotes": 831
+   },
+   "conversation_id": "2138774005779755413"
   }
  ],
  "missing": [

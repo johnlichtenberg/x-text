@@ -20,6 +20,37 @@
     return { id: id, username: username };
   }
 
+  // Whole-call failures recorded by `parent.py fail` in the KV copy of parents.json
+  // (errors: {parent id: {at, reason}}). They are not a negative cache: the parent stays
+  // fetchable, and only a record written for this tap (at or after it, allowing small clock
+  // skew) and still recent stops the wait.
+  var ERROR_SKEW_MS = 5000;
+  var ERROR_MAX_AGE_MS = 15 * 60 * 1000;
+  function errors(raw) {
+    var src = raw && typeof raw === "object" && raw.errors && typeof raw.errors === "object" && !Array.isArray(raw.errors) ? raw.errors : {};
+    var out = {};
+    Object.keys(src).forEach(function (id) {
+      var e = src[id];
+      if (!isId(id) || !e || typeof e !== "object" || typeof e.at !== "string") return;
+      if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(e.at) || isNaN(Date.parse(e.at))) return;
+      out[id] = { at: e.at };
+    });
+    return out;
+  }
+
+  // The failure record for parentId if it belongs to a tap made at tappedAt (ms), else null.
+  function freshError(errs, parentId, tappedAt, now) {
+    if (!errs || !isId(parentId) || typeof tappedAt !== "number") return null;
+    var e = errs[parentId];
+    if (!e || typeof e.at !== "string") return null;
+    var t = Date.parse(e.at);
+    now = now == null ? Date.now() : now;
+    if (isNaN(t) || t > now + 60000) return null;
+    if (now - t > ERROR_MAX_AGE_MS) return null;
+    if (t < tappedAt - ERROR_SKEW_MS) return null;
+    return e;
+  }
+
   function doc(raw) {
     raw = raw && typeof raw === "object" && !Array.isArray(raw) ? raw : {};
     return {
@@ -180,7 +211,7 @@
   }
 
   var api = {
-    isId: isId, target: target, doc: doc, index: index, classify: classify, parentClick: parentClick,
+    isId: isId, target: target, doc: doc, errors: errors, freshError: freshError, index: index, classify: classify, parentClick: parentClick,
     pushPair: pushPair, takeBatch: takeBatch, requestBody: requestBody, webhookBody: webhookBody,
     parentURL: parentURL, pairAllowed: pairAllowed, retryDue: retryDue, relayEffect: relayEffect,
     chain: chain, threadClick: threadClick,

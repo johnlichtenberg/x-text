@@ -148,4 +148,25 @@ ok(!openedBlank.includes("Show photo") && !openedBlank.includes("Show video"), "
   eq(P.threadClick(mk("1000", "1001"), [], { posts: rows }, now, false).effect, "reveal", "cap does not ask");
 }
 
+// Whole-call failure records (KV copy of parents.json) stop the wait for that tap only.
+{
+  const iso = (ms) => new Date(ms).toISOString().replace(/\.\d{3}Z$/, "Z");
+  const tap = Date.parse("2027-01-02T14:48:58Z");
+  const errs = P.errors({ errors: { "9": { at: iso(tap + 20000), reason: "x_error" }, "bad": { at: iso(tap) }, "8": { at: "yesterday" } } });
+  ok(errs["9"] && !errs.bad && !errs["8"], "only well-formed failure records are read");
+  eq(Object.keys(P.errors({ posts: [] })).length, 0, "no errors field means no failures");
+  ok(P.freshError(errs, "9", tap, tap + 25000), "a failure recorded after the tap stops the wait");
+  ok(!P.freshError(errs, "9", tap + 60000, tap + 65000), "a failure from before this tap is ignored");
+  ok(!P.freshError(errs, "8", tap, tap + 25000), "no record for another parent");
+  ok(!P.freshError(errs, "9", tap, tap + 20 * 60000), "an old failure record is ignored");
+  const early = P.errors({ errors: { "9": { at: iso(tap - 3000) } } });
+  ok(P.freshError(early, "9", tap, tap + 1000), "small clock skew still matches this tap");
+  eq(P.doc({ posts: [], missing: [], errors: { "9": { at: iso(tap) } } }).missing.length, 0, "failure records are not missing rows");
+  eq(R.parentFailNote(), "Couldn't load parent right now (X error). Tap Show parent to try again.", "failure note text");
+  const src = fs.readFileSync(path.join(__dirname, "..", "app.js"), "utf8");
+  ok(/P\.freshError\(state\.parentErrors, pair\.parent_id/.test(src), "the parent poll checks failure records");
+  ok(/state\.notes\[pair\.reply_id\] = parentFailNote\(\)/.test(src), "a fresh failure shows the retry note");
+  ok(/state\.parentErrors = P\.errors\(doc\)/.test(src), "failure records are read from parents.json");
+}
+
 console.log("parent tests passed: " + n);

@@ -4,7 +4,7 @@
   var S = (typeof module !== "undefined" && module.exports) ? require("./search.js") : root.XSearch;
   var P = (typeof module !== "undefined" && module.exports) ? require("./parent.js") : root.XParent;
   var state = { config: { saved_searches: [] }, following: [], posts: [], saved: {}, updated: null, limit: 50, start: 0, byId: {},
-    parents: { posts: [], missing: [] }, shown: {}, loading: {}, notes: {}, index: null, loadedShards: {},
+    parents: { posts: [], missing: [] }, shown: {}, loading: {}, notes: {}, parentErrors: {}, parentTapped: {}, index: null, loadedShards: {},
     thread: {}, threadLoading: {}, threadNotes: {},
     archiveComplete: true, postCount: 0, parentScan: {}, feedView: "all" };
   var sess = { text: null, bound: false };  // text of the last loaded data/posts.json (for refresh polling)
@@ -1435,6 +1435,18 @@
       error: false
     };
   }
+  function parentFailNote() {
+    return "Couldn't load parent right now (X error). Tap Show parent to try again.";
+  }
+  function threadFailNote() {
+    return "Couldn't load earlier posts right now (X error). Tap Load earlier posts to try again.";
+  }
+  // When this pair's current wait began (the tap), for matching a failure record to this tap.
+  function pairTappedAt(pair) {
+    var t = state.parentTapped[pairKey(pair)];
+    return typeof t === "number" ? t : parentPollStarted;
+  }
+
   function parentTimeoutNote() {
     return "Still loading this parent… a slow lookup can take a few minutes. Reload the page in a minute to see it.";
   }
@@ -1562,6 +1574,7 @@
     if (decision.effect !== "enqueue") return;
     delete state.notes[replyId];
     state.loading[replyId] = 1;
+    state.parentTapped[pairKey(decision.pair)] = Date.now();
     parentQueue = P.pushPair(parentQueue, decision.pair);
     render(false);
     if (!parentTimer && !parentFlight) parentTimer = setTimeout(flushParents, 300);
@@ -1616,6 +1629,7 @@
   function queueThread(view, pair) {
     var key = pairKey(pair);
     (threadWait[key] = threadWait[key] || {})[view] = 1;
+    state.parentTapped[key] = Date.now();
     state.threadLoading[view] = 1;
     parentQueue = P.pushPair(parentQueue, pair);
     render(false);
@@ -1676,6 +1690,7 @@
       return full.then(function (d) {
         sess.parentsText = text;
         state.parents = P.doc(d);
+        state.parentErrors = P.errors(doc); // failure records live only in the KV copy
         return true;
       });
     }).catch(function () { return false; });
@@ -1730,6 +1745,24 @@
       reloadParents(wantPages).then(function (changed) {
         inflight = false;
         if (!parentPoll) return;
+        parentPollPairs.forEach(function (pair) { if (pairPending(pair)) pairWaiting(pair); }); // settle loaded parents first
+        parentPollPairs.forEach(function (pair) {
+          if (!pairPending(pair)) return;
+          if (!P.freshError(state.parentErrors, pair.parent_id, pairTappedAt(pair), Date.now())) return;
+          // The routine reported a whole-call failure for this tap: stop waiting and offer the button again.
+          if (state.loading[pair.reply_id]) {
+            delete state.loading[pair.reply_id];
+            state.notes[pair.reply_id] = parentFailNote();
+          }
+          var bucket = threadWait[pairKey(pair)];
+          threadViews(pair).forEach(function (v) {
+            if (state.threadLoading[v]) state.threadNotes[v] = threadFailNote();
+            delete state.threadLoading[v];
+            if (bucket) delete bucket[v];
+          });
+          if (bucket && !Object.keys(bucket).length) delete threadWait[pairKey(pair)];
+          changed = true;
+        });
         var waiting = false;
         parentPollPairs.forEach(function (pair) { if (pairPending(pair) && pairWaiting(pair)) waiting = true; });
         if (!waiting) { parentPollPairs = []; stopParentPoll(); }
@@ -1848,7 +1881,7 @@
     module.exports = { renderList: renderList, indexPosts: indexPosts, combinedArchive: combinedArchive, userHeader: userHeader,
       parentClick: P.parentClick, homeShardIds: homeShardIds, shardList: shardList, dataPathOk: dataPathOk,
       indexStamp: indexStamp, pickIndex: pickIndex, keepNewer: keepNewer, statusClass: statusClass,
-      pollExpired: pollExpired, refreshTimeoutStatus: refreshTimeoutStatus, parentTimeoutNote: parentTimeoutNote,
+      pollExpired: pollExpired, refreshTimeoutStatus: refreshTimeoutStatus, parentTimeoutNote: parentTimeoutNote, parentFailNote: parentFailNote, threadFailNote: threadFailNote,
       threadTimeoutNote: threadTimeoutNote, threadClick: P.threadClick, isView: isView,
       refreshBody: refreshBody, pollStep: pollStep, defaultHash: defaultHash, DEFAULT_PAGE: DEFAULT_PAGE, runMessage: runMessage,
       pickVideoURL: pickVideoURL, mediaEl: mediaEl, photoFullURL: photoFullURL, applyView: applyView, readView: readView, writeView: writeView,
